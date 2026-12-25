@@ -24,6 +24,10 @@
    "Nein. Das Panel öffnet die Verbindung zu Zrzur selbst. Du legst den Bot im Entwicklerportal an, fügst sein Token ein und holst ihn auf deinen Chatserver."
   ],
   [
+   "Kann ein Server einen eigenen Bot haben?",
+   "Ja. Der Besitzer fügt auf der Seite des Servers ein Token ein und lädt den Bot auf seinen eigenen Chatserver ein. Dieser Bot kennt nur diesen einen Server. Administratoren entscheiden, ob das erlaubt ist und wie viele solche Bots es geben darf."
+  ],
+  [
    "Funktioniert er mit meinem eigenen Zrzur?",
    "Ja. Schalte „Ich betreibe mein eigenes Zrzur“ ein und gib die Adresse seiner API an. Eine Adresse in deinem eigenen Netz muss einmal auf der Maschine des Panels erlaubt werden."
   ]
@@ -31,7 +35,7 @@
  "limits": [
   "Wer das Chat-Konto von jemandem übernimmt, kann über den Bot tun, was diese Person darf. Beschränke Aktionen, Kanäle und Rollen auf das, was du brauchst.",
   "Eine Karte in einem Kanal zeigt Zustand, Auslastung und Spieler jedem, der den Kanal lesen kann, egal welche Rechte er im Panel hat.",
-  "Es gibt einen Bot und einen Chatserver pro Panel.",
+  "Es gibt einen Bot des Panels mit einem Chatserver und je Gameserver einen Bot mit einem Chatserver.",
   "Die Spielerliste funktioniert bei Servern von Minecraft Java, die das Panel über ihre Hauptadresse erreicht.",
   "Knöpfe unter einer privaten Nachricht funktionieren 15 Minuten lang. Danach benutze den Befehl noch einmal.",
   "Nach Start, Stopp oder Neustart folgt die Nachricht dem Server etwa zehn Sekunden lang. Bei langsameren Servern drücke auf Aktualisieren."
@@ -86,9 +90,9 @@
    "Das Protokoll sehen",
    "Befehle aus dem Chat und Nachrichten, mit dem Grund, wenn etwas fehlgeschlagen ist."
   ],
-  "Set messages for your own server": [
-   "Meldungen für den eigenen Server einstellen",
-   "Besitzer können das, wenn der Administrator es erlaubt."
+  "Give one server its own bot": [
+   "Einem Server einen eigenen Bot geben",
+   "Die Seite Zrzur Bot eines Servers sagt, wofür sie da ist, und beginnt mit dem Token. Danach sieht der Besitzer, dass der Bot online ist, wer ihn benutzen darf und was er von selbst meldet."
   ]
  }
 }

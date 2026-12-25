@@ -24,6 +24,10 @@
    "No. Es el panel el que abre la conexión con Zrzur. Creas el bot en el portal de desarrolladores, pegas su token y lo añades a tu servidor de chat."
   ],
   [
+   "¿Puede un servidor tener su propio bot?",
+   "Sí. El propietario pega un token en la página del servidor e invita al bot a su propio servidor de chat. Ese bot solo conoce este servidor. Los administradores deciden si se permite y cuántos bots así puede haber."
+  ],
+  [
    "¿Funciona con mi propio Zrzur?",
    "Sí. Activa «Tengo mi propio Zrzur» y da la dirección de su API. Una dirección dentro de tu propia red hay que permitirla una vez en la máquina del panel."
   ]
@@ -31,7 +35,7 @@
  "limits": [
   "Quien se haga con la cuenta de chat de alguien puede hacer lo que esa persona tiene permitido a través del bot. Limita las acciones, los canales y los roles a lo que necesitas.",
   "Una tarjeta en un canal muestra el estado, la carga y los jugadores a todo el que puede leer ese canal, tenga los permisos que tenga en el panel.",
-  "Hay un bot y un servidor de chat por panel.",
+  "Hay un bot del panel con un servidor de chat, y un bot con un servidor de chat por cada servidor de juego.",
   "La lista de jugadores funciona con servidores de Minecraft Java a los que el panel puede llegar por su dirección principal.",
   "Los botones de un mensaje privado funcionan 15 minutos. Después, usa el comando otra vez.",
   "Después de arrancar, parar o reiniciar, el mensaje sigue al servidor unos diez segundos. Con servidores más lentos pulsa Actualizar."
@@ -86,9 +90,9 @@
    "Mira el registro",
    "Comandos del chat y mensajes, con el motivo cuando uno falló."
   ],
-  "Set messages for your own server": [
-   "Pon mensajes para tu propio servidor",
-   "Los dueños pueden hacerlo cuando el administrador lo permite."
+  "Give one server its own bot": [
+   "Dale a un servidor su propio bot",
+   "La página Zrzur Bot de un servidor dice para qué sirve y empieza con el token. Después el propietario ve que el bot está en línea, quién puede usarlo y qué avisa por sí solo."
   ]
  }
 }

@@ -25,6 +25,10 @@
    "Non. C'est le panel qui ouvre la connexion vers Zrzur. Vous créez le bot dans le portail des développeurs, collez son jeton et l'ajoutez à votre serveur de chat."
   ],
   [
+   "Un serveur peut-il avoir son propre bot ?",
+   "Oui. Le propriétaire colle un jeton sur la page du serveur et invite le bot sur son propre serveur de chat. Ce bot ne connaît que ce serveur. Les administrateurs décident si c'est permis et combien de bots de ce genre il peut y avoir."
+  ],
+  [
    "Est-ce que ça marche avec mon propre Zrzur ?",
    "Oui. Activez « J'héberge mon propre Zrzur » et donnez l'adresse de son API. Une adresse dans votre propre réseau doit être autorisée une fois sur la machine du panel."
   ]
@@ -32,7 +36,7 @@
  "limits": [
   "Une personne qui prend le contrôle du compte de chat de quelqu'un peut faire ce que cette personne peut faire avec le bot. Limitez les actions, les salons et les rôles à ce qu'il vous faut.",
   "Une carte dans un salon montre l'état, la charge et les joueurs à tous ceux qui peuvent lire ce salon, quels que soient leurs droits dans le panel.",
-  "Il y a un bot et un serveur de chat par panel.",
+  "Il y a un bot du panel avec un serveur de chat, et un bot avec un serveur de chat pour chaque serveur de jeu.",
   "La liste des joueurs fonctionne pour les serveurs Minecraft Java que le panel peut joindre à leur adresse principale.",
   "Les boutons sous un message privé fonctionnent 15 minutes. Après, utilisez de nouveau la commande.",
   "Après un démarrage, un arrêt ou un redémarrage, le message suit le serveur pendant une dizaine de secondes. Pour les serveurs plus lents, cliquez sur « Actualiser »."
@@ -86,9 +90,9 @@
    "Voir le journal",
    "Les commandes du chat et les messages, avec la raison quand l'un d'eux a échoué."
   ],
-  "Set messages for your own server": [
-   "Régler les messages de votre propre serveur",
-   "Les propriétaires peuvent le faire quand l'administrateur l'autorise."
+  "Give one server its own bot": [
+   "Donner à un serveur son propre bot",
+   "La page Zrzur Bot d'un serveur dit à quoi elle sert et commence par le jeton. Ensuite, le propriétaire voit que le bot est en ligne, qui peut l'utiliser et ce qu'il annonce de lui-même."
   ]
  }
 }

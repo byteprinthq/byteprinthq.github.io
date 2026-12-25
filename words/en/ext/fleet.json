@@ -1,0 +1,39 @@
+{
+ "title": "Manage many Pterodactyl servers at once: bulk actions, moves",
+ "description": "Move, resize, start, stop or suspend many servers at once in Pterodactyl v2. A plan shows first what changes and what cannot be done, and why.",
+ "line": "Bulk actions and moving servers between nodes, with a plan first",
+ "problem": [
+  "A node has to be emptied, or fifty servers need more memory. In the panel you open one server after the other, and halfway through you no longer know which ones are done and which failed.",
+  "Fleet lists all servers with what they do and use. You filter, choose some or all, and pick what should happen. A plan first shows which servers go, which do not and why, and how full each node becomes. Then you watch it work, pause it, or stop it, and limits and owners can be taken back."
+ ],
+ "qa": [
+  [
+   "How do I move many servers to another node?",
+   "Choose them and the new node. Fleet stops each one in the ordinary way, moves it and starts it again if it ran before. Memory, disk and free ports are checked for the plan and again right before each move."
+  ],
+  [
+   "Do backups move with the server?",
+   "No. Backups on the node stay there, because the panel does not move them. The plan counts them, so you know before you begin."
+  ],
+  [
+   "What happens when one server fails?",
+   "The others go on, unless you choose \"Pause when one fails\". For moves and reinstallations that is on at first. Afterwards you can make a new plan for those that failed."
+  ],
+  [
+   "Can I undo a bulk change?",
+   "Limits and owners can be taken back. A move that has begun cannot be called back, and neither can a reinstallation."
+  ],
+  [
+   "Who can use it?",
+   "Only root administrators, and each action also needs the panel's own rights. They are asked again before every single server."
+  ]
+ ],
+ "limits": [
+  "A server is off while it moves. The panel has no other way.",
+  "Where the same port is not free, the server gets another one. A port written into a variable or a file of the server is not changed.",
+  "When a node restarts in the middle of a transfer, the panel may never hear how it ended. After an hour Fleet says so and lets the other servers go on.",
+  "A transfer that broke off can leave part of the files on the new node. The plan warns you before a later move there.",
+  "The queue and the scheduler of the panel have to run, and the database has to be MySQL or MariaDB.",
+  "Its tests run against pretended nodes. Begin with one small server before you move many."
+ ]
+}

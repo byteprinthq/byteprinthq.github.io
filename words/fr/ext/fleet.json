@@ -1,0 +1,58 @@
+{
+ "title": "Gérer et déplacer plusieurs serveurs Pterodactyl à la fois",
+ "description": "Déplacez, redimensionnez, démarrez, arrêtez ou suspendez de nombreux serveurs à la fois dans Pterodactyl v2. Un plan montre d'abord ce qui change.",
+ "line": "Actions groupées et transferts entre nœuds, avec un plan d'abord",
+ "problem": [
+  "Un nœud doit être vidé, ou cinquante serveurs ont besoin de plus de mémoire. Dans le panel, vous ouvrez un serveur après l'autre, et à mi-chemin vous ne savez plus lesquels sont faits et lesquels ont échoué.",
+  "Fleet liste tous les serveurs avec leur état et leur consommation. Vous filtrez, vous en choisissez quelques-uns ou tous, puis l'action voulue. Un plan montre d'abord quels serveurs sont concernés, lesquels non et pourquoi, et à quel point chaque nœud se remplit. Ensuite vous suivez le travail, le mettez en pause ou l'arrêtez. Les limites et les propriétaires peuvent être rétablis."
+ ],
+ "qa": [
+  [
+   "Comment déplacer beaucoup de serveurs vers un autre nœud ?",
+   "Choisissez-les, ainsi que le nouveau nœud. Fleet arrête chacun normalement, le déplace et le redémarre s'il tournait. La mémoire, le disque et les ports libres sont vérifiés pour le plan, puis encore juste avant chaque transfert."
+  ],
+  [
+   "Les sauvegardes suivent-elles le serveur ?",
+   "Non. Les sauvegardes sur le nœud y restent, car le panel ne les déplace pas. Le plan les compte, vous le savez donc avant de commencer."
+  ],
+  [
+   "Que se passe-t-il quand un serveur échoue ?",
+   "Les autres continuent, sauf si vous choisissez la pause au premier échec. Pour les transferts et les réinstallations, elle est activée au départ. Vous pouvez ensuite faire un nouveau plan pour ceux qui ont échoué."
+  ],
+  [
+   "Puis-je annuler une action groupée ?",
+   "Les limites et les propriétaires peuvent être rétablis. Un transfert commencé ne peut pas être annulé, une réinstallation non plus."
+  ],
+  [
+   "Qui peut l'utiliser ?",
+   "Seulement les administrateurs root, et chaque action demande aussi les droits du panel. Ils sont vérifiés à nouveau avant chaque serveur."
+  ]
+ ],
+ "limits": [
+  "Un serveur est arrêté pendant son transfert. Le panel ne sait pas faire autrement.",
+  "Si le même port n'est pas libre, le serveur en reçoit un autre. Un port écrit dans une variable ou un fichier du serveur n'est pas modifié.",
+  "Quand un nœud redémarre au milieu d'un transfert, le panel peut ne jamais savoir comment il s'est terminé. Après une heure, Fleet le dit et laisse les autres serveurs continuer.",
+  "Un transfert interrompu peut laisser une partie des fichiers sur le nouveau nœud. Le plan vous avertit avant un autre transfert vers lui.",
+  "La file d'attente et le planificateur du panel doivent tourner, et la base de données doit être MySQL ou MariaDB.",
+  "Ses tests utilisent des nœuds simulés. Commencez par un petit serveur avant d'en déplacer beaucoup."
+ ],
+ "short": "Les administrateurs agissent sur de nombreux serveurs à la fois : déplacer, redimensionner, démarrer, arrêter, suspendre, avec un plan d'abord et un retour possible.",
+ "features": {
+  "See the plan first": [
+   "Voir le plan d'abord",
+   "Rien ne s'est encore passé. Le plan dit quels serveurs sont concernés, lesquels non et pourquoi, et à quel point chaque nœud se remplit."
+  ],
+  "Watch it work": [
+   "Suivre le travail",
+   "Ce qui est fait, ce qui est en cours et ce qui a échoué, serveur par serveur."
+  ],
+  "Change limits": [
+   "Changer les limites",
+   "Fixez la mémoire, le processeur, le disque et le nombre de sauvegardes à une valeur, ou augmentez-les ou réduisez-les d'une quantité."
+  ],
+  "Look back": [
+   "Revenir sur le passé",
+   "Qui a fait quoi, quand, et avec quel résultat."
+  ]
+ }
+}

@@ -24,6 +24,10 @@
    "No. The panel opens the connection to Zrzur itself. You make the bot in the developer portal, paste its token and add it to your chat server."
   ],
   [
+   "Can a server have a bot of its own?",
+   "Yes. The owner pastes a token on the page of the server and invites the bot to their own chat server. It knows only this one server. Administrators decide whether that is allowed and how many such bots there may be."
+  ],
+  [
    "Does it work with my own Zrzur?",
    "Yes. Switch on \"I run my own Zrzur\" and give the address of its API. An address inside your own network has to be allowed once on the machine of the panel."
   ]
@@ -31,7 +35,7 @@
  "limits": [
   "Whoever takes over somebody's chat account can do what that person may do through the bot. Limit actions, channels and roles to what you need.",
   "A card in a channel shows state, load and players to everybody who can read that channel, whatever their rights in the panel.",
-  "There is one bot and one chat server for each panel.",
+  "There is one bot of the panel with one chat server, and one bot with one chat server for each game server.",
   "The list of players works for Minecraft Java servers the panel can reach on their main address.",
   "Buttons under a private message work for 15 minutes. After that, use the command again.",
   "After start, stop or restart the message follows the server for about ten seconds. For slower servers press Refresh."

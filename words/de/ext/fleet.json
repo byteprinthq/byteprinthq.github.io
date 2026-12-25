@@ -1,0 +1,58 @@
+{
+ "title": "Viele Pterodactyl-Server auf einmal verwalten und umziehen",
+ "description": "Viele Server in Pterodactyl v2 auf einmal umziehen, starten, stoppen, sperren oder ihre Limits ändern. Ein Plan zeigt vorher, was passiert und was nicht geht.",
+ "line": "Aktionen für viele Server und Umzüge zwischen Nodes, mit Plan",
+ "problem": [
+  "Eine Node muss leer werden, oder fünfzig Server brauchen mehr Speicher. Im Panel öffnest du einen Server nach dem anderen, und auf halbem Weg weißt du nicht mehr, welche fertig sind und welche fehlgeschlagen.",
+  "Fleet listet alle Server auf, mit Zustand und Verbrauch. Du filterst, wählst einige oder alle und sagst, was passieren soll. Ein Plan zeigt zuerst, welche Server dabei sind, welche nicht und warum, und wie voll jede Node wird. Dann siehst du bei der Arbeit zu, pausierst oder stoppst sie. Limits und Besitzer lassen sich zurücknehmen."
+ ],
+ "qa": [
+  [
+   "Wie ziehe ich viele Server auf eine andere Node um?",
+   "Wähle sie und die neue Node. Fleet stoppt jeden auf normalem Weg, zieht ihn um und startet ihn wieder, wenn er vorher lief. Speicher, Festplatte und freie Ports werden für den Plan geprüft und noch einmal direkt vor jedem Umzug."
+  ],
+  [
+   "Ziehen Backups mit um?",
+   "Nein. Backups auf der Node bleiben dort, weil das Panel sie nicht mitnimmt. Der Plan zählt sie, damit du es vorher weißt."
+  ],
+  [
+   "Was passiert, wenn ein Server fehlschlägt?",
+   "Die anderen machen weiter, außer du wählst, dass bei einem Fehler pausiert wird. Bei Umzügen und Neuinstallationen ist das am Anfang eingeschaltet. Danach kannst du für die fehlgeschlagenen einen neuen Plan machen."
+  ],
+  [
+   "Kann ich so eine Änderung rückgängig machen?",
+   "Limits und Besitzer lassen sich zurücknehmen. Ein begonnener Umzug nicht, eine Neuinstallation auch nicht."
+  ],
+  [
+   "Wer kann es benutzen?",
+   "Nur Root-Administratoren, und jede Aktion braucht außerdem die Rechte des Panels. Sie werden vor jedem einzelnen Server noch einmal geprüft."
+  ]
+ ],
+ "limits": [
+  "Ein Server ist aus, während er umzieht. Einen anderen Weg hat das Panel nicht.",
+  "Ist derselbe Port nicht frei, bekommt der Server einen anderen. Ein Port, der in einer Variable oder Datei des Servers steht, wird nicht geändert.",
+  "Startet eine Node mitten in der Übertragung neu, erfährt das Panel vielleicht nie, wie sie ausging. Nach einer Stunde sagt Fleet das und lässt die anderen Server weitermachen.",
+  "Eine abgebrochene Übertragung kann einen Teil der Dateien auf der neuen Node zurücklassen. Der Plan warnt dich vor einem späteren Umzug dorthin.",
+  "Queue und Scheduler des Panels müssen laufen, und die Datenbank muss MySQL oder MariaDB sein.",
+  "Die Tests laufen gegen nachgestellte Nodes. Fang mit einem kleinen Server an, bevor du viele umziehst."
+ ],
+ "short": "Administratoren arbeiten an vielen Servern auf einmal: umziehen, Limits ändern, starten, stoppen, sperren, erst mit einem Plan und mit einem Weg zurück.",
+ "features": {
+  "See the plan first": [
+   "Erst den Plan sehen",
+   "Noch ist nichts passiert. Der Plan sagt, welche Server dabei sind, welche nicht und warum, und wie voll jede Node wird."
+  ],
+  "Watch it work": [
+   "Bei der Arbeit zusehen",
+   "Was fertig ist, was läuft und was fehlschlug, Server für Server."
+  ],
+  "Change limits": [
+   "Limits ändern",
+   "Setze Speicher, Prozessor, Festplatte und die Zahl der Backups auf einen Wert, oder gib um einen Betrag mehr oder weniger."
+  ],
+  "Look back": [
+   "Zurückblicken",
+   "Wer wann was gemacht hat und was daraus wurde."
+  ]
+ }
+}

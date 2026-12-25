@@ -10,6 +10,7 @@
  "databases-plus": "e703c4b5e9",
  "eggs": "d7cb7fed9f",
  "files": "b609b9c537",
+ "fleet": "fa64497cde",
  "helper": "f9e43b7d7a",
  "importer": "78ca1fb329",
  "insights": "94e1f32b7a",
@@ -41,5 +42,5 @@
  "versions": "17ebdf2fd6",
  "worlds": "533d2d8466",
  "zomboidtools": "e9289b3f44",
- "zrzurbot": "34319be457"
+ "zrzurbot": "623285d945"
 }

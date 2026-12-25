@@ -1,0 +1,58 @@
+{
+ "title": "Gestiona muchos servidores de Pterodactyl a la vez y muévelos",
+ "description": "Mueve, amplía, arranca, para o suspende muchos servidores a la vez en Pterodactyl v2. Un plan muestra antes qué cambia, qué no se puede hacer y por qué.",
+ "line": "Acciones en bloque y traslados entre nodos, con un plan antes",
+ "problem": [
+  "Hay que vaciar un nodo, o cincuenta servidores necesitan más memoria. En el panel abres un servidor tras otro, y a mitad de camino ya no sabes cuáles están hechos y cuáles fallaron.",
+  "Fleet muestra todos los servidores con su estado y su consumo. Filtras, eliges algunos o todos y dices qué debe pasar. Un plan enseña primero qué servidores van, cuáles no y por qué, y cómo de lleno queda cada nodo. Luego sigues el trabajo, lo pausas o lo paras, y los límites y propietarios se pueden devolver."
+ ],
+ "qa": [
+  [
+   "¿Cómo muevo muchos servidores a otro nodo?",
+   "Elígelos y elige el nodo nuevo. Fleet para cada uno de la forma normal, lo mueve y lo arranca de nuevo si estaba en marcha. La memoria, el disco y los puertos libres se comprueban para el plan y otra vez justo antes de cada traslado."
+  ],
+  [
+   "¿Se mueven las copias de seguridad con el servidor?",
+   "No. Las copias que están en el nodo se quedan allí, porque el panel no las mueve. El plan las cuenta, así que lo sabes antes de empezar."
+  ],
+  [
+   "¿Qué pasa si falla un servidor?",
+   "Los demás siguen, salvo que elijas pausar cuando falle uno. En traslados y reinstalaciones eso está activado al principio. Después puedes hacer un plan nuevo para los que fallaron."
+  ],
+  [
+   "¿Puedo deshacer un cambio en bloque?",
+   "Los límites y los propietarios se pueden devolver. Un traslado que ya empezó no se puede cancelar, y una reinstalación tampoco."
+  ],
+  [
+   "¿Quién puede usarlo?",
+   "Solo los administradores root, y cada acción necesita además los permisos del propio panel. Se comprueban otra vez antes de cada servidor."
+  ]
+ ],
+ "limits": [
+  "Un servidor está parado mientras se mueve. El panel no tiene otra forma.",
+  "Si el mismo puerto no está libre, el servidor recibe otro. Un puerto escrito en una variable o en un archivo del servidor no se cambia.",
+  "Si un nodo se reinicia en mitad de un traslado, puede que el panel nunca sepa cómo terminó. Tras una hora Fleet lo dice y deja seguir a los demás servidores.",
+  "Un traslado interrumpido puede dejar parte de los archivos en el nodo nuevo. El plan te avisa antes de otro traslado allí.",
+  "La cola y el programador del panel tienen que funcionar, y la base de datos tiene que ser MySQL o MariaDB.",
+  "Sus pruebas usan nodos simulados. Empieza con un servidor pequeño antes de mover muchos."
+ ],
+ "short": "Los administradores trabajan en muchos servidores a la vez: mover, cambiar límites, arrancar, parar, suspender, con un plan primero y vuelta atrás.",
+ "features": {
+  "See the plan first": [
+   "Mira primero el plan",
+   "Todavía no ha pasado nada. El plan dice qué servidores van, cuáles no y por qué, y cómo de lleno queda cada nodo."
+  ],
+  "Watch it work": [
+   "Sigue el trabajo",
+   "Lo que está hecho, lo que está en marcha y lo que falló, servidor por servidor."
+  ],
+  "Change limits": [
+   "Cambia los límites",
+   "Pon la memoria, el procesador, el disco y el número de copias en un valor, o súbelos o bájalos en una cantidad."
+  ],
+  "Look back": [
+   "Mira atrás",
+   "Quién hizo qué, cuándo y qué resultó."
+  ]
+ }
+}

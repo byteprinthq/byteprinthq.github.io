@@ -6,7 +6,7 @@
   "trouble": ["helper", "logs", "insights", "alerts", "commands", "automation", "scanner"],
   "files": ["files", "trash", "backups-plus", "databases-plus", "importer", "apps"],
   "people": ["signin", "signup", "staff", "support", "news", "zrzurbot"],
-  "owner": ["roost", "plans", "splitter", "subdomains", "proxy", "languages", "seasons", "pages", "node"]
+  "owner": ["roost", "fleet", "plans", "splitter", "subdomains", "proxy", "languages", "seasons", "pages", "node"]
  },
  "related": {
   "market": ["versions", "worlds", "config", "trash"], "rusttools": ["players", "config", "backups-plus", "automation"], "arktools": ["players", "config", "saves", "backups-plus"],
@@ -20,7 +20,7 @@
   "signin": ["signup", "staff", "support", "languages"], "signup": ["signin", "plans", "splitter", "staff"], "staff": ["support", "signin", "plans", "scanner"], "support": ["news", "staff", "helper", "zrzurbot"],
   "news": ["support", "alerts", "motd", "zrzurbot"], "zrzurbot": ["alerts", "automation", "commands", "players"], "roost": ["seasons", "languages", "commands", "news"], "plans": ["splitter", "library", "eggs", "staff"],
   "splitter": ["plans", "insights", "subdomains", "signup"], "subdomains": ["proxy", "network", "motd", "splitter"], "proxy": ["subdomains", "apps", "node", "databases-plus"], "languages": ["roost", "seasons", "support", "signin"],
-  "insights": ["alerts", "logs", "splitter", "node"], "seasons": ["roost", "languages", "news", "motd"], "pages": ["signup", "roost", "languages", "news"], "node": ["backups-plus", "files", "importer", "proxy"]
+  "fleet": ["insights", "news", "plans", "node"], "insights": ["fleet", "alerts", "logs", "splitter"], "seasons": ["roost", "languages", "news", "motd"], "pages": ["signup", "roost", "languages", "news"], "node": ["backups-plus", "files", "importer", "proxy"]
  },
  "windows": ["minecraft", "rust", "ark", "fivem", "satisfactory", "project-zomboid"],
  "games": {

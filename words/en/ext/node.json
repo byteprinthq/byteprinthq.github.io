@@ -1,0 +1,39 @@
+{
+ "title": "Pterodactyl Wings companion for search and backups: Node",
+ "description": "A companion program for Wings in Pterodactyl v2: it searches, fetches and backs up server files on the node for other extensions. Wings stays as it is.",
+ "line": "A program beside Wings for search, imports and backups",
+ "problem": [
+  "Wings starts servers and handles their files, but some work it cannot do: search the text of all files, add up folders, fetch a server by SFTP from another host. An extension in the panel alone cannot do that work either.",
+  "Node is a small program that runs beside Wings and does this work for other extensions. As administrator you connect a machine with one command and see on one page whether its program answers and which version it is. Each thing it can do has a switch."
+ ],
+ "qa": [
+  [
+   "Do I need this extension?",
+   "Only if another extension asks for it, such as Files for searching in text or Importer for SFTP. By itself it has one page for administrators."
+  ],
+  [
+   "What can the program do on the node?",
+   "It searches files, adds up folders, fetches files and makes encrypted backups with restic. It also puts names with certificates in front of ports with Caddy, answers the Minecraft server list while a server is off, and looks for harmful files."
+  ],
+  [
+   "Does it change or replace Wings?",
+   "No. It runs beside Wings, and Wings stays as it is. Wings in Docker works, too."
+  ],
+  [
+   "Is it safe to run on my machine?",
+   "The program is not root and is kept to the folder of the servers and two of its own. It does only what your panel signed. The installer does run as root, so whoever controls the panel controls what it does."
+  ],
+  [
+   "What does the machine need?",
+   "Linux with systemd on x86_64 or arm64, and the panel has to reach it on port 8446. Backups and Git need Linux 6.2 or newer."
+  ]
+ ],
+ "limits": [
+  "By itself it gives people nothing to use. What they see comes from other extensions.",
+  "The rules for harmful files find known things and usual tricks. No find does not mean clean.",
+  "Files that change while a backup of a running server is made may not fit together, as with backups of Wings.",
+  "Updates are not signed yet. Whoever controls the panel controls what the installer does on the machine.",
+  "A page behind a password of a name has no limit for wrong tries. Take a long password.",
+  "Nobody can replace a lost password of a backup."
+ ]
+}

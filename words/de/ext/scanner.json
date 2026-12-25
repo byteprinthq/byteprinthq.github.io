@@ -1,0 +1,70 @@
+{
+ "title": "Malware-Scanner für Gameserver in Pterodactyl: Scanner",
+ "description": "Malware-Scanner für Pterodactyl v2. Findet Coin-Miner, Webshells und schädliche Plugins auf Gameservern, sagt, wie sicher das ist, und legt Dateien zur Seite.",
+ "line": "Schädliche Plugins, Coin-Miner und Webshells früh finden",
+ "problem": [
+  "Ein Plugin von irgendwoher aus dem Internet kann einen Coin-Miner mitbringen oder ein Programm, das Anmeldungen stiehlt. Oft merkst du es erst, wenn die Maschine langsam wird oder Konten weg sind, und dann suchst du in Tausenden Dateien.",
+  "Scanner sieht ein paar Minuten nach einer Änderung an Dateien nach, nachts und wenn du den Knopf drückst. Bei jedem Fund sagt er, was es ist, ob das sicher, wahrscheinlich oder nur ein Hinweis ist, und was zu tun ist. Du kannst die Datei zur Seite legen und später zurückholen."
+ ],
+ "qa": [
+  [
+   "Wonach sucht er?",
+   "Nach Dateien auf Listen nachweislich schädlicher Dateien, Merkmalen bekannter Familien, Coin-Minern, Programmen, die Anmeldungen stehlen, Webshells, Plugins, die eine Adresse oder einen Befehl verstecken, und verdächtigen Startbefehlen."
+  ],
+  [
+   "Löscht er von selbst Dateien?",
+   "Nein. Von selbst wird nie etwas gelöscht oder bewegt. Wenn du willst, kann ein sicherer Fund den Server stoppen, und das ist am Anfang aus."
+  ],
+  [
+   "Werden meine Dateien irgendwohin geschickt?",
+   "Nein, nie. Schaltest du die Nachfrage bei Modrinth ein, schickt dein Panel nur die Prüfsumme von Plugins und Mods mit einem Fund."
+  ],
+  [
+   "Was ist, wenn er eine harmlose Datei meldet?",
+   "Markiere sie als harmlos, dann wird sie nicht mehr gemeldet, solange die Datei gleich bleibt. Einen sicheren Fund kann nur ein Administrator so markieren."
+  ],
+  [
+   "Was brauche ich dafür?",
+   "Pterodactyl v2, byp und die Erweiterung Node mit ihrem Programm auf jeder Node. Der Queue Worker und der Scheduler (Cron) des Panels müssen laufen. Ist auf einer Node ClamAV installiert, werden auch dessen Funde gezeigt."
+  ]
+ ],
+ "limits": [
+  "Nichts zu finden beweist nicht, dass ein Server sauber ist. Wer etwas Neues schreibt und gut versteckt, wird nicht gefunden.",
+  "Ausprobiert wurde er mit dem EICAR-Testtext, erfundenen Merkmalen und Attrappen von Archiven, nicht mit echten schädlichen Dateien.",
+  "Er weiß nicht, welche Plugin-Versionen bekannte Sicherheitslücken haben.",
+  "Welten, Bilder, Töne und Logs werden nicht genau gelesen, und Archive werden zwei Ebenen tief geöffnet.",
+  "Die zwei mitgelieferten Listen mit Prüfsummen sind klein. Für mehr füge eine eigene Liste hinzu.",
+  "Der Hinweis auf hohe Last ohne Spieler braucht einen Minecraft-Server, der auf die Serverliste antwortet."
+ ],
+ "short": "Findet schädliche Dateien auf Gameservern früh, sagt, wie sicher das ist und was zu tun ist.",
+ "features": {
+  "Check now": [
+   "Jetzt prüfen",
+   "Eine Prüfung liest, was neu ist, und zeigt, wie weit sie ist. Darunter stehen einfache Ratschläge für Minecraft-Server."
+  ],
+  "See why": [
+   "Sehen, warum",
+   "Die Details zeigen, in welcher Datei innerhalb des Funds es steckt und was genau gesehen wurde."
+  ],
+  "Put a file aside": [
+   "Eine Datei zur Seite legen",
+   "Die Datei verlässt den Server und wartet in einem verschlossenen Ordner auf der Node."
+  ],
+  "Bring it back or delete it": [
+   "Sie zurückholen oder löschen",
+   "Zur Seite gelegte Dateien stehen in einer eigenen Liste."
+  ],
+  "Say that it is harmless": [
+   "Sagen, dass es harmlos ist",
+   "Der Fund wird nicht mehr gemeldet, solange die Datei gleich bleibt."
+  ],
+  "Watch over all servers": [
+   "Über alle Server wachen",
+   "Alle Server, die schwersten Funde zuerst, und ein Knopf, um alle zu prüfen."
+  ],
+  "Choose the rules": [
+   "Die Regeln wählen",
+   "Jede Regel an oder aus."
+  ]
+ }
+}

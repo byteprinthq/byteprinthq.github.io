@@ -1,0 +1,77 @@
+{
+ "title": "MOTD de Minecraft con el servidor apagado en Pterodactyl",
+ "description": "MOTD de Minecraft para Pterodactyl v2: escribe qué se lee en la lista de servidores con el tuyo apagado, arrancando o suspendido. Al entrar se puede arrancar.",
+ "line": "Un MOTD de Minecraft para cuando está apagado o arrancando",
+ "problem": [
+  "Cuando tu servidor de Minecraft está apagado, la lista del juego solo dice que no puede conectar. Los jugadores no saben si vuelve en diez minutos o nunca, así que preguntan por ahí o lo quitan de su lista.",
+  "Server List da al servidor una segunda dirección que responde también mientras está apagado, arrancando, instalándose o suspendido. Escribes un texto para cada estado y lo ves como lo muestra el juego. Si lo permites, quien intenta entrar arranca el servidor, y puede pararse cuando no hay nadie."
+ ],
+ "qa": [
+  [
+   "¿Necesitan mis jugadores una dirección nueva?",
+   "Sí. La dirección vieja sigue funcionando, pero no muestra nada con el servidor apagado. Con un dominio propio nadie ve un puerto, y la página muestra el registro SRV que hay que añadir."
+  ],
+  [
+   "¿Pueden los jugadores arrancar el servidor al entrar?",
+   "Sí, si lo activas: la gente de la whitelist, o cualquiera si lo permites tú y también el dueño del panel. De entrada hay al menos 10 minutos entre dos arranques así y como mucho 12 al día por servidor."
+  ],
+  [
+   "¿Se puede parar el servidor cuando nadie juega?",
+   "Sí, después de los minutos que quieras, de entrada 10 como mínimo. No se para mientras trabaja en él una copia de seguridad, una programación u otra de nuestras extensiones. Un servidor que no dice cuántos jugadores tiene no se para nunca."
+  ],
+  [
+   "¿Puedo mostrar cuándo vuelve el servidor?",
+   "Sí. El valor `{next_start}` toma la hora de las programaciones del servidor, de una regla de la extensión Automation o del final que apuntaste para los trabajos."
+  ],
+  [
+   "¿Qué tengo que instalar?",
+   "La extensión Node, 1.1 o posterior, con su programa en cada nodo, y allí un puerto libre por cada servidor que use esto. Abre esos puertos en el firewall."
+  ]
+ ],
+ "limits": [
+  "Se probó con un servidor de juego simulado y un pequeño cliente nuestro, no con el juego real.",
+  "Bedrock Edition no es compatible.",
+  "Los nombres no se verifican antes de que el servidor funcione. Quien sepa un nombre de tu whitelist puede arrancar el servidor con él, pero no entrar.",
+  "Para el servidor, todos los que usan la dirección nueva parecen venir del nodo, así que un ban por dirección IP afectaría a todos ellos. La dirección real solo se puede enviar a servidores que tengan activado el protocolo PROXY.",
+  "Cuando no se puede llegar al panel, nadie puede arrancar el servidor al entrar."
+ ],
+ "short": "Lo que la gente lee en su lista de servidores de Minecraft mientras el tuyo está apagado, arranca, está parado por trabajos, se instala o está suspendido. Al entrar se puede despertar.",
+ "features": {
+  "Switch it on and give out the address": [
+   "Actívalo y reparte la dirección",
+   "Un interruptor da al servidor una segunda dirección. La página la muestra, y también lo que sigue funcionando en la vieja."
+  ],
+  "See each state as the game shows it": [
+   "Mira cada estado como lo muestra el juego",
+   "Elige un estado, como Arrancando, y mira la entrada de la lista y el mensaje al entrar."
+  ],
+  "Start from a ready text": [
+   "Empieza con un texto preparado",
+   "Los textos preparados vienen en siete idiomas. Nada cuenta hasta que guardas."
+  ],
+  "Write your own": [
+   "Escribe el tuyo",
+   "Marca palabras y dales un color o un estilo. Añade el nombre, el próximo arranque o el motivo de los trabajos."
+  ],
+  "Icon, numbers and hover": [
+   "Icono, números y texto al pasar el ratón",
+   "Elige una imagen, los números que se muestran y las líneas que aparecen al pasar el ratón."
+  ],
+  "Stopped for work": [
+   "Parado por trabajos",
+   "Da un motivo y una hora, y la gente lo lee mientras el servidor está apagado."
+  ],
+  "Start by joining": [
+   "Arrancar al entrar",
+   "Di quién puede arrancar el servidor al intentar entrar."
+  ],
+  "Stop answering": [
+   "Dejar de responder",
+   "La página pregunta antes de que la segunda dirección deje de funcionar."
+  ],
+  "Settings for the owner": [
+   "Ajustes para el dueño",
+   "El dueño del panel dice qué puede cambiar la gente."
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "title": "Support tickets inside Pterodactyl: a helpdesk for hosting",
+ "description": "Support tickets for Pterodactyl v2. People ask for help inside the panel, and your team answers there, with an inbox, ready answers and help articles.",
+ "line": "Ticket system and helpdesk inside your game panel",
+ "problem": [
+  "Somebody writes that their server is broken, but not which one. You ask for the console, get a screenshot, ask again, and the next person writes somewhere else. Nobody on the team knows who has already answered.",
+  "Support puts requests into the panel. A person chooses the subject and the server and can add its state and the last lines of the console. Your team answers in one inbox with notes, tags and ready answers. While somebody writes, help articles that fit are offered."
+ ],
+ "qa": [
+  [
+   "Can my team answer without being administrators?",
+   "Yes. You choose people and give them rights to read, answer, assign or manage requests."
+  ],
+  [
+   "Can the team see the server of a person?",
+   "Only when the person gives access, for a time they choose. The team can then look at the state, the console and the files, and change nothing. The person can end it at any time."
+  ],
+  [
+   "Do people get an email when we answer?",
+   "Yes, with the text of the answer, unless they have read it already. Everybody can switch their own emails off."
+  ],
+  [
+   "Can people send files and screenshots?",
+   "Yes: pictures, text and logs, zip and gz, and PDF. At first that is 8 MB a file and 5 files in a message. Programs are refused, also a `.jar`."
+  ],
+  [
+   "Are passwords in the console removed?",
+   "Known shapes and the passwords the panel knows are taken out before facts are sent. It cannot recognise everything, so the person sees all of it first and can leave parts out."
+  ]
+ ],
+ "limits": [
+  "Files are not looked at for viruses.",
+  "Somebody who answers an email reaches nobody. The letter says so.",
+  "Taking private things out of a console or a file cannot recognise everything, so look at the preview before you send.",
+  "New answers are asked for every few seconds, not pushed. They can be a few seconds late.",
+  "Help articles are found by words they share with what is written, not by meaning.",
+  "Removing the extension deletes all requests and files. Switching it off keeps them."
+ ]
+}

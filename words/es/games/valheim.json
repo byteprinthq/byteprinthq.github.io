@@ -1,0 +1,30 @@
+{
+ "title": "Servidor de Valheim en Pterodactyl v2: mods, mundos y listas",
+ "description": "Herramientas para un servidor de Valheim en Pterodactyl v2: mods de Thunderstore, cambia y copia mundos, opciones de inicio como formulario y listas de bans y admins.",
+ "line": "Mods de Thunderstore y mundos con vuelta atrás",
+ "problem": [
+  "Un servidor de Valheim no tiene archivo de ajustes ni lista de quién está. Lo que se puede manejar son las opciones de inicio, los archivos del mundo, los mods y tres listas de nombres.",
+  "Nuestras extensiones ponen justo eso en páginas, y dicen claramente lo que el juego no ofrece."
+ ],
+ "helps": {
+  "market": "Busca en Thunderstore e instala mods, con un plan antes de que se escriba nada.",
+  "saves": "Cada mundo con tamaño y fecha. Cambia, copia, descarga, sube y haz wipe, con vuelta atrás.",
+  "config": "Las opciones de inicio como formulario, porque Valheim no tiene archivo de ajustes.",
+  "players": "La lista de bans, la de permitidos y la de administradores, cambiadas en sus archivos."
+ },
+ "qa": [
+  [
+   "¿Puedo ver quién está en línea en un servidor de Valheim?",
+   "No. El juego no lo dice de una forma que el panel pueda leer. La página lo dice."
+  ],
+  [
+   "¿Forman parte los personajes del guardado del mundo?",
+   "No. En Valheim los personajes están en los equipos de los jugadores. Un wipe del mundo no los toca."
+  ]
+ ],
+ "limits": [
+  "Los paquetes de Thunderstore que traen algo más que plugins hay que instalarlos a mano.",
+  "Saves se probó en un panel y un nodo reales con archivos inventados en los sitios documentados, no con un servidor real de este juego. Mira tu lista de partidas antes del primer wipe.",
+  "Players se hizo a partir de documentos y se probó contra servidores simulados de este juego, no contra uno real. Cuando una respuesta no es como está documentada, la página muestra las líneas tal como llegaron."
+ ]
+}

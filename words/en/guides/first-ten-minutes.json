@@ -1,0 +1,33 @@
+{
+ "name": "The first ten minutes",
+ "title": "First ten minutes with extensions on Pterodactyl v2",
+ "description": "What to do first with a fresh Pterodactyl v2 panel: save it, install the starter kit, look around, set up what your servers need, and try the way back once.",
+ "line": "Save the panel, install a kit, look around, try the way back",
+ "blocks": [
+  ["h", "Save the panel first"],
+  ["p", "One file holds the database, the keys, all extensions and everything people uploaded. The files of the game servers are not in it."],
+  ["line", "byp backup /root"],
+  ["p", "The file holds secrets. Copy it to another machine where only you can read it."],
+  ["h", "Install the starter kit"],
+  ["line", "byp kit starter"],
+  ["p", "It brings the theme Roost and what every server needs: Files, Trash, Logs, Console Tools and Alerts. For Minecraft servers there is a second one, `byp kit minecraft`."],
+  ["h", "Look around"],
+  ["steps", ["Reload the panel. If you still see the old look, press Stop preview under Admin, Themes.", "Open a server. The new entries stand in its menu.", "Open Admin, Byteprint. It shows whether everything runs and what was changed last.", "Open Admin, Extensions. Each extension with settings of its own has them there."]],
+  ["h", "Set up the one thing that tells you about trouble"],
+  ["p", "Open Alerts on a server and choose where messages go: to Zrzur, by email or to a web address of yours. There are ready sets, so you do not have to begin with an empty page. More about it: [Alerts](/extensions/alerts)."],
+  ["h", "Add what your games need"],
+  ["p", "The [pages for each game](/games) say which extension helps with which game. A server only shows what fits its game."],
+  ["h", "Try the way back once"],
+  ["p", "Do it now, while nothing depends on it. Then you know it when you need it."],
+  ["line", "byp history"],
+  ["line", "byp undo"],
+  ["p", "`byp undo` takes back the last change. Run `byp kit starter` again and everything is there as before."],
+  ["h", "Let it look for problems"],
+  ["line", "byp doctor"],
+  ["p", "It names a problem and the command that fixes it. In Docker it also tells you when a folder is not on a mount and would be lost with the next upgrade of the panel."]
+ ],
+ "qa": [
+  ["Can I use the extensions without the theme Roost?", "Yes. They follow the look of the panel you have. `byp theme classic` goes back to the panel's own look."],
+  ["Do I have to restart my game servers?", "Not for installing extensions. Some of them ask for a restart when you change something the game reads only at its start, and they say so."]
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "title": "Pterodactyl log viewer: crash reports in plain words",
+ "description": "Log viewer for Pterodactyl v2: all logs and crash reports of a server on one page, what went wrong in plain words, and links to share without passwords.",
+ "line": "Server logs and crash reports explained, ready to share",
+ "problem": [
+  "The server is off and the reason stands somewhere in a log of thousands of lines, perhaps in a packed file from yesterday. And when you ask somebody for help, you paste the log somewhere with addresses and passwords still in it.",
+  "Logs finds all logs and crash reports of a server and lists them by day. 75 rules know the usual problems and say what to do, with the line that proves it. When you share a log, addresses and known kinds of secrets are taken out first, and you see what others will see."
+ ],
+ "qa": [
+  [
+   "Why does my server not start?",
+   "The page looks at the newest log for usual problems, such as a port in use, too little memory, the wrong Java or a missing plugin. When no rule fits, it says so and shows the last errors instead of guessing."
+  ],
+  [
+   "Can I share a log with somebody who has no account?",
+   "Yes, with a link that ends when you say, or as a file. You can take out more words before that, and withdraw the link later."
+  ],
+  [
+   "Can it open large logs and .gz files?",
+   "Yes. Large files are read in parts from the end, and `.gz` files open like the others. At first files up to 1024 MB are opened, and the owner can change that."
+  ],
+  [
+   "Are my logs sent to another service?",
+   "Not as long as mclo.gs is off, and it is off at first. If the owner switches it on, people may choose it for a log after a question that says so."
+  ],
+  [
+   "Can I add rules of my own?",
+   "Yes. The owner of the panel writes them as a list in JSON, with a pattern, a title and what to do. Each rule is checked against its own test lines before it is saved."
+  ]
+ ],
+ "limits": [
+  "Cleaning knows the usual shapes of secrets. One in a shape nobody knows stays in, and names of players stay, too. Look through the preview.",
+  "The rules were made from public sources and known messages, not tried on every version of every game.",
+  "In large files, known problems are looked for in the first 512 KB and the last 2 MB.",
+  "A shared log holds at most the last 2 MB.",
+  "For the end of a large log the node has to send all of it to the panel, so new lines of files above 32 MB come every 15 seconds or more seldom."
+ ]
+}

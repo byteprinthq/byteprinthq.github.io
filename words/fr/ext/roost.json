@@ -1,0 +1,82 @@
+{
+ "short": "Chaque serveur est un monde à part. Une apparence de jeu pour tout le panel, avec chaque couleur entre vos mains.",
+ "title": "Thème Pterodactyl avec 30 designs et un éditeur : Roost",
+ "description": "Thème pour Pterodactyl v2 dans l'esprit des jeux. 30 designs, un paysage pour chaque serveur, sombre et clair, et un studio pour changer chaque partie du panel.",
+ "line": "Un thème de jeu pour tout le panel, avec un studio pour le changer",
+ "problem": [
+  "Votre panel ressemble à tous les autres. Vous voulez vos couleurs, votre logo et une liste de serveurs qui va avec vos jeux, mais il faut pour cela modifier des fichiers, reconstruire le panel et découvrir ensuite ce qui ne va plus.",
+  "Roost donne à chaque serveur un paysage qui va avec son jeu et dispose les pages en tuiles. Dans Loupe, son studio, vous voyez votre vrai panel, cliquez sur n'importe quelle partie et changez ses mots, ses couleurs, sa forme ou sa place. Personne d'autre ne voit un changement du design avant que vous enregistriez."
+ ],
+ "qa": [
+  [
+   "Comment changer les couleurs de Pterodactyl ?",
+   "Ouvrez Loupe depuis Admin, Byteprint. Il y a huit palettes, un mélangeur avec trois curseurs et chaque couleur séparément. Vous êtes averti quand un texte devient difficile à lire."
+  ],
+  [
+   "Dois-je partir de rien ?",
+   "Non. Il y a 30 designs complets, pour les blocs, les usines, les jeux de tir, la course, les bots, les sites web et d'autres. Cliquez sur l'un d'eux pour l'essayer sur votre vrai panel. Vos mots, vos images et vos liens restent."
+  ],
+  [
+   "Le thème fonctionne-t-il avec d'autres extensions ?",
+   "Oui. Elles gardent toutes leurs places, et ce qu'elles construisent avec les éléments et les couleurs du panel prend l'apparence du thème. Les extensions qui ont des couleurs fortes à elles les gardent."
+  ],
+  [
+   "Puis-je revenir à un design précédent ?",
+   "Oui. Vous pouvez garder jusqu'à 30 designs sous un nom et revenir à n'importe lequel des 15 derniers enregistrements. `byp undo roost` revient à l'apparence d'avant Roost."
+  ],
+  [
+   "Y a-t-il une version claire, et une pour les téléphones ?",
+   "Les deux. Chaque palette est faite pour le sombre et le clair, et les téléphones ont une barre en bas et un menu complet."
+  ]
+ ],
+ "limits": [
+  "Le thème est nouveau. Il a été testé dans Chrome sur le panel 2.0.0 avec des serveurs de test, pas encore sur beaucoup de vrais panels, pas dans Safari, ni sur un vrai téléphone.",
+  "Les traductions n'ont pas été relues par des personnes dont c'est la langue maternelle.",
+  "Tout se change dans Loupe. La page Themes du panel n'a pas de formulaire de réglages pour Roost.",
+  "Les images, les icônes et les polices vont sur le panel dès que vous les choisissez. Tout le reste attend « Enregistrer ».",
+  "Le nombre de joueurs en ligne n'est pas affiché, car Pterodactyl ne le connaît pas.",
+  "La courbe des dernières minutes commence quand vous ouvrez la page. Le panel ne garde pas d'historique."
+ ],
+ "features": {
+  "A server is a place": [
+   "Un serveur est un lieu",
+   "Le paysage va avec le jeu, les chiffres sont des tuiles, et démarrer, arrêter et redémarrer sont toujours dans le même coin."
+  ],
+  "Loupe: try a whole design": [
+   "Loupe : essayer un design entier",
+   "Cliquez sur l'un des 30 designs et il est tout de suite sur votre vrai panel. Personne d'autre ne le voit avant que vous enregistriez."
+  ],
+  "Press any part and change it": [
+   "Cliquer sur n'importe quelle partie et la changer",
+   "Les mots, l'icône, les couleurs, le bord, la forme et la place d'un bouton, d'un titre ou d'une tuile, même d'une extension."
+  ],
+  "Colours": [
+   "Couleurs",
+   "Huit palettes, un mélangeur, et chaque couleur séparément."
+  ],
+  "Worlds": [
+   "Mondes",
+   "23 paysages. Roost trouve tout seul celui qui va avec un jeu, ou vous créez une règle, et vous changez leurs couleurs."
+  ],
+  "Letters": [
+   "Lettres",
+   ""
+  ],
+  "Add what is missing": [
+   "Ajouter ce qui manque",
+   ""
+  ],
+  "Arrange the page": [
+   "Disposer la page",
+   "Tenez un bloc et posez-le où vous voulez, ou tirez sur son coin."
+  ],
+  "The light look": [
+   "La version claire",
+   ""
+  ],
+  "Signing in": [
+   "La connexion",
+   ""
+  ]
+ }
+}

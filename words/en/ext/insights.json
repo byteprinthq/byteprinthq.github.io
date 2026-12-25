@@ -1,0 +1,57 @@
+{
+ "title": "Server statistics for Pterodactyl: CPU and memory graphs",
+ "description": "CPU, memory, disk, network and player graphs for Pterodactyl v2, over hours, days and months. See crashes, full disks and servers that are too large.",
+ "line": "CPU, memory and player graphs for every server and node",
+ "problem": [
+  "The panel shows what a server uses right now. Whether memory was full last night, when the lag began, or how long the disk will last, it cannot tell you.",
+  "Insights writes down once a minute what every server uses and draws it for an hour, a day, a week, a month or a time you choose, beside the same time a week earlier. Starts, crashes and changes of version stand at their moment, and what was unusual is said in a sentence. Administrators see the same for nodes, and which servers are far too large or too small."
+ ],
+ "qa": [
+  [
+   "Can I see the CPU and memory of a server over time?",
+   "Yes. Each server gets a page with processor, memory, disk, network and players. The first values are there after a minute."
+  ],
+  [
+   "Does it slow down my nodes?",
+   "Each node gets one request a minute that answers for all its servers, never one for each server. With 500 servers on five nodes a look took 0.2 seconds in the middle on a test machine."
+  ],
+  [
+   "How long are the values kept?",
+   "Hours and days for one year, or 90 or 180 days if you choose that. Minutes stay a day, quarters of an hour two weeks."
+  ],
+  [
+   "Does it send statistics anywhere?",
+   "No. The panel only asks your own nodes, and the games on them for the number of players. Names of players are not kept."
+  ],
+  [
+   "Can I export the numbers?",
+   "Yes, administrators can download the lists as CSV."
+  ]
+ ],
+ "limits": [
+  "Players are counted only for games that answer the query of Minecraft Java or of Steam. Others have no such chart.",
+  "It looks once a minute. Something that lasts seconds is not seen.",
+  "A crash is a stop that nothing explains, as far as the panel and the last lines of the console tell.",
+  "When a disk will be full is a straight line through at least seven days. A new map or a clean-up changes it.",
+  "Java keeps memory it once took, so a server may need less than it shows. Nothing is resized by itself.",
+  "Counting was never tried with real players, and the page not on a real phone or with a screen reader."
+ ],
+ "features": {
+  "Choose your own time": [
+   "Choose your own time",
+   "Set the beginning and the end yourself, and all charts show that time."
+  ],
+  "Find servers that do not fit": [
+   "Find servers that do not fit",
+   "Servers that are far too large or far too small are listed, each with a proposal."
+  ],
+  "Find the busiest": [
+   "Find the busiest",
+   "The servers that used the most, by processor, memory, disk, network, players or crashes."
+  ],
+  "A small box on the console page": [
+   "A small box on the console page",
+   "The last 24 hours in one row, where you look first. It can be switched off."
+  ]
+ }
+}

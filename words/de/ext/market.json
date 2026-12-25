@@ -1,0 +1,73 @@
+{
+ "title": "Minecraft-Plugins und Mods in Pterodactyl installieren: Market",
+ "description": "Plugins und Mods in Pterodactyl v2 installieren. Durchsuche Modrinth, Hangar, SpigotMC, uMod und CurseForge, installiere Modpacks und nimm Änderungen zurück.",
+ "line": "Plugins, Mods und Modpacks direkt im Panel installieren",
+ "problem": [
+  "Ein Plugin von Hand hinzufügen heißt: die richtige Version finden, eine Jar herunterladen, sie hochladen und hoffen, dass sie passt. Bei einem Modpack ist der Abend weg.",
+  "Market bringt eine Seite auf den Server, auf der du mehrere Quellen auf einmal durchsuchst. Es liest zuerst Software und Version des Servers und zeigt, was dazu passt. Bevor etwas geschrieben wird, siehst du, welche Dateien kommen, was sie noch brauchen und was ersetzt würde."
+ ],
+ "qa": [
+  [
+   "Woher kommen die Plugins und Mods?",
+   "Von Modrinth, Hangar und SpigotMC, für Rust von uMod und für Valheim von Thunderstore. CurseForge erscheint, sobald der Betreiber des Panels einen eigenen Schlüssel einträgt."
+  ],
+  [
+   "Kann ich ein Update zurücknehmen, das meinen Server kaputt gemacht hat?",
+   "Ja. Die alten Dateien warten im Ordner `.market` des Servers, und jede Änderung lässt sich 14 Tage lang zurücknehmen, auch ein ganzes Modpack. Der Betreiber kann die Zahl der Tage ändern."
+  ],
+  [
+   "Installiert es Modpacks?",
+   "Ja, `.mrpack`-Pakete von Modrinth. Das Paket wird zuerst gelesen, und nichts ändert sich, bis du über ein Backup und über schon vorhandene Mods entschieden hast. Pakete von CurseForge werden nicht installiert."
+  ],
+  [
+   "Sieht es Plugins, die ich selbst hochgeladen habe?",
+   "Ja. Es listet jede Datei in den Ordnern auf und erkennt die, die Modrinth oder Hangar an ihrer Prüfsumme kennen. Du kannst sie aktualisieren, ausschalten oder entfernen."
+  ],
+  [
+   "Kann der Betreiber des Panels begrenzen, was installiert wird?",
+   "Ja: welche Quellen offen sind, wie viele Dateien ein Server haben darf, wie groß eine Datei sein darf und welche Projekte gesperrt sind."
+  ]
+ ],
+ "limits": [
+  "Die Server-Software wechselt es nicht. Braucht ein Modpack eine andere, sagt es das.",
+  "SpigotMC nennt keine Prüfsummen und nur ungefähre Versionen. Kostenpflichtige Projekte sind nur Links.",
+  "CurseForge wurde nach der Dokumentation gebaut und mit nachgestellten Antworten getestet, nicht mit einem echten Schlüssel.",
+  "Einstellungen, die ein Plugin selbst geschrieben hat, bleiben, wie sie sind, wenn du eine Änderung zurücknimmst.",
+  "Pakete von Thunderstore, die mehr als Plugins mitbringen, musst du von Hand installieren."
+ ],
+ "short": "Plugins, Mods, Modpacks, Datenpakete und Ressourcenpakete für einen Server finden, installieren, aktualisieren und entfernen.",
+ "features": {
+  "Find add-ons for this server": [
+   "Erweiterungen für diesen Server finden",
+   "Die Seite kennt Software und Version des Servers und zeigt, was dazu passt."
+  ],
+  "Choose sources and kinds": [
+   "Quellen und Arten wählen",
+   "Du kannst die Liste nach Art, Quelle und Reihenfolge eingrenzen."
+  ],
+  "Search": [
+   "Suchen",
+   "Durchsuche alle eingeschalteten Quellen auf einmal."
+  ],
+  "Read about a project": [
+   "Über ein Projekt lesen",
+   "Ein Projekt öffnet sich mit Beschreibung und Versionen, bevor du es installierst."
+  ],
+  "See the plan before installing": [
+   "Den Plan vor dem Installieren sehen",
+   "Du siehst, welche Dateien woher kommen und was sie brauchen, bevor etwas geschrieben wird."
+  ],
+  "See what is installed": [
+   "Sehen, was installiert ist",
+   "Dateien, die schon auf dem Server liegen, stehen in der Liste. Du kannst sie aktualisieren, ausschalten oder entfernen."
+  ],
+  "Take a change back": [
+   "Eine Änderung zurücknehmen",
+   "Jede Änderung wird einige Tage aufgehoben und lässt sich rückgängig machen."
+  ],
+  "Settings for the owner": [
+   "Einstellungen für den Betreiber",
+   "Der Betreiber des Panels wählt die Quellen und legt die Grenzen fest."
+  ]
+ }
+}

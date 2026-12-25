@@ -1,0 +1,28 @@
+{
+ "name": "自己做扩展",
+ "title": "Pterodactyl v2 扩展开发入门",
+ "description": "自己做 Pterodactyl v2 扩展：从模板开始，每次保存都能在练习面板上看到，添加页面、数据表和 API，最后分享一个文件。",
+ "line": "从空文件夹到一个可以分享的文件",
+ "blocks": [
+  ["h", "你需要什么"],
+  ["list", ["`byp`，见教程[安装扩展](/guides/install)。", "Node 22.12 或更新版本，或者 Docker。", "一个用来试验的面板。`byp lab` 可以在你的机器上启动一个练习面板，需要 Docker。千万不要在客户正在用的面板上学习。"]],
+  ["h", "开始"],
+  ["code", "byp init server-notes --template barebones\ncd server-notes\nbyp dev --lab"],
+  ["p", "`byp dev` 会把每次保存都放到面板上，直到你按 Ctrl 和 C。加上 `--lab` 就会使用练习面板。"],
+  ["h", "一个文件说明里面有什么"],
+  ["p", "一切从 `conf.yml` 开始：名称、数据库迁移的文件夹、路由和页面。大多数扩展有三个部分就够了。"],
+  ["table", [["部分", "在 conf.yml 里"], ["数据库里的一张表", "`database: migrations`"], ["单台服务器的 API，面板已经检查过谁有权访问", "`requests: routers: server`"], ["服务器菜单里的一个页面", "`dashboard: components`"]]],
+  ["h", "给每台服务器一个页面"],
+  ["p", "在 `components/Components.yml` 里写上页面的名称。旁边的组件用 React 写，用的是面板自己也在用的组件。"],
+  ["code", "Navigation:\n  Routes:\n    - { Name: \"Notes\", Path: \"/notes\", Type: \"server\", Component: \"Notes\" }"],
+  ["h", "检查并生成文件"],
+  ["code", "byp validate\nbyp package"],
+  ["p", "`byp validate` 会指出错误在哪个文件、哪一行。`byp package` 会生成一个 `.byp` 文件。把它放进 GitHub 的发布里，别人就能用你项目的地址来安装。"],
+  ["h", "接下来"],
+  ["list", ["[你的第一个扩展，一步步来](https://github.com/byteprinthq/byteprint/blob/main/docs/first-extension.md)：把 Server Notes 完整做完，附全部代码。", "[常用做法](https://github.com/byteprinthq/byteprint/blob/main/docs/recipes.md)：解决单个任务。", "[conf.yml](https://github.com/byteprinthq/byteprint/blob/main/docs/conf.md)：每一行都有解释。", "[主题](https://github.com/byteprinthq/byteprint/blob/main/docs/themes.md)：改变外观，或重做面板的某个部分。", "[你自己的扩展列表](https://github.com/byteprinthq/byteprint/blob/main/docs/lists.md)。"]]
+ ],
+ "qa": [
+  ["需要会哪些语言？", "面板那部分用 PHP，页面用 React。设置表单两样都不需要：在 `conf.yml` 里写就行。"],
+  ["能修改面板本身的部分吗？", "不能改它的文件。主题可以替换菜单、控制台或登录页这样的部分，`byp take` 会给你某个部分的源代码作为起点。"]
+ ]
+}

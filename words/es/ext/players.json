@@ -1,0 +1,90 @@
+{
+ "title": "Gestor de jugadores para Pterodactyl: kick, ban y whitelist",
+ "description": "Gestor de jugadores para Pterodactyl v2. Mira quién está en línea, expulsa, banea, usa la whitelist y lee visitas. Minecraft Java y Bedrock, y 19 juegos más.",
+ "line": "Mira quién está en línea, expulsa, banea y usa la whitelist",
+ "problem": [
+  "Alguien rompe cosas en tu servidor y quieres que se vaya. Así que abres la consola, buscas el nombre correcto, escribes el comando y esperas haberlo escrito bien. Quién más estaba esa noche está en algún lugar de los logs.",
+  "Players pone a todos en una página: quién está, quién estuvo y quién puede entrar. Abres a una persona, ves sus últimas visitas y la expulsas o la baneas con un motivo. En Minecraft Java ves también la salud, el lugar y el inventario. Los demás juegos muestran lo que permiten."
+ ],
+ "qa": [
+  [
+   "¿Con qué juegos funciona?",
+   "Minecraft Java y Bedrock, y 19 más, entre ellos Rust, ARK, Palworld, Valheim, Factorio y DayZ. La página muestra solo lo que el juego tiene de verdad y dice por qué falta el resto."
+  ],
+  [
+   "¿Puedo banear a alguien o ponerlo en la whitelist con el servidor apagado?",
+   "En Minecraft Java, sí: la whitelist, los operadores y los bans se cambian entonces en los archivos del servidor. Bedrock no tiene bans, y en otros juegos varía."
+  ],
+  [
+   "¿Puedo ver qué lleva un jugador de Minecraft?",
+   "Sí, en Java: lo que lleva puesto, lo que carga y lo que guarda en el cofre de ender, con los encantamientos y el contenido de las cajas. Puedes dar objetos o vaciar el inventario, pero no reordenarlo."
+  ],
+  [
+   "¿Puede un ban terminar solo?",
+   "Sí. En Minecraft puede durar de una hora a 90 días, y el panel lo levanta cuando se acaba el tiempo. Para eso hace falta el programador de tareas (cron) del panel."
+  ],
+  [
+   "¿Puedo dejar que los ayudantes moderen sin darles la consola?",
+   "Sí. Hay cuatro permisos para subusuarios. El dueño del panel puede desactivar «Exigir también los permisos del panel», para que moderar no necesite el permiso de la consola."
+  ]
+ ],
+ "limits": [
+  "Ninguno de los otros 19 juegos se probó con un servidor real. Están hechos a partir de documentos y probados contra servidores simulados que responden como está documentado.",
+  "Los servidores Bedrock muestran la allowlist, los operadores y quién está, pero no la salud, los objetos, las estadísticas ni los días.",
+  "La salud, el lugar y los objetos salen del archivo que el servidor guarda de vez en cuando, así que para alguien que está en línea pueden tener unos minutos.",
+  "Las últimas visitas y la vista por días salen de los logs. Cuando el servidor borra sus logs, aquí también desaparecen.",
+  "Cuando el servidor no responde nada a un comando, la página solo puede decir que se envió.",
+  "RCON, BattlEye, la lista de FiveM y el REST de TShock no van cifrados. Ten el panel y el nodo en redes de confianza."
+ ],
+ "short": "Mira y atiende a la gente de un servidor de juegos: quién está, expulsar y banear, notas e historial. Minecraft y 19 juegos más.",
+ "features": {
+  "See who is on and who was there": [
+   "Mira quién está y quién estuvo",
+   "Busca, filtra y ordena. La página dice de dónde saca su lista de quién está."
+  ],
+  "Look at one person": [
+   "Mira a una persona",
+   "Salud, lugar, estadísticas, últimas visitas y lo que lleva puesto y encima."
+  ],
+  "Add a person": [
+   "Añade a una persona",
+   "Pon a alguien en la whitelist, hazlo operador o banéalo, aunque nunca haya entrado."
+  ],
+  "Send a message": [
+   "Envía un mensaje",
+   "El mensaje aparece solo en el chat de esa persona."
+  ],
+  "Give something": [
+   "Da algo",
+   "Escribe el id de un objeto y la cantidad."
+  ],
+  "Ban with a reason": [
+   "Banea con un motivo",
+   "La página pregunta antes de banear."
+  ],
+  "Read a day": [
+   "Lee un día",
+   "Quién entró y salió en un día, con una línea por persona."
+  ],
+  "Other games": [
+   "Otros juegos",
+   "La misma página para otro juego muestra lo que ese juego tiene y dice qué falta. Estas imágenes son de servidores de juego simulados."
+  ],
+  "Act on a person in another game": [
+   "Actúa sobre una persona en otro juego",
+   "Las acciones que ofrece el juego, con tus notas y el historial de esa persona."
+  ],
+  "Ban with a time": [
+   "Banea por un tiempo",
+   "En los juegos que lo permiten, elige cuánto dura el ban."
+  ],
+  "A game that offers less": [
+   "Un juego que ofrece menos",
+   "Project Zomboid guarda sus listas en una base de datos. La página lo dice."
+  ],
+  "Settings for the owner": [
+   "Ajustes para el dueño",
+   "El dueño del panel decide qué pregunta el panel y qué permisos cuentan."
+  ]
+ }
+}

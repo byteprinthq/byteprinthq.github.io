@@ -1,0 +1,61 @@
+{
+ "title": "Subdominios para servidores Pterodactyl con registros SRV",
+ "description": "Subdominios para Pterodactyl v2. Los jugadores entran por survival.example.com en vez de una IP y un puerto. DNS de Cloudflare, Hetzner, OVHcloud, Porkbun y más.",
+ "line": "Da a tus servidores un nombre en vez de una IP y un puerto",
+ "problem": [
+  "Los jugadores tienen que recordar una dirección IP y un puerto, y cuando el servidor se muda, la dirección está mal en todas partes. Para dar un nombre a cada servidor abres el proveedor DNS y creas cada registro a mano.",
+  "Con Subdomains la gente escribe un nombre en la página de su servidor, ve al momento si está libre y lo crea. Cuando cambia la dirección principal del servidor, el nombre va con ella. Tú añades tus dominios, dices quién recibe nombres y los ves todos en una lista."
+ ],
+ "qa": [
+  [
+   "¿Qué proveedores DNS funcionan?",
+   "Cloudflare, deSEC, Hetzner, DigitalOcean, Porkbun, OVHcloud (Europa) y PowerDNS. Puedes añadir todos los dominios que quieras, cada uno en su propio proveedor."
+  ],
+  [
+   "¿Tienen que seguir escribiendo el puerto los jugadores?",
+   "No en Minecraft Java, TeamSpeak 3, Mumble, FiveM y RedM, Factorio y Vintage Story. Buscan el puerto con un registro SRV. En Minecraft Bedrock, Rust y todo lo demás se escribe `name:port`, salvo que el servidor esté en el puerto habitual del juego."
+  ],
+  [
+   "¿Toca mis otros registros DNS?",
+   "No. Apunta cada registro antes de crearlo y nunca cambia ni quita registros que hicieron otros. Si algo estorba, lo dice y espera."
+  ],
+  [
+   "¿Puedo evitar que la gente tome nombres como admin o www?",
+   "Sí. Los nombres que parecen oficiales están bloqueados desde el principio, también formas como `4dmin`. Puedes añadir palabras y una regla propia."
+  ],
+  [
+   "¿Cómo sé que mi clave API tiene los permisos correctos?",
+   "Antes de guardar nada, una prueba encuentra el dominio, lo lee, crea un registro y lo quita. Cuando falta un permiso, dice cuál."
+  ]
+ ],
+ "limits": [
+  "Se probó contra copias de las API de los proveedores hechas a partir de su documentación, no contra las reales. Prueba tu clave y un nombre antes de avisar a la gente.",
+  "En el caso de Porkbun la documentación no dice exactamente cómo se escribe un registro SRV.",
+  "Un nombre no oculta la dirección del servidor. En Cloudflare los registros se crean como «Solo DNS», porque su proxy no lleva tráfico de juegos.",
+  "deSEC permite pocos cambios: unos 15 por minuto y 300 al día por dominio.",
+  "Al quitar la extensión, los registros DNS se quedan en tu proveedor. Pulsa antes «Quitar todos los registros» si también deben irse."
+ ],
+ "short": "Los jugadores entran por survival.example.com en vez de una dirección con puerto. La gente elige el nombre, y los registros DNS se ponen solos.",
+ "features": {
+  "Add a domain, with the key tried first": [
+   "Añade un dominio, probando antes la clave",
+   "La prueba encuentra el dominio, lo lee, crea un registro y lo quita otra vez. Cuando falta un permiso, dice cuál."
+  ],
+  "Decide who gets names, and which": [
+   "Decide quién recibe nombres, y cuáles",
+   "Para cada dominio: quién puede usarlo, cuántos nombres tiene un servidor, qué nombres están bloqueados y adónde llevan los registros."
+  ],
+  "Choose a name": [
+   "Elige un nombre",
+   "Escribe un nombre y ve al momento si está libre. La página dice si la gente tiene que escribir el puerto, y después si el nombre responde."
+  ],
+  "Remove a name": [
+   "Quita un nombre",
+   "Antes de quitarlo se pregunta."
+  ],
+  "See every name on your panel": [
+   "Mira todos los nombres de tu panel",
+   "Todos los nombres en una lista con búsqueda, y un botón que quita todos los registros."
+  ]
+ }
+}

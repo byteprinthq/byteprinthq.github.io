@@ -1,0 +1,81 @@
+{
+ "title": "Pterodactyl: Erweiterungen pro Egg und Spiel freigeben, Plans",
+ "description": "Entscheide in Pterodactyl v2, welche Eggs und Server welche Erweiterung bekommen und wie viel davon. Ein Plan für viele Erweiterungen, Ausnahmen und ein Rückgängig.",
+ "line": "Festlegen, welche Spiele und Server welche Erweiterung haben",
+ "problem": [
+  "Du installierst eine Erweiterung für Minecraft, und ihr Menüeintrag kann auf Servern auftauchen, für die sie nie gedacht war. Ein kleiner Server darf so viel davon benutzen wie ein großer, dabei würdest du lieber jedem seinen eigenen Anteil geben.",
+  "Mit Plans sagst du es pro Erweiterung: Für diese Eggs ist sie automatisch, offen oder geschlossen, und so viel bekommen sie davon. Ein kleiner Plan darf eine Adresse anlegen, ein großer zehn. Du kannst Eggs einmal für mehrere Erweiterungen auswählen und für einen einzelnen Server eine Ausnahme machen."
+ ],
+ "qa": [
+  [
+   "Was passiert mit Erweiterungen, solange ich keinen Plan habe?",
+   "Jede Erweiterung ist offen, wo sie zum Spiel passt, mit ihren üblichen Grenzen. Eine Erweiterung, die nicht sagt, zu welchen Spielen sie passt, ist überall offen, bis du sie schließt."
+  ],
+  [
+   "Was sieht man, wenn eine Erweiterung geschlossen ist?",
+   "Erweiterungen, die für Plans gemacht sind, blenden ihren Menüeintrag aus. Eine Erweiterung von jemand anderem behält ihren Eintrag, aber das Öffnen wird mit einem 403 abgelehnt, auch bei Administratoren."
+  ],
+  [
+   "Muss ich für jedes Spiel von Hand einen Plan anlegen?",
+   "Nein. Plans kann für jedes Spiel, das es auf deinem Panel findet, einen Plan vorschlagen, und du siehst, was gespeichert würde, bevor etwas gespeichert wird."
+  ],
+  [
+   "Warum bekommt ein Server eine Erweiterung nicht?",
+   "Schlag den Server nach. Für jede Erweiterung sagt die Seite, ob sie offen ist, und nennt den Grund in Worten."
+  ],
+  [
+   "Kann ich meine Pläne auf ein anderes Panel mitnehmen?",
+   "Ja. Lade alles als eine Datei herunter und lies sie auf dem anderen Panel ein. Eggs werden an ihrer ID oder ihrem Namen erkannt."
+  ]
+ ],
+ "limits": [
+  "Plans nimmt nur weg. Wer das Recht für eine Seite nicht hat, bekommt sie nicht, nur weil ein Plan offen ist.",
+  "Ein Egg, das niemand kennt, ist „Nicht erkannt“. Dort sind nur Erweiterungen offen, die für jedes Spiel gemacht sind, bis du sagst, was es ist.",
+  "Was es schon gibt, etwa ein Backup oder eine Adresse, bleibt, wenn eine Erweiterung geschlossen wird. Nur Neues wird abgelehnt.",
+  "Kontoseiten und geplante Aufgaben muss jede Erweiterung selbst prüfen. Die für Plans gemachten tun das.",
+  "Nur die letzte Änderung lässt sich rückgängig machen."
+ ],
+ "short": "Entscheide für jede Erweiterung, welche Spiele sie bekommen und wie viel davon. Entfernst du es, funktioniert jede Erweiterung wieder wie vorher.",
+ "features": {
+  "Make the plans of an extension": [
+   "Die Pläne einer Erweiterung anlegen",
+   "Öffne eine Erweiterung und gib einem Plan einen Namen, seine Eggs und wie viel sie bekommen. Jeder Plan ist automatisch, offen oder geschlossen."
+  ],
+  "Choose eggs by search and by game": [
+   "Eggs per Suche und nach Spiel wählen",
+   "Such nach Eggs oder Spielen und nimm alle Eggs eines Spiels mit einem Haken. Bei einem Egg, das schon in einem anderen Plan ist, steht das dabei."
+  ],
+  "Make an exception for one server": [
+   "Für einen Server eine Ausnahme machen",
+   "Ein hier genannter Server folgt nur dem, was du für ihn festlegst, nicht dem Plan seines Eggs."
+  ],
+  "Take a change back": [
+   "Eine Änderung zurücknehmen",
+   "Nach dem Speichern lässt sich die letzte Änderung mit einem Klick rückgängig machen."
+  ],
+  "One plan for several extensions": [
+   "Ein Plan für mehrere Erweiterungen",
+   "Wähle die Eggs einmal, hake die Erweiterungen an und speichere. Erweiterungen, die nicht für diese Spiele gemacht sind, sagen das."
+  ],
+  "Let Plans suggest": [
+   "Plans vorschlagen lassen",
+   "Ein Plan für jedes Spiel, das auf deinem Panel gefunden wurde. Du siehst, was gespeichert würde, bevor etwas gespeichert wird."
+  ],
+  "See what an egg gets": [
+   "Sehen, was ein Egg bekommt",
+   "Jedes Egg mit seinem erkannten Spiel, das du korrigieren kannst, und was es von jeder Erweiterung bekommt."
+  ],
+  "Look up a server": [
+   "Einen Server nachschlagen",
+   "Für einen Server sagt jede Erweiterung, ob sie offen ist und warum, in Worten."
+  ],
+  "Correct the game on the egg itself": [
+   "Das Spiel direkt am Egg korrigieren",
+   "Die Seite eines Eggs hat dieselbe Auswahl, falls ein Egg falsch erkannt wird."
+  ],
+  "Move your plans to another panel": [
+   "Deine Pläne auf ein anderes Panel mitnehmen",
+   "Lade alles als eine Datei herunter und lies sie auf einem anderen Panel ein. Eggs werden an ihrer ID oder ihrem Namen erkannt."
+  ]
+ }
+}

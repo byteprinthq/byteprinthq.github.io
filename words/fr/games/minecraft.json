@@ -1,0 +1,41 @@
+{
+ "title": "Serveur Minecraft sur Pterodactyl v2 : plugins, versions, mondes",
+ "description": "Outils pour un serveur Minecraft sur Pterodactyl v2 : changer de version, installer plugins, mods et modpacks, gérer mondes et joueurs, server.properties, MOTD.",
+ "line": "Versions, plugins, mondes et joueurs sans envoyer un seul jar",
+ "problem": [
+  "Un serveur Minecraft sur Pterodactyl est vite lancé. Le travail vient après : une autre version de Paper, un plugin qui ne va pas avec, un monde qui doit revenir à hier, une ligne dans `server.properties` dont personne ne se souvient.",
+  "Chacune de ces extensions prend en charge une de ces tâches. Installez seulement celles qu'il vous faut, ou toutes avec `byp kit minecraft`."
+ ],
+ "helps": {
+  "versions": "Paper, Purpur, Folia, Vanilla, Fabric, Mohist, Velocity et Waterfall. Le nouveau fichier est vérifié pendant que le serveur tourne encore, et un clic revient à la version d'avant.",
+  "market": "Plugins, mods, modpacks, packs de données et packs de ressources de Modrinth, Hangar, SpigotMC et CurseForge. Seul ce qui va avec le logiciel et la version de votre serveur est affiché.",
+  "worlds": "Chaque monde avec sa taille, sa seed et sa version. Activer, créer, copier, envoyer, réinitialiser seulement le Nether ou l'End, et nettoyer sur une carte les régions que personne n'a visitées.",
+  "players": "Qui est en ligne et qui est déjà venu. Liste blanche, opérateurs, bannissements, et ce qu'un joueur porte sur lui, même quand le serveur est éteint.",
+  "config": "`server.properties`, `bukkit.yml`, `spigot.yml`, les fichiers de Paper et `velocity.toml` en formulaires avec des noms clairs.",
+  "motd": "Ce que les joueurs lisent dans la liste des serveurs quand le serveur est éteint, démarre ou est en maintenance. Le rejoindre peut le réveiller.",
+  "network": "Reliez plusieurs serveurs derrière un même proxy Velocity ou BungeeCord. Le secret partagé et chaque ligne de configuration sont remplis des deux côtés."
+ },
+ "qa": [
+  [
+   "Comment changer la version de Minecraft sur Pterodactyl ?",
+   "Installez Versions, ouvrez sa page sur le serveur, choisissez le logiciel et la version, lisez le résumé et confirmez. Les mondes et les plugins restent. Si une étape échoue, tout est remis en place tout seul."
+  ],
+  [
+   "Comment installer des plugins sans envoyer de fichiers ?",
+   "Avec Market. L'extension cherche en même temps sur Modrinth, Hangar et SpigotMC et laisse le nœud récupérer le fichier. Les mises à jour et les retraits se font sur la même page."
+  ],
+  [
+   "Puis-je installer toutes les extensions Minecraft d'un coup ?",
+   "Oui : `byp kit minecraft` installe ensemble Versions, Market, Worlds, Players, Config et Server List. Un kit s'installe en entier ou pas du tout."
+  ],
+  [
+   "Est-ce que ça marche avec Forge et NeoForge ?",
+   "En partie. Versions règle la version et laisse le script d'installation de l'egg faire le travail, il faut donc un egg avec cet installateur."
+  ]
+ ],
+ "limits": [
+  "CurseForge dans Market a été testé avec des réponses simulées, pas avec une vraie clé.",
+  "Versions n'accepte jamais la licence de Mojang à la place de quelqu'un. Vous le faites dans la console, là où le panel le demande.",
+  "Un serveur derrière un proxy ne demande plus à Mojang qui est quelqu'un. Network vérifie s'il est joignable sans passer par le proxy ; le pare-feu entre les nœuds reste à votre charge."
+ ]
+}

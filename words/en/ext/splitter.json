@@ -1,0 +1,39 @@
+{
+ "title": "Pterodactyl server splitter: share memory, CPU and disk",
+ "description": "Server splitter for Pterodactyl v2. People make smaller servers out of one and share its memory, processor and disk, never more than the whole was given.",
+ "line": "Split one game server into several and share its resources",
+ "problem": [
+  "Somebody has one server with 8 GB and would like a lobby and a test server beside it. Today they have to ask you, and you make each server by hand and work out the numbers so that the sum still fits.",
+  "Splitter puts a page on the server where its owner makes the smaller ones without asking you. Memory, processor and disk are moved with sliders, and what nobody takes stays with the main server. You set which servers may be split, into how many parts and what may run on them."
+ ],
+ "qa": [
+  [
+   "Can people get more resources than they paid for?",
+   "No. Together the servers never have more than the whole was given. When a node stops answering in the middle of a change, they have too little for a moment, never too much."
+  ],
+  [
+   "What happens to the files when I split a server?",
+   "Nothing moves. A new part starts empty and the main server keeps its files."
+  ],
+  [
+   "Does it work with WHMCS or Paymenter?",
+   "Such programs know only the main server, and what they do there means the whole: suspend, resize or delete counts for the parts too. This was tested with the requests such a program sends, not with a real WHMCS or Paymenter."
+  ],
+  [
+   "Can a part run another game?",
+   "If you allow it. At first a part runs the same egg as its main server. You can open certain eggs or every egg."
+  ],
+  [
+   "What happens when a part is deleted?",
+   "Its share goes back to the main server. Its files are deleted only after typing its name, and the panel offers a backup first."
+  ]
+ ],
+ "limits": [
+  "It was tested against the panel's own API with the requests of a billing program, not with a real WHMCS or Paymenter.",
+  "A part cannot be split again.",
+  "A program learns how much memory it has only when it starts. The page says which server needs a restart.",
+  "While a node is away no disk can be made smaller, because nobody can tell how full it is.",
+  "A server that is being installed, restored or moved cannot be changed on this page until that is done.",
+  "The database has to be MySQL or MariaDB."
+ ]
+}

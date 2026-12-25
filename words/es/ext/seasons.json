@@ -1,0 +1,58 @@
+{
+ "title": "Tema de temporada para Pterodactyl: Navidad, nieve y Ramadán",
+ "description": "Decoración de temporada para Pterodactyl v2: Navidad, Año Nuevo, Ramadán, Eid y más. Treinta celebraciones, los días correctos cada año y un botón para apagarla.",
+ "line": "Decora el panel para Navidad, Ramadán, Eid y más",
+ "problem": [
+  "Te gustaría tener faroles en tu panel en Ramadán o nieve en Navidad. Eso significa buscar los días cada año, poner la decoración a mano y acordarte de quitarla después. Y hay gente que no la quiere en absoluto.",
+  "Seasons tiene treinta celebraciones, y activas las que quieras. Tu panel calcula sus días para cada año. Nada que se mueva se dibuja encima de palabras, campos o botones. Quien no la quiera pulsa «Sin decoración», y queda apagada en todos sus dispositivos."
+ ],
+ "qa": [
+  [
+   "¿Cómo sabe cuándo empiezan Ramadán y el Eid?",
+   "El panel lo calcula con la regla del calendario Umm al-Qura de La Meca. En tu país puede ser un día antes o después, así que puedes mover los días hasta dos."
+  ],
+  [
+   "¿Puede la gente apagar la decoración?",
+   "Sí, cada uno para sí mismo, con un clic en la hoja de la barra o en el menú. La hoja se queda, atenuada, y la vuelve a encender."
+  ],
+  [
+   "¿Hace lento el panel?",
+   "Cuando no hay nada activo, la gente carga unos 4 KB de código y una pequeña hoja de estilos. El movimiento se para cuando la pestaña está oculta, cuando la batería está baja y sin cargar, o cuando las páginas van lentas."
+  ],
+  [
+   "¿Puedo añadir mi propia celebración?",
+   "Sí, con sus días, su movimiento, su intensidad y un saludo en cada idioma. También puedes vestir el panel ahora mismo, hasta el día que elijas."
+  ],
+  [
+   "¿Cambia algo justo después de instalarla?",
+   "No. No cambia nada hasta que activas un plan."
+  ]
+ ],
+ "limits": [
+  "Los días de Ramadán y del Eid dependen de que se vea la luna, así que los días calculados pueden ser distintos de los de tu país.",
+  "Diwali y Holi pueden desviarse un día, porque varían según la región.",
+  "Los días nacionales muestran colores y nada más, y no están todos los países en la lista.",
+  "En un navegador que no permite dibujar, la página se queda sin decoración.",
+  "En un tema con recuadros hechos a su manera, puede que la nieve no los encuentre todos.",
+  "Necesita PHP 8.4."
+ ],
+ "short": "Viste tu panel para Ramadán, los dos Eid, Navidad, Año Nuevo y 25 celebraciones más, o para la estación. Los días correctos llegan solos, y cada uno puede apagarla.",
+ "features": {
+  "Choose what is celebrated": [
+   "Elige qué se celebra",
+   "Activa una celebración y vuelve cada año. Una vista previa junto a la lista muestra cómo queda."
+  ],
+  "Change one plan": [
+   "Cambia un plan",
+   "Sus días, cuánto se muestra y el saludo."
+  ],
+  "Christmas": [
+   "Navidad",
+   "Cuelgan bolas sobre la lista de servidores, cae nieve y el saludo está arriba."
+  ],
+  "Ramadan": [
+   "Ramadán",
+   "Faroles en los ajustes de un servidor."
+  ]
+ }
+}

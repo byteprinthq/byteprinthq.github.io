@@ -1,0 +1,73 @@
+{
+ "title": "Visor de logs para Pterodactyl: errores y caídas explicados",
+ "description": "Visor de logs para Pterodactyl v2: todos los logs e informes de caídas en una página, qué falló con palabras sencillas y enlaces para compartir sin contraseñas.",
+ "line": "Logs e informes de caídas explicados y listos para compartir",
+ "problem": [
+  "El servidor está apagado y el motivo está en algún lugar de un log de miles de líneas, quizá en un archivo comprimido de ayer. Y cuando pides ayuda a alguien, pegas el log en algún sitio con direcciones y contraseñas todavía dentro.",
+  "Logs encuentra todos los logs e informes de caídas de un servidor y los lista por días. 75 reglas conocen los problemas habituales y dicen qué hacer, con la línea que lo demuestra. Cuando compartes un log, antes se quitan las direcciones y los tipos conocidos de secretos, y ves lo que verán los demás."
+ ],
+ "qa": [
+  [
+   "¿Por qué no arranca mi servidor?",
+   "La página busca en el log más nuevo los problemas habituales, como un puerto en uso, poca memoria, un Java equivocado o un plugin que falta. Cuando no encaja ninguna regla, lo dice y muestra los últimos errores en vez de adivinar."
+  ],
+  [
+   "¿Puedo compartir un log con alguien que no tiene cuenta?",
+   "Sí, con un enlace que caduca cuando tú digas, o como archivo. Antes puedes quitar más palabras, y más tarde puedes retirar el enlace."
+  ],
+  [
+   "¿Puede abrir logs grandes y archivos .gz?",
+   "Sí. Los archivos grandes se leen por partes desde el final, y los `.gz` se abren como los demás. De entrada se abren archivos de hasta 1024 MB, y el dueño puede cambiarlo."
+  ],
+  [
+   "¿Se envían mis logs a otro servicio?",
+   "No mientras mclo.gs esté apagado, y al principio lo está. Si el dueño lo activa, la gente puede elegirlo para un log después de una pregunta que lo deja claro."
+  ],
+  [
+   "¿Puedo añadir mis propias reglas?",
+   "Sí. El dueño del panel las escribe como una lista en JSON, con un patrón, un título y qué hacer. Cada regla se comprueba con sus propias líneas de prueba antes de guardarse."
+  ]
+ ],
+ "limits": [
+  "La limpieza conoce las formas habituales de los secretos. Uno con una forma que nadie conoce se queda dentro, y los nombres de los jugadores también se quedan. Revisa la vista previa.",
+  "Las reglas se hicieron a partir de fuentes públicas y mensajes conocidos, no se probaron con cada versión de cada juego.",
+  "En los archivos grandes, los problemas conocidos se buscan en los primeros 512 KB y los últimos 2 MB.",
+  "Un log compartido contiene como mucho los últimos 2 MB.",
+  "Para ver el final de un log grande el nodo tiene que enviarlo entero al panel, así que las líneas nuevas de archivos de más de 32 MB llegan cada 15 segundos o con menos frecuencia."
+ ],
+ "short": "Averigua por qué no funciona un servidor: todos los logs en un sitio, problemas conocidos con palabras sencillas y enlaces para quien te ayuda, sin datos privados.",
+ "features": {
+  "See why the server does not run": [
+   "Mira por qué no funciona el servidor",
+   "La página mira el log más nuevo y dice qué está mal, qué hacer y qué línea lo demuestra. Un servidor apagado por un problema así lo dice también en su página de consola."
+  ],
+  "Read every log": [
+   "Lee todos los logs",
+   "Todos los logs e informes de caídas están listados por días. Las líneas se colorean por nivel, las repetidas se juntan en una con un número, y las trazas se pliegan. Un informe de caída se abre igual, con su propia respuesta encima."
+  ],
+  "Keep only the problems": [
+   "Quédate solo con los problemas",
+   "«Solo problemas» deja las advertencias y los errores."
+  ],
+  "Search": [
+   "Busca",
+   "La búsqueda marca cada resultado, y las flechas saltan de uno al siguiente. En un archivo grande puedes buscar en todo el archivo, también en la parte que no está cargada."
+  ],
+  "Copy a part": [
+   "Copia una parte",
+   "Pulsa una línea, luego otra con Mayús, y copia lo que hay entre ellas."
+  ],
+  "Share a log": [
+   "Comparte un log",
+   "Ves el texto como lo verán los demás. Las direcciones y los correos ya están quitados. Puedes quitar más palabras y elegir cuánto tiempo funciona el enlace. Quien tiene el enlace no necesita cuenta y ve los problemas conocidos encima del log."
+  ],
+  "Take a link back": [
+   "Retira un enlace",
+   "La lista de enlaces muestra quién creó cada uno y cuándo caduca."
+  ],
+  "Set it up for the panel": [
+   "Configúralo para el panel",
+   "El dueño puede añadir sitios para logs, fijar el archivo más grande, escribir reglas propias y desactivar los enlaces."
+  ]
+ }
+}

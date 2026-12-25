@@ -1,0 +1,39 @@
+{
+ "title": "Pterodactyl staff roles and admin permissions: Staff",
+ "description": "Staff roles for Pterodactyl v2. Helpers get exactly the admin rights they need, for chosen servers and a chosen time, and everything they do is written down.",
+ "line": "Admin roles and permissions for helpers, with a log",
+ "problem": [
+  "On a Pterodactyl panel somebody is either a full administrator or nobody. Whoever should only read a console and restart a server gets the keys to everything, or has to call you each time.",
+  "Staff adds roles between the two. You tick rights that are plain sentences, choose the nodes, eggs, owners or servers where the role counts, and say when it ends. Helpers work on a page of their own, and you see who did what, with which role and on which server."
+ ],
+ "qa": [
+  [
+   "Can a helper restart servers without being an administrator?",
+   "Yes. The ready role Helper reads the console and restarts, nothing more. Typing commands, stopping and forcing a stop are rights of their own."
+  ],
+  [
+   "Can I limit a role to certain servers?",
+   "Yes, to chosen nodes, eggs, owners or servers. Servers of administrators are left out until you say otherwise."
+  ],
+  [
+   "Can a role end by itself?",
+   "Yes. Give it for a day, a week or until a date. The person gets a mail before it ends."
+  ],
+  [
+   "Can a helper make themselves an administrator?",
+   "No. No role can make anybody an administrator, change an administrator, or make and hand out roles."
+  ],
+  [
+   "Can I see what a helper sees?",
+   "Yes. You can look at the panel as a role. You stay yourself, and nothing can be changed until you stop."
+  ]
+ ],
+ "limits": [
+  "The panel's own admin pages stay closed for helpers. They have their own page instead.",
+  "Helpers cannot use SFTP, schedules, or the user list of somebody else's server.",
+  "Other extensions keep their pages closed for helpers, also on servers a helper can open.",
+  "Locations, mounts, database hosts, themes, moving servers and creating nodes or eggs stay with administrators.",
+  "Somebody who may change files of a server can run programs in it and read passwords that stand in its files.",
+  "One person has one role."
+ ]
+}

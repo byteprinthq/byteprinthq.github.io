@@ -1,0 +1,58 @@
+{
+ "short": "Habillez votre panel pour le Ramadan, les deux Aïds, Noël, le Nouvel An et 25 autres fêtes, ou pour la saison. Les bons jours viennent tout seuls, et chacun peut tout désactiver.",
+ "title": "Thème de saison pour Pterodactyl : Ramadan, Noël, neige",
+ "description": "Décorations de saison pour Pterodactyl v2 : Ramadan, Aïd, Noël, Nouvel An et d'autres. Trente fêtes, les bons jours chaque année, et un interrupteur pour tout couper.",
+ "line": "Décorer le panel pour le Ramadan, l'Aïd, Noël et d'autres fêtes",
+ "problem": [
+  "Vous aimeriez des lanternes sur votre panel pendant le Ramadan ou de la neige à Noël. Il faut pour cela chercher les jours chaque année, mettre la décoration à la main et penser à l'enlever. Et certaines personnes n'en veulent pas du tout.",
+  "Seasons a trente fêtes, et vous activez celles que vous voulez. Votre panel calcule leurs jours pour chaque année. Rien de ce qui bouge n'est dessiné sur des mots, des champs ou des boutons. Une personne à qui cela ne plaît pas clique sur « Sans décoration », et c'est désactivé sur tous ses appareils."
+ ],
+ "qa": [
+  [
+   "Comment sait-elle quand commencent le Ramadan et l'Aïd ?",
+   "Le panel le calcule selon la règle du calendrier Oumm al-Qura de La Mecque. Dans votre pays, cela peut être un jour plus tôt ou plus tard, vous pouvez donc décaler les jours de deux au plus."
+  ],
+  [
+   "Chacun peut-il désactiver la décoration ?",
+   "Oui, chacun pour soi, en un clic sur la feuille dans la barre ou dans le menu. La feuille reste, estompée, et permet de la remettre."
+  ],
+  [
+   "Est-ce que ça ralentit le panel ?",
+   "Quand rien n'est activé, les gens chargent environ 4 Ko de code et une petite feuille de style. Le mouvement s'arrête quand l'onglet est caché, quand la batterie est faible et ne charge pas, ou quand les pages ralentissent."
+  ],
+  [
+   "Puis-je ajouter ma propre fête ?",
+   "Oui, avec ses jours, son mouvement, son intensité et un message dans chaque langue. Vous pouvez aussi habiller le panel tout de suite, jusqu'au jour de votre choix."
+  ],
+  [
+   "Est-ce que quelque chose change juste après l'installation ?",
+   "Non. Rien ne change avant que vous activiez un plan."
+  ]
+ ],
+ "limits": [
+  "Les jours du Ramadan et de l'Aïd dépendent de l'observation de la lune, les jours calculés peuvent donc différer de ceux de votre pays.",
+  "Diwali et Holi peuvent être décalés d'un jour, car les régions diffèrent.",
+  "Les fêtes nationales montrent des couleurs et rien d'autre, et tous les pays ne sont pas dans la liste.",
+  "Dans un navigateur qui ne permet pas le dessin, la page reste simple.",
+  "Dans un thème qui a ses propres cadres, la neige peut ne pas tous les trouver.",
+  "Il faut PHP 8.4."
+ ],
+ "features": {
+  "Choose what is celebrated": [
+   "Choisir ce qui est fêté",
+   "Activez une fête et elle revient chaque année. Un aperçu à côté de la liste montre à quoi elle ressemble."
+  ],
+  "Change one plan": [
+   "Modifier un plan",
+   "Ses jours, la quantité de décor et le message."
+  ],
+  "Christmas": [
+   "Noël",
+   "Des boules pendent au-dessus de la liste des serveurs, la neige tombe et le message est en haut."
+  ],
+  "Ramadan": [
+   "Ramadan",
+   "Des lanternes sur les réglages d'un serveur."
+  ]
+ }
+}

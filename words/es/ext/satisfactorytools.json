@@ -1,0 +1,82 @@
+{
+ "title": "Administrar un servidor de Satisfactory en Pterodactyl",
+ "description": "Lleva un servidor dedicado de Satisfactory desde Pterodactyl v2: reclámalo, carga y sube partidas, cambia ajustes, reinicia y guarda copias de lo que se borra.",
+ "line": "Partidas, ajustes y estado de Satisfactory en el panel",
+ "problem": [
+  "Para atender un servidor dedicado de Satisfactory arrancas el juego y abres su gestor de servidores. Cuando alguien borra allí la partida equivocada, o carga una vieja encima de una larga tarde de juego, quieres una copia, y muchas veces no hay ninguna.",
+  "Tools for Satisfactory trae ese trabajo al panel: reclamar el servidor, cargar y subir partidas, cambiar ajustes, reiniciar. Antes de cargar o de empezar una partida nueva se guarda el mundo en marcha. Antes de borrar o reemplazar una partida, el panel trae una copia que vuelve con un clic."
+ ],
+ "qa": [
+  [
+   "¿Puedo reclamar un servidor de Satisfactory sin arrancar el juego?",
+   "Sí. La página muestra el certificado del servidor y lo compara con la línea de la consola. Confías en él una vez, y luego das al servidor un nombre y contraseñas, o inicias sesión."
+  ],
+  [
+   "¿Puedo subir mi propia partida?",
+   "Sí. Las subidas pasan por el panel, así que cuenta su límite de subida de PHP, que es de 100 MB en la imagen oficial."
+  ],
+  [
+   "¿Puedo recuperar una partida borrada?",
+   "Sí, con un clic, mientras el panel conserve la copia. De entrada guarda hasta 40 copias por servidor, 2000 MB en total, durante 30 días."
+  ],
+  [
+   "¿Los ajustes avanzados de la partida desactivan los logros?",
+   "Sí, para siempre, porque el mundo pasa al modo creativo. El panel lo dice antes del primero, pide que lo marques y guarda el mundo antes."
+  ],
+  [
+   "¿Está segura la contraseña de administrador?",
+   "Se guarda cifrada con la clave del panel, nunca se envía a un navegador y nunca se escribe en el registro de actividad. Las peticiones están ligadas al certificado en el que confiaste."
+  ]
+ ],
+ "limits": [
+  "No se ha probado con un servidor de juego real. Todo se ejecutó en un panel y un nodo reales contra un servidor simulado que responde como describe el documento de la API del juego.",
+  "No hay lista de jugadores, ni expulsión, ni ban. La API del juego no los tiene, solo un número.",
+  "Los mods solo se listan. Instálalos con el gestor de mods del juego por SFTP.",
+  "La contraseña de administrador se cambia en el juego, no aquí.",
+  "El panel tiene que poder llegar al puerto del juego por TCP.",
+  "Esta no es una herramienta oficial. No tiene nada que ver con Coffee Stain Studios."
+ ],
+ "short": "Reclama el servidor, mira cómo está, ten a salvo sus partidas y cambia sus ajustes, a través de la API del propio juego.",
+ "features": {
+  "Connect the panel to the game": [
+   "Conecta el panel con el juego",
+   "La página muestra el certificado del servidor y dice si la consola nombra el mismo. Confías en él una vez, y luego reclamas el servidor o inicias sesión."
+  ],
+  "See how the game is doing": [
+   "Mira cómo va el juego",
+   "La partida en marcha, los jugadores, el nivel, la fase del proyecto, los ticks por segundo y el tiempo jugado. Se nombra lo que conviene mirar."
+  ],
+  "Look after saves": [
+   "Ocúpate de las partidas",
+   "Guarda el mundo en marcha, carga, descarga o borra una partida, y elige cuál se carga al arrancar. El panel guarda una copia de lo que se borra o reemplaza."
+  ],
+  "Start a new game": [
+   "Empieza una partida nueva",
+   "Dale un nombre y una zona de inicio. Se te dice quién se desconectará."
+  ],
+  "Load another save": [
+   "Carga otra partida",
+   "Antes se guarda el mundo en marcha."
+  ],
+  "Delete a whole game": [
+   "Borra una partida entera",
+   "Antes el panel guarda una copia de cada archivo de guardado."
+  ],
+  "Change settings": [
+   "Cambia los ajustes",
+   "Los ajustes que informa el servidor y las reglas avanzadas del mundo, cada uno con una frase."
+  ],
+  "Think before creative mode": [
+   "Piensa antes del modo creativo",
+   "La primera regla avanzada desactiva los logros para siempre. Tienes que confirmarlo."
+  ],
+  "Run the server": [
+   "Lleva el servidor",
+   "Guarda y reinicia, envía comandos a la consola, mira los mods, cambia el nombre del servidor y pon la contraseña de jugadores."
+  ],
+  "Settings for the administrator": [
+   "Ajustes para el administrador",
+   "Di qué eggs cuentan como este juego, cuántas copias se guardan, cuánto espacio tienen y durante cuánto tiempo."
+  ]
+ }
+}

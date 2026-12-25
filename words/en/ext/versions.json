@@ -1,0 +1,39 @@
+{
+ "title": "Minecraft version changer for Pterodactyl: Versions",
+ "description": "Minecraft version changer for Pterodactyl v2. Switch between Paper, Purpur, Folia, Fabric, Vanilla, Velocity and more, with a backup first and a way back.",
+ "line": "Change Minecraft server software and version, with a way back",
+ "problem": [
+  "A new Minecraft version is out. By hand you look for the right jar, upload it, change the startup and the Java image, and hope that the world survives. If the server does not start, you try to remember what stood there before.",
+  "Versions reads what runs from the server file itself and lets you pick software, version and build. A summary says which Java it needs and what happens to worlds, plugins and mods. The new file is downloaded and checked while the server still runs, and the old one is kept."
+ ],
+ "qa": [
+  [
+   "Which server software can I choose?",
+   "Paper, Purpur, Folia, Vanilla, Fabric, Mohist, Velocity and Waterfall. Quilt, NeoForge and Forge work through an egg with their installer, if the owner of the panel has allowed the move to it."
+  ],
+  [
+   "Can I go back to the old version?",
+   "Yes. The old files, the start command, the image and the variables are kept until the next change. One way back is kept, not more."
+  ],
+  [
+   "Does it change the Java version too?",
+   "Yes, if it has to. When the image does not have the Java that is needed, the server gets another image of its egg."
+  ],
+  [
+   "What happens if the change fails?",
+   "If a step fails, everything is put back by itself. A server that does not stop within three minutes is not killed, and nothing is touched."
+  ],
+  [
+   "Does it accept the Minecraft EULA for me?",
+   "No. If a server has not accepted it, Versions does not start it. You start it in the console, where the panel asks."
+  ]
+ ],
+ "limits": [
+  "Worlds do not go back to an older version with the software, except where the world was moved to another layout and the old one kept. For the others, restore the backup.",
+  "Bedrock and Geyser are not included.",
+  "Quilt, NeoForge and Forge need an egg with their installer. That egg's own script decides what happens to other files.",
+  "Old files lie in the folder `.versions` of the server and count towards its disk space.",
+  "The page cannot tell Paper from Purpur when the file is older than Minecraft 1.18. It says Paper.",
+  "If remote downloads are switched off on a node, only Fabric can be fetched there."
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "languages": [["en", "", "English", "en", "ltr"], ["ar", "ar", "العربية", "ar", "rtl"], ["de", "de", "Deutsch", "de", "ltr"], ["fr", "fr", "Français", "fr", "ltr"], ["es", "es", "Español", "es", "ltr"], ["ru", "ru", "Русский", "ru", "ltr"], ["zh-Hans", "zh-hans", "简体中文", "zh-Hans", "ltr"]],
+ "groups": {
+  "games": ["rusttools", "arktools", "cfxtools", "satisfactorytools", "zomboidtools", "terraria", "players", "saves", "config", "eggs", "library"],
+  "minecraft": ["versions", "market", "worlds", "motd", "network"],
+  "trouble": ["helper", "logs", "insights", "alerts", "commands", "automation", "scanner"],
+  "files": ["files", "trash", "backups-plus", "databases-plus", "importer", "apps"],
+  "people": ["signin", "signup", "staff", "support", "news", "zrzurbot"],
+  "owner": ["roost", "plans", "splitter", "subdomains", "proxy", "languages", "seasons", "pages", "node"]
+ },
+ "related": {
+  "market": ["versions", "worlds", "config", "trash"], "rusttools": ["players", "config", "backups-plus", "automation"], "arktools": ["players", "config", "saves", "backups-plus"],
+  "cfxtools": ["databases-plus", "players", "config", "logs"], "satisfactorytools": ["saves", "config", "backups-plus", "alerts"], "zomboidtools": ["players", "config", "saves", "logs"],
+  "terraria": ["players", "saves", "config", "backups-plus"], "players": ["commands", "rusttools", "staff", "alerts"], "saves": ["worlds", "backups-plus", "eggs", "config"],
+  "config": ["market", "versions", "players", "saves"], "eggs": ["library", "saves", "versions", "plans"], "library": ["eggs", "config", "plans", "importer"],
+  "versions": ["market", "worlds", "eggs", "logs"], "worlds": ["saves", "versions", "backups-plus", "market"], "motd": ["network", "alerts", "news", "subdomains"], "network": ["motd", "subdomains", "versions", "market"],
+  "helper": ["logs", "alerts", "commands", "scanner"], "logs": ["helper", "commands", "alerts", "files"], "alerts": ["zrzurbot", "automation", "insights", "logs"], "commands": ["automation", "logs", "players", "helper"],
+  "automation": ["alerts", "commands", "backups-plus", "zrzurbot"], "scanner": ["trash", "backups-plus", "staff", "logs"], "files": ["trash", "backups-plus", "node", "databases-plus"], "trash": ["files", "backups-plus", "scanner", "saves"],
+  "backups-plus": ["node", "trash", "saves", "importer"], "databases-plus": ["cfxtools", "files", "backups-plus", "apps"], "importer": ["library", "files", "backups-plus", "node"], "apps": ["databases-plus", "proxy", "logs", "files"],
+  "signin": ["signup", "staff", "support", "languages"], "signup": ["signin", "plans", "splitter", "staff"], "staff": ["support", "signin", "plans", "scanner"], "support": ["news", "staff", "helper", "zrzurbot"],
+  "news": ["support", "alerts", "motd", "zrzurbot"], "zrzurbot": ["alerts", "automation", "commands", "players"], "roost": ["seasons", "languages", "commands", "news"], "plans": ["splitter", "library", "eggs", "staff"],
+  "splitter": ["plans", "insights", "subdomains", "signup"], "subdomains": ["proxy", "network", "motd", "splitter"], "proxy": ["subdomains", "apps", "node", "databases-plus"], "languages": ["roost", "seasons", "support", "signin"],
+  "insights": ["alerts", "logs", "splitter", "node"], "seasons": ["roost", "languages", "news", "motd"], "pages": ["signup", "roost", "languages", "news"], "node": ["backups-plus", "files", "importer", "proxy"]
+ },
+ "windows": ["minecraft", "rust", "ark", "fivem", "satisfactory", "project-zomboid"],
+ "games": {
+  "minecraft": ["Minecraft", ["versions", "market", "worlds", "players", "config", "motd", "network"]],
+  "minecraft-bedrock": ["Minecraft Bedrock", ["players", "config"]],
+  "rust": ["Rust", ["rusttools", "players", "config", "market"]],
+  "ark": ["ARK", ["arktools", "players", "config"]],
+  "fivem": ["FiveM", ["cfxtools", "players", "config"]],
+  "satisfactory": ["Satisfactory", ["satisfactorytools", "saves", "config"]],
+  "project-zomboid": ["Project Zomboid", ["zomboidtools", "players", "config"]],
+  "palworld": ["Palworld", ["config", "saves", "players"]],
+  "valheim": ["Valheim", ["market", "saves", "config", "players"]],
+  "terraria": ["Terraria", ["config", "saves", "players"]],
+  "7-days-to-die": ["7 Days to Die", ["saves", "players"]],
+  "dont-starve-together": ["Don't Starve Together", ["saves", "players"]],
+  "conan-exiles": ["Conan Exiles", ["saves", "players"]],
+  "dayz": ["DayZ", ["saves", "players"]]
+ },
+ "small_games": {
+  "factorio": ["Factorio", ["config", "saves", "players"]],
+  "counter-strike-2": ["Counter-Strike 2", ["config", "players"]],
+  "garrys-mod": ["Garry's Mod", ["config", "players"]],
+  "team-fortress-2": ["Team Fortress 2", ["players"]],
+  "unturned": ["Unturned", ["players"]]
+ },
+ "shots": {
+  "players": { "*": "Minecraft", "rust": ["rust.webp", "Rust"], "project-zomboid": ["zomboid.webp", "Project Zomboid"] },
+  "config": { "*": "Minecraft" }, "market": { "*": "Minecraft" }, "saves": { "*": "Valheim" }
+ },
+ "general": ["backups-plus", "logs", "insights", "alerts", "commands", "automation", "library"],
+ "guides": ["install", "first-ten-minutes", "make-an-extension", "from-panel-v1"]
+}

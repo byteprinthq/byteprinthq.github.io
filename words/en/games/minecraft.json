@@ -1,0 +1,41 @@
+{
+ "title": "Minecraft server on Pterodactyl v2: plugins, versions, worlds",
+ "description": "Tools for a Minecraft server on Pterodactyl v2: change the version, install plugins, mods and modpacks, manage worlds and players, edit server.properties, MOTD.",
+ "line": "Versions, plugins, worlds and players without uploading a single jar",
+ "problem": [
+  "A Minecraft server on Pterodactyl starts quickly. The work comes after: another Paper version, a plugin that does not fit it, a world that has to go back to yesterday, a line in `server.properties` nobody remembers.",
+  "Each of these extensions takes one of those jobs. Install only the ones you need, or all of them with `byp kit minecraft`."
+ ],
+ "helps": {
+  "versions": "Paper, Purpur, Folia, Vanilla, Fabric, Mohist, Velocity and Waterfall. The new file is checked while the server still runs, and one press goes back to the version before.",
+  "market": "Plugins, mods, modpacks, data packs and resource packs from Modrinth, Hangar, SpigotMC and CurseForge. It shows only what fits the software and version of your server.",
+  "worlds": "Every world with size, seed and version. Switch, make, copy, upload, reset only the Nether or the End, and clear regions nobody ever visited, on a map.",
+  "players": "Who is on and who was ever there. Whitelist, operators, bans, and what a person wears and carries, also while the server is off.",
+  "config": "`server.properties`, `bukkit.yml`, `spigot.yml`, the files of Paper and `velocity.toml` as forms with plain names.",
+  "motd": "What people read in the server list while the server is off, starts or is being worked on. Joining can wake it.",
+  "network": "Connect several servers behind one Velocity or BungeeCord proxy. The shared secret and every config line are filled in on both sides."
+ },
+ "qa": [
+  [
+   "How do I change the Minecraft version on Pterodactyl?",
+   "Install Versions, open its page on the server, choose the software and the version, read the summary and confirm. Worlds and plugins stay. If a step fails, everything is put back by itself."
+  ],
+  [
+   "How do I install plugins without uploading files?",
+   "With Market. It searches Modrinth, Hangar and SpigotMC at once and lets the node fetch the file. Updates and removing work on the same page."
+  ],
+  [
+   "Can I install all Minecraft extensions at once?",
+   "Yes: `byp kit minecraft` installs Versions, Market, Worlds, Players, Config and Server List together. A kit installs completely or not at all."
+  ],
+  [
+   "Does it work with Forge and NeoForge?",
+   "Partly. Versions sets the version and lets the install script of the egg do the work, so the server needs an egg with that installer."
+  ]
+ ],
+ "limits": [
+  "CurseForge in Market was tested with pretended answers, not with a real key.",
+  "Versions never accepts the licence of Mojang for anybody. You do that in the console, where the panel asks.",
+  "A server behind a proxy no longer asks Mojang who somebody is. Network checks whether it can be reached without the proxy; the firewall between nodes is up to you."
+ ]
+}

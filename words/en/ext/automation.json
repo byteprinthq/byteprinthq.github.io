@@ -1,0 +1,39 @@
+{
+ "title": "Pterodactyl automation: restart, backup and crash rules",
+ "description": "Automation rules for Pterodactyl v2: restart every night with warnings, start again after a crash, back up and run commands, without writing a cron line.",
+ "line": "Scheduled restarts, backups and crash rules without cron",
+ "problem": [
+  "A nightly restart needs a cron line, and the players should be warned before it. A start after a crash, or a stop when nobody plays, does not depend on the clock at all. So somebody sits there and does it by hand.",
+  "In Automation a rule is one sentence: when this happens, only if you like, then one step after the other. You put it together by choosing, or take a ready one. A test shows what would happen now without doing it, and a history says what went wrong."
+ ],
+ "qa": [
+  [
+   "How do I restart my server every night with a warning?",
+   "Take the ready rule for it. The warning comes first: a rule at 04:00 that warns for ten minutes restarts at 04:10, and the sentence of the rule says so."
+  ],
+  [
+   "Can it start the server again after a crash?",
+   "Yes. A ready rule does that and tells you, at most three times an hour. A crash is concluded within two to three minutes, and the node itself often starts the server before that."
+  ],
+  [
+   "What can start a rule?",
+   "A time, a start, a stop or a crash, high use of processor, memory or disk, a text in the console, nobody online, or a backup that finished or failed. You can also run it by hand."
+  ],
+  [
+   "Can I take over my schedules from the panel?",
+   "Yes, as rules. The schedules themselves stay as they are, and the page of the panel works as before."
+  ],
+  [
+   "Can a helper use a rule to do more than they may?",
+   "No. A rule can only do what the person who last saved it or switched it on may do on this server. That is asked again before every step."
+  ]
+ ],
+ "limits": [
+  "Whole runs were tried on a real panel and node, but with a server that only pretends to be the game.",
+  "Nobody online is known for Minecraft Java servers only.",
+  "The console is read as its last 100 lines three times a minute. When more is written than that, some lines are not seen, and the page says so.",
+  "If the panel was away for more than 10 minutes, a planned time is left out and not made up for.",
+  "Old files are deleted for good, unless the extension Trash is there to keep them.",
+  "A rule has up to 15 steps, and at first a server may have 20 rules."
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "title": "Copias de seguridad incrementales para Pterodactyl: S3 y SFTP",
+ "description": "Copias cifradas e incrementales para Pterodactyl v2 en S3, SFTP o el nodo. Recupera archivos sueltos, planifica qué se queda y comprueba las copias con regularidad.",
+ "line": "Copias incrementales en S3 o SFTP, con archivos sueltos de vuelta",
+ "problem": [
+  "Alguien borró una carpeta, y la única vuelta atrás es un archivo entero que además se lleva todo lo construido desde entonces. O el archivo resulta estar roto justo el día que lo necesitas, porque nadie lo miró nunca.",
+  "Backups guarda solo lo que cambió desde la última copia, cifrado, en una carpeta del nodo, en S3 o por SFTP. Miras dentro de una copia, marcas archivos sueltos y los recuperas. Los almacenes se comprueban con regularidad, con una prueba que de verdad recupera unos cuantos archivos."
+ ],
+ "qa": [
+  [
+   "¿Puedo restaurar un solo archivo?",
+   "Sí. Abre la copia como un gestor de archivos y marca archivos o carpetas. Pueden ir junto a los archivos de ahora, encima de ellos, o solo donde el archivo de ahora sea más antiguo."
+  ],
+  [
+   "¿Puedo deshacer una restauración?",
+   "Sí. Antes se hace una copia de seguridad de emergencia, que de entrada se guarda 14 días. Si no contiene todos los archivos que se perderían, no se cambia nada hasta que tú decidas."
+  ],
+  [
+   "¿Hace copias de las bases de datos?",
+   "Sí, de entrada hasta 200 MB cada una; el dueño puede cambiarlo. Las más grandes se dejan fuera, y la copia lo dice. La máquina del panel necesita el programa de volcado de MariaDB o MySQL, que la imagen de Docker del panel ya trae."
+  ],
+  [
+   "¿Puedo abrir las copias si se pierde el panel?",
+   "Sí, con las claves que se te mostraron al añadir el almacén. Cada almacén es un repositorio restic normal, y restic 0.17 o posterior lo abre."
+  ],
+  [
+   "¿Siguen funcionando las copias de seguridad del panel?",
+   "Sí. No se tocan, y puedes usar las dos a la vez."
+  ]
+ ],
+ "limits": [
+  "Necesita la extensión Node con su programa en cada nodo que vaya a hacer copias.",
+  "Sin las claves nadie puede abrir las copias una vez perdido el panel. Guarda la hoja con las claves en otro sitio.",
+  "Una carpeta en el nodo se pierde con el nodo. Usa un segundo almacén para lo que importa.",
+  "Quien entre por la fuerza en un nodo no puede leer las copias de otros nodos, pero podría borrarlas en un almacén que compartan.",
+  "Lo que un servidor deja fuera de sus copias no se puede recuperar.",
+  "Para juegos que no sean Minecraft, tú escribes los comandos que hacen que el juego guarde antes de una copia."
+ ],
+ "short": "Copias cifradas que solo guardan lo que cambió, con archivos sueltos para recuperar, un plan y comprobaciones regulares.",
+ "features": {
+  "Make a backup now": [
+   "Haz una copia ahora",
+   "Una nota dice más tarde por qué se hizo. En Minecraft el juego guarda primero y no escribe mientras se leen los archivos."
+  ],
+  "Plan backups and say what stays": [
+   "Planifica las copias y di qué se queda",
+   "Elige cada cuánto, la hora y la zona horaria, cuántos días, semanas y meses se guardan y qué se deja fuera. La página dice qué copias se quedan."
+  ],
+  "Look inside a backup": [
+   "Mira dentro de una copia",
+   "Abre sus carpetas y marca lo que necesitas. En el servidor todavía no cambia nada."
+  ],
+  "Bring files back": [
+   "Recupera archivos",
+   "Junto a los archivos de ahora, encima de ellos, o solo donde el archivo de ahora sea más antiguo. En este servidor o en otro de los tuyos."
+  ],
+  "Compare two backups": [
+   "Compara dos copias",
+   "Mira qué se añadió, cambió y quitó entre una y otra."
+  ],
+  "Delete one": [
+   "Borra una",
+   "Antes de borrar se pregunta. Una copia bloqueada no se puede borrar."
+  ],
+  "See every server, as the owner of the panel": [
+   "Mira todos los servidores, como dueño del panel",
+   "En la administración: qué servidores tienen una copia buena, cuáles hay que mirar, y límites para cada uno."
+  ],
+  "Add a storage": [
+   "Añade un almacén",
+   "Una carpeta en el nodo, S3 o SFTP. Se prueba desde los nodos antes de guardarlo, y luego se muestran sus claves una vez."
+  ],
+  "Look after the storages": [
+   "Ocúpate de los almacenes",
+   "Cuánto hay guardado, una prueba de la conexión y una comprobación de que las copias se pueden leer."
+  ],
+  "Tell other games to save": [
+   "Di a otros juegos que guarden",
+   "Para los eggs que no son de Minecraft, di qué se escribe en la consola antes y después de una copia."
+  ]
+ }
+}

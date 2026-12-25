@@ -1,0 +1,138 @@
+{
+ "short": "Les gens demandent de l'aide dans le panel, et votre équipe y répond, sans deuxième programme.",
+ "title": "Tickets de support dans Pterodactyl pour hébergeurs : Support",
+ "description": "Tickets de support pour Pterodactyl v2. Les gens demandent de l'aide dans le panel, votre équipe y répond, avec boîte de réception, réponses prêtes et articles d'aide.",
+ "line": "Système de tickets et support dans votre panel de jeu",
+ "problem": [
+  "Quelqu'un écrit que son serveur est cassé, mais pas lequel. Vous demandez la console, recevez une capture d'écran, redemandez, et la personne suivante écrit ailleurs. Dans l'équipe, personne ne sait qui a déjà répondu.",
+  "Support met les demandes dans le panel. La personne choisit le sujet et le serveur et peut ajouter son état et les dernières lignes de la console. Votre équipe répond dans une seule boîte de réception avec des notes, des étiquettes et des réponses toutes prêtes. Pendant que quelqu'un écrit, des articles d'aide qui correspondent sont proposés."
+ ],
+ "qa": [
+  [
+   "Mon équipe peut-elle répondre sans être administratrice ?",
+   "Oui. Vous choisissez des personnes et leur donnez le droit de lire, de répondre, d'attribuer ou de gérer les demandes."
+  ],
+  [
+   "L'équipe peut-elle voir le serveur d'une personne ?",
+   "Seulement quand la personne donne l'accès, pour la durée qu'elle choisit. L'équipe peut alors regarder l'état, la console et les fichiers, et ne rien changer. La personne peut y mettre fin à tout moment."
+  ],
+  [
+   "Les gens reçoivent-ils un e-mail quand nous répondons ?",
+   "Oui, avec le texte de la réponse, sauf s'ils l'ont déjà lue. Chacun peut désactiver ses propres e-mails."
+  ],
+  [
+   "Peut-on envoyer des fichiers et des captures d'écran ?",
+   "Oui : des images, du texte et des journaux, zip et gz, et des PDF. Au départ, c'est 8 Mo par fichier et 5 fichiers par message. Les programmes sont refusés, un `.jar` aussi."
+  ],
+  [
+   "Les mots de passe dans la console sont-ils retirés ?",
+   "Les formes connues et les mots de passe que le panel connaît sont retirés avant l'envoi des informations. L'extension ne peut pas tout reconnaître, la personne voit donc tout d'abord et peut laisser des parties de côté."
+  ]
+ ],
+ "limits": [
+  "Les fichiers ne sont pas contrôlés contre les virus.",
+  "Une réponse à un e-mail n'arrive à personne. Le message le dit.",
+  "Le retrait des données privées d'une console ou d'un fichier ne peut pas tout reconnaître, regardez donc l'aperçu avant d'envoyer.",
+  "Les nouvelles réponses sont demandées toutes les quelques secondes, pas envoyées en direct. Elles peuvent avoir quelques secondes de retard.",
+  "Les articles d'aide sont trouvés par les mots qu'ils ont en commun avec ce qui est écrit, pas par le sens.",
+  "Retirer l'extension supprime toutes les demandes et tous les fichiers. La désactiver les garde."
+ ],
+ "features": {
+  "Ask for help": [
+   "Demander de l'aide",
+   "Une carte contient tout : le sujet, le serveur, ce qui s'est passé et des fichiers. Pendant que vous écrivez, des articles d'aide qui correspondent sont proposés."
+  ],
+  "Add facts about the server": [
+   "Ajouter des informations sur le serveur",
+   "L'état, les limites, le logiciel et les dernières lignes de la console peuvent accompagner la demande. Vous voyez tout d'abord et pouvez laisser des parties de côté."
+  ],
+  "See your requests": [
+   "Voir vos demandes",
+   "La liste dit pour chaque demande à qui c'est le tour et marque les nouvelles réponses. Les articles d'aide sont en dessous."
+  ],
+  "Ask from a server": [
+   "Demander depuis un serveur",
+   "Un serveur a sa propre page Support avec les demandes qui le concernent."
+  ],
+  "Read a help article": [
+   "Lire un article d'aide",
+   "Un article s'ouvre dans une carte. « C'est résolu » dit qu'aucune demande n'est nécessaire."
+  ],
+  "Let the team look at the server": [
+   "Laisser l'équipe regarder le serveur",
+   "Vous choisissez pour combien de temps. L'équipe peut lire l'état, la console et les fichiers, et ne peut rien changer."
+  ],
+  "Invite others to a request": [
+   "Inviter d'autres personnes dans une demande",
+   "Les personnes qui ont accès au serveur peuvent lire et écrire dans une demande une fois que vous les invitez."
+  ],
+  "Say how the help was": [
+   "Dire comment était l'aide",
+   "Une demande résolue peut être rouverte. Vous pouvez dire si l'aide était bonne."
+  ],
+  "Work in the inbox": [
+   "Travailler dans la boîte de réception",
+   "La liste, la conversation et les informations sont côte à côte. La demande la plus urgente est en haut. Les notes de l'équipe sont dans la même conversation et la personne ne les voit jamais."
+  ],
+  "Look at the server": [
+   "Regarder le serveur",
+   "Tant que l'accès est donné, l'équipe lit l'état, la console et les fichiers depuis la demande."
+  ],
+  "Use ready answers": [
+   "Utiliser des réponses toutes prêtes",
+   "Tapez `/` dans le champ de réponse et choisissez-en une."
+  ],
+  "Keep your ready answers": [
+   "Tenir vos réponses toutes prêtes",
+   "Les membres qui ont le droit « Gérer » les ajoutent, les modifient et les retirent."
+  ],
+  "Do several at once": [
+   "En traiter plusieurs à la fois",
+   "Sélectionnez des demandes et attribuez-les, répondez, étiquetez, reportez ou résolvez-les ensemble."
+  ],
+  "Put a request off": [
+   "Reporter une demande",
+   "Elle quitte la liste ouverte jusqu'au moment que vous choisissez. Un message de la personne la ramène."
+  ],
+  "Merge double requests": [
+   "Fusionner des demandes en double",
+   "Tous les messages passent dans l'autre demande."
+  ],
+  "See the numbers": [
+   "Voir les chiffres",
+   "Demandes nouvelles et résolues, délai habituel avant la première réponse, notes, sujets et heures où les gens écrivent."
+  ],
+  "Use the keyboard": [
+   "Utiliser le clavier",
+   "Appuyez sur `?` pour voir les raccourcis."
+  ],
+  "Begin with a set": [
+   "Commencer avec un ensemble",
+   "Le propriétaire voit ce qu'un ensemble ajouterait avant de l'ajouter en un clic. Rien de ce qui existe n'est changé."
+  ],
+  "Set up subjects": [
+   "Préparer les sujets",
+   "Les sujets sont ce que les gens choisissent. Mettez-les en ordre, désactivez-les ou modifiez-les."
+  ],
+  "Decide what happens with a subject": [
+   "Décider ce qui se passe avec un sujet",
+   "Vos propres questions, qui est prévenu, chacun son tour, priorité, délai visé et première réponse automatique."
+  ],
+  "Write help articles": [
+   "Écrire des articles d'aide",
+   "Chaque article a un texte, d'autres mots que les gens peuvent employer, un sujet et une langue."
+  ],
+  "Choose your team": [
+   "Choisir votre équipe",
+   "Donnez à des personnes le droit de lire, de répondre, d'attribuer ou de gérer sans les nommer administrateurs."
+  ],
+  "Change the settings": [
+   "Changer les réglages",
+   "E-mails, notes, horaires, fichiers, accès aux serveurs et limites."
+  ],
+  "Answer privacy requests": [
+   "Répondre aux demandes sur la vie privée",
+   "Trouvez un compte pour télécharger ou supprimer ce qui est enregistré à son sujet."
+  ]
+ }
+}

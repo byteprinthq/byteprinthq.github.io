@@ -1,0 +1,41 @@
+{
+ "title": "Servidor de Minecraft en Pterodactyl v2: plugins y mundos",
+ "description": "Herramientas para un servidor de Minecraft en Pterodactyl v2: cambia de versión, instala plugins, mods y modpacks, gestiona mundos y jugadores, server.properties y MOTD.",
+ "line": "Versiones, plugins, mundos y jugadores sin subir un solo jar",
+ "problem": [
+  "Un servidor de Minecraft en Pterodactyl arranca rápido. El trabajo viene después: otra versión de Paper, un plugin que no encaja con ella, un mundo que tiene que volver a como estaba ayer, una línea de `server.properties` que nadie recuerda.",
+  "Cada una de estas extensiones se encarga de una de esas tareas. Instala solo las que necesites, o todas con `byp kit minecraft`."
+ ],
+ "helps": {
+  "versions": "Paper, Purpur, Folia, Vanilla, Fabric, Mohist, Velocity y Waterfall. El archivo nuevo se comprueba mientras el servidor aún funciona, y un clic vuelve a la versión de antes.",
+  "market": "Plugins, mods, modpacks, paquetes de datos y paquetes de recursos de Modrinth, Hangar, SpigotMC y CurseForge. Muestra solo lo que encaja con el software y la versión de tu servidor.",
+  "worlds": "Cada mundo con tamaño, semilla y versión. Cambia, crea, copia, sube, reinicia solo el Nether o el End, y limpia en un mapa las regiones que nadie visitó nunca.",
+  "players": "Quién está y quién estuvo alguna vez. Whitelist, operadores, bans, y lo que una persona lleva puesto y encima, también con el servidor apagado.",
+  "config": "`server.properties`, `bukkit.yml`, `spigot.yml`, los archivos de Paper y `velocity.toml` como formularios con nombres sencillos.",
+  "motd": "Lo que la gente lee en la lista de servidores mientras el servidor está apagado, arranca o está en trabajos. Al entrar se puede despertar.",
+  "network": "Conecta varios servidores tras un proxy Velocity o BungeeCord. El secreto compartido y cada línea de configuración se rellenan en los dos lados."
+ },
+ "qa": [
+  [
+   "¿Cómo cambio la versión de Minecraft en Pterodactyl?",
+   "Instala Versions, abre su página en el servidor, elige el software y la versión, lee el resumen y confirma. Los mundos y los plugins se quedan. Si falla un paso, todo vuelve solo a como estaba."
+  ],
+  [
+   "¿Cómo instalo plugins sin subir archivos?",
+   "Con Market. Busca en Modrinth, Hangar y SpigotMC a la vez y deja que el nodo traiga el archivo. Actualizar y quitar se hace en la misma página."
+  ],
+  [
+   "¿Puedo instalar todas las extensiones de Minecraft de una vez?",
+   "Sí: `byp kit minecraft` instala juntas Versions, Market, Worlds, Players, Config y Server List. Un kit se instala entero o no se instala."
+  ],
+  [
+   "¿Funciona con Forge y NeoForge?",
+   "En parte. Versions pone la versión y deja el trabajo al script de instalación del egg, así que el servidor necesita un egg con ese instalador."
+  ]
+ ],
+ "limits": [
+  "CurseForge en Market se probó con respuestas simuladas, no con una clave real.",
+  "Versions nunca acepta la licencia de Mojang por nadie. Eso lo haces en la consola, donde el panel pregunta.",
+  "Un servidor detrás de un proxy ya no pregunta a Mojang quién es alguien. Network comprueba si se puede llegar a él sin el proxy; del firewall entre nodos te encargas tú."
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "title": "Bessere Konsole für Pterodactyl mit Knöpfen für Befehle",
+ "description": "Eine bessere Konsole für Pterodactyl v2: eigene Knöpfe für Befehle, Vorschläge beim Tippen, Suche in der Ausgabe und eine kleine Konsole auf jeder Seite des Servers.",
+ "line": "Befehlsknöpfe, Vorschläge und Suche für die Konsole",
+ "problem": [
+  "Du tippst jeden Tag dieselben langen Befehle und schlägst jedes Mal nach, wie sie geschrieben werden. Ein Fehler rauscht vorbei, bevor du ihn lesen kannst, und um aus dem Dateimanager ein Wort zu senden, musst du die Seite verlassen.",
+  "Console Tools setzt deine eigenen Knöpfe unter die Konsole, und ein Knopf kann vor dem Senden nach dem Spieler oder der Zahl fragen. Die Eingabezeile schlägt Befehle des Spiels vor, die Ausgabe lässt sich durchsuchen, und auf jeder Seite des Servers öffnet sich eine kleine Konsole."
+ ],
+ "qa": [
+  [
+   "Wie mache ich einen Knopf für einen Befehl?",
+   "Gib ihm einen Namen, einen Befehl, ein Icon und eine Farbe. Schreib ein Wort in geschweifte Klammern, etwa `{player}`, und der Knopf fragt danach. Spieler, die online sind, werden vorgeschlagen."
+  ],
+  [
+   "Kann ein Knopf mehrere Befehle senden?",
+   "Ja, bis zu 20 nacheinander, mit Pausen von bis zu einer Stunde. Das Panel sendet sie, du kannst die Seite also schließen, und was noch wartet, lässt sich abbrechen."
+  ],
+  [
+   "Für welche Spiele gibt es fertige Befehle?",
+   "Minecraft Java, Rust, Counter-Strike 2 und andere Source-Spiele, Palworld, ARK, Terraria mit TShock und FiveM oder RedM. Für Minecraft Bedrock gibt es die Allowlist und die Berechtigungen."
+  ],
+  [
+   "Kann ich jedem Server dieselben Knöpfe geben?",
+   "Ja. Der Betreiber des Panels fügt sie einem Egg hinzu, und jeder Server mit diesem Egg hat sie. Andere sind für alle auf einem Server oder nur für dich."
+  ],
+  [
+   "Fragt es vor einem gefährlichen Befehl nach?",
+   "Knöpfe, die `stop`, `ban`, `op` oder einen Wipe senden, fragen immer zuerst. Die Befehle aller Plugins sind nicht bekannt, deshalb kannst du die Rückfrage bei anderen selbst einschalten. Was du selbst in die Zeile tippst, wird sofort gesendet."
+  ]
+ ],
+ "limits": [
+  "Vorschläge und fertige Befehle stammen aus öffentlicher Dokumentation und wurden nicht mit einem echten Server jedes Spiels ausprobiert.",
+  "Server von Minecraft Bedrock bekommen keine Vorschläge.",
+  "Von den Zeilen aus der Zeit, bevor du die Seite geöffnet hast, gibt es höchstens die letzten 100, und ohne Uhrzeit.",
+  "Es gibt höchstens 200 Knöpfe pro Ort, und auf einem Server dürfen 5 Befehlsfolgen warten.",
+  "Schreib keine Passwörter in einen Knopf. Jeder, der den Knopf sieht, kann seine Befehle lesen."
+ ],
+ "short": "Eine Konsole, die man gern benutzt: eigene Knöpfe für Befehle, Vorschläge beim Tippen, Suche, Farben und eine kleine Konsole auf jeder Seite.",
+ "features": {
+  "Press a button to send a command": [
+   "Mit einem Knopf einen Befehl senden",
+   "Die Knöpfe stehen in Gruppen unter der Konsole, mit eigenen Icons und Farben. Ein Knopf, der Spieler aus dem Spiel werfen kann, fragt vorher und zeigt, was er senden wird. Befehle mit Pausen zeigen, was noch wartet, und den Rest kannst du abbrechen."
+  ],
+  "Make your own buttons": [
+   "Eigene Knöpfe bauen",
+   "Die Seite „Schnellbefehle“ zeigt, was für alle auf dem Server ist, was nur für dich und was vom Betreiber des Panels kommt. Ein Wort in geschweiften Klammern wird zur Frage. Du wählst ihre Art, den Namen des Knopfs, sein Icon und seine Farbe. Oder du nimmst fertige Befehle für dein Spiel."
+  ],
+  "Type with help": [
+   "Mit Hilfe tippen",
+   "Die Zeile schlägt Befehle des Spiels vor und sagt, was sie tun. Was du früher gesendet hast, merkt sich dein Browser."
+  ],
+  "Find and read in the output": [
+   "In der Ausgabe suchen und lesen",
+   "Die Suche markiert die Treffer und springt zwischen ihnen. Stell die Schriftgröße ein, färbe eigene Wörter und blende Zeilen aus, die du nicht brauchst."
+  ],
+  "Keep the console at hand on other pages": [
+   "Die Konsole auch auf anderen Seiten dabeihaben",
+   "Die kleine Konsole öffnet sich aus der Ecke jeder Seite eines Servers."
+  ],
+  "Give buttons to every server of an egg": [
+   "Jedem Server eines Eggs Knöpfe geben",
+   "Ein Administrator fügt sie unter Admin, Eggs, Reiter „Schnellbefehle“ hinzu."
+  ],
+  "Set it up for the panel": [
+   "Für das Panel einrichten",
+   ""
+  ]
+ }
+}

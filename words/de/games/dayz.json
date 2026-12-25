@@ -1,0 +1,28 @@
+{
+ "title": "DayZ-Server mit Pterodactyl v2: Wipes, Spieler, Bans",
+ "description": "Werkzeuge für einen DayZ-Server auf Pterodactyl v2: den Speicher einer Mission wipen oder kopieren, mit Weg zurück, und Spieler über BattlEye mit Kick und Ban auf Zeit.",
+ "line": "Eine Mission wipen und Spieler über BattlEye verwalten",
+ "problem": [
+  "DayZ bewahrt im Ordner `storage_1` der Mission auf, was in der Welt passiert ist. Ihn zu löschen ist ein Wipe, und einen Weg zurück gibt es nicht.",
+  "Saves legt ihn stattdessen zur Seite, von Hand oder nach Plan. Players spricht mit BattlEye."
+ ],
+ "helps": {
+  "saves": "Der Speicher jeder Mission: kopieren, herunterladen, hochladen und wipen mit einem Weg zurück.",
+  "players": "Wer online ist, mit Name, ID und Ping. Nachricht senden, kicken, auf Zeit bannen und entbannen, dazu die Liste der Bans."
+ },
+ "qa": [
+  [
+   "Lässt sich ein Wipe planen?",
+   "Ja: wöchentlich, alle zwei Wochen oder monatlich. Ein Server, der nicht rechtzeitig aus ist, wird nie gezwungen."
+  ],
+  [
+   "Installiert es Workshop-Mods?",
+   "Nein. Mods für DayZ gehören nicht zu diesen Erweiterungen."
+  ]
+ ],
+ "limits": [
+  "BattlEye ist nicht verschlüsselt. Lass Panel und Node in Netzen, denen du vertraust.",
+  "Saves wurde auf einem echten Panel und einer echten Node mit erfundenen Dateien an den dokumentierten Stellen ausprobiert, nicht mit einem echten Server dieses Spiels. Sieh dir vor dem ersten Wipe die Liste deiner Spielstände an.",
+  "Players ist nach Dokumenten gebaut und mit nachgestellten Servern dieses Spiels ausprobiert, nicht mit einem echten. Sieht eine Antwort anders aus als dokumentiert, zeigt die Seite die Zeilen so, wie sie kamen."
+ ]
+}

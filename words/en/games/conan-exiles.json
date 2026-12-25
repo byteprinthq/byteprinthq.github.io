@@ -1,0 +1,28 @@
+{
+ "title": "Conan Exiles server on Pterodactyl v2: saves and wipes",
+ "description": "Tools for a Conan Exiles server on Pterodactyl v2: copy, download and wipe the save by hand or by plan with a way back, and see who is online over RCON.",
+ "line": "Wipes by plan, and a list of who is on",
+ "problem": [
+  "The world of Conan Exiles lies in one database file. A wipe by hand means finding it, stopping the server and deleting the right one.",
+  "Saves stops the server first, moves the save aside and starts again. Players reads over RCON who is on."
+ ],
+ "helps": {
+  "saves": "See, copy, switch, download and upload the save, and wipe it by hand or by plan, with a way back.",
+  "players": "Who is on, with name and id, and the bans as the game prints them. Read only."
+ },
+ "qa": [
+  [
+   "Can I kick or ban from the panel?",
+   "No. For Conan Exiles the Players page only reads."
+  ],
+  [
+   "Is the connection over RCON safe?",
+   "RCON is not encrypted. Keep the panel and the node on networks you trust. The password is taken from the settings of the server and never shown."
+  ]
+ ],
+ "limits": [
+  "The name of the database is not confirmed by the maker of the game.",
+  "Saves was tried on a real panel and node with made-up files in the documented places, not with a real server of this game. Look at your list of saves before the first wipe.",
+  "Players was built from documents and tried against pretended servers of this game, not against a real one. When an answer looks different from what is documented, the page shows the lines as they came."
+ ]
+}

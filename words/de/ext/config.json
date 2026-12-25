@@ -1,0 +1,74 @@
+{
+ "title": "Pterodactyl Config-Editor für server.properties und mehr",
+ "description": "Config-Editor für Pterodactyl v2: server.properties und andere Einstellungsdateien von Minecraft, Rust, ARK und Palworld als klare Formulare, mit früheren Versionen.",
+ "line": "server.properties und andere Spieldateien als Formular bearbeiten",
+ "problem": [
+  "Du willst eine Einstellung ändern, öffnest eine lange Textdatei und weißt bei der Hälfte der Zeilen nicht, was sie bedeuten. Ein falsches Zeichen genügt, und der Server startet nicht. Was vorher dort stand, ist weg.",
+  "Config findet die Einstellungsdateien des Servers und zeigt sie als Formular mit verständlichen Namen, kurzen Erklärungen und dem üblichen Wert. Vor dem Speichern siehst du jede Änderung. Die vorherige Datei wird jedes Mal aufgehoben, damit du zurückkannst."
+ ],
+ "qa": [
+  [
+   "Welche Spiele kennt es?",
+   "Minecraft Java und Bedrock, Palworld, ARK: Survival Evolved, Valheim, Rust, Counter-Strike 2, Garry's Mod, Terraria, Satisfactory, Factorio, Project Zomboid und FiveM oder RedM. Der Betreiber des Panels kann mit einer kleinen JSON-Datei weitere Spiele hinzufügen."
+  ],
+  [
+   "Kann ich zu einer früheren Version einer Datei zurück?",
+   "Ja. Vor jedem Speichern wird die Datei aufgehoben, wie sie war, voreingestellt 20 Versionen pro Datei. Du siehst, was sich durch das Zurückgehen ändern würde, bevor du es tust."
+  ],
+  [
+   "Gehen meine Kommentare in der Datei verloren?",
+   "Nein. Geschrieben werden nur die Werte, die du änderst. Kommentare, Reihenfolge, Leerzeichen und unbekannte Einstellungen bleiben, wie sie waren."
+  ],
+  [
+   "Kann ich MOTD und Icon meines Minecraft-Servers ändern?",
+   "Ja. Der Text der Serverliste hat Knöpfe für Farben und eine Vorschau, und aus jedem Bild wird das Icon mit 64 mal 64 Pixeln."
+  ],
+  [
+   "Kann ich verhindern, dass jemand den Port ändert?",
+   "Ja. Der Betreiber kann Einstellungen wie den Port oder die Spielerzahl sperren und einen Grund angeben. Die Sperre gilt im Formular, für alle außer Administratoren."
+  ]
+ ],
+ "limits": [
+  "Eine Sperre gilt nicht im Texteditor des Panels und nicht über SFTP.",
+  "Die Formulare erklären die meistgenutzten Einstellungen. Andere stehen unter dem Namen da, den das Spiel benutzt, ohne Erklärung.",
+  "Dateien über 1 MB werden nicht geöffnet.",
+  "`SandboxVars.lua` von Project Zomboid ist ein Programm, keine Einstellungsdatei, und wird nicht angezeigt.",
+  "Bei Spielen, die ihre Einstellungsdatei selbst schreiben, muss der Server vor dem Speichern gestoppt sein.",
+  "Viele Einstellungen gelten erst nach einem Neustart. Die Seite sagt das und hat den Knopf dafür."
+ ],
+ "short": "Die Einstellungsdateien eines Gameservers als klare Formulare, für Minecraft, Rust, ARK, Palworld und mehr.",
+ "features": {
+  "Change a setting without the file": [
+   "Eine Einstellung ohne die Datei ändern",
+   "Ein geänderter Wert ist markiert, „Rückgängig“ nimmt ihn zurück, und „Standard“ setzt den Wert des Spiels. Eine Leiste zählt, was noch nicht gespeichert ist."
+  ],
+  "Find a setting": [
+   "Eine Einstellung finden",
+   "Die Suche geht durch alle Einstellungen in allen Dateien."
+  ],
+  "See what will change before you save": [
+   "Vor dem Speichern sehen, was sich ändert",
+   "Die Liste zeigt vorher und nachher, und auf Wunsch die Zeilen der Datei. Ein laufender Server übernimmt viele Einstellungen erst nach einem Neustart. Die Seite sagt das und hat den Knopf."
+  ],
+  "Go back to an earlier version": [
+   "Zu einer früheren Version zurück",
+   "Bei jedem Speichern bleibt die Datei, wie sie war."
+  ],
+  "Fill the form with a preset": [
+   "Das Formular mit einer Vorlage füllen",
+   ""
+  ],
+  "The message and the icon of the server list": [
+   "Text und Icon der Serverliste",
+   "Farben und Stile sind Knöpfe, und die Vorschau zeigt das Ergebnis. Aus jedem Bild wird das Icon mit 64 mal 64 Pixeln."
+  ],
+  "Lock a setting for everybody": [
+   "Eine Einstellung für alle sperren",
+   "Der Betreiber des Panels wählt unter Admin, Config eine Einstellung und sagt, warum."
+  ],
+  "Choose how many versions are kept": [
+   "Festlegen, wie viele Versionen bleiben",
+   ""
+  ]
+ }
+}

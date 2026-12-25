@@ -1,0 +1,33 @@
+{
+ "title": "Rust-Server mit Pterodactyl v2: Wipes, Plugins, Spieler",
+ "description": "Werkzeuge für einen Rust-Server auf Pterodactyl v2: geplante Map- und Blueprint-Wipes, Plugins für Oxide und Carbon, server.cfg als Formular, Kick, Ban und Admins.",
+ "line": "Pünktlich wipen, Plugins am Laufen halten, Spieler kennen",
+ "problem": [
+  "Die meiste Arbeit mit einem Rust-Server kommt jeden Monat wieder: der Wipe, die Plugins, die nach dem Update nicht mehr laden, und die Spieler, die einen Kick oder Ban brauchen. Auf Pterodactyl machst du das alles mit Dateien und Konsolenbefehlen.",
+  "Diese Erweiterungen bringen es auf Seiten. Du siehst, was passieren wird, bevor es passiert, und ein Wipe lässt sich zurücknehmen."
+ ],
+ "helps": {
+  "rusttools": "Wipes nach Plan oder sofort, mit Warnungen im Spiel, der nächsten Karte und einem Weg zurück. Plugins für Oxide und Carbon, Rechtegruppen und die Einstellungen des Spiels.",
+  "players": "Wer online ist, mit Name, ID und Ping. Nachricht senden, kicken, auf Zeit bannen, entbannen und Admins ernennen, mit Notizen und Verlauf für jede Person.",
+  "config": "Die Einstellungen in `server.cfg` als Formular mit verständlichen Namen, und die Datei, wie sie vor jedem Speichern war.",
+  "market": "Durchsuche uMod nach Plugins und installiere sie. Tools for Rust kann das auch, du brauchst also nur eines von beiden."
+ },
+ "qa": [
+  [
+   "Wie richte ich einen monatlichen Wipe für einen Rust-Server auf Pterodactyl ein?",
+   "Installiere Tools for Rust, öffne seine Seite auf dem Server und lege einen neuen Plan an. Wähle den Forced Wipe oder einen eigenen Rhythmus, hake die Dateien an, die gehen, und wähle die nächste Karte und die Nachrichten. Vor dem Speichern zeigt die Seite die nächsten Termine."
+  ],
+  [
+   "Was ist der Unterschied zwischen einem Map-Wipe und einem Blueprint-Wipe?",
+   "Ein Map-Wipe entfernt die Welt und was die Leute gebaut haben. Ein Blueprint-Wipe entfernt auch, was sie zu craften gelernt haben. In Tools for Rust hakst du jede Art von Datei selbst an."
+  ],
+  [
+   "Muss ich Konsolenbefehle kennen?",
+   "Nein. Kick, Ban, Rechtegruppen, Speichern und Nachrichten sind Knöpfe. Für alles andere bleibt die Konsole da."
+  ]
+ ],
+ "limits": [
+  "Tools for Rust und Players wurden mit Servern ausprobiert, die das Spiel nur nachstellen, nicht mit einem vollständigen Rust-Server.",
+  "Die Liste, wer online ist, wird nicht ständig gelesen. Tools for Rust fragt, wenn du die Seite öffnest und wenn du den Knopf drückst."
+ ]
+}

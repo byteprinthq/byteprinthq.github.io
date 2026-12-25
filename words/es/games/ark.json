@@ -1,0 +1,38 @@
+{
+ "title": "Servidor de ARK en Pterodactyl v2: mods, rates, wipes, clúster",
+ "description": "Herramientas para ARK: Survival Evolved y Ascended en Pterodactyl v2: orden de mods, rates, eventos, wipe de dinos salvajes, clústeres, jugadores y reinicios.",
+ "line": "Mods, rates, wipes y clústeres en un solo sitio",
+ "problem": [
+  "ARK escribe él mismo sus archivos de ajustes cuando se para. Quien edita `GameUserSettings.ini` con el servidor en marcha se encuentra después los valores viejos. Los mods tienen un orden que importa, y un clúster solo funciona cuando todos los servidores dicen lo mismo.",
+  "Tools for ARK escribe en el momento correcto: avisa a los jugadores, guarda, para, cambia solo las líneas que tú cambiaste y vuelve a arrancar."
+ ],
+ "helps": {
+  "arktools": "Mapa, mods en orden de carga, rates con ajustes preparados, eventos que terminan solos, un wipe de criaturas salvajes o del mundo con vuelta atrás, y clústeres. Para Survival Evolved y Survival Ascended.",
+  "players": "Quién está en línea, con nombre e id. Mensaje, expulsar, banear, levantar bans y whitelist, con notas e historial de cada persona.",
+  "config": "Los ajustes de `GameUserSettings.ini` y `Game.ini` de Survival Evolved, uno por uno."
+ },
+ "qa": [
+  [
+   "¿Por qué desaparecen mis cambios en GameUserSettings.ini?",
+   "El juego escribe este archivo cuando se para y sobrescribe lo que se cambió mientras funcionaba. Por eso Tools for ARK solo escribe con el servidor apagado, y se encarga de pararlo y arrancarlo por ti."
+  ],
+  [
+   "¿Puedo subir los rates solo durante un fin de semana?",
+   "Sí. Un evento dura de 3 horas a una semana. Al final vuelven solos los valores de antes, con avisos y un reinicio."
+  ],
+  [
+   "¿Puedo quitar solo los dinos salvajes?",
+   "Sí, es uno de los wipes. También puedes hacer wipe de un mapa o de todo, después de ver qué archivos se van y cuáles se quedan."
+  ],
+  [
+   "¿Cómo monto un clúster de ARK en Pterodactyl?",
+   "Une los servidores en la página del clúster: un ID, una carpeta compartida y qué puede viajar. Un administrador tiene que dar a los dos servidores un montaje en el mismo nodo, y cada servidor dice qué falta todavía."
+  ]
+ ],
+ "limits": [
+  "Los traslados entre servidores de un clúster no se probaron con un juego real.",
+  "La whitelist de Ascended sigue la wiki y no se probó con un servidor real.",
+  "Los mods se añaden por número o dirección de Workshop. No hay buscador.",
+  "Players se hizo a partir de documentos y se probó contra servidores simulados de este juego, no contra uno real. Cuando una respuesta no es como está documentada, la página muestra las líneas tal como llegaron."
+ ]
+}

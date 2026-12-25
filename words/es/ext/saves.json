@@ -1,0 +1,66 @@
+{
+ "title": "Gestor de partidas guardadas para Pterodactyl: mundos y wipes",
+ "description": "Partidas guardadas en Pterodactyl v2: cambia, copia, sube, descarga y haz wipe de mundos de Valheim, Palworld, Terraria y más, a mano o por plan, con vuelta atrás.",
+ "line": "Cambia, copia, sube y haz wipe de las partidas del servidor",
+ "problem": [
+  "Cada juego guarda sus partidas en otra carpeta, con nombres que nadie puede adivinar. Para llevar tu propio mundo al servidor lo paras, buscas el sitio correcto, subes los archivos y esperas no haber sobrescrito nada importante.",
+  "Saves muestra cada partida como una tarjeta, con su tamaño y cuál está en uso. Ahí cambias de una a otra, copias, renombras, subes o haces wipe. No se mueve nada con el servidor en marcha: primero pregunta, luego guarda, para, hace el trabajo y vuelve a arrancar el servidor."
+ ],
+ "qa": [
+  [
+   "¿Qué juegos son compatibles?",
+   "Palworld, Valheim, Terraria, tModLoader, 7 Days to Die, Satisfactory, Factorio, Enshrouded, V Rising, Conan Exiles, Don't Starve Together, DayZ, Unturned y Mindustry. El dueño de un servidor puede describir otro juego."
+  ],
+  [
+   "¿Cómo subo mi propio mundo?",
+   "Como archivo de guardado, un `.zip` o un `.tar.gz`. Se comprueba antes de descomprimirlo y no se sobrescribe nada. De entrada un archivo comprimido puede tener hasta 2048 MB, y también cuenta el límite de subida del nodo."
+  ],
+  [
+   "¿Puedo deshacer un wipe?",
+   "Sí. Ves cada archivo que se va a mover antes de pulsar. Los archivos van a una copia de seguridad y vuelven con un clic, de entrada durante 14 días."
+  ],
+  [
+   "¿Puede hacer wipes del servidor con un calendario?",
+   "Sí, cada semana, cada dos semanas o cada mes, por ejemplo el primer jueves. El proceso de colas (queue worker) y el programador de tareas del panel tienen que estar funcionando."
+  ],
+  [
+   "¿Funciona con Minecraft, Rust o ARK?",
+   "No. Minecraft se queda con la extensión Worlds. Rust, ARK y Project Zomboid tienen sus propias herramientas, y la página enlaza a ellas cuando están instaladas."
+  ]
+ ],
+ "limits": [
+  "No se probó con un servidor de juego real, solo con uno simulado en un panel y un nodo reales, con archivos inventados en los sitios documentados.",
+  "Mira tu lista de partidas antes del primer wipe. Si la tuya no está, no hagas wipe y describe tú el juego.",
+  "No hay wipe para Unturned, porque no está documentado qué carpetas contienen el mapa.",
+  "Las copias de seguridad están en la carpeta `.saves` del servidor. Ocupan su espacio, y por SFTP se llega a ellas.",
+  "Un wipe programado que el panel perdió por más de una hora se salta, no se hace tarde.",
+  "Una carpeta con más de 50.000 entradas no se lista."
+ ],
+ "short": "Mira, copia, cambia, descarga, sube y haz wipe de las partidas y los mundos de servidores de juegos, a mano o por plan, con vuelta atrás.",
+ "features": {
+  "Copy, rename, download": [
+   "Copia, renombra, descarga",
+   "Cada partida es una tarjeta con sus botones. Una copia recibe su propio nombre y nunca reemplaza otra partida. Los trabajos largos muestran por dónde van. Se pueden cancelar hasta que se mueva algo; el servidor vuelve a arrancar solo."
+  ],
+  "Bring a save of your own": [
+   "Trae una partida tuya",
+   "Sube un archivo de guardado, un `.zip` o un `.tar.gz`. Se comprueba antes de descomprimirlo y no se sobrescribe nada."
+  ],
+  "Wipe, and see before what goes": [
+   "Haz wipe, y mira antes qué se va",
+   "Ves cada archivo que se va a apartar y qué se queda. No se borra nada: va a una copia de seguridad."
+  ],
+  "Delete with a way back": [
+   "Borra con vuelta atrás",
+   "Lo que se quitó espera en la página, por nombre y fecha. Un clic lo recupera."
+  ],
+  "Wipe by plan": [
+   "Wipe por plan",
+   "Cada semana, cada dos semanas o cada mes, por ejemplo el primer jueves a las siete de la tarde."
+  ],
+  "Say which game it is": [
+   "Di qué juego es",
+   "El juego se reconoce por el comando de inicio. Si no, elígelo o describe un juego tuyo."
+  ]
+ }
+}

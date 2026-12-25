@@ -1,0 +1,70 @@
+{
+ "title": "Estadísticas de Pterodactyl: gráficas de CPU y memoria",
+ "description": "Gráficas de CPU, memoria, disco, red y jugadores para Pterodactyl v2, por horas, días o meses. Con caídas, discos que se llenan y servidores demasiado grandes.",
+ "line": "Gráficas de CPU, memoria y jugadores por servidor y nodo",
+ "problem": [
+  "El panel muestra lo que un servidor usa ahora mismo. Si la memoria estaba llena anoche, cuándo empezó el lag o cuánto aguantará el disco, no te lo puede decir.",
+  "Insights anota cada minuto lo que usa cada servidor y lo dibuja para una hora, un día, una semana, un mes o el tiempo que elijas, junto al mismo tiempo de una semana antes. Los inicios, las caídas y los cambios de versión aparecen en su momento, y lo inusual se dice en una frase. Los administradores ven lo mismo para los nodos, y qué servidores son demasiado grandes o pequeños."
+ ],
+ "qa": [
+  [
+   "¿Puedo ver la CPU y la memoria de un servidor a lo largo del tiempo?",
+   "Sí. Cada servidor tiene una página con procesador, memoria, disco, red y jugadores. Los primeros valores están tras un minuto."
+  ],
+  [
+   "¿Hace más lentos mis nodos?",
+   "Cada nodo recibe una petición por minuto que responde por todos sus servidores, nunca una por servidor. Con 500 servidores en cinco nodos, una consulta tardó 0,2 segundos de mediana en una máquina de prueba."
+  ],
+  [
+   "¿Cuánto tiempo se guardan los valores?",
+   "Las horas y los días, un año, o 90 o 180 días si lo eliges. Los minutos quedan un día y los cuartos de hora dos semanas."
+  ],
+  [
+   "¿Envía estadísticas a algún sitio?",
+   "No. El panel solo pregunta a tus propios nodos, y a los juegos que hay en ellos por el número de jugadores. Los nombres de los jugadores no se guardan."
+  ],
+  [
+   "¿Puedo exportar los números?",
+   "Sí, los administradores pueden descargar las listas en CSV."
+  ]
+ ],
+ "limits": [
+  "Solo se cuentan jugadores en juegos que responden a la consulta de Minecraft Java o de Steam. Los demás no tienen esa gráfica.",
+  "Mira una vez por minuto. Lo que dura segundos no se ve.",
+  "Una caída es una parada que nada explica, hasta donde lo dicen el panel y las últimas líneas de la consola.",
+  "Cuándo se llenará el disco es una línea recta sobre al menos siete días. Un mapa nuevo o una limpieza lo cambia.",
+  "Java conserva la memoria que tomó, así que un servidor puede necesitar menos de lo que muestra. Nada se cambia por sí solo.",
+  "El recuento nunca se probó con jugadores reales, ni la página en un teléfono real o con un lector de pantalla."
+ ],
+ "short": "Lo que usaron los servidores y nodos durante horas, días y semanas, y qué se deduce de ello.",
+ "features": {
+  "Point at a moment": [
+   "Señala un momento",
+   "Todas las gráficas muestran el mismo momento, con el ratón, un dedo o las flechas del teclado. Con las flechas también eliges el periodo de arriba."
+  ],
+  "Read it as a table": [
+   "Léelo como tabla",
+   "Los mismos valores en texto, también para lectores de pantalla."
+  ],
+  "Choose your own time": [
+   "Elige tu propio periodo",
+   "Pon el principio y el final, y todas las gráficas muestran ese tiempo."
+  ],
+  "See your nodes": [
+   "Mira tus nodos",
+   "Lo que cada uno tiene, usa y ha prometido, y cuándo estará lleno."
+  ],
+  "Find servers that do not fit": [
+   "Encuentra servidores que no encajan",
+   "Los servidores demasiado grandes o demasiado pequeños, cada uno con una propuesta."
+  ],
+  "Find the busiest": [
+   "Encuentra los más ocupados",
+   "Los servidores que más usan, por procesador, memoria, disco, red, jugadores o caídas."
+  ],
+  "A small box on the console page": [
+   "Un recuadro pequeño en la página de la consola",
+   "Las últimas 24 horas en una fila, donde miras primero. Se puede desactivar."
+  ]
+ }
+}

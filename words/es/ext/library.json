@@ -1,0 +1,58 @@
+{
+ "title": "Eggs para Pterodactyl: 242 juegos y apps en Game Library",
+ "description": "Eggs preparados para Pterodactyl v2: 328 eggs para juegos, bots, bases de datos y apps. Mira qué necesita cada uno, añádelo con un clic y crea un servidor.",
+ "line": "Eggs para juegos, bots y apps, añadidos con un clic",
+ "problem": [
+  "Para cada juego nuevo buscas un archivo de egg, descargas el JSON y lo importas. Luego descubres si todavía funciona, cuánta memoria quiere y qué descarga su script de instalación. Muchas veces te enteras justo cuando hay un cliente esperando.",
+  "Game Library reúne 328 eggs de las colecciones públicas de Pterodactyl y Pelican en una sola página de la administración. Cada tarjeta dice qué necesita el juego, qué se comprobó y de dónde viene el egg. Pulsas Añadir y el egg está en tu panel, y puedes crear un servidor enseguida."
+ ],
+ "qa": [
+  [
+   "¿Qué juegos incluye?",
+   "242 tarjetas con 328 eggs, entre ellos Minecraft, Rust, ARK, Counter-Strike y Valheim, y también servidores de voz, bots, web y bases de datos. Solo Minecraft tiene 48 variantes, como Paper, Purpur, Fabric, Forge y Bedrock."
+  ],
+  [
+   "¿Sobrescribe eggs que ya tengo?",
+   "No. Añadir siempre crea un egg nuevo. La página dice cuándo un egg ya está, y puedes añadir una segunda copia si la quieres."
+  ],
+  [
+   "¿Qué pasa con mis cambios cuando un egg se actualiza?",
+   "Primero ves cada diferencia. Lo que cambiaste se queda salvo que lo marques, y la última actualización se puede deshacer. Los eggs más nuevos llegan con las versiones nuevas de la extensión."
+  ],
+  [
+   "¿Se han probado todos estos eggs?",
+   "No. Veintidós se instalaron y arrancaron en un servidor de pruebas. De los demás la página dice qué se comprobó, por ejemplo la imagen del contenedor o las direcciones de descarga."
+  ],
+  [
+   "¿Necesita internet?",
+   "La página no, porque todos los eggs vienen dentro. Instalar un servidor descarga lo que diga el script del egg y trae su imagen de contenedor."
+  ]
+ ],
+ "limits": [
+  "Nosotros solo arrancamos veintidós eggs. Los demás pueden haberse quedado viejos, sobre todo los que descargan la versión más nueva.",
+  "Las cifras de memoria y disco son sugerencia nuestra, no de los creadores.",
+  "115 eggs forman sus direcciones de descarga con variables. Ahí no se comprobó nada, y la página lo dice.",
+  "Los juegos que necesitan una cuenta, una clave o una licencia la siguen necesitando. No se acepta nada en tu nombre.",
+  "No hay ningún egg para nginx.",
+  "La página es solo para administradores."
+ ],
+ "short": "Juegos conocidos, ya preparados: añade uno con un clic en vez de andar buscando archivos de eggs.",
+ "features": {
+  "Find a game": [
+   "Encuentra un juego",
+   "Busca por nombre o elige un grupo. Cada tarjeta dice qué necesita el juego."
+  ],
+  "Choose the kind": [
+   "Elige la variante",
+   "Un juego con varias variantes las muestra en una lista, cada una con una frase sobre para quién es. Una se recomienda para empezar."
+  ],
+  "Read before you add it": [
+   "Lee antes de añadirlo",
+   "Qué necesita el juego, qué se comprobó, qué descarga la instalación, de dónde viene el egg y cuáles de tus extensiones funcionan con él."
+  ],
+  "See what your panel has": [
+   "Mira qué tiene tu panel",
+   "«En tu panel» muestra los juegos cuyo egg ya tienes."
+  ]
+ }
+}

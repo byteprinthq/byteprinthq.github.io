@@ -1,0 +1,38 @@
+{
+ "title": "Satisfactory server on Pterodactyl v2: saves, settings",
+ "description": "Tools for a Satisfactory server on Pterodactyl v2: claim it, set passwords, see ticks per second, load and back up saves, change settings through its own API.",
+ "line": "Claim the server, watch the factory, keep every save",
+ "problem": [
+  "A new Satisfactory server has to be claimed from inside the game, and its saves are hard to reach from outside. When it gets slow, nobody sees it until the belts stop.",
+  "Tools for Satisfactory talks to the server through the game's own API. You claim it from the panel, see how it is, and every risky step saves the world first."
+ ],
+ "helps": {
+  "satisfactorytools": "Claim the server, see players, tier and ticks per second, save, load, upload and download saves, change settings, and restart after a save.",
+  "saves": "Copy, rename, download, upload and wipe the save files on the disk, with a way back.",
+  "config": "`Game.ini` and `Engine.ini` as a form with plain names."
+ },
+ "qa": [
+  [
+   "How do I claim a Satisfactory server on Pterodactyl?",
+   "Open Tools for Satisfactory on the server, compare the certificate with the line in the console, and give the server a name and an admin password."
+  ],
+  [
+   "Can I upload my own save?",
+   "Yes. It is limited by the upload limit of the panel, 100 MB on its official image."
+  ],
+  [
+   "Can I kick a player?",
+   "No. The API of the game knows only how many play, not who."
+  ],
+  [
+   "What happens before a save is loaded or deleted?",
+   "Before a load or a new game the running world is saved. Before a save is deleted or replaced the panel fetches a copy, which goes back with one press."
+  ]
+ ],
+ "limits": [
+  "Mods are only listed. Install them with the mod manager of the game over SFTP.",
+  "The admin password is changed in the game, not here.",
+  "The game has no restart function. Restarting is: save, then the restart of the panel.",
+  "Saves was tried on a real panel and node with made-up files in the documented places, not with a real server of this game. Look at your list of saves before the first wipe."
+ ]
+}

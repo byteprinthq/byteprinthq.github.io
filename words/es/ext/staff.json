@@ -1,0 +1,90 @@
+{
+ "title": "Roles de staff y permisos de administración en Pterodactyl",
+ "description": "Roles de staff para Pterodactyl v2. Los ayudantes reciben justo los permisos que necesitan, en servidores elegidos y por un tiempo, y todo lo que hacen queda escrito.",
+ "line": "Roles y permisos de administración para ayudantes, con registro",
+ "problem": [
+  "En un panel Pterodactyl alguien es administrador completo o no es nadie. Quien solo debería leer una consola y reiniciar un servidor recibe las llaves de todo, o tiene que llamarte cada vez.",
+  "Staff añade roles entre los dos extremos. Marcas permisos que son frases sencillas, eliges los nodos, eggs, dueños o servidores donde vale el rol, y dices cuándo termina. Los ayudantes trabajan en una página propia, y ves quién hizo qué, con qué rol y en qué servidor."
+ ],
+ "qa": [
+  [
+   "¿Puede un ayudante reiniciar servidores sin ser administrador?",
+   "Sí. El rol preparado Ayudante lee la consola y reinicia, nada más. Escribir comandos, parar y forzar una parada son permisos aparte."
+  ],
+  [
+   "¿Puedo limitar un rol a ciertos servidores?",
+   "Sí, a los nodos, eggs, dueños o servidores que elijas. Los servidores de administradores se dejan fuera hasta que digas otra cosa."
+  ],
+  [
+   "¿Puede un rol terminar solo?",
+   "Sí. Dalo por un día, una semana o hasta una fecha. La persona recibe un correo antes de que termine."
+  ],
+  [
+   "¿Puede un ayudante hacerse administrador?",
+   "No. Ningún rol puede hacer administrador a nadie, cambiar a un administrador, ni crear o repartir roles."
+  ],
+  [
+   "¿Puedo ver lo que ve un ayudante?",
+   "Sí. Puedes mirar el panel como un rol. Sigues siendo tú, y no se puede cambiar nada hasta que lo dejas."
+  ]
+ ],
+ "limits": [
+  "Las páginas de administración del propio panel siguen cerradas para los ayudantes. En su lugar tienen una página propia.",
+  "Los ayudantes no pueden usar SFTP, las programaciones ni la lista de usuarios de un servidor ajeno.",
+  "Las demás extensiones mantienen sus páginas cerradas para los ayudantes, también en los servidores que un ayudante puede abrir.",
+  "Las ubicaciones, los montajes, los hosts de bases de datos, los temas, mover servidores y crear nodos o eggs se quedan con los administradores.",
+  "Quien puede cambiar archivos de un servidor puede ejecutar programas en él y leer las contraseñas que haya en sus archivos.",
+  "Una persona tiene un solo rol."
+ ],
+ "short": "Tus ayudantes reciben justo los permisos que necesitan, y ni uno más. Todo lo que hacen queda escrito.",
+ "features": {
+  "Begin with a ready role": [
+   "Empieza con un rol preparado",
+   "Cuatro roles preparados dicen qué pueden hacer. Toma uno, cámbialo y guárdalo, o empieza con uno vacío."
+  ],
+  "Choose the rights": [
+   "Elige los permisos",
+   "Cada permiso es una frase sencilla, ordenada en grupos."
+  ],
+  "Say where the role counts": [
+   "Di dónde vale el rol",
+   "En todas partes, o solo en los nodos, eggs, dueños o servidores que elijas. Los servidores de administradores se dejan fuera hasta que digas otra cosa."
+  ],
+  "Give a role": [
+   "Da un rol",
+   "Elige la persona, el rol y cuándo termina."
+  ],
+  "See who has a role": [
+   "Mira quién tiene un rol",
+   ""
+  ],
+  "See who may do what": [
+   "Mira quién puede hacer qué",
+   "Todos los roles están uno al lado del otro."
+  ],
+  "See what they did": [
+   "Mira qué hicieron",
+   "Cada entrada dice quién, con qué rol y en qué servidor."
+  ],
+  "See the panel as a role": [
+   "Mira el panel como un rol",
+   "Sigues siendo tú y no se puede cambiar nada hasta que lo dejas."
+  ],
+  "Work as a helper": [
+   "Trabaja como ayudante",
+   "La página Staff en la cuenta muestra lo que abarca el rol: servidores, y también personas, nodos, eggs y el registro si el rol los permite."
+  ],
+  "See what the role allows": [
+   "Mira qué permite el rol",
+   ""
+  ],
+  "Find a person": [
+   "Encuentra a una persona",
+   "Con el permiso de ver personas, un ayudante busca por nombre o dirección de correo. Un ayudante no puede cambiar a un administrador."
+  ],
+  "Open a server": [
+   "Abre un servidor",
+   "La consola, los archivos y las demás páginas del servidor se abren hasta donde llega el rol."
+  ]
+ }
+}

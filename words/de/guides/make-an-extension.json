@@ -1,0 +1,28 @@
+{
+ "name": "Eine eigene Erweiterung bauen",
+ "title": "Eigene Erweiterung für Pterodactyl v2 programmieren",
+ "description": "Bau deine eigene Erweiterung für Pterodactyl v2: mit einer Vorlage anfangen, jede Änderung auf einem Übungspanel sehen, Seite, Tabelle und API bauen, eine Datei teilen.",
+ "line": "Vom leeren Ordner zu einer Datei, die du teilen kannst",
+ "blocks": [
+  ["h", "Was du brauchst"],
+  ["list", ["`byp`, wie in der Anleitung [Erweiterungen installieren](/guides/install).", "Node 22.12 oder neuer, oder Docker.", "Ein Panel zum Ausprobieren. `byp lab` startet ein Übungspanel auf deiner Maschine und braucht Docker. Lerne nie auf dem Panel, das deine Kunden benutzen."]],
+  ["h", "Anfangen"],
+  ["code", "byp init server-notes --template barebones\ncd server-notes\nbyp dev --lab"],
+  ["p", "`byp dev` bringt jedes Speichern auf das Panel, bis du Strg und C drückst. Mit `--lab` nimmt es das Übungspanel."],
+  ["h", "Eine Datei sagt, was drin ist"],
+  ["p", "Alles beginnt in `conf.yml`: der Name, der Ordner mit den Datenbankschritten, die Routen, die Seiten. Für die meisten Erweiterungen reichen drei Teile."],
+  ["table", [["Teil", "In conf.yml"], ["Eine Tabelle in der Datenbank", "`database: migrations`"], ["Eine API für einen Server, bei der das Panel schon geprüft hat, wer sie sehen darf", "`requests: routers: server`"], ["Eine Seite im Menü eines Servers", "`dashboard: components`"]]],
+  ["h", "Eine Seite für jeden Server"],
+  ["p", "Trag die Seite in `components/Components.yml` ein. Die Komponente daneben ist React, mit den Teilen, die das Panel selbst benutzt."],
+  ["code", "Navigation:\n  Routes:\n    - { Name: \"Notes\", Path: \"/notes\", Type: \"server\", Component: \"Notes\" }"],
+  ["h", "Prüfen und die Datei bauen"],
+  ["code", "byp validate\nbyp package"],
+  ["p", "`byp validate` nennt Datei und Zeile eines Fehlers. `byp package` macht daraus eine `.byp`-Datei. Leg sie in ein Release auf GitHub, und andere installieren sie mit der Adresse deines Projekts."],
+  ["h", "Hier geht es weiter"],
+  ["list", ["[Deine erste Erweiterung, Schritt für Schritt](https://github.com/byteprinthq/byteprint/blob/main/docs/first-extension.md) baut Server Notes bis zum Ende, mit dem ganzen Code.", "[Rezepte](https://github.com/byteprinthq/byteprint/blob/main/docs/recipes.md) für einzelne Aufgaben.", "[conf.yml](https://github.com/byteprinthq/byteprint/blob/main/docs/conf.md), jede Zeile erklärt.", "[Themes](https://github.com/byteprinthq/byteprint/blob/main/docs/themes.md), um das Aussehen zu ändern oder einen Teil des Panels neu zu bauen.", "[Deine eigene Erweiterungsliste](https://github.com/byteprinthq/byteprint/blob/main/docs/lists.md)."]]
+ ],
+ "qa": [
+  ["Welche Sprachen muss ich können?", "PHP für den Teil auf dem Panel und React für die Seiten. Ein Einstellungsformular braucht beides nicht: Du schreibst es in `conf.yml`."],
+  ["Kann ich Teile des Panels selbst ändern?", "Seine Dateien nicht. Ein Theme kann Teile wie das Menü, die Konsole oder die Anmeldung ersetzen, und `byp take` gibt dir den Quellcode eines Teils als Anfang."]
+ ]
+}

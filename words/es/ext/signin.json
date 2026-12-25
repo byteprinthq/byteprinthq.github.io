@@ -1,0 +1,86 @@
+{
+ "title": "SSO e inicio de sesión con Google y GitHub en Pterodactyl",
+ "description": "Inicio de sesión social y SSO para Pterodactyl v2. Entra con Zrzur, Google, GitHub o tu propio proveedor OpenID Connect u OAuth 2, con reglas para cada uno.",
+ "line": "Entra con Zrzur, Google, GitHub o tu propio proveedor",
+ "problem": [
+  "Tu gente ya tiene una cuenta en algún sitio, en Google, en GitHub o en tu propio Keycloak. Para el panel necesita una contraseña más, y la olvida. Entonces te escribe, y tú la restableces a mano.",
+  "Sign-in pone un botón por proveedor en la página de inicio de sesión. Añades un proveedor en cuatro pasos, con la dirección de redirección para copiar, y una comprobación dice qué está mal. Tú decides quién puede usarlo y si la gente nueva recibe una cuenta. El formulario de contraseña se queda siempre."
+ ],
+ "qa": [
+  [
+   "¿Qué proveedores puedo usar?",
+   "Zrzur, Google, GitHub, cualquier proveedor OpenID Connect que firme con una clave, y servicios que solo hablan OAuth 2. Puedes añadir varios del mismo tipo."
+  ],
+  [
+   "¿Puede la gente nueva recibir una cuenta sin ayuda?",
+   "Solo si lo activas para ese proveedor. Al principio solo puede usar el botón quien ya tiene cuenta aquí, después de vincularla. Las cuentas nuevas nunca son de administrador."
+  ],
+  [
+   "¿Puede alguien quedarse con una cuenta por tener la misma dirección de correo?",
+   "Una dirección sola no basta nunca. Antes del primer vínculo la persona escribe un código enviado a esa dirección y la contraseña de la cuenta. Los administradores solo vinculan a mano."
+  ],
+  [
+   "¿Se sigue pidiendo la verificación en dos pasos?",
+   "Sí. La verificación en dos pasos del panel viene también después del proveedor."
+  ],
+  [
+   "¿Puedo usar un proveedor de mi propia red?",
+   "Sí, si permites su dirección exacta en el entorno del panel con `SIGNIN_PRIVATE_ORIGINS`. Sin esa línea solo funcionan direcciones https públicas."
+  ]
+ ],
+ "limits": [
+  "Google, GitHub, Authentik, Keycloak y Paymenter todavía no se han probado con una cuenta real. Se probó con un proveedor simulado y con un Zrzur 27.0.0 en un equipo nuestro.",
+  "Quitar a alguien en el proveedor no borra la cuenta de aquí, y las sesiones abiertas siguen.",
+  "El panel no puede bloquear cuentas, así que esta extensión tampoco.",
+  "La dirección de un proveedor no puede cambiar mientras haya gente vinculada con él.",
+  "El panel necesita una dirección https, y `APP_URL` tiene que ser exactamente la dirección que abre la gente.",
+  "Los proveedores OpenID Connect que firman con el secreto de cliente (HS256) se rechazan."
+ ],
+ "short": "La gente entra al panel con una cuenta que ya tiene: Zrzur, Google, GitHub o tu propio proveedor OpenID Connect u OAuth 2.",
+ "features": {
+  "Add a provider": [
+   "Añade un proveedor",
+   "Cinco tipos, Zrzur el primero."
+  ],
+  "Copy the redirect address and enter the keys": [
+   "Copia la dirección de redirección y escribe las claves",
+   "Hay instrucciones cortas encima de los campos."
+  ],
+  "Use your own provider": [
+   "Usa tu propio proveedor",
+   "OpenID Connect pide su dirección y puede llevar tu propia imagen."
+  ],
+  "Change a provider later": [
+   "Cambia un proveedor más tarde",
+   "El secreto de cliente no se vuelve a mostrar nunca."
+  ],
+  "Say who may use it": [
+   "Di quién puede usarlo",
+   ""
+  ],
+  "See who is linked": [
+   "Mira quién está vinculado",
+   "Desvincula a alguien, o permite que vuelva alguien que se desvinculó."
+  ],
+  "Delete a provider": [
+   "Borra un proveedor",
+   ""
+  ],
+  "Sign in with one press": [
+   "Entra con un clic",
+   "Un proveedor que es la forma principal está el primero, y el formulario de contraseña está a un clic."
+  ],
+  "Use the password all the same": [
+   "Usa la contraseña de todos modos",
+   ""
+  ],
+  "Link your own accounts": [
+   "Vincula tus propias cuentas",
+   "La página de la cuenta muestra cada forma de entrar y cuándo se usó por última vez."
+  ],
+  "Unlink with your password": [
+   "Desvincula con tu contraseña",
+   ""
+  ]
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "title": "Servidor de Minecraft Bedrock en Pterodactyl v2: jugadores",
+ "description": "Herramientas para un servidor de Minecraft Bedrock en Pterodactyl v2: quién está en línea, allowlist y operadores, y server.properties como formulario con vuelta atrás.",
+ "line": "Jugadores y ajustes de un servidor Bedrock sin la consola",
+ "problem": [
+  "La mayoría de las herramientas para Minecraft piensan en la edición Java. Un servidor Bedrock tiene otros archivos y otros comandos, y muchas veces se queda solo con una consola.",
+  "Dos de nuestras extensiones conocen Bedrock: una para la gente y otra para los ajustes."
+ ],
+ "helps": {
+  "players": "Quién está ahora, con la allowlist y los operadores. Pregunta al servidor igual que lo hace un cliente del juego.",
+  "config": "`server.properties` de Bedrock como formulario con nombres sencillos, y el archivo como estaba antes de cada guardado."
+ },
+ "qa": [
+  [
+   "¿Puedo instalar complementos de Bedrock desde el panel?",
+   "No. Market busca plugins, mods y paquetes para la edición Java. Los complementos de Bedrock hay que subirlos a mano."
+  ],
+  [
+   "¿Puede la gente de Bedrock entrar en mi servidor Java con esto?",
+   "No, eso no forma parte de estas extensiones."
+  ]
+ ],
+ "limits": [
+  "Bedrock no tiene lista de bans, así que la página Players no ofrece ninguna.",
+  "La salud, los objetos y las estadísticas de una persona solo están en la edición Java.",
+  "El gestor de mundos Worlds y el cambiador de versiones Versions están hechos para la edición Java.",
+  "Un juego puede leer su archivo de ajustes solo al arrancar, o escribirlo al pararse. La página dice cuándo hace falta un reinicio."
+ ]
+}

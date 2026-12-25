@@ -1,0 +1,39 @@
+{
+ "title": "AI helper for Pterodactyl: why does my server not start?",
+ "description": "AI helper for Pterodactyl v2: ask why your game server does not start. It reads console and files you allow, and repairs only when you press the button.",
+ "line": "Ask why your game server does not start, repair it with a press",
+ "problem": [
+  "A server does not start and the console is full of red lines. The person who rents it does not know which line matters, so they copy pieces into a search engine or write to the owner of the panel and wait.",
+  "Helper is a page on the server where they ask in their own words. It looks at the console, the start settings and text files, as far as this person may see them, and names what it read. If something can be repaired, it shows what would change. Nothing happens until they press."
+ ],
+ "qa": [
+  [
+   "Which AI services can I use?",
+   "Anthropic with your own key, any service or program that speaks the OpenAI chat format, or Ollama on a machine of yours. No service is set at the start and there is no key of ours."
+  ],
+  [
+   "Can it change my server by itself?",
+   "No. It can propose changed lines in a file, one command, a start or a restart. A person has to press, with their own rights, and a change to a file can be undone."
+  ],
+  [
+   "What is sent to the AI service?",
+   "The question and the conversation, the state of the server and what the helper looked at. Passwords, tokens, keys, IP addresses and e-mail addresses are covered first, but a secret in a shape nobody knows is sent. While the helper is off, nothing is sent."
+  ],
+  [
+   "Can I limit how much people ask?",
+   "Yes. At first it is 30 questions a day for each person, 60 for each server and 300 for the panel, and 3,000 a month. What a question costs stands in the account at your service, so set a limit there, too."
+  ],
+  [
+   "Can a text in a log trick it?",
+   "No model is safe from being talked into something. That is why it can only fill in a proposal, and rights are checked again when somebody presses. Read a proposal before you press."
+  ]
+ ],
+ "limits": [
+  "It was tried only against a pretended service. No real key was used, and neither Anthropic, nor an OpenAI service, nor Ollama has answered it yet.",
+  "It was tried with a pretended game server, not with a real Minecraft server.",
+  "A wrong answer that looks right is possible. A small model on your own machine is wrong more often.",
+  "Names of players are sent to the service.",
+  "It cannot delete files, make new ones, reinstall, or touch databases and backups.",
+  "Only text files up to 512 KB can be changed. Of larger logs it reads the end."
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "short": "Une carte, une boutique ou un site web d'un serveur reçoit sa propre adresse https. On pointe son domaine vers le nœud, le certificat arrive tout seul.",
+ "title": "Reverse proxy https pour Pterodactyl : Web Domains",
+ "description": "Reverse proxy pour Pterodactyl v2. Donnez à une carte, une boutique ou un site web son propre domaine en https. Un enregistrement DNS à créer, le certificat suit.",
+ "line": "Votre domaine en https pour une carte, une boutique ou un site",
+ "problem": [
+  "La carte web de votre serveur fonctionne, mais son adresse est un nombre avec un port, et le navigateur avertit qu'elle n'est pas sécurisée. Pour changer cela, quelqu'un doit installer à la main un reverse proxy et des certificats sur la machine.",
+  "Avec Web Domains, vous tapez un domaine, choisissez le port et copiez l'enregistrement DNS que la page montre. Elle surveille l'enregistrement et dit en mots simples ce qui ne va pas encore. Dès qu'il est juste, le domaine est activé, avec certificat, redirection vers https et websockets."
+ ],
+ "qa": [
+  [
+   "Que faut-il pour l'utiliser ?",
+   "Pterodactyl v2, byp et l'extension Node avec son programme sur chaque nœud, configuré pour les domaines avec Caddy. Les ports 80 et 443 de la machine doivent être libres et joignables depuis internet."
+  ],
+  [
+   "Quel enregistrement DNS dois-je créer ?",
+   "La page le montre, avec un bouton pour copier chaque partie. Parfois, il faut aussi un enregistrement TXT pour prouver que le domaine est à vous, et la page dit pourquoi."
+  ],
+  [
+   "Est-ce que ça marche avec Cloudflare ?",
+   "« DNS only » est la voie simple. Derrière le proxy de Cloudflare, il faut un enregistrement TXT, et le comportement d'un domaine dans ce cas n'a pas été testé avec le vrai Cloudflare."
+  ],
+  [
+   "Puis-je protéger la page par un mot de passe ?",
+   "Oui, pour toute la page. Choisissez-en un long, car le nombre d'essais n'est pas limité. Les plugins de carte et les bots ne peuvent pas ouvrir une page qui demande un mot de passe."
+  ],
+  [
+   "Le propriétaire du panel peut-il limiter qui ajoute des domaines ?",
+   "Oui : quels eggs et quels nœuds, combien de domaines par serveur, quels domaines sont bloqués et combien de nouveaux certificats peuvent être demandés. Au départ, un serveur peut avoir 3 domaines."
+  ]
+ ],
+ "limits": [
+  "L'extension a été testée avec des certificats de l'autorité propre à Caddy et de Pebble, un serveur de test qui parle comme Let's Encrypt, pas avec Let's Encrypt lui-même. Essayez un vrai domaine avant d'en parler à vos utilisateurs.",
+  "Les domaines ne mènent qu'aux ports du serveur.",
+  "Un certificat qui n'arrive pas en 20 minutes est abandonné. Les essais suivants ont lieu après 1, 6 et 24 heures, puis seulement quand quelqu'un le demande.",
+  "Les certificats sont listés publiquement, n'importe qui peut donc trouver les noms des domaines.",
+  "Le certificat d'un domaine retiré reste sur le nœud jusqu'à 14 jours après son expiration. Il ne sert plus à rien."
+ ],
+ "features": {
+  "Add a domain": [
+   "Ajouter un domaine",
+   "Tapez le domaine et choisissez le port auquel il mène."
+  ],
+  "Set one record": [
+   "Créer un enregistrement",
+   "La page montre l'enregistrement DNS à créer, avec un bouton pour copier chaque partie. Le domaine s'active tout seul quand l'enregistrement est juste."
+  ],
+  "Change how it behaves": [
+   "Changer son comportement",
+   "Un autre port, un mot de passe pour toute la page, ou vos propres en-têtes de réponse."
+  ],
+  "See all domains": [
+   "Voir tous les domaines",
+   "Tous les domaines avec leur état, et l'état de chaque nœud."
+  ],
+  "Decide who may use it": [
+   "Décider qui peut l'utiliser",
+   "Quels eggs et quels nœuds, combien de domaines par serveur et combien de nouveaux certificats."
+  ]
+ }
+}

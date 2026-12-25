@@ -1,0 +1,28 @@
+{
+ "name": "اصنع إضافتك",
+ "title": "كيف تصنع إضافة للوحة Pterodactyl v2",
+ "description": "اصنع إضافتك للوحة Pterodactyl v2: ابدأ من قالب، وشاهد كل حفظ على لوحة للتدريب، وأضف صفحة وجدولًا وواجهة API، وشارك ملفًا واحدًا.",
+ "line": "من مجلد فارغ إلى ملف واحد يمكنك مشاركته",
+ "blocks": [
+  ["h", "ما الذي تحتاجه"],
+  ["list", ["`byp`، كما في الدليل [تثبيت الإضافات](/guides/install).", "‏Node 22.12 أو أحدث، أو Docker.", "لوحة تجرّب عليها. يشغّل `byp lab` لوحة للتدريب على جهازك ويحتاج إلى Docker. لا تتعلم أبدًا على اللوحة التي يستخدمها عملاؤك."]],
+  ["h", "ابدأ"],
+  ["code", "byp init server-notes --template barebones\ncd server-notes\nbyp dev --lab"],
+  ["p", "يضع `byp dev` كل حفظ على اللوحة حتى تضغط Ctrl وC. ومع `--lab` يستخدم لوحة التدريب."],
+  ["h", "ملف واحد يقول ما في الإضافة"],
+  ["p", "يبدأ كل شيء في `conf.yml`: الاسم، ومجلد خطوات قاعدة البيانات، والمسارات، والصفحات. وتكفي ثلاثة أجزاء لمعظم الإضافات."],
+  ["table", [["الجزء", "في conf.yml"], ["جدول في قاعدة البيانات", "`database: migrations`"], ["واجهة API لخادم واحد، تحققت اللوحة فيها مسبقًا ممن يجوز له أن يراه", "`requests: routers: server`"], ["صفحة في قائمة الخادم", "`dashboard: components`"]]],
+  ["h", "صفحة لكل خادم"],
+  ["p", "سمِّ الصفحة في `components/Components.yml`. والمكوّن الذي بجانبه مكتوب بـ React، بالأجزاء التي تستخدمها اللوحة نفسها."],
+  ["code", "Navigation:\n  Routes:\n    - { Name: \"Notes\", Path: \"/notes\", Type: \"server\", Component: \"Notes\" }"],
+  ["h", "افحصها وأنشئ الملف"],
+  ["code", "byp validate\nbyp package"],
+  ["p", "يسمّي `byp validate` ملف الخطأ وسطره. وينشئ `byp package` ملف `.byp` واحدًا. ضعه في إصدار على GitHub، فيثبّته الآخرون بعنوان مشروعك."],
+  ["h", "تابع من هنا"],
+  ["list", ["[إضافتك الأولى خطوة بخطوة](https://github.com/byteprinthq/byteprint/blob/main/docs/first-extension.md) يبني إضافة Server Notes حتى النهاية، مع كل الشيفرة.", "[وصفات](https://github.com/byteprinthq/byteprint/blob/main/docs/recipes.md) لأعمال مفردة.", "[conf.yml](https://github.com/byteprinthq/byteprint/blob/main/docs/conf.md)، وفيه شرح كل سطر.", "[المظاهر](https://github.com/byteprinthq/byteprint/blob/main/docs/themes.md)، لتغيير الشكل أو إعادة بناء جزء من اللوحة.", "[قائمة إضافات خاصة بك](https://github.com/byteprinthq/byteprint/blob/main/docs/lists.md)."]]
+ ],
+ "qa": [
+  ["أي اللغات البرمجية يجب أن أعرف؟", "PHP للجزء الذي على اللوحة وReact للصفحات. ونموذج الإعدادات لا يحتاج إلى أي منهما: تكتبه في `conf.yml`."],
+  ["هل أستطيع تغيير أجزاء من اللوحة نفسها؟", "ليس ملفاتها. يستطيع المظهر استبدال أجزاء مثل القائمة أو وحدة التحكم أو تسجيل الدخول، ويعطيك `byp take` شيفرة جزء لتبدأ بها."]
+ ]
+}

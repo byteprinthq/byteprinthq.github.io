@@ -1,0 +1,39 @@
+{
+ "title": "Pterodactyl status page and announcements: News",
+ "description": "Announcements and a status page for Pterodactyl v2: tell people about news, planned maintenance and trouble, and show guests whether your nodes answer.",
+ "line": "Announcements, planned maintenance and a status page for guests",
+ "problem": [
+  "A node is down and the same question comes in from everybody: is it down or is it me? You planned the work for tonight and told people somewhere, but those who only open the panel never saw it.",
+  "News puts a quiet line at the edge of the panel, for everybody or only for the servers a note is about. You write information, planned work, trouble with updates or good news. Guests get a status page if you switch it on, with the last 90 days of each node you choose."
+ ],
+ "qa": [
+  [
+   "Does it notice when a node goes down?",
+   "Yes. When a node gives no answer for 5 minutes, it writes a draft, or publishes a note at once if you want that. It ends the note when the node is back. You can change the minutes."
+  ],
+  [
+   "Can I announce maintenance ahead of time?",
+   "Yes. Planned work has a beginning and an end, is told some hours or days ahead, and can repeat every day, week or month."
+  ],
+  [
+   "Can people without an account see the status page?",
+   "Yes, once you switch it on. It lies at `/status` on your panel and shows only the nodes and notes you marked for it. There is also an Atom feed and JSON."
+  ],
+  [
+   "Can it send emails?",
+   "Yes, for notes where you switch it on, to the people a note is about and at a pace you choose. Everybody can switch these emails off in their account."
+  ],
+  [
+   "Can somebody else write the notes?",
+   "Yes. You name people under Settings, and they get a page to write news without the rest of the admin area. They write for everybody or for servers they own or share, and for the nodes and eggs of those."
+  ]
+ ],
+ "limits": [
+  "The status page lies on the panel. When the panel itself is down, so is the page.",
+  "\"Answered\" means that the panel reached the node. It says nothing about a single game server on it.",
+  "Emails go out once for a note, not for its updates.",
+  "Repeats are every day, week or month. There is no \"first Sunday of the month\".",
+  "Somebody with the panel open sees a new note within about two minutes, not at once.",
+  "With a single node nobody can tell whether the node or the network of the panel is down."
+ ]
+}

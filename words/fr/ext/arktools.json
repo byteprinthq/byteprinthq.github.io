@@ -1,0 +1,82 @@
+{
+ "short": "Carte, mods, taux, joueurs, wipes et clusters pour les serveurs ARK: Survival Evolved et Ascended.",
+ "title": "Gérer un serveur ARK sur Pterodactyl : mods, taux, wipes",
+ "description": "Gestion de serveur ARK pour Pterodactyl v2 : carte, mods, taux, événements du week-end, joueurs, wipes et clusters, pour Survival Evolved et Survival Ascended.",
+ "line": "Cartes, mods, taux, wipes et clusters ARK sur une page",
+ "problem": [
+  "Vous voulez des taux doublés pour le week-end. Vous arrêtez donc le serveur ARK, vous modifiez `GameUserSettings.ini` et `Game.ini`, vous redémarrez, et vous refaites tout à l'envers le dimanche. Si vous modifiez pendant que le jeu tourne, il écrase votre changement en s'arrêtant.",
+  "Tools for ARK montre chaque taux qui change, prévient les joueurs, sauvegarde, arrête le serveur, écrit les fichiers et redémarre. À la fin d'un événement, les anciennes valeurs reviennent toutes seules. La carte, les mods, les joueurs, les wipes et les clusters se gèrent sur la même page."
+ ],
+ "qa": [
+  [
+   "Est-ce que ça marche avec ARK: Survival Ascended ?",
+   "L'extension est faite pour Survival Evolved et Survival Ascended. Les deux n'ont été testés qu'avec un serveur simulé, pas avec le vrai jeu."
+  ],
+  [
+   "Comment lancer un événement de week-end avec des taux plus élevés ?",
+   "Prenez un préréglage ou tapez vos valeurs, et choisissez une durée de 3 heures à une semaine. À la fin, les anciennes valeurs reviennent avec des avertissements et un redémarrage. Une valeur que quelqu'un a changée entre-temps reste."
+  ],
+  [
+   "Puis-je annuler un wipe ARK ?",
+   "Oui. Les fichiers wipés sont mis de côté et peuvent revenir. Au départ, les trois derniers wipes sont gardés pendant 30 jours, et ils comptent dans l'espace disque."
+  ],
+  [
+   "Comment ajouter des mods ?",
+   "Par leur numéro ou leur adresse du Steam Workshop. Vous pouvez les mettre dans l'ordre de chargement, les retirer et écrire une note pour chacun. Il n'y a pas de recherche de mods sur cette page."
+  ],
+  [
+   "Puis-je relier plusieurs serveurs ARK en cluster ?",
+   "Oui. Ils reçoivent un identifiant commun et un dossier partagé, et chaque serveur dit ce qui manque encore. Un administrateur doit donner aux serveurs un montage du panel sur le même nœud."
+  ]
+ ],
+ "limits": [
+  "L'extension n'a pas été testée avec un vrai serveur de jeu. Tout a tourné avec un serveur simulé sur un vrai panel et un vrai nœud.",
+  "Les transferts entre serveurs d'un cluster n'ont pas été testés avec un vrai jeu.",
+  "Les taux et les règles de transfert ne s'écrivent que serveur éteint. S'il ne s'arrête pas en 10 minutes, rien n'est changé.",
+  "Seuls les bannissements faits depuis cette page sont listés, car le jeu tient sa propre liste.",
+  "Le jour dans le jeu n'est pas affiché : aucune commande documentée ne le donne.",
+  "La carte d'un mod demande son nom exact, et un mauvais nom empêche le jeu de démarrer."
+ ],
+ "features": {
+  "See how the server is doing": [
+   "Voir comment va le serveur",
+   "L'aperçu montre la carte, les joueurs, les mods, le cluster et un événement en cours, avec les derniers changements. D'ici, vous pouvez redémarrer avec avertissements, sauvegarder le monde et régler l'heure du jour."
+  ],
+  "Change the map": [
+   "Changer la carte",
+   "Les cartes de votre édition sont listées, et celle qui est utilisée est marquée. Changer de carte ne supprime rien."
+  ],
+  "Keep the mod list": [
+   "Tenir la liste des mods",
+   "Les mods sont dans l'ordre de chargement, chacun avec votre propre note. Ajoutez-en un par son numéro, déplacez-le ou retirez-le."
+  ],
+  "Set the rates": [
+   "Régler les taux",
+   "Prenez un préréglage ou tapez des valeurs. L'actuel et le nouveau sont côte à côte avant toute écriture."
+  ],
+  "See every change before you apply it": [
+   "Voir chaque changement avant de l'appliquer",
+   "La fenêtre liste chaque valeur qui change. Avec une durée, c'est un événement, et elle dit quand les anciennes valeurs reviennent. Les joueurs sont d'abord prévenus dans le jeu."
+  ],
+  "Follow a running event": [
+   "Suivre un événement en cours",
+   "Tant que des taux spéciaux sont actifs, la page dit quand ils se terminent. Vous pouvez arrêter l'événement maintenant ou garder les valeurs."
+  ],
+  "Look after the players": [
+   "S'occuper des joueurs",
+   "Voyez qui est en ligne, excluez ou bannissez, tenez la liste blanche et les admins du jeu."
+  ],
+  "Save and wipe": [
+   "Sauvegarder et wiper",
+   "Les mondes et les fichiers des sauvegardes sont listés. Un wipe peut être annulé depuis « Retours possibles »."
+  ],
+  "Know which files go": [
+   "Savoir quels fichiers partent",
+   "Avant un wipe, vous voyez ce qui part et ce qui reste. Les fichiers sont mis de côté, pas supprimés."
+  ],
+  "Link servers to a cluster": [
+   "Relier des serveurs en cluster",
+   "Chaque serveur dit ce qui manque encore pour les transferts, et vous choisissez ce qui peut voyager."
+  ]
+ }
+}

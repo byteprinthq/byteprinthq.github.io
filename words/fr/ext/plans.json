@@ -1,0 +1,81 @@
+{
+ "short": "Décidez pour chaque extension quels jeux y ont droit et dans quelle mesure. Si vous la retirez, chaque extension fonctionne comme avant.",
+ "title": "Droits des extensions Pterodactyl par egg et par jeu : Plans",
+ "description": "Décidez dans Pterodactyl v2 quels eggs et quels serveurs ont quelle extension, et dans quelle mesure. Un plan pour plusieurs extensions, des exceptions, une annulation.",
+ "line": "Choisir quels jeux et serveurs ont quelle extension",
+ "problem": [
+  "Vous installez une extension pour Minecraft, et son entrée de menu peut apparaître sur des serveurs pour lesquels elle n'a jamais été prévue. Un petit serveur peut en utiliser autant qu'un grand, et vous préféreriez donner à chacun sa part.",
+  "Plans vous laisse le dire pour chaque extension : pour ces eggs, elle est automatique, ouverte ou fermée, et ils en ont tant. Un petit plan peut créer une adresse, un grand dix. Vous pouvez choisir des eggs une fois pour plusieurs extensions, et fixer une exception pour un seul serveur."
+ ],
+ "qa": [
+  [
+   "Que deviennent les extensions tant que je n'ai pas fait de plan ?",
+   "Chaque extension est ouverte là où elle convient au jeu, avec ses limites habituelles. Une extension qui ne dit pas à quels jeux elle convient est ouverte partout jusqu'à ce que vous la fermiez."
+  ],
+  [
+   "Que voit une personne quand une extension est fermée ?",
+   "Les extensions faites pour fonctionner avec Plans masquent leur entrée de menu. Une extension d'un autre auteur garde son entrée, mais son ouverture est refusée avec une erreur 403, même pour les administrateurs."
+  ],
+  [
+   "Dois-je faire à la main un plan pour chaque jeu ?",
+   "Non. Plans peut proposer un plan pour chaque jeu trouvé sur votre panel, et vous voyez ce qui serait enregistré avant que ce soit fait."
+  ],
+  [
+   "Pourquoi un serveur n'a-t-il pas une extension ?",
+   "Cherchez le serveur. Pour chaque extension, la page dit si elle est ouverte et donne la raison en mots."
+  ],
+  [
+   "Puis-je emporter mes plans sur un autre panel ?",
+   "Oui. Téléchargez tout dans un fichier et lisez-le sur l'autre panel. Les eggs sont associés par leur identifiant ou leur nom."
+  ]
+ ],
+ "limits": [
+  "Plans ne fait que retirer. Une personne qui n'a pas le droit de voir une page ne l'obtient pas parce qu'un plan est ouvert.",
+  "Un egg que personne ne connaît est « Non reconnu ». Seules les extensions faites pour tous les jeux y sont ouvertes, jusqu'à ce que vous disiez ce que c'est.",
+  "Ce qui existe déjà, comme une sauvegarde ou une adresse, reste quand une extension est fermée. Seules les nouvelles choses sont refusées.",
+  "Les pages du compte et les tâches planifiées doivent être vérifiées par chaque extension elle-même. Celles qui sont faites pour Plans le font.",
+  "Seul le dernier changement peut être annulé."
+ ],
+ "features": {
+  "Make the plans of an extension": [
+   "Faire les plans d'une extension",
+   "Ouvrez une extension et donnez à un plan un nom, ses eggs et ce qu'ils reçoivent. Chaque plan est automatique, ouvert ou fermé."
+  ],
+  "Choose eggs by search and by game": [
+   "Choisir les eggs par recherche et par jeu",
+   "Cherchez des eggs ou des jeux, et prenez tous les eggs d'un jeu en cochant une seule case. Un egg déjà pris par un autre plan le dit."
+  ],
+  "Make an exception for one server": [
+   "Faire une exception pour un serveur",
+   "Un serveur nommé ici ne suit que ce que vous fixez pour lui, pas le plan de son egg."
+  ],
+  "Take a change back": [
+   "Annuler un changement",
+   "Après l'enregistrement, le dernier changement peut être annulé en un clic."
+  ],
+  "One plan for several extensions": [
+   "Un plan pour plusieurs extensions",
+   "Choisissez les eggs une fois, cochez les extensions et enregistrez. Les extensions qui ne sont pas faites pour ces jeux le disent."
+  ],
+  "Let Plans suggest": [
+   "Laisser Plans proposer",
+   "Un plan pour chaque jeu trouvé sur votre panel. Vous voyez ce qui serait enregistré avant que ce soit fait."
+  ],
+  "See what an egg gets": [
+   "Voir ce qu'un egg reçoit",
+   "Chaque egg avec le jeu reconnu, que vous pouvez corriger, et ce qu'il reçoit de chaque extension."
+  ],
+  "Look up a server": [
+   "Chercher un serveur",
+   "Pour un serveur, chaque extension dit si elle est ouverte et pourquoi, en mots."
+  ],
+  "Correct the game on the egg itself": [
+   "Corriger le jeu sur l'egg lui-même",
+   "La page d'un egg offre le même choix, au cas où un egg serait mal reconnu."
+  ],
+  "Move your plans to another panel": [
+   "Emporter vos plans sur un autre panel",
+   "Téléchargez tout dans un fichier et lisez-le sur un autre panel. Les eggs sont associés par leur identifiant ou leur nom."
+  ]
+ }
+}

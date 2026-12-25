@@ -1,0 +1,28 @@
+{
+ "title": "Servidor de Conan Exiles en Pterodactyl v2: partidas y wipes",
+ "description": "Herramientas para un servidor de Conan Exiles en Pterodactyl v2: copia, descarga y haz wipe de la partida con vuelta atrás, y mira quién está en línea por RCON.",
+ "line": "Wipes por plan y una lista de quién está",
+ "problem": [
+  "El mundo de Conan Exiles está en un solo archivo de base de datos. Un wipe a mano significa encontrarlo, parar el servidor y borrar el correcto.",
+  "Saves para antes el servidor, aparta la partida y vuelve a arrancar. Players lee por RCON quién está."
+ ],
+ "helps": {
+  "saves": "Mira, copia, cambia, descarga y sube la partida, y haz wipe a mano o por plan, con vuelta atrás.",
+  "players": "Quién está, con nombre e id, y los bans tal como los escribe el juego. Solo lectura."
+ },
+ "qa": [
+  [
+   "¿Puedo expulsar o banear desde el panel?",
+   "No. En Conan Exiles la página Players solo lee."
+  ],
+  [
+   "¿Es segura la conexión por RCON?",
+   "RCON no va cifrado. Ten el panel y el nodo en redes de confianza. La contraseña se toma de los ajustes del servidor y no se muestra nunca."
+  ]
+ ],
+ "limits": [
+  "El nombre de la base de datos no está confirmado por el creador del juego.",
+  "Saves se probó en un panel y un nodo reales con archivos inventados en los sitios documentados, no con un servidor real de este juego. Mira tu lista de partidas antes del primer wipe.",
+  "Players se hizo a partir de documentos y se probó contra servidores simulados de este juego, no contra uno real. Cuando una respuesta no es como está documentada, la página muestra las líneas tal como llegaron."
+ ]
+}

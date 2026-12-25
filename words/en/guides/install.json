@@ -1,0 +1,36 @@
+{
+ "name": "Install extensions on Pterodactyl v2",
+ "title": "How to install extensions on Pterodactyl v2 with one line",
+ "description": "Install extensions on Pterodactyl v2 step by step, with a restore point first and a way back: with byp on Linux or Docker, or by hand in the admin area.",
+ "line": "One line for the tool, one line for each extension, one line to go back",
+ "blocks": [
+  ["h", "What you need"],
+  ["list", ["A panel of Pterodactyl 2.0 or newer. On a v1 panel `byp` says so and changes nothing.", "The Linux machine the panel is on, installed directly or in Docker, and a way in as root. The files of the panel belong to another user, that is why.", "The queue worker and the scheduler of the panel have to run. The panel itself needs them too."]],
+  ["h", "Get byp"],
+  ["p", "`byp` is a small program that installs, checks, updates and undoes extensions. This line fetches it from the releases on GitHub, checks the download, finds your panel and opens a menu."],
+  ["line", "curl -fsSL https://github.com/byteprinthq/byteprint/releases/latest/download/install.sh | sh"],
+  ["p", "How your panel looks stays the same. In the admin area there is a new section, Byteprint, that shows what is installed and what changed."],
+  ["h", "Install an extension"],
+  ["p", "By its name, or with the address of its page on GitHub. Both do the same."],
+  ["line", "byp install market"],
+  ["line", "byp install https://github.com/byteprinthq/market"],
+  ["p", "You see what happens: the package is checked, a restore point is saved, the extension is installed, and `byp` looks whether the panel still answers. If not, everything goes back to how it was before."],
+  ["p", "Want to look first? With `--dry-run` it checks and changes nothing."],
+  ["h", "Several at once"],
+  ["p", "A kit brings extensions that belong together. It installs completely or not at all, and one `byp undo` takes all of it back."],
+  ["line", "byp kit starter"],
+  ["line", "byp kit minecraft"],
+  ["h", "Update, pause, remove, go back"],
+  ["table", [["You want", "You type"], ["The newest versions", "`byp update`"], ["An extension paused", "`byp off market`"], ["It back on", "`byp on market`"], ["The last change gone", "`byp undo`"], ["An extension taken out", "`byp remove market`"], ["To know what is wrong", "`byp doctor`"]]],
+  ["h", "Without byp"],
+  ["p", "The panel can install an extension by itself. Take the `.byp` file from the newest release on GitHub, change its ending to `.pteroext` and upload it under Admin, Extensions. The panel then does not check whether it still runs afterwards, and there is no restore point."],
+  ["h", "If the panel stays empty"],
+  ["p", "`byp doctor --find` finds the extension that causes it and turns it off. When it has to work again right now, `byp off --all` turns all of them off, and `byp on --all` brings them back later."]
+ ],
+ "qa": [
+  ["Does this work on Pterodactyl v1?", "No. The extensions are made for panel 2.0 and newer."],
+  ["Which Linux does it run on?", "It was tried on Debian, Ubuntu, AlmaLinux, Rocky Linux and Alpine, with the panel on the machine, in Docker and in Podman. A machine where SELinux is on was not tried."],
+  ["What does byp send out?", "Nothing about you. It connects to the address you install from, to the extension list you chose, to GitHub for extensions from there, and to npm when you build an extension with packages."],
+  ["Is it safe to install any extension?", "Extensions are programs and can read everything the panel can. `byp` finds mistakes, not bad intentions. Install only from people you trust."]
+ ]
+}

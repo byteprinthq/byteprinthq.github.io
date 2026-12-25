@@ -1,0 +1,36 @@
+{
+ "name": "Erweiterungen auf Pterodactyl v2 installieren",
+ "title": "Pterodactyl v2: Erweiterungen mit einer Zeile installieren",
+ "description": "Erweiterungen auf Pterodactyl v2 Schritt für Schritt installieren, mit Wiederherstellungspunkt und Weg zurück: mit byp unter Linux oder Docker oder von Hand im Panel.",
+ "line": "Eine Zeile fürs Werkzeug, eine je Erweiterung, eine zurück",
+ "blocks": [
+  ["h", "Was du brauchst"],
+  ["list", ["Ein Panel von Pterodactyl 2.0 oder neuer. Auf einem Panel v1 sagt `byp` das und ändert nichts.", "Die Linux-Maschine, auf der das Panel liegt, direkt installiert oder in Docker, und einen Zugang als root. Die Dateien des Panels gehören einem anderen Benutzer, deshalb.", "Der Queue Worker und der Scheduler des Panels müssen laufen. Das Panel selbst braucht sie auch."]],
+  ["h", "Hol dir byp"],
+  ["p", "`byp` ist ein kleines Programm, das Erweiterungen installiert, prüft, aktualisiert und zurücknimmt. Diese Zeile holt es aus den Releases auf GitHub, prüft den Download, findet dein Panel und öffnet ein Menü."],
+  ["line", "curl -fsSL https://github.com/byteprinthq/byteprint/releases/latest/download/install.sh | sh"],
+  ["p", "Das Aussehen deines Panels bleibt gleich. Im Adminbereich gibt es einen neuen Abschnitt, Byteprint, der zeigt, was installiert ist und was sich geändert hat."],
+  ["h", "Installiere eine Erweiterung"],
+  ["p", "Mit ihrem Namen oder mit der Adresse ihrer Seite auf GitHub. Beides tut dasselbe."],
+  ["line", "byp install market"],
+  ["line", "byp install https://github.com/byteprinthq/market"],
+  ["p", "Du siehst, was passiert: Das Paket wird geprüft, ein Wiederherstellungspunkt gespeichert, die Erweiterung installiert, und `byp` sieht nach, ob das Panel noch antwortet. Wenn nicht, wird alles wieder so, wie es vorher war."],
+  ["p", "Willst du erst nachsehen? Mit `--dry-run` prüft es und ändert nichts."],
+  ["h", "Mehrere auf einmal"],
+  ["p", "Ein Kit bringt Erweiterungen, die zusammengehören. Es wird ganz installiert oder gar nicht, und ein `byp undo` nimmt alles zurück."],
+  ["line", "byp kit starter"],
+  ["line", "byp kit minecraft"],
+  ["h", "Aktualisieren, pausieren, entfernen, zurückgehen"],
+  ["table", [["Du willst", "Du tippst"], ["Die neuesten Versionen", "`byp update`"], ["Eine Erweiterung pausieren", "`byp off market`"], ["Sie wieder einschalten", "`byp on market`"], ["Die letzte Änderung loswerden", "`byp undo`"], ["Eine Erweiterung herausnehmen", "`byp remove market`"], ["Wissen, was nicht stimmt", "`byp doctor`"]]],
+  ["h", "Ohne byp"],
+  ["p", "Das Panel kann eine Erweiterung selbst installieren. Nimm die `.byp`-Datei aus dem neuesten Release auf GitHub, ändere ihre Endung in `.pteroext` und lade sie unter Admin, Extensions hoch. Das Panel prüft danach nicht, ob es noch läuft, und einen Wiederherstellungspunkt gibt es nicht."],
+  ["h", "Wenn das Panel leer bleibt"],
+  ["p", "`byp doctor --find` findet die Erweiterung, an der es liegt, und schaltet sie aus. Muss es sofort wieder laufen, schaltet `byp off --all` alle aus, und `byp on --all` holt sie später zurück."]
+ ],
+ "qa": [
+  ["Funktioniert das auf Pterodactyl v1?", "Nein. Die Erweiterungen sind für Panel 2.0 und neuer gemacht."],
+  ["Auf welchem Linux läuft es?", "Ausprobiert wurde es auf Debian, Ubuntu, AlmaLinux, Rocky Linux und Alpine, mit dem Panel direkt auf der Maschine, in Docker und in Podman. Eine Maschine mit eingeschaltetem SELinux wurde nicht ausprobiert."],
+  ["Was schickt byp hinaus?", "Nichts über dich. Es verbindet sich mit der Adresse, von der du installierst, mit der Erweiterungsliste, die du gewählt hast, mit GitHub für Erweiterungen von dort und mit npm, wenn du eine Erweiterung mit Paketen baust."],
+  ["Kann ich jede Erweiterung bedenkenlos installieren?", "Erweiterungen sind Programme und können alles lesen, was das Panel lesen kann. `byp` findet Fehler, keine bösen Absichten. Installiere nur von Leuten, denen du vertraust."]
+ ]
+}

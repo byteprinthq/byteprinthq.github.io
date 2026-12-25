@@ -1,0 +1,14 @@
+{
+ "title": "Install Minecraft plugins and mods in Pterodactyl: Market",
+ "description": "Plugin and mod installer for Pterodactyl v2. Search Modrinth, Hangar, SpigotMC, uMod and CurseForge, install modpacks, update, and take a change back.",
+ "line": "Install plugins, mods and modpacks from inside the panel",
+ "problem": ["Adding a plugin by hand means finding the right version, downloading a jar, uploading it, and hoping it fits. With a modpack it takes an evening.", "Market puts a page on the server where you search several sources at once. It reads the software and version of the server first and shows what fits. Before anything is written you see which files come, what else they need and what would be replaced."],
+ "qa": [
+  ["Where do the plugins and mods come from?", "From Modrinth, Hangar and SpigotMC, from uMod for Rust and from Thunderstore for Valheim. CurseForge appears once the owner of the panel enters a key of their own."],
+  ["Can I take back an update that broke my server?", "Yes. The old files wait in the folder `.market` of the server, and every change can be taken back for 14 days, also a whole modpack. The owner can change the number of days."],
+  ["Does it install modpacks?", "Yes, `.mrpack` packs from Modrinth. The pack is read first and nothing changes until you decide about a backup and about mods that are already there. Packs of CurseForge are not installed."],
+  ["Does it see plugins I uploaded myself?", "Yes. It lists every file in the folders and recognises those that Modrinth or Hangar know by their checksum. You can update them, switch them off or remove them."],
+  ["Can the owner of the panel limit what people install?", "Yes: which sources are open, how many files a server may have, how large a file may be, and which projects are blocked."]
+ ],
+ "limits": ["It does not change the server software. When a modpack needs another one, it says so.", "SpigotMC names no checksums and only rough versions. Paid projects are only links.", "CurseForge was built from its documentation and tested with pretended answers, not with a real key.", "Settings that a plugin wrote itself stay as they are when you take a change back.", "Thunderstore packages that bring more than plugins have to be installed by hand."]
+}

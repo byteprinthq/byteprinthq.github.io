@@ -1,0 +1,35 @@
+{
+ "title": "Pterodactyl 配置编辑器：server.properties 等",
+ "description": "Pterodactyl v2 的配置文件编辑器：把 Minecraft、Rust、ARK、Palworld 的 server.properties 等配置变成清楚的表单，并保留旧版本。",
+ "line": "用表单修改 server.properties 和游戏配置文件",
+ "problem": [
+  "你只想改一项设置，打开的却是一个长长的文本文件，有一半的行看不懂。写错一个字符，服务器就启动不了，而原来写的是什么已经找不回来了。",
+  "Config 会找到服务器的配置文件，用表单显示，配上易懂的名称、简短的说明和默认值。保存之前你能看到每一处改动。每次都会保留原来的文件，随时可以退回去。"
+ ],
+ "qa": [
+  ["支持哪些游戏？", "Minecraft Java 和 Bedrock、Palworld、ARK: Survival Evolved、Valheim、Rust、Counter-Strike 2、Garry's Mod、Terraria、Satisfactory、Factorio、Project Zomboid，以及 FiveM 或 RedM。面板管理员可以用一个小 JSON 文件添加其他游戏。"],
+  ["能退回到文件以前的版本吗？", "能。每次保存前的文件都会保留，默认每个文件留 20 个版本。退回之前你会看到会改变什么。"],
+  ["会弄丢我在文件里写的注释吗？", "不会。只写入你改过的值。注释、顺序、空行和不认识的设置都保持原样。"],
+  ["能改 Minecraft 服务器的 MOTD 和图标吗？", "能。服务器列表的文字有颜色按钮和预览，任何图片都会变成 64 x 64 的图标。"],
+  ["能不让别人改端口吗？", "能。管理员可以锁定端口、玩家人数等设置，并写明原因。锁定在表单里对管理员以外的所有人有效。"]
+ ],
+ "limits": [
+  "锁定对面板的文本编辑器和 SFTP 无效。",
+  "表单解释了最常用的设置。其他设置按游戏里的名称显示，没有说明。",
+  "超过 1 MB 的文件不会打开。",
+  "Project Zomboid 的 `SandboxVars.lua` 是程序，不是配置文件，所以不显示。",
+  "有些游戏会自己写配置文件，保存之前必须先停服。",
+  "很多设置要重启后才生效。页面会告诉你，并提供重启按钮。"
+ ],
+ "short": "把游戏服务器的配置文件变成清楚的表单，支持 Minecraft、Rust、ARK、Palworld 等。",
+ "features": {
+  "Change a setting without the file": ["不碰文件就能改设置", "改过的值会标出来，“撤销”可以还原，“默认”会填入游戏自己的值。底部的提示条会显示还有几处没保存。"],
+  "Find a setting": ["查找设置", "搜索会查找所有文件里的所有设置。"],
+  "See what will change before you save": ["保存前看会改什么", "列表显示修改前后的值，需要时也能看文件里的行。运行中的服务器有很多设置要重启后才生效，页面会告诉你，并提供重启按钮。"],
+  "Go back to an earlier version": ["退回以前的版本", "每次保存都会留下原来的文件。"],
+  "Fill the form with a preset": ["用预设填写表单", ""],
+  "The message and the icon of the server list": ["服务器列表的文字和图标", "颜色和样式都是按钮，预览会显示效果。任何图片都会变成 64 x 64 的图标。"],
+  "Lock a setting for everybody": ["为所有人锁定设置", "面板管理员在“管理”的 Config 里选择设置，并写明原因。"],
+  "Choose how many versions are kept": ["选择保留多少个版本", ""]
+ }
+}

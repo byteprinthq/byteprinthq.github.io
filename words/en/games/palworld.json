@@ -1,0 +1,30 @@
+{
+ "title": "Palworld server on Pterodactyl v2: settings, saves, players",
+ "description": "Tools for a Palworld server on Pterodactyl v2: PalWorldSettings.ini as a form, switch and copy saves, wipes by plan, players, kick and ban.",
+ "line": "PalWorldSettings.ini as a form, saves with a way back",
+ "problem": [
+  "Palworld keeps its settings in one very long line of `PalWorldSettings.ini`. A missing bracket, and the server starts with the defaults.",
+  "Config shows that line as a form with plain names. Saves looks after the worlds, and Players after the people."
+ ],
+ "helps": {
+  "config": "`PalWorldSettings.ini` as a form: groups, plain names, the usual value, and the file as it was before each save.",
+  "saves": "See, copy, switch, download and upload saves. Wipe the whole save or only the players, by hand or by plan.",
+  "players": "Who is online with name and id. Message, kick, ban and unban through the console."
+ },
+ "qa": [
+  [
+   "How do I change the Palworld settings on Pterodactyl?",
+   "Install Config and open it on the server. You see every change before you save, and one press shows what going back would do."
+  ],
+  [
+   "Can I move my Palworld save to the server?",
+   "Yes. Saves takes a `.zip` or `.tar.gz` and checks it before it is unpacked."
+  ]
+ ],
+ "limits": [
+  "A game may read its settings file only when it starts, or write it when it stops. The page says when a restart is needed.",
+  "Where Palworld keeps its saves was taken from guides of hosts.",
+  "Saves was tried on a real panel and node with made-up files in the documented places, not with a real server of this game. Look at your list of saves before the first wipe.",
+  "Players was built from documents and tried against pretended servers of this game, not against a real one. When an answer looks different from what is documented, the page shows the lines as they came."
+ ]
+}

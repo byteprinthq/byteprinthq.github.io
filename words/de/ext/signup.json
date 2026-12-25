@@ -1,0 +1,93 @@
+{
+ "title": "Pterodactyl Registrierung mit Einladungen: Sign-up",
+ "description": "Registrierung für Pterodactyl v2. Leute legen ihr Konto selbst an, offen, mit Einladung, von bestimmten E-Mail-Domains oder nachdem du ihrer Anfrage zugestimmt hast.",
+ "line": "Registrierung mit Einladung, Freigabe und E-Mail-Prüfung",
+ "problem": [
+  "Jede neue Person auf deinem Panel macht dir Arbeit: Jemand schreibt, du öffnest den Adminbereich, tippst Name und Adresse ein und schickst die Daten zurück. Bei einer Schulklasse oder einer Community dauert das einen ganzen Abend.",
+  "Sign-up setzt einen Link auf die Anmeldeseite. Die Leute füllen ein Formular aus und bestätigen ihre E-Mail-Adresse, und erst dann gibt es ein Konto. Du entscheidest, wer dazukommen darf, stellst bis zu zehn eigene Fragen und sagst zu jeder Anfrage Ja oder Nein."
+ ],
+ "qa": [
+  [
+   "Kann ich jedes neue Konto selbst freigeben?",
+   "Ja, so ist es am Anfang eingestellt. Du siehst die Antworten jeder Person und lässt sie herein oder lehnst ab, auf Wunsch mit einem Grund. In beiden Fällen geht eine E-Mail hinaus."
+  ],
+  [
+   "Kann ich die Registrierung auf Einladungen oder die Domain einer Schule beschränken?",
+   "Ja. Du kannst Einladungscodes und Links mit einer Zahl von Nutzungen und einem letzten Tag anlegen oder nur bestimmte E-Mail-Domains erlauben. Eine Einladung funktioniert bei jeder Einstellung außer „Niemand“."
+  ],
+  [
+   "Bekommt ein neuer Nutzer sofort einen Server?",
+   "Nur, wenn du es einschaltest. Dann entsteht der erste Server aus einem Egg deiner Wahl, mit deinen Werten für Arbeitsspeicher, Festplatte und CPU, einer pro Person und mit einer Grenze für alle zusammen."
+  ],
+  [
+   "Wie hält es Roboter und Wegwerfadressen fern?",
+   "Es begrenzt die Registrierungen pro Verbindung und sperrt eine Liste von Domains für Wegwerfadressen, die du ändern kannst. Cloudflare Turnstile oder hCaptcha lassen sich mit deinen eigenen Schlüsseln dazunehmen."
+  ],
+  [
+   "Kann jemand über das Formular Administrator werden?",
+   "Nein. Das Formular kann nie etwas anderes setzen als die Felder, die man sieht."
+  ]
+ ],
+ "limits": [
+  "Das Panel muss E-Mails verschicken können, und sein Queue Worker muss laufen, sonst bekommt niemand einen Link. Du kannst die Leute dann selbst hereinlassen.",
+  "Das Formular sagt, wenn ein Benutzername vergeben ist. Benutzernamen lassen sich also durch Probieren herausfinden, innerhalb der Grenzen.",
+  "Ein Egg, das einen Wert ohne Vorgabe braucht, lässt sich nicht für den ersten Server benutzen. Die Seite sagt es dir.",
+  "Hinter einem Proxy muss das Panel ihn kennen (`TRUSTED_PROXIES`), sonst zählen alle als eine Verbindung.",
+  "Entferne es, während es eingeschaltet ist. Schaltest du es vorher aus, bleiben seine zwei Tabellen zurück."
+ ],
+ "short": "Leute legen ihr Konto selbst an: offen, mit einer Einladung, von bestimmten E-Mail-Domains oder nachdem ein Administrator zugestimmt hat.",
+ "features": {
+  "Start from the sign-in page": [
+   "Auf der Anmeldeseite anfangen",
+   "Ein Link unter dem Formular führt zur Registrierung."
+  ],
+  "Fill in the form": [
+   "Das Formular ausfüllen",
+   "Das Formular steht am selben Platz und sieht aus wie das zum Anmelden, mit deinen eigenen Fragen."
+  ],
+  "Join with an invite": [
+   "Mit einer Einladung dazukommen",
+   "Der Link einer Einladung trägt den Code von selbst ein."
+  ],
+  "Answer requests": [
+   "Anfragen beantworten",
+   "Jede Anfrage zeigt die Antworten. Lass die Person herein oder lehne ab."
+  ],
+  "Refuse with a reason": [
+   "Mit einem Grund ablehnen",
+   ""
+  ],
+  "Let in somebody who did not confirm": [
+   "Jemanden hereinlassen, der nicht bestätigt hat",
+   "Unter „Nicht bestätigt“ kannst du eine Person selbst hereinlassen."
+  ],
+  "See the invites": [
+   "Die Einladungen sehen",
+   "Bei jeder steht, wie oft sie benutzt wurde und bis wann sie funktioniert."
+  ],
+  "Make an invite": [
+   "Eine Einladung anlegen",
+   ""
+  ],
+  "Say who may join": [
+   "Sagen, wer dazukommen darf",
+   "Fünf Möglichkeiten, von niemand bis alle."
+  ],
+  "Ask your own questions": [
+   "Eigene Fragen stellen",
+   "Eine Textzeile, eine Auswahl oder ein Kästchen zum Zustimmen."
+  ],
+  "Choose what happens after joining": [
+   "Wählen, was nach der Registrierung passiert",
+   "Ein Begrüßungstext und ein erster Server, wenn du ihn einschaltest."
+  ],
+  "Set the protection": [
+   "Den Schutz einstellen",
+   ""
+  ],
+  "Greet the new person": [
+   "Die neue Person begrüßen",
+   "Der Begrüßungstext steht über den Servern, bis er geschlossen wird."
+  ]
+ }
+}

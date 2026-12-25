@@ -1,0 +1,70 @@
+{
+ "title": "Gestor de bases de datos MySQL y MariaDB para Pterodactyl",
+ "description": "Gestor de bases de datos para Pterodactyl v2: mira tablas de MySQL y MariaDB, cambia filas, ejecuta SQL e importa, exporta y copia bases dentro del panel.",
+ "line": "Mira tablas, ejecuta SQL, importa y exporta en el panel",
+ "problem": [
+  "Un plugin guarda sus datos en una base de datos, y tienes que corregir un valor de un jugador. El panel te da una dirección y una contraseña, pero ninguna forma de mirar dentro. Así que montas otro programa para una sola fila.",
+  "Databases muestra las tablas en el panel. Buscas una fila, la cambias, ves lo viejo y lo nuevo uno al lado del otro y puedes deshacerlo durante 15 segundos. También puedes ejecutar tu propio SQL, importar y exportar archivos, copiar una base de datos en otra del mismo servidor o vaciarla."
+ ],
+ "qa": [
+  [
+   "¿Puedo importar un archivo SQL en mi base de datos?",
+   "Sí, `.sql` y `.sql.gz`, de entrada hasta 512 MiB. Antes de empezar, la página dice qué tablas reemplaza, borra o amplía el archivo."
+  ],
+  [
+   "¿Sigo necesitando phpMyAdmin?",
+   "No para lo que hace esta página. Si tienes tu propio phpMyAdmin, puedes configurar un botón que lo abre con un clic, y ninguna contraseña pasa por el navegador."
+  ],
+  [
+   "¿Qué me protege de una sentencia equivocada?",
+   "Las sentencias que cambian o borran algo dicen a qué van a afectar y esperan tu sí. Después de cambiar una fila puedes deshacerlo durante 15 segundos, cuando eso se puede garantizar."
+  ],
+  [
+   "¿En qué formatos puedo exportar?",
+   "`.sql` o `.csv`, la base de datos entera o las tablas que elijas, comprimido si quieres. Las vistas, los triggers, los procedimientos y las funciones van incluidos."
+  ],
+  [
+   "¿Pueden mis ayudantes ver la base de datos sin cambiarla?",
+   "Sí. Los subusuarios tienen seis permisos propios, y ver está separado de cambiar. Cada uno necesita también el permiso del panel para listar bases de datos."
+  ]
+ ],
+ "limits": [
+  "Funciona con MySQL y MariaDB. Los archivos de PostgreSQL y SQLite no se leen.",
+  "El panel tiene que poder llegar al host de bases de datos, y la base de datos tiene que aceptar conexiones desde la dirección del panel.",
+  "Las tablas sin clave primaria se pueden leer, pero no cambiar fila por fila.",
+  "Una importación que se para a medias deja puesto lo que iba antes de la línea que nombra.",
+  "Mientras corre una exportación el juego puede seguir escribiendo, así que las tablas pueden diferir en esos momentos.",
+  "Los valores de más de 1 MiB se pueden exportar, pero no editar en la página."
+ ],
+ "short": "Trabaja con las bases de datos de un servidor en el panel: mira tablas, cambia filas, ejecuta SQL, importa, exporta y copia.",
+ "features": {
+  "Open the tools": [
+   "Abre las herramientas",
+   "La página Bases de datos de un servidor recibe un botón que lleva hasta aquí."
+  ],
+  "Find and change rows": [
+   "Encuentra y cambia filas",
+   "Busca en una columna o en todas. Un clic abre una fila para cambiarla o borrarla."
+  ],
+  "See how a table is built": [
+   "Mira cómo está hecha una tabla",
+   ""
+  ],
+  "Run your own SQL": [
+   "Ejecuta tu propio SQL",
+   "Una sentencia que borra algo dice a qué afecta y espera tu sí."
+  ],
+  "Export and import": [
+   "Exporta e importa",
+   "Una exportación se puede descargar en cuanto termina. Antes de empezar una importación, la página dice qué tablas reemplaza el archivo."
+  ],
+  "Copy or empty a database": [
+   "Copia o vacía una base de datos",
+   "Para vaciarla se pide el nombre de la base de datos."
+  ],
+  "Switch parts off for the panel": [
+   "Desactiva partes para el panel",
+   ""
+  ]
+ }
+}

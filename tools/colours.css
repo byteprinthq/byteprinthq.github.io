@@ -1,0 +1,216 @@
+[data-scene='blocks'] {
+    --w-sky: var(--world-blocks-sky, #7fb0d2);
+    --w-near: var(--world-blocks-near, #1e3a3c);
+    --w-sun: var(--world-blocks-sun, #ffe3a0);
+    --w-life: var(--world-blocks-life, #7dbb6a);
+    --w-lamp: var(--world-blocks-lamp, #ffd07a);
+}
+[data-scene='fjord'] {
+    --w-sky: var(--world-fjord-sky, #6f86b8);
+    --w-near: var(--world-fjord-near, #141f38);
+    --w-sun: var(--world-fjord-sun, #fbe9d2);
+    --w-life: var(--world-fjord-life, #7fc4b4);
+    --w-lamp: var(--world-fjord-lamp, #ffc06b);
+}
+[data-scene='wastes'] {
+    --w-sky: var(--world-wastes-sky, #d99b6c);
+    --w-near: var(--world-wastes-near, #3a1f28);
+    --w-sun: var(--world-wastes-sun, #ffe0a8);
+    --w-life: var(--world-wastes-life, #b8a05a);
+    --w-lamp: var(--world-wastes-lamp, #ffd98a);
+}
+[data-scene='city'] {
+    --w-sky: var(--world-city-sky, #5f5492);
+    --w-near: var(--world-city-near, #17162f);
+    --w-sun: var(--world-city-sun, #ffb38a);
+    --w-life: var(--world-city-life, #f5827a);
+    --w-lamp: var(--world-city-lamp, #ffd98a);
+}
+[data-scene='jungle'] {
+    --w-sky: var(--world-jungle-sky, #8abb9f);
+    --w-near: var(--world-jungle-near, #0f2c2c);
+    --w-sun: var(--world-jungle-sun, #fff0b8);
+    --w-life: var(--world-jungle-life, #74b866);
+    --w-lamp: var(--world-jungle-lamp, #f59a62);
+}
+[data-scene='orbit'] {
+    --w-sky: var(--world-orbit-sky, #23264a);
+    --w-near: var(--world-orbit-near, #4d5079);
+    --w-sun: var(--world-orbit-sun, #ffe6bd);
+    --w-life: var(--world-orbit-life, #6fa8d8);
+    --w-lamp: var(--world-orbit-lamp, #ffc06b);
+}
+[data-scene='cavern'] {
+    --w-sky: var(--world-cavern-sky, #443867);
+    --w-near: var(--world-cavern-near, #151329);
+    --w-sun: var(--world-cavern-sun, #d8f0ff);
+    --w-life: var(--world-cavern-life, #6fd0c8);
+    --w-lamp: var(--world-cavern-lamp, #ffb86b);
+}
+[data-scene='works'] {
+    --w-sky: var(--world-works-sky, #c49c8a);
+    --w-near: var(--world-works-near, #2b2530);
+    --w-sun: var(--world-works-sun, #ffe2b0);
+    --w-life: var(--world-works-life, #e0784f);
+    --w-lamp: var(--world-works-lamp, #ffd07a);
+}
+[data-scene='signal'] {
+    --w-sky: var(--world-signal-sky, #2a4060);
+    --w-near: var(--world-signal-near, #101b2d);
+    --w-sun: var(--world-signal-sun, #fff0cc);
+    --w-life: var(--world-signal-life, #5cc4b0);
+    --w-lamp: var(--world-signal-lamp, #ffbf66);
+}
+[data-scene='circuit'] {
+    --w-sky: var(--world-circuit-sky, #8cb8d8);
+    --w-near: var(--world-circuit-near, #262b40);
+    --w-sun: var(--world-circuit-sun, #fff2d6);
+    --w-life: var(--world-circuit-life, #6fae72);
+    --w-lamp: var(--world-circuit-lamp, #f5806a);
+}
+[data-scene='isle'] {
+    --w-sky: var(--world-isle-sky, #8fcfd6);
+    --w-near: var(--world-isle-near, #103a44);
+    --w-sun: var(--world-isle-sun, #fff0c0);
+    --w-life: var(--world-isle-life, #5cb893);
+    --w-lamp: var(--world-isle-lamp, #ff9d66);
+}
+[data-scene='meadow'] {
+    --w-sky: var(--world-meadow-sky, #9fd6ea);
+    --w-near: var(--world-meadow-near, #2c4a4e);
+    --w-sun: var(--world-meadow-sun, #fff4cf);
+    --w-life: var(--world-meadow-life, #7fc56c);
+    --w-lamp: var(--world-meadow-lamp, #ff9f80);
+}
+[data-scene='skyland'] {
+    --w-sky: var(--world-skyland-sky, #93b8ee);
+    --w-near: var(--world-skyland-near, #343159);
+    --w-sun: var(--world-skyland-sun, #fff6e2);
+    --w-life: var(--world-skyland-life, #79c790);
+    --w-lamp: var(--world-skyland-lamp, #ffcf73);
+}
+[data-scene='keep'] {
+    --w-sky: var(--world-keep-sky, #c3b7cf);
+    --w-near: var(--world-keep-near, #2b2440);
+    --w-sun: var(--world-keep-sun, #fff0d2);
+    --w-life: var(--world-keep-life, #c2524f);
+    --w-lamp: var(--world-keep-lamp, #ffc768);
+}
+[data-scene='farm'] {
+    --w-sky: var(--world-farm-sky, #f0bd84);
+    --w-near: var(--world-farm-near, #40302b);
+    --w-sun: var(--world-farm-sun, #fff0c2);
+    --w-life: var(--world-farm-life, #9fae52);
+    --w-lamp: var(--world-farm-lamp, #ffd073);
+}
+[data-scene='route'] {
+    --w-sky: var(--world-route-sky, #ee9d86);
+    --w-near: var(--world-route-near, #241f3d);
+    --w-sun: var(--world-route-sun, #ffe9c4);
+    --w-life: var(--world-route-life, #e2574f);
+    --w-lamp: var(--world-route-lamp, #ffd98a);
+}
+[data-scene='outpost'] {
+    --w-sky: var(--world-outpost-sky, #d8bd96);
+    --w-near: var(--world-outpost-near, #2c2c30);
+    --w-sun: var(--world-outpost-sun, #fff2d0);
+    --w-life: var(--world-outpost-life, #d0673f);
+    --w-lamp: var(--world-outpost-lamp, #ffd98a);
+}
+[data-scene='deadtown'] {
+    --w-sky: var(--world-deadtown-sky, #93a08a);
+    --w-near: var(--world-deadtown-near, #151c1d);
+    --w-sun: var(--world-deadtown-sun, #eef0cf);
+    --w-life: var(--world-deadtown-life, #a65a42);
+    --w-lamp: var(--world-deadtown-lamp, #ffb547);
+}
+[data-scene='haunt'] {
+    --w-sky: var(--world-haunt-sky, #585a86);
+    --w-near: var(--world-haunt-near, #0f0e1c);
+    --w-sun: var(--world-haunt-sun, #ece7cf);
+    --w-life: var(--world-haunt-life, #8f9fc4);
+    --w-lamp: var(--world-haunt-lamp, #ffb450);
+}
+[data-scene='avenue'] {
+    --w-sky: var(--world-avenue-sky, #54407f);
+    --w-near: var(--world-avenue-near, #131029);
+    --w-sun: var(--world-avenue-sun, #ffe1ea);
+    --w-life: var(--world-avenue-life, #ff7a9e);
+    --w-lamp: var(--world-avenue-lamp, #8fe3f2);
+}
+[data-scene='reef'] {
+    --w-sky: var(--world-reef-sky, #3f9fb4);
+    --w-near: var(--world-reef-near, #08293f);
+    --w-sun: var(--world-reef-sun, #e6fbf2);
+    --w-life: var(--world-reef-life, #ee7f72);
+    --w-lamp: var(--world-reef-lamp, #ffcb74);
+}
+[data-scene='tinker'] {
+    --w-sky: var(--world-tinker-sky, #a9cbe4);
+    --w-near: var(--world-tinker-near, #343d63);
+    --w-sun: var(--world-tinker-sun, #fff8e4);
+    --w-life: var(--world-tinker-life, #ef7a5c);
+    --w-lamp: var(--world-tinker-lamp, #ffcf5a);
+}
+[data-scene='harbour'] {
+    --w-sky: var(--world-harbour-sky, #a5bfcf);
+    --w-near: var(--world-harbour-near, #1b2e44);
+    --w-sun: var(--world-harbour-sun, #fff3da);
+    --w-life: var(--world-harbour-life, #d96b55);
+    --w-lamp: var(--world-harbour-lamp, #ffcb78);
+}
+@media (prefers-reduced-motion: no-preference) {
+    :root:not([data-roost-motion='none']) .roost-world [data-move] {
+        animation: var(--moves) paused;
+        transform-box: fill-box;
+        transform-origin: center;
+    }
+}
+[data-move='drift'] {
+    --moves: world-drift 46s ease-in-out infinite alternate;
+}
+@keyframes world-drift {
+    to { translate: 34px; }
+}
+[data-move='bob'] {
+    --moves: world-bob 6s ease-in-out infinite alternate;
+}
+@keyframes world-bob {
+    to { translate: 0 -4px; }
+}
+[data-move='blink'] {
+    --moves: world-blink 4.5s ease-in-out infinite alternate;
+}
+@keyframes world-blink {
+    to { opacity: 0.4; }
+}
+[data-move='fly'] {
+    --moves: world-fly 14s ease-in-out infinite alternate;
+}
+@keyframes world-fly {
+    to { translate: 22px -7px; }
+}
+[data-move='ride'] {
+    --moves: world-ride 110s linear infinite;
+}
+@keyframes world-ride {
+    49.99% { translate: calc(var(--wide) * 1px); } 50% { translate: calc(var(--wide) * -1px); }
+}
+[data-move='rise'] {
+    --moves: world-rise 11s linear infinite;
+}
+@keyframes world-rise {
+    80% { translate: 0 -52px; opacity: 0; } 81% { translate: 0 18px; opacity: 0; }
+}
+[data-move='sway'] {
+    --moves: world-sway 7s ease-in-out infinite alternate;
+}
+@keyframes world-sway {
+    to { translate: 5px; }
+}
+[data-move='turn'] {
+    --moves: world-turn 48s linear infinite;
+}
+@keyframes world-turn {
+    to { rotate: 360deg; }
+}

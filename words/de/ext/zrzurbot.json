@@ -1,0 +1,94 @@
+{
+ "title": "Chat-Bot für Pterodactyl-Server: Zrzur Bot",
+ "description": "Chat-Bot für Pterodactyl v2. Starte, stoppe und beobachte deine Gameserver in Zrzur, mit Befehlen, Knöpfen, Live-Karten und einer Nachricht bei einem Absturz.",
+ "line": "Gameserver aus dem Chat steuern, mit Meldungen und Live-Karten",
+ "problem": [
+  "Der Server stürzt ab, während du unterwegs bist, und du erfährst es, wenn dir die Spieler schreiben. Dann meldest du dich am Handy im Panel an, suchst den richtigen Server und drückst auf Start, nur um zu sehen, ob er läuft.",
+  "Zrzur Bot bringt das Panel in deinen Zrzur-Chatserver. Leute verbinden ihr Panel-Konto, sehen ihre Server und starten oder stoppen sie mit Knöpfen, auch ein Neustart geht. Karten in einem Kanal zeigen den Zustand, und Nachrichten melden, wenn ein Server ausgefallen, ein Backup fehlgeschlagen oder eine Festplatte fast voll ist."
+ ],
+ "qa": [
+  [
+   "Was kann ich aus dem Chat heraus tun?",
+   "Deine Server und ihre Auslastung sehen, sie starten, stoppen und neu starten, die Konsole lesen oder einen Befehl senden, ein Backup machen und einen Zeitplan ausführen. Bei Servern von Minecraft Java siehst du auch, wer spielt."
+  ],
+  [
+   "Kann jeder im Chat meine Server steuern?",
+   "Nein. Im Chat kann jemand höchstens das, was er im Panel kann, und das wird bei jeder einzelnen Benutzung nachgesehen. Du kannst jeden Befehl auch auf Rollen und Kanäle beschränken."
+  ],
+  [
+   "Sagt er mir, wenn ein Server abstürzt?",
+   "Ja, in den Kanälen, die du wählst, und auch, wenn der Server wieder läuft, seine Node nicht antwortet oder ein Backup fehlgeschlagen ist. Ein Server, den Wings innerhalb einer Minute wieder startet, wird vielleicht nicht gemeldet."
+  ],
+  [
+   "Brauche ich eine öffentliche Adresse für mein Panel?",
+   "Nein. Das Panel öffnet die Verbindung zu Zrzur selbst. Du legst den Bot im Entwicklerportal an, fügst sein Token ein und holst ihn auf deinen Chatserver."
+  ],
+  [
+   "Funktioniert er mit meinem eigenen Zrzur?",
+   "Ja. Schalte „Ich betreibe mein eigenes Zrzur“ ein und gib die Adresse seiner API an. Eine Adresse in deinem eigenen Netz muss einmal auf der Maschine des Panels erlaubt werden."
+  ]
+ ],
+ "limits": [
+  "Wer das Chat-Konto von jemandem übernimmt, kann über den Bot tun, was diese Person darf. Beschränke Aktionen, Kanäle und Rollen auf das, was du brauchst.",
+  "Eine Karte in einem Kanal zeigt Zustand, Auslastung und Spieler jedem, der den Kanal lesen kann, egal welche Rechte er im Panel hat.",
+  "Es gibt einen Bot und einen Chatserver pro Panel.",
+  "Die Spielerliste funktioniert bei Servern von Minecraft Java, die das Panel über ihre Hauptadresse erreicht.",
+  "Knöpfe unter einer privaten Nachricht funktionieren 15 Minuten lang. Danach benutze den Befehl noch einmal.",
+  "Nach Start, Stopp oder Neustart folgt die Nachricht dem Server etwa zehn Sekunden lang. Bei langsameren Servern drücke auf Aktualisieren."
+ ],
+ "short": "Kümmere dich von deinem Zrzur-Chatserver aus um deine Gameserver: Befehle, Knöpfe, Live-Karten und Nachrichten, wenn etwas schiefgeht.",
+ "features": {
+  "Make the bot": [
+   "Den Bot anlegen",
+   "Füge das Token aus dem Entwicklerportal ein. Es wird nie wieder angezeigt."
+  ],
+  "Add it to your chat server": [
+   "Ihn auf deinen Chatserver holen",
+   "Öffne oder kopiere den Einladungslink und wähle dann den Server."
+  ],
+  "Connect your own account": [
+   "Dein eigenes Konto verbinden",
+   "Nach /link im Chat zeigt das Panel, welches Zrzur-Konto anfragt, und will die Zahl aus dem Chat."
+  ],
+  "Choose your notices": [
+   "Deine Benachrichtigungen wählen",
+   "Ein verbundenes Konto wählt, was über Zrzur und was per E-Mail kommt."
+  ],
+  "Allow commands and set limits": [
+   "Befehle erlauben und Grenzen setzen",
+   "Jeder Befehl lässt sich auf Rollen und Kanäle beschränken."
+  ],
+  "Let the bot tell what happens": [
+   "Den Bot melden lassen, was passiert",
+   "Fang mit einem fertigen Paket an oder lege eine Regel an."
+  ],
+  "Choose the events of a rule": [
+   "Die Ereignisse einer Regel wählen",
+   ""
+  ],
+  "Say where and how": [
+   "Sagen, wo und wie",
+   "Kanal, Erwähnung, Ruhezeiten, deine eigenen Worte und eine Vorschau."
+  ],
+  "Keep live cards in channels": [
+   "Live-Karten in Kanälen pflegen",
+   ""
+  ],
+  "Add a card": [
+   "Eine Karte hinzufügen",
+   ""
+  ],
+  "Change how the bot looks": [
+   "Das Aussehen des Bots ändern",
+   ""
+  ],
+  "See the log": [
+   "Das Protokoll sehen",
+   "Befehle aus dem Chat und Nachrichten, mit dem Grund, wenn etwas fehlgeschlagen ist."
+  ],
+  "Set messages for your own server": [
+   "Meldungen für den eigenen Server einstellen",
+   "Besitzer können das, wenn der Administrator es erlaubt."
+  ]
+ }
+}

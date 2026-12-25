@@ -1,0 +1,38 @@
+{
+ "title": "Servidor de Satisfactory en Pterodactyl v2: partidas y ajustes",
+ "description": "Herramientas para un servidor de Satisfactory en Pterodactyl v2: reclámalo, pon contraseñas, mira los ticks por segundo, carga y copia partidas y cambia ajustes por su API.",
+ "line": "Reclama el servidor, vigila la fábrica, conserva cada partida",
+ "problem": [
+  "Un servidor nuevo de Satisfactory hay que reclamarlo desde dentro del juego, y a sus partidas es difícil llegar desde fuera. Cuando va lento, nadie lo ve hasta que se paran las cintas.",
+  "Tools for Satisfactory habla con el servidor a través de la API del propio juego. Lo reclamas desde el panel, ves cómo está, y cada paso arriesgado guarda antes el mundo."
+ ],
+ "helps": {
+  "satisfactorytools": "Reclama el servidor, mira jugadores, nivel y ticks por segundo, guarda, carga, sube y descarga partidas, cambia ajustes y reinicia después de guardar.",
+  "saves": "Copia, renombra, descarga, sube y haz wipe de los archivos de guardado del disco, con vuelta atrás.",
+  "config": "`Game.ini` y `Engine.ini` como formulario con nombres sencillos."
+ },
+ "qa": [
+  [
+   "¿Cómo reclamo un servidor de Satisfactory en Pterodactyl?",
+   "Abre Tools for Satisfactory en el servidor, compara el certificado con la línea de la consola, y da al servidor un nombre y una contraseña de administrador."
+  ],
+  [
+   "¿Puedo subir mi propia partida?",
+   "Sí. La limita el límite de subida del panel, 100 MB en su imagen oficial."
+  ],
+  [
+   "¿Puedo expulsar a un jugador?",
+   "No. La API del juego solo sabe cuántos juegan, no quiénes."
+  ],
+  [
+   "¿Qué pasa antes de cargar o borrar una partida?",
+   "Antes de cargar o de empezar una partida nueva se guarda el mundo en marcha. Antes de borrar o reemplazar una partida el panel trae una copia, que vuelve con un clic."
+  ]
+ ],
+ "limits": [
+  "Los mods solo se listan. Instálalos con el gestor de mods del juego por SFTP.",
+  "La contraseña de administrador se cambia en el juego, no aquí.",
+  "El juego no tiene función de reinicio. Reiniciar es: guardar, y luego el reinicio del panel.",
+  "Saves se probó en un panel y un nodo reales con archivos inventados en los sitios documentados, no con un servidor real de este juego. Mira tu lista de partidas antes del primer wipe."
+ ]
+}

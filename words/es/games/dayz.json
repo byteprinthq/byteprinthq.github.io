@@ -1,0 +1,28 @@
+{
+ "title": "Servidor de DayZ en Pterodactyl v2: wipes, jugadores y bans",
+ "description": "Herramientas para un servidor de DayZ en Pterodactyl v2: haz wipe o copia del storage de una misión con vuelta atrás, y jugadores por BattlEye con kick y ban temporal.",
+ "line": "Haz wipe de una misión y actúa sobre jugadores por BattlEye",
+ "problem": [
+  "DayZ guarda lo que pasó en el mundo en la carpeta `storage_1` de la misión. Borrarla es un wipe, y no hay vuelta atrás.",
+  "Saves la aparta en su lugar, a mano o por plan. Players habla con BattlEye."
+ ],
+ "helps": {
+  "saves": "El storage de cada misión: copiar, descargar, subir y hacer wipe con vuelta atrás.",
+  "players": "Quién está, con nombre, id y ping. Mensaje, expulsar, banear por un tiempo y levantar el ban, y la lista de bans."
+ },
+ "qa": [
+  [
+   "¿Se puede programar un wipe?",
+   "Sí: cada semana, cada dos semanas o cada mes. A un servidor que no se apaga a tiempo nunca se le fuerza."
+  ],
+  [
+   "¿Instala mods de Workshop?",
+   "No. Los mods de DayZ no forman parte de estas extensiones."
+  ]
+ ],
+ "limits": [
+  "BattlEye no va cifrado. Ten el panel y el nodo en redes de confianza.",
+  "Saves se probó en un panel y un nodo reales con archivos inventados en los sitios documentados, no con un servidor real de este juego. Mira tu lista de partidas antes del primer wipe.",
+  "Players se hizo a partir de documentos y se probó contra servidores simulados de este juego, no contra uno real. Cuando una respuesta no es como está documentada, la página muestra las líneas tal como llegaron."
+ ]
+}

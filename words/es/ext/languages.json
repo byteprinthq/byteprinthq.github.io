@@ -1,0 +1,70 @@
+{
+ "title": "Pterodactyl en español: el panel entero en siete idiomas",
+ "description": "Traduce Pterodactyl v2 al español, árabe, alemán, francés, ruso o chino, con el árabe de derecha a izquierda. Puedes cambiar cada texto por el tuyo.",
+ "line": "El panel en siete idiomas, el árabe de derecha a izquierda",
+ "problem": [
+  "El panel lleva sus textos en inglés dentro de su propio código. Los clientes que no leen inglés adivinan los botones, los mensajes de error y los correos que reciben, y luego te preguntan qué significa una palabra del panel.",
+  "Languages traduce el propio panel: inicio de sesión, servidores, cuenta, administración, mensajes de error, registro de actividad y correos. Cada uno elige su idioma en la página de inicio de sesión o en su cuenta. Para el árabe la página se refleja. Si una palabra no te gusta, escribes la tuya."
+ ],
+ "qa": [
+  [
+   "¿Qué idiomas trae?",
+   "Inglés, árabe, alemán, francés, español, ruso y chino simplificado, con unos 2300 textos cada uno. Puedes añadir más con sus dos letras y rellenarlos tú."
+  ],
+  [
+   "¿Funciona Pterodactyl de derecha a izquierda en árabe?",
+   "Sí. La página, los menús, las flechas y las barras se reflejan. La consola, el código, las rutas, las direcciones y los números no."
+  ],
+  [
+   "¿Puedo cambiar una traducción?",
+   "Sí. Busca cualquier texto en Admin, Languages y escribe el tuyo, y vuelve al nuestro con un clic. También puedes exportar un idioma, dar el archivo a un traductor e importarlo de nuevo."
+  ],
+  [
+   "¿Cambia archivos del panel?",
+   "No. Pone un diccionario en la página, y un pequeño script reemplaza los textos conocidos antes de que se pinten. Los nombres de servidores y archivos, y todo lo que hay en la consola, se quedan como están."
+  ],
+  [
+   "¿Pueden los visitantes elegir idioma antes de iniciar sesión?",
+   "Sí, en un pequeño menú de la página de inicio de sesión. La elección pasa a su cuenta cuando entran."
+  ]
+ ],
+ "limits": [
+  "Un texto que la lista no conoce se queda en inglés, y las versiones nuevas del panel traen textos nuevos.",
+  "Las demás extensiones solo hablan los idiomas que traen ellas mismas.",
+  "En las listas largas en las que se puede escribir se busca por sus palabras en inglés.",
+  "Las respuestas de la API a programas y los mensajes para desarrolladores se quedan en inglés.",
+  "Un idioma añadido empieza vacío y muestra sus dos letras en lugar de una bandera.",
+  "Al quitar la extensión se borran tus propios textos. Expórtalos antes."
+ ],
+ "short": "El panel entero en siete idiomas, de derecha a izquierda para el árabe, y cada texto lo puedes cambiar tú.",
+ "features": {
+  "Choose what people see first": [
+   "Elige qué ve la gente primero",
+   "El idioma del panel, lo que ven los visitantes antes de iniciar sesión y qué idiomas se ofrecen. Las cuentas que nunca eligieron idioma se pueden pasar al del panel."
+  ],
+  "Add a language": [
+   "Añade un idioma",
+   "Da sus dos letras. Empieza vacío: tradúcelo aquí, o exporta el archivo, rellénalo e impórtalo."
+  ],
+  "Read every text of a language": [
+   "Lee todos los textos de un idioma",
+   "El texto en inglés está junto a la traducción. Busca, muestra solo los que faltan o los cambiados, exporta e importa."
+  ],
+  "Change a text": [
+   "Cambia un texto",
+   "Pulsa una línea y escribe tus propias palabras."
+  ],
+  "Choose your own language": [
+   "Elige tu propio idioma",
+   "Cada cuenta elige su idioma en la página de la cuenta. Los correos también lo usan."
+  ],
+  "Choose it before signing in": [
+   "Elígelo antes de iniciar sesión",
+   "La página de inicio de sesión tiene un pequeño menú para el idioma."
+  ],
+  "The same panel in German": [
+   "El mismo panel en alemán",
+   ""
+  ]
+ }
+}

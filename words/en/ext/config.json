@@ -1,0 +1,39 @@
+{
+ "title": "Pterodactyl config editor for server.properties and more",
+ "description": "Config editor for Pterodactyl v2: server.properties and other settings files of Minecraft, Rust, ARK and Palworld as clear forms, with earlier versions.",
+ "line": "Edit server.properties and game settings files as a form",
+ "problem": [
+  "You want to change one setting, open a long text file and do not know what half of the lines mean. One wrong character is enough, and the server does not start. What stood there before is gone.",
+  "Config finds the settings files of the server and shows them as a form with plain names, short explanations and the usual value. Before saving you see every change. The file as it was is kept each time, so you can go back to it."
+ ],
+ "qa": [
+  [
+   "Which games does it know?",
+   "Minecraft Java and Bedrock, Palworld, ARK: Survival Evolved, Valheim, Rust, Counter-Strike 2, Garry's Mod, Terraria, Satisfactory, Factorio, Project Zomboid, and FiveM or RedM. The owner of the panel can add other games with a small JSON file."
+  ],
+  [
+   "Can I go back to an earlier version of a file?",
+   "Yes. The file is kept as it was before each save, 20 versions of each file at first. You see what going back would change before you do it."
+  ],
+  [
+   "Will it destroy my comments in the file?",
+   "No. Only the values you change are written. Comments, order, blanks and unknown settings stay as they were."
+  ],
+  [
+   "Can I change the MOTD and icon of my Minecraft server?",
+   "Yes. The text of the server list has buttons for colours and a preview, and any picture becomes the 64 by 64 icon."
+  ],
+  [
+   "Can I stop people from changing the port?",
+   "Yes. The owner can lock settings such as the port or the number of players and give a reason. The lock holds in the form, for everybody but administrators."
+  ]
+ ],
+ "limits": [
+  "A lock does not hold in the text editor of the panel or over SFTP.",
+  "The forms explain the most used settings. Others are shown under the name the game uses, without an explanation.",
+  "Files over 1 MB are not opened.",
+  "`SandboxVars.lua` of Project Zomboid is a program, not a settings file, and is not shown.",
+  "For games that write their settings file themselves, the server has to be stopped before you save.",
+  "Many settings count only after a restart. The page says so and has the button for it."
+ ]
+}

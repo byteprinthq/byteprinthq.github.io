@@ -1,0 +1,82 @@
+{
+ "title": "Administrar un servidor FiveM o RedM en Pterodactyl",
+ "description": "Administra un servidor FiveM o RedM en Pterodactyl v2: recursos, permisos, jugadores, bans y builds del servidor, sin editar server.cfg a mano.",
+ "line": "Recursos, permisos, jugadores y builds de FiveM",
+ "problem": [
+  "Un recurso nuevo para FiveM significa descomprimir un zip, subir la carpeta, añadir una línea a `server.cfg` en el sitio correcto y esperar que no falte nada de lo que necesita. Si no arranca, buscas el motivo en el log.",
+  "Tools for FiveM lista cada recurso con su versión, su autor y lo que necesita, y nombra lo que falta. Instalas desde una dirección de GitHub o un zip y antes ves qué hay dentro. Los permisos se escriben con palabras, y las builds del servidor salen de la lista oficial."
+ ],
+ "qa": [
+  [
+   "¿Cómo instalo un recurso de FiveM?",
+   "Da una dirección de GitHub o de un archivo comprimido, o sube un zip. Ves qué hay dentro antes de que cambie nada en el servidor."
+  ],
+  [
+   "¿Cambia mi server.cfg?",
+   "Solo las líneas entre sus dos marcas. Si le dejas encargarse del orden de inicio, tus propias líneas quedan comentadas, y puede devolverte el archivo byte por byte."
+  ],
+  [
+   "¿Puedo volver atrás después de actualizar un recurso?",
+   "Sí. Al actualizar o quitar se guarda una copia de seguridad, las tres últimas de cada recurso, y puedes recuperarla con su línea de inicio. Con la extensión Trash, lo que se quita va allí."
+  ],
+  [
+   "¿Configura ESX, QBCore u Ox?",
+   "Trae sus partes desde sus propios repositorios cuando pulsas, y muestra la licencia. El dinero, los trabajos, los objetos y los personajes son del framework y no se tocan."
+  ],
+  [
+   "¿Puedo expulsar y banear jugadores?",
+   "Sí, con el pequeño recurso `cfxtl-people` de los conjuntos preparados. Un ban tiene un motivo y una duración. Sus bans están en su propio archivo, no en los de txAdmin."
+  ]
+ ],
+ "limits": [
+  "No se probó con un servidor FiveM real, solo con uno simulado en un panel y un nodo reales. Pruébalo primero en un servidor que puedas permitirte reparar.",
+  "No es una herramienta oficial y no está afiliada a Cfx.re ni a Rockstar Games.",
+  "Las advertencias, las whitelists y los reinicios programados no forman parte de ella. Se quedan en txAdmin.",
+  "Para expulsar, enviar mensajes y banear hace falta el pequeño recurso en el servidor.",
+  "Sin el permiso para usar la consola solo se cambian archivos, y el servidor en marcha se entera en su próximo arranque.",
+  "Necesita PHP 8.4 en el panel."
+ ],
+ "short": "Recursos, permisos, gente y builds de un servidor FiveM o RedM, sin editar archivos a mano.",
+ "features": {
+  "See what needs attention": [
+   "Mira qué necesita atención",
+   "El resumen muestra jugadores y plazas, la build, si hay una clave de licencia y cuántos recursos arrancan. Los problemas se nombran con palabras sencillas."
+  ],
+  "Look after your resources": [
+   "Ocúpate de tus recursos",
+   "Cada carpeta aparece con versión, autor y lo que necesita. Iníciala, párala, reiníciala o quítala. Si falta un recurso, se dice cuál."
+  ],
+  "Look before you install": [
+   "Mira antes de instalar",
+   "Da una dirección de GitHub o de un zip, o sube un zip. Ves qué hay dentro antes de que cambie nada en el servidor."
+  ],
+  "Manage the start list": [
+   "Lleva la lista de inicio",
+   "Las líneas que escribiste tú solo quedan comentadas, y se pueden devolver."
+  ],
+  "Give permissions in words": [
+   "Da permisos con palabras",
+   "Di quién puede expulsar, banear o hacer más, y mete a la gente en grupos. La página solo añade, y solo retira lo que ella añadió."
+  ],
+  "See who is on": [
+   "Mira quién está",
+   "Envía un mensaje a un jugador o expúlsalo, y mira los bans hechos aquí."
+  ],
+  "Ban with a reason and a time": [
+   "Banea con motivo y duración",
+   "La persona lee el motivo."
+  ],
+  "Choose the server build": [
+   "Elige la build del servidor",
+   "Recomendada, opcional y última, tal como vienen en la lista oficial."
+  ],
+  "Start from a ready made set": [
+   "Empieza con un conjunto preparado",
+   "Un inicio básico, el pequeño recurso para la gente, o las partes de Ox, ESX y QBCore, con la licencia a la vista."
+  ],
+  "Settings for the administrator": [
+   "Ajustes para el administrador",
+   "Di qué eggs cuentan como este juego, qué tamaño puede tener el archivo de un recurso y dónde preguntar a los servidores del juego."
+  ]
+ }
+}

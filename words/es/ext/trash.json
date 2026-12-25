@@ -1,0 +1,82 @@
+{
+ "title": "Papelera para Pterodactyl: recuperar archivos borrados",
+ "description": "Papelera para Pterodactyl v2. Lo que se borra en el panel espera ahí, de entrada 14 días, y vuelve a su sitio de antes. Con Deshacer en el gestor de archivos.",
+ "line": "Papelera para el gestor de archivos, con deshacer y restaurar",
+ "problem": [
+  "Una marca equivocada en el gestor de archivos y la carpeta de un plugin ya no está, o el mundo entero. El panel no tiene vuelta atrás, así que buscas una copia de seguridad y pierdes todo lo que pasó desde que se hizo.",
+  "Con Trash, borrar en el panel aparta los archivos en vez de eliminarlos. Durante diez segundos hay un botón Deshacer, y después una página en el servidor lista qué se borró, quién lo hizo y cuándo desaparece para siempre. Recupera una cosa o muchas, en el sitio donde estaban."
+ ],
+ "qa": [
+  [
+   "¿Cuánto se guardan los archivos borrados?",
+   "De entrada, 14 días. El dueño del panel puede cambiar los días y cuánto del disco puede ocupar la papelera, que al principio es el 25 %."
+  ],
+  [
+   "¿Recoge los archivos borrados por SFTP?",
+   "No. A la papelera solo va lo que se borra desde el panel. Por SFTP, por el juego o un plugin, o por una reinstalación, un archivo desaparece como antes."
+  ],
+  [
+   "¿Y si ya hay un archivo con el mismo nombre?",
+   "Se te pregunta. Reemplázalo, y lo que hay ahora va a la papelera, o conserva los dos."
+  ],
+  [
+   "¿Tarda mucho pasar un mundo grande a la papelera?",
+   "No. Borrar se convierte en un cambio de nombre dentro del servidor, y eso no copia nada. Un mundo de 20 GB llega a la papelera tan rápido como un archivo de texto."
+  ],
+  [
+   "¿Entra la papelera en mis copias de seguridad?",
+   "Al principio no. La carpeta `.trash` se deja fuera de las copias, y el dueño del panel puede cambiarlo."
+  ]
+ ],
+ "limits": [
+  "Solo se recoge lo que se borra desde el panel, no lo que se va por SFTP, por el juego o un plugin, o por una reinstalación.",
+  "Lo que sobrescriben una subida o el editor no se conserva.",
+  "La papelera está en el disco del servidor y cuenta en él. Borrar no libera espacio hasta que la papelera se vacía o se limpia.",
+  "Restaurar una copia con «eliminar todos los archivos antes» también borra la papelera.",
+  "La pregunta del propio panel antes de borrar sigue diciendo que los archivos no se pueden recuperar.",
+  "Cuando el nodo está ausente no se puede borrar ni recuperar nada, y no se pierde nada."
+ ],
+ "short": "Los archivos borrados esperan en una papelera y se pueden recuperar.",
+ "features": {
+  "Undo a delete at once": [
+   "Deshaz un borrado al momento",
+   "Después de borrar en el gestor de archivos hay diez segundos para pulsar «Deshacer». El botón encima de los archivos cuenta lo que hay en la papelera."
+  ],
+  "Delete for good": [
+   "Borra del todo",
+   "Quien puede saltarse la papelera tiene «Borrar del todo» en el menú de un archivo. Antes se pregunta."
+  ],
+  "See what was deleted": [
+   "Mira qué se borró",
+   "Nombre, carpeta de antes, tamaño, quién, cuándo y cuándo desaparece para siempre. La barra muestra cuánto ocupa la papelera del disco."
+  ],
+  "Find something": [
+   "Encuentra algo",
+   "Busca por nombre o carpeta y cambia el orden."
+  ],
+  "Look into a text file": [
+   "Mira dentro de un archivo de texto",
+   "Lee un archivo de texto pequeño antes de decidir si lo recuperas."
+  ],
+  "Act on many at once": [
+   "Actúa sobre muchos a la vez",
+   "Marca varias cosas y luego recupéralas o bórralas del todo."
+  ],
+  "Bring back when the name is taken": [
+   "Recupera cuando el nombre está ocupado",
+   "Se te pregunta: reemplaza lo que hay ahora, que entonces va a la papelera, o conserva los dos."
+  ],
+  "Delete one thing for good": [
+   "Borra una cosa del todo",
+   "Cada fila tiene su propio botón para esto. Antes se pregunta."
+  ],
+  "Empty the trash": [
+   "Vacía la papelera",
+   "La pregunta dice cuánto se va. No se puede deshacer."
+  ],
+  "Set the limits": [
+   "Pon los límites",
+   "El dueño del panel pone los días, la parte del disco y los nombres que no se guardan nunca, en Admin, Extensiones."
+  ]
+ }
+}

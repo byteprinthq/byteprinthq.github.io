@@ -1,0 +1,54 @@
+{
+ "title": "Impressum, Datenschutz und AGB für Pterodactyl: Pages",
+ "description": "Impressum, Datenschutz, AGB, Regeln oder Hilfe für Pterodactyl v2: im Adminbereich schreiben, dort verlinken, wo Leute hinsehen, und Zustimmung einholen.",
+ "line": "Impressum, Datenschutz, AGB und Regeln im eigenen Panel",
+ "problem": [
+  "Dein Panel braucht ein Impressum, eine Datenschutzseite oder Regeln für die Server, und das Panel hat keinen Platz dafür. Also liegen sie auf einer anderen Website, und niemand findet den Link.",
+  "Pages gibt dir einen Editor im Adminbereich, mit der Vorschau daneben. Jede Seite hat ihre eigene Adresse, öffnet sich ohne Anmeldung und ist unten, im Menü oder auf der Anmeldeseite verlinkt. Eine Seite kann auch um Zustimmung bitten, bevor es weitergeht."
+ ],
+ "qa": [
+  [
+   "Schreibt es mir die Datenschutzerklärung oder das Impressum?",
+   "Nein. Du bekommst eine leere Gliederung mit Überschriften und Hinweisen, was dort meistens steht. Was deine Seiten sagen müssen, hängt von dir ab und vom Recht, das für dich gilt."
+  ],
+  [
+   "Kann ich Leute den AGB zustimmen lassen?",
+   "Ja, für jede Seite einzeln. Wer welcher Version wann zugestimmt hat, wird gespeichert und lässt sich als CSV exportieren. Bis dahin bleiben die Server dieser Leute zu."
+  ],
+  [
+   "Kann ich mich mit der Frage selbst aussperren?",
+   "Nein. Administratoren werden nie gefragt und nie aufgehalten."
+  ],
+  [
+   "Geht eine Seite in mehreren Sprachen?",
+   "Ja, in sieben: Englisch, Arabisch, Deutsch, Französisch, Spanisch, Russisch und vereinfachtes Chinesisch. Fehlt ein Text, zeigt die Seite die Sprache, die du gewählt hast."
+  ],
+  [
+   "Kann ich einen älteren Text zurückholen?",
+   "Ja. Die letzten 50 Versionen bleiben erhalten, und Besucher sehen nur, was du veröffentlicht hast."
+  ]
+ ],
+ "limits": [
+  "Es gibt keine Rechtsberatung, schreibt keine Rechtstexte und prüft deine nicht.",
+  "Die Datei `public/robots.txt` des Panels hält Suchmaschinen vom ganzen Panel fern. Damit deine Seiten gefunden werden, erlaube dort `/pages/`.",
+  "Bilder werden hier nicht hochgeladen. Nimm Bilder, die schon auf dem Panel liegen.",
+  "Höchstens 100 Seiten und 60.000 Zeichen je Sprache.",
+  "API-Schlüssel und SFTP funktionieren weiter, auch wenn jemand noch nicht zugestimmt hat.",
+  "Beim Entfernen werden Seiten, Versionen und Zustimmungen gelöscht. Exportiere die Zustimmungen vorher."
+ ],
+ "short": "Eigene Seiten im Panel: Impressum, Datenschutz, AGB, Regeln und Hilfe.",
+ "features": {
+  "The list, in your order": [
+   "Die Liste in deiner Reihenfolge",
+   "Zieh eine Seite am Griff oder verschieb sie mit den Pfeiltasten. In dieser Reihenfolge stehen die Links in deinem Panel."
+  ],
+  "Read a page without signing in": [
+   "Eine Seite ohne Anmeldung lesen",
+   "Jede Seite entsteht auf dem Server und braucht kein Skript. Sie hat die Farben deines Panels."
+  ],
+  "Agreeing to a page": [
+   "Einer Seite zustimmen",
+   "Die Leute sehen die Frage beim nächsten Besuch. Sie stimmen zu oder melden sich ab."
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "title": "Move a game server to Pterodactyl from another host",
+ "description": "Server importer for Pterodactyl v2: move a game server from another panel or host by SFTP, FTP, archive or Git. Both sides are compared at the end.",
+ "line": "Import a server by SFTP, FTP, archive or Git",
+ "problem": [
+  "Moving to another host usually means downloading the whole server to your computer and uploading it again. With a large world that takes hours, and if the line breaks in between, you do not know which files are missing.",
+  "Importer brings the files straight from the old host to the new server, not over your computer. You tick what to bring and may close the page while it runs. Afterwards it compares number and size, and shows lines in the settings that still name the old host."
+ ],
+ "qa": [
+  [
+   "Can I move a server from another Pterodactyl or Pelican panel?",
+   "Yes. With the address and your client API key it lists your servers there and fills in the SFTP details. You still need the password of your account there for the files. Nothing on the other side is changed."
+  ],
+  [
+   "What happens if the import breaks off?",
+   "You can go on later, and what has arrived is not fetched again. Some FTP servers do not tell when a file was changed; then everything is fetched again."
+  ],
+  [
+   "Are my databases moved, too?",
+   "No. They are only listed, and the page explains what to do."
+  ],
+  [
+   "Will it overwrite files that are already here?",
+   "You choose: replace them, keep them, or let the newer one win. If you like, a backup is made first and the server is emptied."
+  ],
+  [
+   "Is the password of my old host stored?",
+   "It is stored encrypted while an import needs it. After an import that stopped or is not complete it is kept for up to 24 hours at first, so that you can go on, and you can have it forgotten at once."
+  ]
+ ],
+ "limits": [
+  "Databases are only listed, not moved.",
+  "SFTP, FTP and Git need the extension Node with its program on the machine. Without it only an archive from an address works.",
+  "The server has to be off while files are brought, and it is not started again afterwards.",
+  "The check at the end compares number and size, not the contents. Archives and Git cannot be compared with what is here.",
+  "Old addresses are looked for in 40 files at most, each up to 512 KiB. Look over the rest yourself.",
+  "Links and files the egg hides are left out."
+ ]
+}

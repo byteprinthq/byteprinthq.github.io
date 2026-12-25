@@ -1,0 +1,82 @@
+{
+ "short": "Les fichiers supprimés attendent dans une corbeille et peuvent être restaurés.",
+ "title": "Corbeille pour Pterodactyl : restaurer des fichiers supprimés",
+ "description": "Corbeille pour Pterodactyl v2. Les fichiers supprimés dans le panel attendent 14 jours au départ et reviennent à leur place. Annulation dans le gestionnaire de fichiers.",
+ "line": "Corbeille du gestionnaire de fichiers, annuler et restaurer",
+ "problem": [
+  "Une mauvaise case cochée dans le gestionnaire de fichiers et le dossier d'un plugin a disparu, ou le monde entier. Le panel n'a pas de retour en arrière, vous cherchez donc une sauvegarde et perdez tout ce qui s'est passé depuis.",
+  "Avec Trash, une suppression dans le panel met les fichiers de côté. Pendant dix secondes, il y a un bouton « Annuler », et ensuite une page sur le serveur liste ce qui a été supprimé, par qui et quand cela partira définitivement. Restaurez une chose ou plusieurs, là où elles étaient."
+ ],
+ "qa": [
+  [
+   "Combien de temps les fichiers supprimés sont-ils gardés ?",
+   "14 jours au départ. Le propriétaire du panel peut changer le nombre de jours et la part du disque que la corbeille peut prendre, 25 % au départ."
+  ],
+  [
+   "Les fichiers supprimés par SFTP sont-ils gardés ?",
+   "Non. Seul ce qui est supprimé par le panel arrive dans la corbeille. Par SFTP, par le jeu ou un plugin, ou lors d'une réinstallation, un fichier disparaît comme avant."
+  ],
+  [
+   "Et s'il y a déjà un fichier du même nom ?",
+   "La question vous est posée. Remplacez-le, et ce qui s'y trouve maintenant va dans la corbeille, ou gardez les deux."
+  ],
+  [
+   "Mettre un grand monde à la corbeille prend-il longtemps ?",
+   "Non. La suppression devient un renommage à l'intérieur du serveur, et un renommage ne copie rien. Un monde de 20 Go est à la corbeille aussi vite qu'un fichier texte."
+  ],
+  [
+   "La corbeille fait-elle partie de mes sauvegardes ?",
+   "Pas au départ. Le dossier `.trash` est exclu des sauvegardes, et le propriétaire du panel peut changer cela."
+  ]
+ ],
+ "limits": [
+  "Seul ce qui est supprimé par le panel est gardé, pas ce qui part par SFTP, par le jeu ou un plugin, ou lors d'une réinstallation.",
+  "Ce qu'un envoi ou l'éditeur écrase n'est pas gardé.",
+  "La corbeille est sur le disque du serveur et compte dedans. Supprimer ne libère pas de place avant que la corbeille soit vidée ou nettoyée.",
+  "Restaurer une sauvegarde avec « supprimer d'abord tous les fichiers » supprime aussi la corbeille.",
+  "La question que pose le panel avant une suppression dit toujours que les fichiers ne peuvent pas être récupérés.",
+  "Quand le nœud est absent, rien ne peut être supprimé ni restauré, et rien n'est perdu."
+ ],
+ "features": {
+  "Undo a delete at once": [
+   "Annuler tout de suite une suppression",
+   "Après une suppression dans le gestionnaire de fichiers, vous avez dix secondes pour cliquer sur « Annuler ». Le bouton au-dessus des fichiers compte ce qui est dans la corbeille."
+  ],
+  "Delete for good": [
+   "Supprimer définitivement",
+   "Les personnes qui peuvent se passer de la corbeille ont « Supprimer définitivement » dans le menu d'un fichier. Une question est posée d'abord."
+  ],
+  "See what was deleted": [
+   "Voir ce qui a été supprimé",
+   "Nom, ancien dossier, taille, par qui, quand, et quand cela partira définitivement. La barre montre ce que la corbeille prend du disque."
+  ],
+  "Find something": [
+   "Trouver quelque chose",
+   "Cherchez par nom ou par dossier, et changez l'ordre."
+  ],
+  "Look into a text file": [
+   "Regarder dans un fichier texte",
+   "Lisez un petit fichier texte avant de décider de le restaurer."
+  ],
+  "Act on many at once": [
+   "Agir sur plusieurs à la fois",
+   "Cochez plusieurs choses, puis restaurez-les ou supprimez-les définitivement."
+  ],
+  "Bring back when the name is taken": [
+   "Restaurer quand le nom est pris",
+   "La question vous est posée : remplacer ce qui s'y trouve maintenant, qui va alors dans la corbeille, ou garder les deux."
+  ],
+  "Delete one thing for good": [
+   "Supprimer une seule chose définitivement",
+   "Chaque ligne a son propre bouton pour cela. Une question est posée d'abord."
+  ],
+  "Empty the trash": [
+   "Vider la corbeille",
+   "La question dit combien part. C'est irréversible."
+  ],
+  "Set the limits": [
+   "Fixer les limites",
+   "Le propriétaire du panel fixe les jours, la part du disque et les noms qui ne sont jamais gardés, sous Admin, Extensions."
+  ]
+ }
+}

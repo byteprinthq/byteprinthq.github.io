@@ -1,0 +1,39 @@
+{
+ "title": "Pterodactyl player manager: kick, ban, whitelist, history",
+ "description": "Player manager for Pterodactyl v2. See who is online, kick, ban, whitelist and read visits. Minecraft Java and Bedrock, and 19 more games as each allows.",
+ "line": "See who is online, kick, ban and whitelist from the panel",
+ "problem": [
+  "Somebody breaks things on your server and you want them gone. So you open the console, look for the right name, type the command and hope it was spelled correctly. Who else was there that evening stands somewhere in the logs.",
+  "Players puts everybody on one page: who is on, who was there and who may join. You open a person, see their last visits and kick or ban them with a reason. On Minecraft Java you also see health, place and inventory. Other games show what they allow."
+ ],
+ "qa": [
+  [
+   "Which games does it work with?",
+   "Minecraft Java and Bedrock, and 19 more, among them Rust, ARK, Palworld, Valheim, Factorio and DayZ. The page shows only what the game really has, and says why the rest is missing."
+  ],
+  [
+   "Can I ban or whitelist somebody while the server is off?",
+   "On Minecraft Java, yes: whitelist, operators and bans are then changed in the files of the server. Bedrock has no bans, and other games differ."
+  ],
+  [
+   "Can I see what a Minecraft player carries?",
+   "Yes, on Java: what they wear, carry and keep in the ender chest, with enchantments and the contents of boxes. You can give items or empty the inventory, but not rearrange it."
+  ],
+  [
+   "Can a ban end by itself?",
+   "Yes. On Minecraft it can last from an hour to 90 days, and the panel lifts it when the time is over. This needs the scheduler (cron) of the panel."
+  ],
+  [
+   "Can I let helpers moderate without giving them the console?",
+   "Yes. There are four rights for subusers. The owner of the panel can switch off \"Also ask for the panel's own rights\", so that moderating does not need the console right."
+  ]
+ ],
+ "limits": [
+  "None of the 19 other games was tried with a real server. They are built from documents and tried against pretended servers that answer as documented.",
+  "Bedrock servers show the allowlist, operators and who is on, but no health, things, statistics or days.",
+  "Health, place and things come from the file the server saves now and then, so for somebody who is on they can be some minutes old.",
+  "The last visits and the day view come from the logs. When the server deletes its logs, they are gone here too.",
+  "When the server answers nothing to a command, the page can only say that it was sent.",
+  "RCON, BattlEye, the list of FiveM and the REST of TShock are not encrypted. Keep the panel and the node on networks you trust."
+ ]
+}

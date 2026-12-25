@@ -1,0 +1,61 @@
+{
+ "title": "Proxy inverso con https para Pterodactyl: Web Domains",
+ "description": "Proxy inverso para Pterodactyl v2. Da a un mapa, tienda o web de un servidor su propio dominio con https. Pones un registro DNS y el certificado llega solo.",
+ "line": "Dominio propio con https para un mapa, una tienda o una web",
+ "problem": [
+  "El mapa web de tu servidor funciona, pero su dirección es un número con un puerto, y el navegador avisa de que no es seguro. Para cambiarlo, alguien tiene que montar a mano un proxy inverso y los certificados en la máquina.",
+  "Con Web Domains escribes un dominio, eliges el puerto y copias el registro DNS que muestra la página. Ella vigila el registro y dice con palabras sencillas qué sigue mal. En cuanto el registro está bien, el dominio se activa, con certificado, redirección a https y websockets."
+ ],
+ "qa": [
+  [
+   "¿Qué necesito para usarlo?",
+   "Pterodactyl v2, byp y la extensión Node con su programa en cada nodo, preparado para dominios con Caddy. Los puertos 80 y 443 de la máquina tienen que estar libres y ser accesibles desde internet."
+  ],
+  [
+   "¿Qué registro DNS tengo que poner?",
+   "La página lo muestra, con un botón para copiar cada parte. A veces hace falta también un registro TXT para demostrar que el dominio es tuyo, y la página dice por qué."
+  ],
+  [
+   "¿Funciona con Cloudflare?",
+   "«Solo DNS» es la forma sencilla. Detrás del proxy de Cloudflare hace falta un registro TXT, y cómo se comporta un dominio allí no se probó con el Cloudflare real."
+  ],
+  [
+   "¿Puedo proteger la página con una contraseña?",
+   "Sí, para la página entera. Elige una larga, porque no hay límite de intentos. Los plugins de mapas y los bots no pueden abrir una página que pide contraseña."
+  ],
+  [
+   "¿Puede el dueño del panel limitar quién añade dominios?",
+   "Sí: qué eggs y nodos, cuántos dominios por servidor, qué dominios están bloqueados y cuántos certificados nuevos se pueden pedir. De entrada un servidor puede tener 3 dominios."
+  ]
+ ],
+ "limits": [
+  "Se probó con certificados de la autoridad propia de Caddy y de Pebble, un servidor de pruebas que habla como Let's Encrypt, no con Let's Encrypt. Prueba un dominio real antes de avisar a la gente.",
+  "Los dominios solo llevan a puertos del servidor.",
+  "Un certificado que no llega en 20 minutos se abandona. Los siguientes intentos son después de 1, 6 y 24 horas, y luego solo cuando alguien lo pide.",
+  "Los certificados se publican en listas abiertas, así que cualquiera puede encontrar los nombres de los dominios.",
+  "El certificado de un dominio quitado sigue en el nodo hasta 14 días después de caducar. Ya no se sirve nada con él."
+ ],
+ "short": "Un mapa, una tienda o una web de un servidor recibe su propia dirección https. La gente apunta su dominio al nodo y el certificado llega solo.",
+ "features": {
+  "Add a domain": [
+   "Añade un dominio",
+   "Escribe el dominio y elige el puerto al que lleva."
+  ],
+  "Set one record": [
+   "Pon un registro",
+   "La página muestra el registro DNS que hay que poner, con un botón para copiar cada parte. El dominio se activa solo cuando el registro está bien."
+  ],
+  "Change how it behaves": [
+   "Cambia cómo se comporta",
+   "Otro puerto, una contraseña para la página entera o cabeceras de respuesta propias."
+  ],
+  "See all domains": [
+   "Mira todos los dominios",
+   "Todos los dominios con su estado, y el estado de cada nodo."
+  ],
+  "Decide who may use it": [
+   "Decide quién puede usarlo",
+   "Qué eggs y nodos, cuántos dominios por servidor y cuántos certificados nuevos."
+  ]
+ }
+}

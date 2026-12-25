@@ -1,0 +1,90 @@
+{
+ "short": "Voyez et gérez les joueurs d'un serveur de jeu : qui est en ligne, exclusion et bannissement, notes et historique. Minecraft et 19 autres jeux.",
+ "title": "Gérer les joueurs sur Pterodactyl : kick, ban, liste blanche",
+ "description": "Gestion des joueurs pour Pterodactyl v2. Voyez qui est en ligne, excluez, bannissez, liste blanche et visites. Minecraft Java et Bedrock, et 19 autres jeux.",
+ "line": "Voir qui est en ligne, exclure et bannir depuis le panel",
+ "problem": [
+  "Quelqu'un casse des choses sur votre serveur et vous voulez qu'il parte. Vous ouvrez donc la console, cherchez le bon nom, tapez la commande et espérez l'avoir bien écrit. Qui d'autre était là ce soir-là se trouve quelque part dans les journaux.",
+  "Players met tout le monde sur une page : qui est en ligne, qui est venu et qui peut entrer. Vous ouvrez un joueur, voyez ses dernières visites et l'excluez ou le bannissez avec une raison. Sur Minecraft Java, vous voyez aussi sa santé, sa position et son inventaire. Les autres jeux montrent ce qu'ils permettent."
+ ],
+ "qa": [
+  [
+   "Avec quels jeux est-ce que ça marche ?",
+   "Minecraft Java et Bedrock, et 19 autres, dont Rust, ARK, Palworld, Valheim, Factorio et DayZ. La page ne montre que ce que le jeu offre vraiment, et dit pourquoi le reste manque."
+  ],
+  [
+   "Puis-je bannir quelqu'un ou le mettre sur la liste blanche quand le serveur est éteint ?",
+   "Sur Minecraft Java, oui : la liste blanche, les opérateurs et les bannissements sont alors modifiés dans les fichiers du serveur. Bedrock n'a pas de bannissements, et les autres jeux varient."
+  ],
+  [
+   "Puis-je voir ce qu'un joueur Minecraft a sur lui ?",
+   "Oui, sur Java : ce qu'il porte, transporte et garde dans son coffre de l'End, avec les enchantements et le contenu des boîtes. Vous pouvez donner des objets ou vider l'inventaire, mais pas le réorganiser."
+  ],
+  [
+   "Un bannissement peut-il se terminer tout seul ?",
+   "Oui. Sur Minecraft, il peut durer d'une heure à 90 jours, et le panel le lève quand le temps est écoulé. Il faut pour cela le planificateur (cron) du panel."
+  ],
+  [
+   "Puis-je laisser des assistants modérer sans leur donner la console ?",
+   "Oui. Il y a quatre droits pour les sous-utilisateurs. Le propriétaire du panel peut désactiver l'option « Demander aussi les droits du panel », pour que la modération n'exige pas le droit d'utiliser la console."
+  ]
+ ],
+ "limits": [
+  "Aucun des 19 autres jeux n'a été testé avec un vrai serveur. Ils sont construits d'après des documentations et testés avec des serveurs simulés qui répondent comme documenté.",
+  "Les serveurs Bedrock montrent la liste d'autorisation, les opérateurs et qui est en ligne, mais ni santé, ni objets, ni statistiques, ni jours.",
+  "La santé, la position et les objets viennent du fichier que le serveur enregistre de temps en temps, ils peuvent donc dater de quelques minutes pour un joueur en ligne.",
+  "Les dernières visites et la vue par jour viennent des journaux. Quand le serveur supprime ses journaux, elles disparaissent ici aussi.",
+  "Quand le serveur ne répond rien à une commande, la page peut seulement dire qu'elle a été envoyée.",
+  "RCON, BattlEye, la liste de FiveM et l'API REST de TShock ne sont pas chiffrés. Gardez le panel et le nœud sur des réseaux de confiance."
+ ],
+ "features": {
+  "See who is on and who was there": [
+   "Voir qui est en ligne et qui est venu",
+   "Cherchez, filtrez et triez. La page dit d'où vient sa liste des joueurs en ligne."
+  ],
+  "Look at one person": [
+   "Regarder un joueur",
+   "Santé, position, statistiques, dernières visites et ce qu'il porte et transporte."
+  ],
+  "Add a person": [
+   "Ajouter un joueur",
+   "Mettez quelqu'un sur la liste blanche, nommez-le opérateur ou bannissez-le, même s'il n'est jamais venu."
+  ],
+  "Send a message": [
+   "Envoyer un message",
+   "Un message n'apparaît que dans le chat de ce joueur."
+  ],
+  "Give something": [
+   "Donner un objet",
+   "Tapez l'identifiant d'un objet et le nombre."
+  ],
+  "Ban with a reason": [
+   "Bannir avec une raison",
+   "La page demande avant de bannir."
+  ],
+  "Read a day": [
+   "Lire une journée",
+   "Qui est venu et parti un jour donné, avec une ligne par joueur."
+  ],
+  "Other games": [
+   "Autres jeux",
+   "La même page pour un autre jeu montre ce que ce jeu offre, et dit ce qui manque. Ces images viennent de serveurs de jeu simulés."
+  ],
+  "Act on a person in another game": [
+   "Agir sur un joueur dans un autre jeu",
+   "Les actions que le jeu propose, avec vos notes et l'historique de ce joueur."
+  ],
+  "Ban with a time": [
+   "Bannir pour un temps",
+   "Pour les jeux qui le permettent, choisissez la durée du bannissement."
+  ],
+  "A game that offers less": [
+   "Un jeu qui offre moins",
+   "Project Zomboid garde ses listes dans une base de données. La page le dit."
+  ],
+  "Settings for the owner": [
+   "Réglages pour le propriétaire",
+   "Le propriétaire du panel décide de ce que le panel demande et des droits qui comptent."
+  ]
+ }
+}

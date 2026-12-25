@@ -1,0 +1,90 @@
+{
+ "title": "Pterodactyl Rollen und Admin-Rechte für das Team: Staff",
+ "description": "Team-Rollen für Pterodactyl v2. Helfer bekommen genau die Admin-Rechte, die sie brauchen, für ausgewählte Server und Zeit, und alles, was sie tun, steht im Protokoll.",
+ "line": "Admin-Rollen und Rechte für Helfer, mit Protokoll",
+ "problem": [
+  "In einem Pterodactyl-Panel ist man entweder ganzer Administrator oder gar nichts. Wer nur eine Konsole lesen und einen Server neu starten soll, bekommt die Schlüssel zu allem oder muss dich jedes Mal rufen.",
+  "Staff fügt Rollen dazwischen ein. Du hakst Rechte an, die einfache Sätze sind, wählst die Nodes, Eggs, Besitzer oder Server, für die die Rolle gilt, und sagst, wann sie endet. Helfer arbeiten auf einer eigenen Seite, und du siehst, wer was getan hat, mit welcher Rolle und auf welchem Server."
+ ],
+ "qa": [
+  [
+   "Kann ein Helfer Server neu starten, ohne Administrator zu sein?",
+   "Ja. Die fertige Rolle Helfer liest die Konsole und startet neu, mehr nicht. Befehle eingeben, stoppen und das Stoppen erzwingen sind eigene Rechte."
+  ],
+  [
+   "Kann ich eine Rolle auf bestimmte Server beschränken?",
+   "Ja, auf ausgewählte Nodes, Eggs, Besitzer oder Server. Server von Administratoren sind ausgenommen, bis du etwas anderes sagst."
+  ],
+  [
+   "Kann eine Rolle von selbst enden?",
+   "Ja. Gib sie für einen Tag, eine Woche oder bis zu einem Datum. Die Person bekommt eine Mail, bevor sie endet."
+  ],
+  [
+   "Kann ein Helfer sich selbst zum Administrator machen?",
+   "Nein. Keine Rolle kann jemanden zum Administrator machen, einen Administrator ändern oder Rollen anlegen und vergeben."
+  ],
+  [
+   "Kann ich sehen, was ein Helfer sieht?",
+   "Ja. Du kannst dir das Panel als eine Rolle ansehen. Du bleibst du selbst, und bis du aufhörst, lässt sich nichts ändern."
+  ]
+ ],
+ "limits": [
+  "Die eigenen Adminseiten des Panels bleiben für Helfer geschlossen. Sie haben stattdessen ihre eigene Seite.",
+  "Helfer können kein SFTP, keine Zeitpläne und nicht die Nutzerliste eines fremden Servers benutzen.",
+  "Andere Erweiterungen halten ihre Seiten für Helfer geschlossen, auch auf Servern, die ein Helfer öffnen kann.",
+  "Standorte, Mounts, Datenbank-Hosts, Themes, das Verschieben von Servern und das Anlegen von Nodes oder Eggs bleiben bei den Administratoren.",
+  "Wer Dateien eines Servers ändern darf, kann darin Programme ausführen und Passwörter lesen, die in seinen Dateien stehen.",
+  "Eine Person hat eine Rolle."
+ ],
+ "short": "Deine Helfer bekommen genau die Rechte, die sie brauchen, und kein einziges mehr. Alles, was sie tun, wird aufgeschrieben.",
+ "features": {
+  "Begin with a ready role": [
+   "Mit einer fertigen Rolle anfangen",
+   "Vier fertige Rollen sagen, was sie können. Nimm eine, ändere und speichere sie, oder fang mit einer leeren an."
+  ],
+  "Choose the rights": [
+   "Die Rechte wählen",
+   "Jedes Recht ist ein einfacher Satz, in Gruppen sortiert."
+  ],
+  "Say where the role counts": [
+   "Sagen, wo die Rolle gilt",
+   "Überall oder nur für ausgewählte Nodes, Eggs, Besitzer oder Server. Server von Administratoren sind ausgenommen, bis du etwas anderes sagst."
+  ],
+  "Give a role": [
+   "Eine Rolle vergeben",
+   "Wähle die Person, die Rolle und wann sie endet."
+  ],
+  "See who has a role": [
+   "Sehen, wer eine Rolle hat",
+   ""
+  ],
+  "See who may do what": [
+   "Sehen, wer was darf",
+   "Alle Rollen stehen nebeneinander."
+  ],
+  "See what they did": [
+   "Sehen, was sie getan haben",
+   "Jeder Eintrag sagt, wer, mit welcher Rolle und auf welchem Server."
+  ],
+  "See the panel as a role": [
+   "Das Panel als eine Rolle ansehen",
+   "Du bleibst du selbst, und bis du aufhörst, lässt sich nichts ändern."
+  ],
+  "Work as a helper": [
+   "Als Helfer arbeiten",
+   "Die Seite Staff im Konto zeigt, was die Rolle umfasst: Server, und wenn die Rolle es erlaubt, auch Leute, Nodes, Eggs und das Protokoll."
+  ],
+  "See what the role allows": [
+   "Sehen, was die Rolle erlaubt",
+   ""
+  ],
+  "Find a person": [
+   "Eine Person finden",
+   "Mit dem Recht, Leute zu sehen, sucht ein Helfer nach Name oder E-Mail-Adresse. Einen Administrator kann ein Helfer nicht ändern."
+  ],
+  "Open a server": [
+   "Einen Server öffnen",
+   "Konsole, Dateien und die anderen Seiten des Servers öffnen sich, soweit die Rolle reicht."
+  ]
+ }
+}

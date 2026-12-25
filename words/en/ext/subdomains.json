@@ -1,0 +1,38 @@
+{
+ "title": "Subdomains for Pterodactyl game servers, with SRV records",
+ "description": "Subdomains for Pterodactyl v2. Players join at survival.example.com instead of an IP and port. DNS by Cloudflare, Hetzner, OVHcloud, Porkbun and more.",
+ "line": "Give game servers a name instead of an IP and port",
+ "problem": [
+  "Players have to remember an IP address and a port, and when the server moves, the address is wrong everywhere. To give each server a name you open the DNS provider and make every record by hand.",
+  "With Subdomains people type a name on the page of their server, see at once whether it is free, and create it. When the main address of the server changes, the name goes along. You add your domains, say who gets names and see all of them in one list."
+ ],
+ "qa": [
+  [
+   "Which DNS providers work?",
+   "Cloudflare, deSEC, Hetzner, DigitalOcean, Porkbun, OVHcloud (Europe) and PowerDNS. You can add as many domains as you like, each at its own provider."
+  ],
+  [
+   "Do players still have to type the port?",
+   "Not for Minecraft Java, TeamSpeak 3, Mumble, FiveM and RedM, Factorio and Vintage Story. They look the port up through an SRV record. For Minecraft Bedrock, Rust and everything else people type `name:port`, unless the server is on the usual port of the game."
+  ],
+  [
+   "Does it touch my other DNS records?",
+   "No. It writes down each record before it makes it and never changes or removes records that others made. If something stands in the way, it says so and waits."
+  ],
+  [
+   "Can I stop people from taking names like admin or www?",
+   "Yes. Names that look official are blocked from the start, also spellings like `4dmin`. You can add words and a rule of your own."
+  ],
+  [
+   "How do I know that my API key has the right permissions?",
+   "Before anything is saved, a test finds the domain, reads it, makes one record and removes it. When a right is missing, it says which one."
+  ]
+ ],
+ "limits": [
+  "It was tested against copies of the provider APIs made from their documentation, not against the real ones. Test your key and one name before you tell people.",
+  "For Porkbun the documentation does not say exactly how an SRV record is written.",
+  "A name does not hide the address of the server. For Cloudflare the records are made as \"DNS only\", as their proxy does not carry game traffic.",
+  "deSEC allows few changes: about 15 a minute and 300 a day for each domain.",
+  "Removing the extension leaves the DNS records at your provider. Press \"Take all records away\" first if they should go too."
+ ]
+}

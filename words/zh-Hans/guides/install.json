@@ -1,0 +1,36 @@
+{
+ "name": "在 Pterodactyl v2 上安装扩展",
+ "title": "Pterodactyl v2 怎么安装扩展：一行命令",
+ "description": "一步步在 Pterodactyl v2（翼龙面板）上安装扩展，先保存还原点，随时能退回：在 Linux 或 Docker 上用 byp，或在管理后台手动安装。",
+ "line": "一行装工具，一行装一个扩展，一行就能退回",
+ "blocks": [
+  ["h", "你需要什么"],
+  ["list", ["Pterodactyl 2.0 或更新版本的面板。在 v1 面板上，`byp` 会告诉你不支持，什么都不会改。", "面板所在的 Linux 机器，直接安装或用 Docker 都可以，并且能以 root 登录。因为面板的文件属于另一个用户。", "面板的队列进程和计划任务必须在运行。面板自己也需要它们。"]],
+  ["h", "获取 byp"],
+  ["p", "`byp` 是一个小程序，用来安装、检查、更新和撤销扩展。下面这行会从 GitHub 的发布页下载它，校验下载内容，找到你的面板并打开菜单。"],
+  ["line", "curl -fsSL https://github.com/byteprinthq/byteprint/releases/latest/download/install.sh | sh"],
+  ["p", "面板的外观不会变。管理后台里会多出一个 Byteprint 部分，显示装了什么、改了什么。"],
+  ["h", "安装扩展"],
+  ["p", "用它的名称，或者用它在 GitHub 上的地址，两种效果一样。"],
+  ["line", "byp install market"],
+  ["line", "byp install https://github.com/byteprinthq/market"],
+  ["p", "你能看到每一步：检查安装包，保存还原点，安装扩展，然后 `byp` 看面板还有没有响应。没有的话，一切都会恢复原样。"],
+  ["p", "想先看看？加上 `--dry-run`，它只检查，什么都不改。"],
+  ["h", "一次装多个"],
+  ["p", "套装里是一组搭配使用的扩展。要么全部装好，要么一个都不装，一次 `byp undo` 就能全部撤销。"],
+  ["line", "byp kit starter"],
+  ["line", "byp kit minecraft"],
+  ["h", "更新、停用、移除、退回"],
+  ["table", [["你想要", "你输入"], ["最新版本", "`byp update`"], ["停用一个扩展", "`byp off market`"], ["重新启用", "`byp on market`"], ["撤销最近一次改动", "`byp undo`"], ["移除一个扩展", "`byp remove market`"], ["查出哪里有问题", "`byp doctor`"]]],
+  ["h", "不用 byp"],
+  ["p", "面板自己也能安装扩展。从 GitHub 的最新发布里下载 `.byp` 文件，把后缀改成 `.pteroext`，再在“管理”的“扩展”里上传。这样面板不会检查装完后能不能正常运行，也没有还原点。"],
+  ["h", "如果面板一片空白"],
+  ["p", "`byp doctor --find` 会找出造成问题的扩展并把它停用。需要马上恢复使用时，`byp off --all` 会停用全部扩展，之后用 `byp on --all` 重新启用。"]
+ ],
+ "qa": [
+  ["支持 Pterodactyl v1 吗？", "不支持。这些扩展是给 2.0 和更新版本的面板做的。"],
+  ["支持哪些 Linux？", "在 Debian、Ubuntu、AlmaLinux、Rocky Linux 和 Alpine 上试过，面板直接装在机器上、用 Docker 和用 Podman 都试过。没有在打开了 SELinux 的机器上试过。"],
+  ["byp 会往外发送什么？", "不会发送任何关于你的信息。它会连接你安装扩展的地址、你选的扩展列表、GitHub（扩展来自那里时），以及 npm（你构建带依赖包的扩展时）。"],
+  ["安装任何扩展都安全吗？", "扩展就是程序，面板能读取的，它都能读取。`byp` 能发现错误，但发现不了恶意。请只安装你信任的人做的扩展。"]
+ ]
+}

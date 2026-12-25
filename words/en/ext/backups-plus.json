@@ -1,0 +1,39 @@
+{
+ "title": "Encrypted incremental backups for Pterodactyl, S3 and SFTP",
+ "description": "Encrypted, incremental backups for Pterodactyl v2 on S3, SFTP or the node. Bring back single files, plan what stays, and have backups checked regularly.",
+ "line": "Incremental backups to S3 or SFTP, and single files back",
+ "problem": [
+  "Somebody deleted one folder, and the only way back is a whole archive that also takes away everything built since. Or the archive turns out to be broken on the very day you need it, because nobody ever looked.",
+  "Backups stores only what changed since the last one, encrypted, in a folder on the node, on S3 or over SFTP. You look inside a backup, tick single files and bring them back. The storages are checked regularly, with a trial that really brings a few files back."
+ ],
+ "qa": [
+  [
+   "Can I restore a single file?",
+   "Yes. Open the backup like a file manager and tick files or folders. They can go beside the files of now, over them, or only where the file of now is older."
+  ],
+  [
+   "Can I undo a restore?",
+   "Yes. A safety backup is made first and kept for 14 days at first. If it does not hold every file that would be lost, nothing is changed until you decide."
+  ],
+  [
+   "Does it back up databases?",
+   "Yes, up to 200 MB each at first; the owner can change that. Larger ones are left out, and the backup says so. The machine of the panel needs the MariaDB or MySQL dump program, which the Docker image of the panel has."
+  ],
+  [
+   "Can I open the backups if the panel is lost?",
+   "Yes, with the keys you were shown when you added the storage. Every storage is an ordinary restic repository, and restic 0.17 or newer opens it."
+  ],
+  [
+   "Do the backups of the panel still work?",
+   "Yes. They are left alone, and both can be used side by side."
+  ]
+ ],
+ "limits": [
+  "It needs the extension Node with its program on every node that is to make backups.",
+  "Without the keys nobody can open the backups once the panel is lost. Keep the sheet with the keys somewhere else.",
+  "A folder on the node is lost with the node. Use a second storage for what matters.",
+  "Whoever breaks into a node cannot read the backups of other nodes, but could delete them at a storage they share.",
+  "What a server leaves out of its backups cannot be brought back.",
+  "For games other than Minecraft you enter the commands that make the game save before a backup."
+ ]
+}

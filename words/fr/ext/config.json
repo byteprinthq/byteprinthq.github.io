@@ -1,0 +1,74 @@
+{
+ "short": "Les fichiers de réglages d'un serveur de jeu en formulaires clairs, pour Minecraft, Rust, ARK, Palworld et d'autres.",
+ "title": "Éditeur de config Pterodactyl : server.properties et autres",
+ "description": "Éditeur de config pour Pterodactyl v2 : server.properties et les réglages de Minecraft, Rust, ARK et Palworld en formulaires clairs, avec les versions précédentes.",
+ "line": "Modifier server.properties et les réglages de jeu en formulaire",
+ "problem": [
+  "Vous voulez changer un réglage, vous ouvrez un long fichier texte et vous ne savez pas ce que veulent dire la moitié des lignes. Un seul caractère faux suffit, et le serveur ne démarre pas. Ce qui était écrit avant est perdu.",
+  "Config trouve les fichiers de réglages du serveur et les montre en formulaire, avec des noms clairs, de courtes explications et la valeur habituelle. Avant d'enregistrer, vous voyez chaque changement. Le fichier tel qu'il était est gardé à chaque fois, vous pouvez donc y revenir."
+ ],
+ "qa": [
+  [
+   "Quels jeux sont connus ?",
+   "Minecraft Java et Bedrock, Palworld, ARK: Survival Evolved, Valheim, Rust, Counter-Strike 2, Garry's Mod, Terraria, Satisfactory, Factorio, Project Zomboid, et FiveM ou RedM. Le propriétaire du panel peut ajouter d'autres jeux avec un petit fichier JSON."
+  ],
+  [
+   "Puis-je revenir à une version précédente d'un fichier ?",
+   "Oui. Le fichier est gardé tel qu'il était avant chaque enregistrement, 20 versions par fichier au départ. Vous voyez ce que le retour changerait avant de le faire."
+  ],
+  [
+   "Mes commentaires dans le fichier seront-ils détruits ?",
+   "Non. Seules les valeurs que vous changez sont écrites. Les commentaires, l'ordre, les espaces et les réglages inconnus restent comme ils étaient."
+  ],
+  [
+   "Puis-je changer le MOTD et l'icône de mon serveur Minecraft ?",
+   "Oui. Le texte de la liste des serveurs a des boutons de couleur et un aperçu, et n'importe quelle image devient l'icône de 64 sur 64."
+  ],
+  [
+   "Puis-je empêcher les gens de changer le port ?",
+   "Oui. Le propriétaire peut verrouiller des réglages comme le port ou le nombre de joueurs et donner une raison. Le verrou vaut dans le formulaire, pour tout le monde sauf les administrateurs."
+  ]
+ ],
+ "limits": [
+  "Un verrou ne vaut pas dans l'éditeur de texte du panel ni par SFTP.",
+  "Les formulaires expliquent les réglages les plus utilisés. Les autres apparaissent sous le nom que le jeu utilise, sans explication.",
+  "Les fichiers de plus de 1 Mo ne sont pas ouverts.",
+  "`SandboxVars.lua` de Project Zomboid est un programme, pas un fichier de réglages, et n'est pas affiché.",
+  "Pour les jeux qui écrivent eux-mêmes leur fichier de réglages, le serveur doit être arrêté avant que vous enregistriez.",
+  "Beaucoup de réglages ne comptent qu'après un redémarrage. La page le dit et a le bouton pour cela."
+ ],
+ "features": {
+  "Change a setting without the file": [
+   "Changer un réglage sans toucher au fichier",
+   "Une valeur modifiée est marquée, « Annuler » la remet, et « Par défaut » met la valeur du jeu. Une barre compte ce qui n'est pas encore enregistré."
+  ],
+  "Find a setting": [
+   "Trouver un réglage",
+   "La recherche parcourt tous les réglages de tous les fichiers."
+  ],
+  "See what will change before you save": [
+   "Voir ce qui va changer avant d'enregistrer",
+   "La liste montre avant et après, et les lignes du fichier si vous les voulez. Un serveur en marche ne prend beaucoup de réglages en compte qu'après un redémarrage. La page le dit et a le bouton."
+  ],
+  "Go back to an earlier version": [
+   "Revenir à une version précédente",
+   "Chaque enregistrement garde le fichier tel qu'il était."
+  ],
+  "Fill the form with a preset": [
+   "Remplir le formulaire avec un préréglage",
+   ""
+  ],
+  "The message and the icon of the server list": [
+   "Le message et l'icône de la liste des serveurs",
+   "Les couleurs et les styles sont des boutons, et l'aperçu montre le résultat. N'importe quelle image devient l'icône de 64 sur 64."
+  ],
+  "Lock a setting for everybody": [
+   "Verrouiller un réglage pour tout le monde",
+   "Le propriétaire du panel choisit un réglage et dit pourquoi, sous Admin, Config."
+  ],
+  "Choose how many versions are kept": [
+   "Choisir combien de versions sont gardées",
+   ""
+  ]
+ }
+}

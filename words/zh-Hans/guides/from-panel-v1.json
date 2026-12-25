@@ -1,0 +1,24 @@
+{
+ "name": "从 v1 面板搬过来",
+ "title": "把 Pterodactyl v1 的扩展搬到 v2",
+ "description": "Pterodactyl v1 的扩展不能在 v2 上运行。怎么用 byp convert 转换你自己的扩展，它会替你改什么，还有哪些要手动做。",
+ "line": "你的扩展会怎样，以及怎么把自己的扩展搬过来",
+ "blocks": [
+  ["h", "v2 有什么变化"],
+  ["p", "v2 面板加载扩展的方式和 v1 不同。在 v1 上装的东西，不能直接在 v2 上运行。它需要一个为 v2 做的版本，或者必须先转换。"],
+  ["h", "如果你在管理面板"],
+  ["steps", ["记下你在 v1 上用了哪些扩展、用来做什么。", "在[全部扩展](/extensions)里逐个查找，那里按你想做的事分类。", "在旧面板旁边装一个 v2 面板，在那里试。`byp lab` 可以在装有 Docker 的机器上启动一个练习面板。", "有把握之后再搬服务器。扩展 [Importer](/extensions/importer) 可以从另一个面板把服务器搬过来，支持 SFTP、FTP、压缩包或 git，最后还会检查。"]],
+  ["h", "如果你做过扩展"],
+  ["p", "`byp convert` 接受一个 `.blueprint` 文件或扩展的文件夹，写到一个新文件夹里，不会动你原来的。"],
+  ["code", "byp convert my-extension.blueprint\ncd my-extension\nbyp dev"],
+  ["p", "它会把 PHP 改成 v2 用的名称，让很多 v1 组件能够运行，查找你用到的每个面板类，并列出还需要你做的事。"],
+  ["h", "还需要你做的事"],
+  ["list", ["安装脚本不能在 v2 上运行。[常用做法](https://github.com/byteprinthq/byteprint/blob/main/docs/recipes.md)里说明了它们的每项工作该怎么做。", "v1 管理后台的整页内容和 jQuery 必须重写。", "把整个面板重新上色的 CSS 不能放在扩展里，在 v2 上那属于主题。", "它不可能知道一切是否还符合你的本意。请把各个页面都看一遍。", "如果是别人的扩展，分享转换后的版本之前，请先查看许可证。"]],
+  ["h", "完整列表"],
+  ["p", "每个改动过的地址、标志和命令，都写在 [Coming from Blueprint](https://github.com/byteprinthq/byteprint/blob/main/docs/from-blueprint.md) 里。"]
+ ],
+ "qa": [
+  ["v1 的扩展能不改就在 v2 上用吗？", "不能。必须转换，或者换成别的扩展。"],
+  ["Byteprint 是 Blueprint 的一部分吗？", "不是。它是一个独立的项目，有自己的代码，与 Blueprint 和 Pterodactyl 都没有关系。"]
+ ]
+}

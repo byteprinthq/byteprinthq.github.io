@@ -1,0 +1,39 @@
+{
+ "title": "Malware scanner for Pterodactyl game servers: Scanner",
+ "description": "Malware scanner for Pterodactyl v2. Finds coin miners, web shells and harmful plugins on game servers, says how sure it is and lets you put files aside.",
+ "line": "Find harmful plugins, coin miners and web shells early",
+ "problem": [
+  "A plugin from somewhere on the internet can bring a coin miner or a program that steals sign-ins. You often notice only when the machine gets slow or accounts are gone, and then you search through thousands of files.",
+  "Scanner looks a few minutes after files changed, at night and when you press the button. For each find it says what it is, whether that is sure, likely or only a hint, and what to do. You can put the file aside and bring it back later."
+ ],
+ "qa": [
+  [
+   "What does it look for?",
+   "Files on lists of proven harmful files, marks of known families, coin miners, programs that steal sign-ins, web shells, plugins that hide an address or a command, and suspicious start commands."
+  ],
+  [
+   "Does it delete files by itself?",
+   "No. Nothing is ever deleted or moved by itself. If you want, a sure find can stop the server, and that is off at first."
+  ],
+  [
+   "Are my files sent anywhere?",
+   "No, never. If you switch on the question to Modrinth, your panel sends only the checksum of plugins and mods with a find."
+  ],
+  [
+   "What if it reports a harmless file?",
+   "Mark it as harmless, and it is not reported again as long as the file stays the same. A find that is sure can only be marked by an administrator."
+  ],
+  [
+   "What do I need to run it?",
+   "Pterodactyl v2, byp and the extension Node with its program on each node. The queue worker and the scheduler (cron) of the panel have to run. If ClamAV is installed on a node, its finds are shown too."
+  ]
+ ],
+ "limits": [
+  "Finding nothing does not prove that a server is clean. Somebody who writes something new and hides it well is not found.",
+  "It was tried with the EICAR test text, made-up signs and dummy archives, not with real harmful files.",
+  "It does not know which plugin versions have known security holes.",
+  "Worlds, pictures, sounds and logs are not read closely, and archives are opened two levels deep.",
+  "The two lists of checksums that come with it are small. For more, add a list of your own.",
+  "The hint about heavy work without players needs a Minecraft server that answers the server list."
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "title": "Cambiar el egg de un servidor en Pterodactyl: otro juego",
+ "description": "Cambio de egg para Pterodactyl v2: usa el mismo servidor para otro juego y vuelve al de antes. Los archivos viejos se pueden guardar y un cambio fallido se revierte.",
+ "line": "Cambia el egg de un servidor y guarda los archivos del juego",
+ "problem": [
+  "Tus amigos quieren jugar a otra cosa durante dos semanas. Necesitas un segundo servidor, o alguien tiene que cambiar el egg, vaciar los archivos e instalar de nuevo. Cuando quieres recuperar el mundo de antes, muchas veces ya no está.",
+  "Switch Game muestra los juegos que ofrece el dueño y dice si este servidor tiene bastante memoria, disco y puertos para cada uno. Los archivos viejos pueden esperar en su propia carpeta, así que puedes volver sin instalar otra vez. Si falla un paso, todo vuelve a como estaba."
+ ],
+ "qa": [
+  [
+   "¿Qué pasa con mis archivos viejos cuando cambio?",
+   "Tú eliges. Esperan en su propia carpeta, se borran después de una copia de seguridad, o se borran directamente. No se borra nada hasta que el juego nuevo está en su sitio."
+  ],
+  [
+   "¿Puedo volver al juego de antes?",
+   "Sí, si lo guardaste. Para volver no hace falta instalar. Antes de mover nada, los archivos guardados se comparan con una lista, y se te dice si falta alguno, si hay nuevos o si han cambiado."
+  ],
+  [
+   "¿Qué juegos puede elegir la gente?",
+   "Solo los que ofrece el dueño del panel. Puede ser cualquier egg del panel, y nadie puede cambiar hasta que se muestre alguno."
+  ],
+  [
+   "¿Y si el juego nuevo necesita más puertos?",
+   "Recibe los que faltan de los puertos libres del nodo, y después se devuelven. La gente también puede pedir un puerto más o devolver uno."
+  ],
+  [
+   "¿Cada cuánto puede cambiar de juego un servidor?",
+   "De entrada, cinco veces en 24 horas, con hasta tres juegos guardados. El dueño puede cambiar los dos números."
+  ]
+ ],
+ "limits": [
+  "La carpeta de los juegos guardados no es una caja fuerte. Quien pueda usar SFTP o subir archivos al servidor puede llegar a ella.",
+  "Los juegos guardados cuentan en el disco del servidor.",
+  "La memoria, el disco y el procesador de un servidor no cambian nunca. Un servidor con menos de lo que pide un juego no puede cambiar a él.",
+  "Un instalador no se puede parar desde fuera. Si cancelas, los archivos vuelven cuando haya terminado.",
+  "Restaurar una copia con «eliminar todos los archivos» borra también los juegos guardados.",
+  "Los botones de arrancar y parar de la consola y el SFTP no se pueden bloquear durante un cambio. Un servidor arrancado así se vuelve a parar."
+ ],
+ "short": "Usa el mismo servidor para otro juego y vuelve al de antes.",
+ "features": {
+  "See which games fit": [
+   "Mira qué juegos caben",
+   "Cada tarjeta dice si el servidor tiene bastante memoria, disco y puertos para el juego."
+  ],
+  "Read before anything happens": [
+   "Lee antes de que pase nada",
+   "Elige qué será de los archivos viejos y mira qué puertos se añaden."
+  ],
+  "Watch the change": [
+   "Sigue el cambio",
+   "Paso a paso. Puedes cerrar la página, sigue solo."
+  ],
+  "Come back to a game": [
+   "Vuelve a un juego",
+   "Los juegos que guardaste esperan en «Tus juegos». Para volver no hace falta instalar."
+  ],
+  "Look after the ports": [
+   "Ocúpate de los puertos",
+   "Mira los puertos del servidor, apunta para qué es cada uno y pide otro más."
+  ],
+  "Choose the games on offer": [
+   "Elige los juegos que se ofrecen",
+   "Escoge los eggs a los que se puede cambiar y lo que necesita cada juego."
+  ],
+  "Set up a game": [
+   "Prepara un juego",
+   "Una imagen, una frase, un grupo, la memoria y el disco mínimos, y los puertos que necesita el juego."
+  ],
+  "See every change": [
+   "Mira todos los cambios",
+   "Todos los cambios en todos los servidores."
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "title": "Administrar un servidor de Project Zomboid en Pterodactyl",
+ "description": "Gestor de Project Zomboid para Pterodactyl v2: mods de Workshop en orden, reglas del sandbox en un formulario, jugadores, mundo y reinicios programados.",
+ "line": "Mods de Workshop, ajustes del sandbox, jugadores y reinicios",
+ "problem": [
+  "Un mod de Project Zomboid tiene que estar en `WorkshopItems`, en `Mods` y a veces en `Map`, cada vez en el orden correcto. Falta un nombre o un mapa está demasiado abajo, y buscas el error entre líneas larguísimas.",
+  "Tools for Project Zomboid mantiene las tres listas de acuerdo. Pega enlaces de Workshop o una colección, y la página dice qué está mal y repara el orden con un clic. La misma página tiene las reglas del sandbox en un formulario, los jugadores, los reinicios del mundo y los reinicios del servidor con avisos."
+ ],
+ "qa": [
+  [
+   "¿Cómo añado mods de Workshop a mi servidor?",
+   "Pega enlaces, números o una colección entera. Los elementos, los mods y los mapas se mantienen juntos, y al quitar un elemento se van con él sus mods y mapas."
+  ],
+  [
+   "¿Puedo cambiar los ajustes del sandbox sin editar el archivo?",
+   "Sí. `SandboxVars.lua` se convierte en un formulario con las explicaciones del propio juego, y hay cuatro ajustes preparados con vista previa. Solo se reescriben los valores que cambias."
+  ],
+  [
+   "¿Puede reiniciarse el servidor cuando se actualiza un mod?",
+   "Sí, una vez por actualización, si lo activas. Se puede avisar a los jugadores en el juego antes de un reinicio."
+  ],
+  [
+   "¿Puedo deshacer un reinicio del mundo?",
+   "Sí. No se borra nada. Los archivos pasan a la carpeta `.zomboidtools` del servidor y se pueden volver a poner."
+  ],
+  [
+   "¿Puedo gestionar los bans y la whitelist?",
+   "Sí. Ves quién está, las cuentas y sus niveles de acceso, y puedes expulsar, banear y levantar bans. Se hace con los comandos del propio juego, y se muestra la respuesta del servidor."
+  ]
+ ],
+ "limits": [
+  "No se probó con un servidor real de Project Zomboid. Se hizo a partir de descripciones públicas y se probó contra un servidor simulado en un panel y un nodo reales.",
+  "No hay soft reset, porque el juego no tiene uno fiable para servidores dedicados.",
+  "El loot no se puede renovar conservando las construcciones. Reiniciar las «zonas exploradas» quita lo que construyeron los jugadores.",
+  "Al añadir un jugador la contraseña se envía como comando de consola, así que el servidor puede escribirla en su consola.",
+  "Las copias de seguridad en `.zomboidtools` cuentan en el espacio de disco del servidor.",
+  "Esta no es una herramienta oficial. No tiene nada que ver con The Indie Stone ni con Valve."
+ ],
+ "short": "Mods de Workshop al día, reglas del sandbox en un formulario, gente, reinicios del mundo con vuelta atrás y reinicios del servidor para Project Zomboid.",
+ "features": {
+  "See how things stand": [
+   "Mira cómo están las cosas",
+   "Si está en marcha, quién está, qué día es en el juego, cuántos mods hay activos y qué necesita atención."
+  ],
+  "Keep mods in step": [
+   "Mantén los mods de acuerdo",
+   "Pega enlaces de Workshop, números o una colección. Los elementos, los mods y los mapas se mantienen juntos, y se nombran los problemas."
+  ],
+  "Repair the order with one press": [
+   "Repara el orden con un clic",
+   "El cambio se muestra antes de escribirse, y el último cambio se puede deshacer."
+  ],
+  "Change the sandbox rules in a form": [
+   "Cambia las reglas del sandbox en un formulario",
+   "Con las explicaciones y opciones del propio juego, sacadas de tu archivo."
+  ],
+  "Use a preset, with a preview": [
+   "Usa un ajuste preparado, con vista previa",
+   "Aparece cada valor que cambia. Solo se reescriben esos valores."
+  ],
+  "Look after players": [
+   "Ocúpate de los jugadores",
+   "Quién está, cuentas y whitelist, niveles de acceso, expulsar, banear y levantar bans."
+  ],
+  "Reset parts of the world": [
+   "Reinicia partes del mundo",
+   "Elige qué empieza de nuevo. Lo que se va queda como copia de seguridad y se puede volver a poner."
+  ],
+  "Read before you reset": [
+   "Lee antes de reiniciar",
+   "El servidor tiene que estar apagado. La ventana dice qué se mueve."
+  ],
+  "Warn, then restart": [
+   "Avisa y luego reinicia",
+   "Di algo a todos, reinicia con avisos, o que se reinicie solo tras la actualización de un mod."
+  ]
+ }
+}

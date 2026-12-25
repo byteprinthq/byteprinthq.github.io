@@ -1,0 +1,54 @@
+{
+ "title": "Aviso legal, privacidad y términos en Pterodactyl: Pages",
+ "description": "Añade a Pterodactyl v2 un aviso legal, privacidad, términos, normas o ayuda. Escribe en la administración, enlaza donde la gente mira y pide que acepten.",
+ "line": "Aviso legal, privacidad, términos y normas en tu panel",
+ "problem": [
+  "Tu panel necesita un aviso legal, una página de privacidad o normas para los servidores, y no tiene sitio para eso. Acaban en otra web, y nadie encuentra el enlace.",
+  "Pages te da un editor en la administración con la vista previa al lado. Cada página tiene su dirección, se abre sin iniciar sesión y se enlaza al pie, en el menú o en la página de inicio de sesión. Una página también puede pedir que la gente la acepte antes de seguir."
+ ],
+ "qa": [
+  [
+   "¿Me escribe la política de privacidad o el aviso legal?",
+   "No. Recibes un esquema vacío con títulos y notas sobre lo que suele ir ahí. Lo que tus páginas deben decir depende de ti y de la ley que se te aplica."
+  ],
+  [
+   "¿Puedo pedir que acepten los términos?",
+   "Sí, página por página. Se guarda quién aceptó qué versión y cuándo, y se puede exportar en CSV. Hasta que aceptan, sus servidores quedan cerrados."
+  ],
+  [
+   "¿Puedo quedarme fuera yo mismo con esa pregunta?",
+   "No. A los administradores nunca se les pregunta ni se les detiene."
+  ],
+  [
+   "¿Puede una página estar en varios idiomas?",
+   "Sí, en siete: inglés, árabe, alemán, francés, español, ruso y chino simplificado. Si falta un texto, la página sale en el idioma que elegiste."
+  ],
+  [
+   "¿Puedo recuperar un texto anterior?",
+   "Sí. Se guardan las últimas 50 versiones, y las visitas solo ven lo que publicaste."
+  ]
+ ],
+ "limits": [
+  "No da consejo legal, no escribe textos legales ni revisa los tuyos.",
+  "El archivo `public/robots.txt` del panel mantiene a los buscadores lejos de todo el panel. Para que encuentren tus páginas, permite ahí `/pages/`.",
+  "Aquí no se suben imágenes. Usa imágenes que ya estén en el panel.",
+  "Como mucho 100 páginas, y 60.000 caracteres por idioma.",
+  "Las claves de API y el SFTP siguen funcionando para quien aún no ha aceptado.",
+  "Al quitarla se borran las páginas, las versiones y las aceptaciones. Exporta antes las aceptaciones."
+ ],
+ "short": "Tus propias páginas en el panel: aviso legal, privacidad, términos, normas y ayuda.",
+ "features": {
+  "The list, in your order": [
+   "La lista, en tu orden",
+   "Arrastra una página por su asa o muévela con las teclas de flecha. En ese orden salen los enlaces en tu panel."
+  ],
+  "Read a page without signing in": [
+   "Leer una página sin iniciar sesión",
+   "Cada página se genera en el servidor y no usa ningún script. Tiene los colores de tu panel."
+  ],
+  "Agreeing to a page": [
+   "Aceptar una página",
+   "La gente ve la pregunta en su próxima visita. Aceptan o cierran sesión."
+  ]
+ }
+}

@@ -1,0 +1,147 @@
+{
+ "name": "Installer des extensions sur Pterodactyl v2",
+ "title": "Installer une extension sur Pterodactyl v2 en une ligne",
+ "description": "Installer des extensions sur Pterodactyl v2 pas à pas, avec point de restauration et retour en arrière : avec byp sous Linux ou Docker, ou à la main dans l'administration.",
+ "line": "Une ligne pour l'outil, une par extension, une pour revenir en arrière",
+ "blocks": [
+  [
+   "h",
+   "Ce qu'il vous faut"
+  ],
+  [
+   "list",
+   [
+    "Un panel Pterodactyl 2.0 ou plus récent. Sur un panel v1, `byp` le dit et ne change rien.",
+    "La machine Linux où se trouve le panel, installé directement ou dans Docker, et un accès root. Les fichiers du panel appartiennent à un autre utilisateur, d'où ce besoin.",
+    "Le queue worker et le planificateur du panel doivent tourner. Le panel lui-même en a besoin aussi."
+   ]
+  ],
+  [
+   "h",
+   "Installer byp"
+  ],
+  [
+   "p",
+   "`byp` est un petit programme qui installe, vérifie, met à jour et annule des extensions. Cette ligne le récupère dans les versions publiées sur GitHub, vérifie le téléchargement, trouve votre panel et ouvre un menu."
+  ],
+  [
+   "line",
+   "curl -fsSL https://github.com/byteprinthq/byteprint/releases/latest/download/install.sh | sh"
+  ],
+  [
+   "p",
+   "L'apparence de votre panel ne change pas. Dans l'administration, une nouvelle section, Byteprint, montre ce qui est installé et ce qui a changé."
+  ],
+  [
+   "h",
+   "Installer une extension"
+  ],
+  [
+   "p",
+   "Par son nom, ou avec l'adresse de sa page sur GitHub. Les deux font la même chose."
+  ],
+  [
+   "line",
+   "byp install market"
+  ],
+  [
+   "line",
+   "byp install https://github.com/byteprinthq/market"
+  ],
+  [
+   "p",
+   "Vous voyez ce qui se passe : le paquet est vérifié, un point de restauration est enregistré, l'extension est installée, et `byp` regarde si le panel répond encore. Sinon, tout redevient comme avant."
+  ],
+  [
+   "p",
+   "Vous voulez d'abord regarder ? Avec `--dry-run`, il vérifie et ne change rien."
+  ],
+  [
+   "h",
+   "Plusieurs à la fois"
+  ],
+  [
+   "p",
+   "Un kit apporte des extensions qui vont ensemble. Il s'installe en entier ou pas du tout, et un seul `byp undo` annule le tout."
+  ],
+  [
+   "line",
+   "byp kit starter"
+  ],
+  [
+   "line",
+   "byp kit minecraft"
+  ],
+  [
+   "h",
+   "Mettre à jour, mettre en pause, retirer, revenir en arrière"
+  ],
+  [
+   "table",
+   [
+    [
+     "Vous voulez",
+     "Vous tapez"
+    ],
+    [
+     "Les dernières versions",
+     "`byp update`"
+    ],
+    [
+     "Mettre une extension en pause",
+     "`byp off market`"
+    ],
+    [
+     "La réactiver",
+     "`byp on market`"
+    ],
+    [
+     "Annuler le dernier changement",
+     "`byp undo`"
+    ],
+    [
+     "Retirer une extension",
+     "`byp remove market`"
+    ],
+    [
+     "Savoir ce qui ne va pas",
+     "`byp doctor`"
+    ]
+   ]
+  ],
+  [
+   "h",
+   "Sans byp"
+  ],
+  [
+   "p",
+   "Le panel sait installer une extension tout seul. Prenez le fichier `.byp` de la dernière version sur GitHub, remplacez sa terminaison par `.pteroext` et envoyez-le sous Admin, Extensions. Dans ce cas, le panel ne vérifie pas s'il tourne encore après, et il n'y a pas de point de restauration."
+  ],
+  [
+   "h",
+   "Si le panel reste vide"
+  ],
+  [
+   "p",
+   "`byp doctor --find` trouve l'extension en cause et la désactive. S'il faut que tout remarche tout de suite, `byp off --all` les désactive toutes, et `byp on --all` les réactive plus tard."
+  ]
+ ],
+ "qa": [
+  [
+   "Est-ce que ça marche sur Pterodactyl v1 ?",
+   "Non. Les extensions sont faites pour le panel 2.0 et les versions suivantes."
+  ],
+  [
+   "Sur quels Linux est-ce que ça marche ?",
+   "Les tests ont été faits sur Debian, Ubuntu, AlmaLinux, Rocky Linux et Alpine, avec le panel sur la machine, dans Docker et dans Podman. Une machine où SELinux est activé n'a pas été testée."
+  ],
+  [
+   "Qu'est-ce que byp envoie à l'extérieur ?",
+   "Rien sur vous. Il se connecte à l'adresse d'où vous installez, à la liste d'extensions que vous avez choisie, à GitHub pour les extensions qui en viennent, et à npm quand vous construisez une extension avec des paquets."
+  ],
+  [
+   "Peut-on installer n'importe quelle extension sans risque ?",
+   "Une extension est un programme et peut lire tout ce que le panel peut lire. `byp` trouve les erreurs, pas les mauvaises intentions. N'installez que ce qui vient de gens en qui vous avez confiance."
+  ]
+ ]
+}

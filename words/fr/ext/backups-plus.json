@@ -1,0 +1,82 @@
+{
+ "short": "Des sauvegardes chiffrées qui n'enregistrent que ce qui a changé, avec restauration de fichiers précis, un plan et des contrôles réguliers.",
+ "title": "Sauvegarde incrémentielle chiffrée pour Pterodactyl, S3 et SFTP",
+ "description": "Sauvegardes chiffrées et incrémentielles pour Pterodactyl v2 sur S3, SFTP ou le nœud. Restaurez un seul fichier, planifiez ce qui reste, avec des contrôles réguliers.",
+ "line": "Sauvegardes incrémentielles S3 ou SFTP, fichier par fichier",
+ "problem": [
+  "Quelqu'un a supprimé un dossier, et le seul recours est une archive entière qui efface aussi tout ce qui a été construit depuis. Ou bien l'archive se révèle abîmée le jour même où vous en avez besoin, parce que personne n'avait jamais vérifié.",
+  "Backups n'enregistre que ce qui a changé depuis la dernière fois, chiffré, dans un dossier du nœud, sur S3 ou par SFTP. Vous regardez dans une sauvegarde, cochez des fichiers précis et les restaurez. Les stockages sont contrôlés régulièrement, avec un essai qui restaure vraiment quelques fichiers."
+ ],
+ "qa": [
+  [
+   "Puis-je restaurer un seul fichier ?",
+   "Oui. Ouvrez la sauvegarde comme un gestionnaire de fichiers et cochez des fichiers ou des dossiers. Ils peuvent aller à côté des fichiers actuels, les remplacer, ou seulement remplacer ceux qui sont plus anciens."
+  ],
+  [
+   "Puis-je annuler une restauration ?",
+   "Oui. Une sauvegarde de sécurité est faite d'abord et gardée 14 jours au départ. Si elle ne contient pas tous les fichiers qui seraient perdus, rien n'est changé avant votre décision."
+  ],
+  [
+   "Les bases de données sont-elles sauvegardées ?",
+   "Oui, jusqu'à 200 Mo chacune au départ ; le propriétaire peut changer cette valeur. Les plus grandes sont laissées de côté, et la sauvegarde le dit. La machine du panel a besoin du programme de dump de MariaDB ou de MySQL, présent dans l'image Docker du panel."
+  ],
+  [
+   "Puis-je ouvrir les sauvegardes si le panel est perdu ?",
+   "Oui, avec les clés affichées quand vous avez ajouté le stockage. Chaque stockage est un dépôt restic ordinaire, et restic 0.17 ou plus récent l'ouvre."
+  ],
+  [
+   "Les sauvegardes du panel fonctionnent-elles encore ?",
+   "Oui. L'extension n'y touche pas, et vous pouvez utiliser les deux côte à côte."
+  ]
+ ],
+ "limits": [
+  "Il faut l'extension Node avec son programme sur chaque nœud qui doit faire des sauvegardes.",
+  "Sans les clés, personne ne peut ouvrir les sauvegardes une fois le panel perdu. Gardez la feuille avec les clés ailleurs.",
+  "Un dossier sur le nœud est perdu avec le nœud. Utilisez un deuxième stockage pour ce qui compte.",
+  "Quelqu'un qui s'introduit sur un nœud ne peut pas lire les sauvegardes des autres nœuds, mais pourrait les supprimer sur un stockage partagé.",
+  "Ce qu'un serveur exclut de ses sauvegardes ne peut pas être restauré.",
+  "Pour les jeux autres que Minecraft, vous entrez les commandes qui font sauvegarder le jeu avant une sauvegarde."
+ ],
+ "features": {
+  "Make a backup now": [
+   "Faire une sauvegarde maintenant",
+   "Une note dira plus tard pourquoi elle a été faite. Pour Minecraft, le jeu enregistre d'abord et n'écrit pas pendant la lecture des fichiers."
+  ],
+  "Plan backups and say what stays": [
+   "Planifier les sauvegardes et dire ce qui reste",
+   "Choisissez la fréquence, l'heure et le fuseau horaire, combien de jours, de semaines et de mois garder, et ce qu'il faut exclure. La page dit quelles sauvegardes restent."
+  ],
+  "Look inside a backup": [
+   "Regarder dans une sauvegarde",
+   "Ouvrez ses dossiers et cochez ce qu'il vous faut. Rien ne change encore sur le serveur."
+  ],
+  "Bring files back": [
+   "Restaurer des fichiers",
+   "À côté des fichiers actuels, à leur place, ou seulement là où le fichier actuel est plus ancien. Vers ce serveur ou un autre des vôtres."
+  ],
+  "Compare two backups": [
+   "Comparer deux sauvegardes",
+   "Voyez ce qui a été ajouté, modifié et supprimé entre les deux."
+  ],
+  "Delete one": [
+   "En supprimer une",
+   "Une question est posée avant la suppression. Une sauvegarde verrouillée ne peut pas être supprimée."
+  ],
+  "See every server, as the owner of the panel": [
+   "Voir tous les serveurs, en tant que propriétaire du panel",
+   "Dans l'administration : quels serveurs ont une bonne sauvegarde, lesquels sont à vérifier, et des limites pour chacun."
+  ],
+  "Add a storage": [
+   "Ajouter un stockage",
+   "Un dossier sur le nœud, S3 ou SFTP. Il est testé depuis les nœuds avant d'être enregistré, puis ses clés sont affichées une seule fois."
+  ],
+  "Look after the storages": [
+   "Surveiller les stockages",
+   "L'espace occupé, un test de la connexion et un contrôle que les sauvegardes sont lisibles."
+  ],
+  "Tell other games to save": [
+   "Dire aux autres jeux de sauvegarder",
+   "Pour les eggs autres que Minecraft, indiquez ce qui est envoyé à la console avant et après une sauvegarde."
+  ]
+ }
+}

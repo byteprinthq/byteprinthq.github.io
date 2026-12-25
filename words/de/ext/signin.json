@@ -1,0 +1,86 @@
+{
+ "title": "Pterodactyl SSO und Social Login: Google, GitHub, OIDC",
+ "description": "Social Login und SSO für Pterodactyl v2. Anmelden mit Zrzur, Google, GitHub oder deinem eigenen Anbieter mit OpenID Connect oder OAuth 2, mit Regeln für jeden.",
+ "line": "Mit Zrzur, Google, GitHub oder eigenem Anbieter anmelden",
+ "problem": [
+  "Deine Leute haben schon irgendwo ein Konto, bei Google, GitHub oder in deinem eigenen Keycloak. Für das Panel brauchen sie noch ein Passwort, und das vergessen sie. Dann schreiben sie dir, und du setzt es von Hand zurück.",
+  "Sign-in setzt für jeden Anbieter einen Knopf auf die Anmeldeseite. Du fügst einen Anbieter in vier Schritten hinzu, mit der Weiterleitungsadresse zum Kopieren, und eine Prüfung sagt, was nicht stimmt. Du entscheidest, wer ihn benutzen darf und ob neue Leute ein Konto bekommen. Das Formular mit dem Passwort bleibt immer."
+ ],
+ "qa": [
+  [
+   "Welche Anbieter kann ich benutzen?",
+   "Zrzur, Google, GitHub, jeden Anbieter mit OpenID Connect, der mit einem Schlüssel signiert, und Dienste, die nur OAuth 2 sprechen. Du kannst mehrere derselben Art hinzufügen."
+  ],
+  [
+   "Können neue Leute von selbst ein Konto bekommen?",
+   "Nur, wenn du es für diesen Anbieter einschaltest. Am Anfang können nur Leute mit einem Konto hier den Knopf benutzen, nachdem sie es verknüpft haben. Neue Konten sind nie Administratoren."
+  ],
+  [
+   "Kann jemand ein Konto mit derselben E-Mail-Adresse übernehmen?",
+   "Eine Adresse allein genügt nie. Vor der ersten Verknüpfung gibt die Person einen Code ein, der an diese Adresse ging, und dazu das Passwort des Kontos. Administratoren verknüpfen nur von Hand."
+  ],
+  [
+   "Wird die Zwei-Faktor-Abfrage noch verlangt?",
+   "Ja. Der Zwei-Faktor-Schritt des Panels kommt auch nach dem Anbieter."
+  ],
+  [
+   "Kann ich einen Anbieter in meinem eigenen Netz benutzen?",
+   "Ja, wenn du seine genaue Adresse in der Umgebung des Panels mit `SIGNIN_PRIVATE_ORIGINS` erlaubst. Ohne diese Zeile funktionieren nur öffentliche https-Adressen."
+  ]
+ ],
+ "limits": [
+  "Google, GitHub, Authentik, Keycloak und Paymenter wurden noch nicht mit einem echten Konto ausprobiert. Ausprobiert wurde es mit einem nachgestellten Anbieter und mit einem Zrzur 27.0.0 auf einem Computer von uns.",
+  "Wer beim Anbieter entfernt wird, behält hier sein Konto, und offene Sitzungen laufen weiter.",
+  "Das Panel kann Konten nicht sperren, also kann es diese Erweiterung auch nicht.",
+  "Die Adresse eines Anbieters lässt sich nicht ändern, solange Leute mit ihm verknüpft sind.",
+  "Das Panel braucht eine https-Adresse, und `APP_URL` muss genau die Adresse sein, die die Leute öffnen.",
+  "Anbieter mit OpenID Connect, die mit dem Client-Secret signieren (HS256), werden abgelehnt."
+ ],
+ "short": "Man meldet sich im Panel mit einem Konto an, das man schon hat: Zrzur, Google, GitHub oder dein eigener Anbieter mit OpenID Connect oder OAuth 2.",
+ "features": {
+  "Add a provider": [
+   "Einen Anbieter hinzufügen",
+   "Fünf Arten, Zrzur zuerst."
+  ],
+  "Copy the redirect address and enter the keys": [
+   "Die Weiterleitungsadresse kopieren und die Schlüssel eintragen",
+   "Über den Feldern steht eine kurze Anleitung."
+  ],
+  "Use your own provider": [
+   "Deinen eigenen Anbieter benutzen",
+   "OpenID Connect fragt nach seiner Adresse und kann dein eigenes Bild tragen."
+  ],
+  "Change a provider later": [
+   "Einen Anbieter später ändern",
+   "Das Client-Secret wird nie wieder angezeigt."
+  ],
+  "Say who may use it": [
+   "Sagen, wer ihn benutzen darf",
+   ""
+  ],
+  "See who is linked": [
+   "Sehen, wer verknüpft ist",
+   "Löse die Verknüpfung von jemandem, oder lass jemanden zurück, der sie selbst gelöst hat."
+  ],
+  "Delete a provider": [
+   "Einen Anbieter löschen",
+   ""
+  ],
+  "Sign in with one press": [
+   "Mit einem Klick anmelden",
+   "Ein Anbieter, der der Hauptweg ist, steht zuerst, und das Formular mit dem Passwort ist einen Klick entfernt."
+  ],
+  "Use the password all the same": [
+   "Trotzdem das Passwort benutzen",
+   ""
+  ],
+  "Link your own accounts": [
+   "Die eigenen Konten verknüpfen",
+   "Die Kontoseite zeigt jeden Weg hinein und wann er zuletzt benutzt wurde."
+  ],
+  "Unlink with your password": [
+   "Mit dem Passwort die Verknüpfung lösen",
+   ""
+  ]
+ }
+}

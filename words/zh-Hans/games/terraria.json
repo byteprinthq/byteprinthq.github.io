@@ -1,0 +1,19 @@
+{
+ "title": "Pterodactyl 泰拉瑞亚服务器：世界和 TShock",
+ "description": "Pterodactyl v2 的泰拉瑞亚（Terraria）服务器工具：切换和复制世界，用表单修改 serverconfig.txt，管理 TShock 玩家。",
+ "line": "在面板里管理世界、设置和 TShock 玩家",
+ "problem": [
+  "给 Terraria 服务器换世界，就得编辑 `serverconfig.txt`，然后祈祷路径没写错。",
+  "Saves 把每个世界显示成卡片并替你切换，Config 用表单显示设置，装了 TShock 还能看到谁在线。"
+ ],
+ "helps": {
+  "saves": "Terraria 和 tModLoader 的世界：切换、复制、改名、下载、上传、清档，而且能恢复。",
+  "config": "用表单修改 `serverconfig.txt`，名称易懂。",
+  "players": "装了 TShock：查看谁在线、发消息和踢出。打开它的 REST 后，还能封禁和解除封禁。"
+ },
+ "qa": [
+  ["没有 TShock 能用吗？", "Saves 和 Config 可以。玩家列表需要 TShock，因为原版服务器的命令无法确认。"],
+  ["能上传自己的世界吗？", "能，可以是世界文件、`.zip` 或 `.tar.gz`。"]
+ ],
+ "limits": ["有些游戏只在启动时读取配置文件，或者在停止时写入。需要重启时，页面会告诉你。", "Saves 在真实的面板和节点上试过，存档是编造的，放在文档写明的位置，没有用这个游戏的真实服务器试过。第一次清档之前，请先看一下你的存档列表。", "Players 是根据文档做的，只在这个游戏的模拟服务器上试过，没有用真实的服务器试过。如果回应和文档写的不一样，页面会原样显示收到的内容。"]
+}

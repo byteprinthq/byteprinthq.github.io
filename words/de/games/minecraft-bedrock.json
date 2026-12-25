@@ -1,0 +1,29 @@
+{
+ "title": "Minecraft Bedrock Server mit Pterodactyl v2 verwalten",
+ "description": "Werkzeuge für einen Minecraft-Bedrock-Server auf Pterodactyl v2: wer online ist, Allowlist und Operatoren, und server.properties als Formular mit einem Weg zurück.",
+ "line": "Spieler und Einstellungen eines Bedrock-Servers ohne Konsole",
+ "problem": [
+  "Die meisten Werkzeuge für Minecraft denken an die Java Edition. Ein Bedrock-Server hat andere Dateien und andere Befehle, und oft bleibt ihm nur die Konsole.",
+  "Zwei unserer Erweiterungen kennen Bedrock: eine für die Leute, eine für die Einstellungen."
+ ],
+ "helps": {
+  "players": "Wer gerade online ist, dazu die Allowlist und die Operatoren. Es fragt den Server so, wie es ein Spiel-Client tut.",
+  "config": "`server.properties` von Bedrock als Formular mit verständlichen Namen, und die Datei, wie sie vor jedem Speichern war."
+ },
+ "qa": [
+  [
+   "Kann ich im Panel Add-ons für Bedrock installieren?",
+   "Nein. Market sucht Plugins, Mods und Pakete für die Java Edition. Add-ons für Bedrock musst du von Hand hochladen."
+  ],
+  [
+   "Können Leute mit Bedrock damit auf meinen Java-Server?",
+   "Nein, das gehört nicht zu diesen Erweiterungen."
+  ]
+ ],
+ "limits": [
+  "Bedrock hat keine Ban-Liste, also bietet die Seite Players keine an.",
+  "Leben, Gegenstände und Statistik einer Person gibt es nur bei der Java Edition.",
+  "Die Weltenverwaltung Worlds und der Versionswechsel Versions sind für die Java Edition gemacht.",
+  "Manche Spiele lesen ihre Einstellungsdatei nur beim Start oder schreiben sie beim Stoppen. Die Seite sagt, wann ein Neustart nötig ist."
+ ]
+}

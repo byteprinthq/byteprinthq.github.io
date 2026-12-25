@@ -1,0 +1,70 @@
+{
+ "title": "Migrar un servidor de juegos a Pterodactyl desde otro hosting",
+ "description": "Importador para Pterodactyl v2: trae un servidor de juegos desde otro panel o hosting por SFTP, FTP, archivo comprimido o Git. Al final se comparan los dos lados.",
+ "line": "Importa un servidor por SFTP, FTP, archivo comprimido o Git",
+ "problem": [
+  "Cambiar de hosting suele significar descargar el servidor entero a tu equipo y volver a subirlo. Con un mundo grande tarda horas, y si la conexión se corta a medias, no sabes qué archivos faltan.",
+  "Importer trae los archivos directamente del hosting viejo al servidor nuevo, sin pasar por tu equipo. Marcas qué quieres traer y puedes cerrar la página mientras corre. Después compara número y tamaño, y muestra las líneas de los ajustes que aún nombran el hosting viejo."
+ ],
+ "qa": [
+  [
+   "¿Puedo mover un servidor desde otro panel Pterodactyl o Pelican?",
+   "Sí. Con la dirección y tu clave API de cliente lista tus servidores de allí y rellena los datos de SFTP. Para los archivos sigues necesitando la contraseña de tu cuenta de allí. En el otro lado no se cambia nada."
+  ],
+  [
+   "¿Qué pasa si la importación se corta?",
+   "Puedes seguir más tarde, y lo que ya llegó no se trae otra vez. Algunos servidores FTP no dicen cuándo cambió un archivo; entonces se trae todo de nuevo."
+  ],
+  [
+   "¿Se mueven también mis bases de datos?",
+   "No. Solo se listan, y la página explica qué hacer."
+  ],
+  [
+   "¿Sobrescribe los archivos que ya están aquí?",
+   "Tú eliges: reemplazarlos, conservarlos o que gane el más nuevo. Si quieres, antes se hace una copia de seguridad y se vacía el servidor."
+  ],
+  [
+   "¿Se guarda la contraseña de mi hosting viejo?",
+   "Se guarda cifrada mientras una importación la necesita. Tras una importación que se paró o no está completa se conserva de entrada hasta 24 horas, para que puedas seguir, y puedes hacer que se olvide al momento."
+  ]
+ ],
+ "limits": [
+  "Las bases de datos solo se listan, no se mueven.",
+  "SFTP, FTP y Git necesitan la extensión Node con su programa en la máquina. Sin ella solo funciona un archivo comprimido desde una dirección.",
+  "El servidor tiene que estar apagado mientras se traen archivos, y después no se vuelve a arrancar.",
+  "La comprobación del final compara número y tamaño, no el contenido. Los archivos comprimidos y Git no se pueden comparar con lo que hay aquí.",
+  "Las direcciones viejas se buscan en 40 archivos como mucho, cada uno de hasta 512 KiB. Revisa tú el resto.",
+  "Los enlaces y los archivos que el egg oculta se dejan fuera."
+ ],
+ "short": "Trae aquí un servidor desde otro hosting: desde otro panel, SFTP, FTP, un archivo comprimido o git, con una comprobación al final.",
+ "features": {
+  "Say where the files are now": [
+   "Di dónde están ahora los archivos",
+   "Otro panel Pterodactyl o Pelican, SFTP, FTP, un archivo comprimido desde una dirección, o Git. Para otro panel, da su dirección y una clave API tuya de allí."
+  ],
+  "Check that it is the right machine": [
+   "Comprueba que es la máquina correcta",
+   "La primera vez se muestra la clave de la máquina y tú le dices que sí."
+  ],
+  "Pick what to bring": [
+   "Elige qué traer",
+   "Marca carpetas y archivos, o nada para traerlo todo."
+  ],
+  "Say what happens here": [
+   "Di qué pasa aquí",
+   "La carpeta, si antes se vacía el servidor, qué gana cuando un archivo ya está aquí, y una copia de seguridad previa."
+  ],
+  "Look once more, or only compare": [
+   "Mira una vez más, o solo compara",
+   ""
+  ],
+  "Watch it go": [
+   "Mira cómo avanza",
+   "Puedes cerrar la página. La importación sigue."
+  ],
+  "See what is left to do": [
+   "Mira qué queda por hacer",
+   "El resultado dice qué llegó. Las líneas del hosting viejo que ya no encajan se proponen con su nuevo valor, y se listan las bases de datos."
+  ]
+ }
+}

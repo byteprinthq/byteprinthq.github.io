@@ -1,0 +1,82 @@
+{
+ "short": "Ressources, permissions, joueurs et builds d'un serveur FiveM ou RedM, sans modifier de fichiers à la main.",
+ "title": "Gérer un serveur FiveM ou RedM sur Pterodactyl",
+ "description": "Gérez un serveur FiveM ou RedM dans Pterodactyl v2 : ressources, permissions, joueurs, bannissements et builds du serveur, sans modifier server.cfg à la main.",
+ "line": "Ressources, permissions, joueurs et builds de serveur FiveM",
+ "problem": [
+  "Une nouvelle ressource FiveM, c'est décompresser un zip, envoyer le dossier, ajouter une ligne au bon endroit dans `server.cfg` et espérer qu'il ne lui manque rien. Si elle ne démarre pas, vous cherchez la raison dans le journal.",
+  "Tools for FiveM liste chaque ressource avec sa version, son auteur et ce dont elle a besoin, et nomme ce qui manque. Vous installez depuis une adresse GitHub ou un zip et voyez d'abord ce qu'il contient. Les permissions s'écrivent en mots, et les builds du serveur viennent de la liste officielle."
+ ],
+ "qa": [
+  [
+   "Comment installer une ressource FiveM ?",
+   "Donnez une adresse GitHub ou celle d'une archive, ou envoyez un zip. Vous voyez ce qu'il contient avant tout changement sur le serveur."
+  ],
+  [
+   "Est-ce que ça modifie mon server.cfg ?",
+   "Seulement les lignes entre ses deux repères. Si vous lui confiez l'ordre de démarrage, vos propres lignes sont mises en commentaire, et l'extension peut rendre le fichier à l'octet près."
+  ],
+  [
+   "Puis-je revenir en arrière après la mise à jour d'une ressource ?",
+   "Oui. Une mise à jour ou un retrait garde une copie de sécurité, les trois dernières de chaque ressource, et vous pouvez la remettre avec sa ligne de démarrage. Avec l'extension Trash, ce qui est retiré va dans la corbeille à la place."
+  ],
+  [
+   "Est-ce que ça installe ESX, QBCore ou Ox ?",
+   "L'extension récupère leurs éléments dans leurs propres dépôts quand vous cliquez, et affiche la licence. L'argent, les métiers, les objets et les personnages appartiennent au framework et ne sont pas touchés."
+  ],
+  [
+   "Puis-je exclure et bannir des joueurs ?",
+   "Oui, avec la petite ressource `cfxtl-people` des ensembles tout prêts. Un bannissement a une raison et une durée. Ces bannissements sont dans leur propre fichier, pas dans celui de txAdmin."
+  ]
+ ],
+ "limits": [
+  "L'extension n'a pas été testée avec un vrai serveur FiveM, seulement avec un serveur simulé sur un vrai panel et un vrai nœud. Essayez-la d'abord sur un serveur que vous pouvez vous permettre de réparer.",
+  "Ce n'est pas un outil officiel et il n'est pas affilié à Cfx.re ni à Rockstar Games.",
+  "Les avertissements, les listes blanches et les redémarrages planifiés n'en font pas partie. Ils restent avec txAdmin.",
+  "L'exclusion, les messages et les bannissements ont besoin de la petite ressource sur le serveur.",
+  "Sans le droit d'utiliser la console, seuls des fichiers sont modifiés, et le serveur en marche ne l'apprend qu'à son prochain démarrage.",
+  "Il faut PHP 8.4 sur le panel."
+ ],
+ "features": {
+  "See what needs attention": [
+   "Voir ce qui demande votre attention",
+   "L'aperçu montre les joueurs et les places, le build, si une clé de licence est définie et combien de ressources démarrent. Les problèmes sont dits en mots simples."
+  ],
+  "Look after your resources": [
+   "S'occuper de vos ressources",
+   "Chaque dossier est listé avec sa version, son auteur et ce dont il a besoin. Démarrez, arrêtez, redémarrez ou retirez. Une ressource manquante est nommée."
+  ],
+  "Look before you install": [
+   "Regarder avant d'installer",
+   "Donnez une adresse GitHub ou celle d'un zip, ou envoyez un zip. Vous voyez ce qu'il contient avant tout changement sur le serveur."
+  ],
+  "Manage the start list": [
+   "Gérer la liste de démarrage",
+   "Les lignes que vous avez écrites sont seulement mises en commentaire, et peuvent être rétablies."
+  ],
+  "Give permissions in words": [
+   "Donner des permissions en mots",
+   "Dites qui peut exclure, bannir ou faire plus, et placez les joueurs dans des groupes. La page ne fait qu'ajouter, et ne reprend que ce qu'elle a ajouté."
+  ],
+  "See who is on": [
+   "Voir qui est en ligne",
+   "Envoyez un message à un joueur ou excluez-le, et voyez les bannissements faits ici."
+  ],
+  "Ban with a reason and a time": [
+   "Bannir avec une raison et une durée",
+   "Le joueur lit la raison."
+  ],
+  "Choose the server build": [
+   "Choisir le build du serveur",
+   "Recommandé, optionnel et dernier viennent de la liste officielle."
+  ],
+  "Start from a ready made set": [
+   "Partir d'un ensemble tout prêt",
+   "Un départ simple, la petite ressource pour les joueurs, ou les éléments d'Ox, d'ESX et de QBCore, avec la licence affichée."
+  ],
+  "Settings for the administrator": [
+   "Réglages pour l'administrateur",
+   "Dites quels eggs comptent comme ce jeu, quelle taille peut avoir l'archive d'une ressource et où interroger les serveurs de jeu."
+  ]
+ }
+}

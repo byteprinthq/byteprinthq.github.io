@@ -1,0 +1,37 @@
+{
+ "title": "Project Zomboid server on Pterodactyl v2: mods, sandbox",
+ "description": "Tools for a Project Zomboid server on Pterodactyl v2: Workshop mods in the right order, sandbox rules as a form, players, world resets, restart on mod update.",
+ "line": "Workshop mods in step, sandbox rules as a form",
+ "problem": [
+  "Three lines in the settings of a Project Zomboid server have to agree: `WorkshopItems`, `Mods` and `Map`. One missing name, and the mod is downloaded but does nothing.",
+  "Tools for Project Zomboid takes Workshop links or a whole collection, keeps the three lines together, and says in plain words what is wrong."
+ ],
+ "helps": {
+  "zomboidtools": "Workshop mods and collections, sandbox rules with explanations, players and access levels, resets with a way back, and a restart by itself when a mod was updated.",
+  "players": "Who is on, with message, kick, ban, whitelist and admins, and notes and history for each person.",
+  "config": "The settings file of the server (`Zomboid/Server/*.ini`) as a form with plain names."
+ },
+ "qa": [
+  [
+   "How do I add Workshop mods to a Project Zomboid server on Pterodactyl?",
+   "Paste the links, numbers or a collection into the Mods page. It fills `WorkshopItems`, `Mods` and `Map` together and shows the change before it is written."
+  ],
+  [
+   "Why does a mod not work although it was downloaded?",
+   "The page reads what the server downloaded and names it: a mod that is not switched on, stands before one it needs, or a map that stands too low. One press repairs the order and doubles."
+  ],
+  [
+   "Can I renew the loot without losing buildings?",
+   "No. The game has no dependable way to do that. Resetting the explored areas also removes what players built, and the page says so."
+  ],
+  [
+   "Does the server restart when a mod was updated?",
+   "It can, if you switch it on: with warnings, once for each update."
+  ]
+ ],
+ "limits": [
+  "The names and explanations of sandbox settings are in the language the server wrote them in, usually English.",
+  "Adding a player sends the password as a console command, so the server may print it in its console.",
+  "Players was built from documents and tried against pretended servers of this game, not against a real one. When an answer looks different from what is documented, the page shows the lines as they came."
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "name": "Make your own extension",
+ "title": "How to make an extension for Pterodactyl v2",
+ "description": "Build your own extension for Pterodactyl v2: start from a template, see every save on a practice panel, add a page, a table and an API, and share one file.",
+ "line": "From an empty folder to one file you can share",
+ "blocks": [
+  ["h", "What you need"],
+  ["list", ["`byp`, as in the guide [Install extensions](/guides/install).", "Node 22.12 or newer, or Docker.", "A panel to try things on. `byp lab` starts a practice panel on your machine and needs Docker. Never learn on the panel your customers use."]],
+  ["h", "Start"],
+  ["code", "byp init server-notes --template barebones\ncd server-notes\nbyp dev --lab"],
+  ["p", "`byp dev` puts every save on the panel until you press Ctrl and C. With `--lab` it uses the practice panel."],
+  ["h", "One file says what is in it"],
+  ["p", "Everything begins in `conf.yml`: the name, the folder of the database steps, the routes, the pages. Three parts are enough for most extensions."],
+  ["table", [["Part", "In conf.yml"], ["A table in the database", "`database: migrations`"], ["An API for one server, where the panel has already checked who may see it", "`requests: routers: server`"], ["A page in the menu of a server", "`dashboard: components`"]]],
+  ["h", "A page for every server"],
+  ["p", "Name the page in `components/Components.yml`. The component beside it is React, with the parts the panel uses itself."],
+  ["code", "Navigation:\n  Routes:\n    - { Name: \"Notes\", Path: \"/notes\", Type: \"server\", Component: \"Notes\" }"],
+  ["h", "Check it and make the file"],
+  ["code", "byp validate\nbyp package"],
+  ["p", "`byp validate` names the file and line of a mistake. `byp package` makes one `.byp` file. Put it into a release on GitHub, and others install it with the address of your project."],
+  ["h", "Go on from here"],
+  ["list", ["[Your first extension, step by step](https://github.com/byteprinthq/byteprint/blob/main/docs/first-extension.md) builds Server Notes to the end, with all code.", "[Recipes](https://github.com/byteprinthq/byteprint/blob/main/docs/recipes.md) for single tasks.", "[conf.yml](https://github.com/byteprinthq/byteprint/blob/main/docs/conf.md), every line explained.", "[Themes](https://github.com/byteprinthq/byteprint/blob/main/docs/themes.md), to change the look or rebuild a part of the panel.", "[Your own extension list](https://github.com/byteprinthq/byteprint/blob/main/docs/lists.md)."]]
+ ],
+ "qa": [
+  ["Which languages do I need to know?", "PHP for the part on the panel and React for the pages. A settings form needs neither: you write it in `conf.yml`."],
+  ["Can I change parts of the panel itself?", "Not its files. A theme can replace parts such as the menu, the console or the sign-in, and `byp take` gives you the source of a part to begin with."]
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "start": {
+  "title": "Byteprint: Erweiterungen und ein Theme für Pterodactyl v2",
+  "description": "{count} kostenlose Erweiterungen und ein Theme für das Game-Panel Pterodactyl v2: Minecraft-Plugins, Rust-Wipes, Backups, Meldungen. Mit einer Zeile installiert.",
+  "h1": "Erweiterungen für das Game-Panel Pterodactyl v2",
+  "lead": "{count} Erweiterungen, die dir Arbeit abnehmen: Plugins und Mods, Wipes, Spielstände, Spieler, Backups, Meldungen. Jede installierst du mit einer Zeile, und eine Zeile nimmt sie wieder zurück.",
+  "windows_h": "Welches Spiel läuft bei dir?", "windows_all": "Alle Spiele",
+  "list_h": "Was möchtest du tun?", "list_all": "Alle {count} Erweiterungen auf einer Seite",
+  "back_h": "Geht etwas kaputt, geht es zurück", "back_p": ["Das Panel kann eine Erweiterung selbst installieren, sieht sich das Ergebnis aber nicht an. Eine, die das Panel zum Absturz bringt, wird als installiert gemeldet.", "byp sieht nach. Es speichert einen Wiederherstellungspunkt, installiert und prüft, ob das Panel noch antwortet. Wenn nicht, wird alles wieder so, wie es war."],
+  "roost_h": "Jeder Server ist eine eigene Welt", "roost_p": "Roost ist unser Theme für das ganze Panel. Es zeichnet für jedes Spiel eine Welt, dieselben, die du auf dieser Website siehst, und jede Farbe lässt sich ändern.", "roost_link": "Roost ansehen",
+  "young_h": "Gut zu wissen, bevor du anfängst", "young": ["Das hier ist jung: Die erste öffentliche Version kam im Dezember 2026 heraus. Probiere es zuerst auf einer Kopie deines Panels aus, oder sichere es mit `byp backup`.", "Es braucht Panel 2.0 oder neuer unter Linux, direkt auf der Maschine oder in Docker.", "Jede Seite hier sagt, was eine Erweiterung nicht kann und was wir nicht ausprobiert haben."],
+  "guides_h": "Anleitungen", "new_h": "Neuigkeiten", "new_all": "Alles, was neu ist"
+ },
+ "extensions": { "title": "Alle Erweiterungen für Pterodactyl v2", "description": "Alle {count} Erweiterungen von Byteprint für Pterodactyl v2, sortiert nach dem, was du tun willst: ein Spiel betreiben, Fehler finden, Dateien sichern, Leute betreuen.", "h1": "Alle Erweiterungen", "lead": "{count} Erweiterungen, sortiert nach dem, was du tun willst. Ein Server zeigt nur, was zu seinem Spiel passt." },
+ "games": { "title": "Gameserver mit Pterodactyl v2: Werkzeuge für jedes Spiel", "description": "Welche Erweiterungen bei welchem Spiel auf Pterodactyl v2 helfen: Minecraft, Rust, ARK, FiveM, Satisfactory, Project Zomboid, Palworld, Valheim und mehr.", "h1": "Werkzeuge für dein Spiel", "lead": "Jede Seite sagt, was bei einem Server für dieses Spiel hilft und was wir nicht ausprobiert haben." },
+ "guides": { "title": "Anleitungen für Erweiterungen in Pterodactyl v2", "description": "Wie du Erweiterungen auf Pterodactyl v2 installierst, was du in den ersten zehn Minuten tust, wie du eigene baust und wie du von Panel v1 herüberkommst.", "h1": "Anleitungen", "lead": "Kurz und in der Reihenfolge, in der du sie brauchst." },
+ "new": { "title": "Neuigkeiten bei den Erweiterungen von Byteprint", "description": "Die neueste Version jeder Byteprint-Erweiterung für Pterodactyl v2 und was sich darin geändert hat.", "h1": "Neuigkeiten", "lead": "Die neueste Version jeder Erweiterung und was sich darin geändert hat. `byp update` bringt sie auf dein Panel." }
+}

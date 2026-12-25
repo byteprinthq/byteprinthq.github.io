@@ -1,0 +1,33 @@
+{
+ "name": "Die ersten zehn Minuten",
+ "title": "Pterodactyl v2 Erweiterungen: die ersten zehn Minuten",
+ "description": "Was du mit einem frischen Panel von Pterodactyl v2 zuerst tust: sichern, das Starter-Kit installieren, dich umsehen, einrichten und den Weg zurück einmal ausprobieren.",
+ "line": "Panel sichern, Kit installieren, umsehen, Rückweg ausprobieren",
+ "blocks": [
+  ["h", "Sichere zuerst das Panel"],
+  ["p", "Eine Datei enthält die Datenbank, die Schlüssel, alle Erweiterungen und alles, was hochgeladen wurde. Die Dateien der Gameserver sind nicht darin."],
+  ["line", "byp backup /root"],
+  ["p", "Die Datei enthält Geheimnisse. Kopiere sie auf eine andere Maschine, auf der nur du sie lesen kannst."],
+  ["h", "Installiere das Starter-Kit"],
+  ["line", "byp kit starter"],
+  ["p", "Es bringt das Theme Roost und was jeder Server braucht: Files, Trash, Logs, Console Tools und Alerts. Für Minecraft-Server gibt es ein zweites, `byp kit minecraft`."],
+  ["h", "Sieh dich um"],
+  ["steps", ["Lade das Panel neu. Siehst du noch das alte Aussehen, klicke unter Admin, Themes auf Stop preview.", "Öffne einen Server. Die neuen Einträge stehen in seinem Menü.", "Öffne Admin, Byteprint. Dort steht, ob alles läuft und was zuletzt geändert wurde.", "Öffne Admin, Extensions. Jede Erweiterung mit eigenen Einstellungen hat sie dort."]],
+  ["h", "Richte das eine ein, das dir Probleme meldet"],
+  ["p", "Öffne Alerts auf einem Server und wähle, wohin Nachrichten gehen: auf Zrzur, per E-Mail oder an eine eigene Webadresse. Es gibt fertige Pakete, du musst also nicht mit einer leeren Seite anfangen. Mehr dazu: [Alerts](/extensions/alerts)."],
+  ["h", "Füge hinzu, was deine Spiele brauchen"],
+  ["p", "Die [Seiten für jedes Spiel](/games) sagen, welche Erweiterung bei welchem Spiel hilft. Ein Server zeigt nur, was zu seinem Spiel passt."],
+  ["h", "Probiere den Weg zurück einmal aus"],
+  ["p", "Mach es jetzt, solange nichts davon abhängt. Dann kennst du ihn, wenn du ihn brauchst."],
+  ["line", "byp history"],
+  ["line", "byp undo"],
+  ["p", "`byp undo` nimmt die letzte Änderung zurück. Führe `byp kit starter` noch einmal aus, und alles ist wieder da wie vorher."],
+  ["h", "Lass es nach Problemen suchen"],
+  ["line", "byp doctor"],
+  ["p", "Es nennt ein Problem und den Befehl, der es behebt. In Docker sagt es dir auch, wenn ein Ordner nicht auf einem Mount liegt und beim nächsten Upgrade des Panels verloren ginge."]
+ ],
+ "qa": [
+  ["Kann ich die Erweiterungen ohne das Theme Roost benutzen?", "Ja. Sie richten sich nach dem Aussehen des Panels, das du hast. `byp theme classic` bringt das eigene Aussehen des Panels zurück."],
+  ["Muss ich meine Gameserver neu starten?", "Nicht zum Installieren von Erweiterungen. Manche verlangen einen Neustart, wenn du etwas änderst, das das Spiel nur beim Start liest, und sie sagen das."]
+ ]
+}

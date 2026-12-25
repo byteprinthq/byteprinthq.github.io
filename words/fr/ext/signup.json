@@ -1,0 +1,93 @@
+{
+ "short": "Les gens créent leur propre compte : librement, avec une invitation, depuis certains domaines e-mail, ou après l'accord d'un administrateur.",
+ "title": "Page d'inscription Pterodactyl avec invitations : Sign-up",
+ "description": "Inscription pour Pterodactyl v2. Les gens créent leur propre compte, librement, avec une invitation, depuis certains domaines e-mail ou après votre accord.",
+ "line": "Inscription avec invitations, accord et vérification de l'e-mail",
+ "problem": [
+  "Chaque nouvelle personne sur votre panel vous donne du travail : quelqu'un écrit, vous ouvrez l'administration, tapez un nom et une adresse, et renvoyez les identifiants. Avec une classe ou une communauté, cela prend toute une soirée.",
+  "Sign-up met un lien sur la page de connexion. Les gens remplissent un formulaire et confirment leur adresse e-mail, et c'est seulement là qu'un compte existe. Vous décidez qui peut entrer, posez jusqu'à dix questions à vous et dites oui ou non à chaque demande."
+ ],
+ "qa": [
+  [
+   "Puis-je approuver moi-même chaque nouveau compte ?",
+   "Oui, c'est le réglage de départ. Vous voyez les réponses de chaque personne et l'acceptez ou la refusez, avec une raison si vous voulez. Dans les deux cas, elle reçoit un e-mail."
+  ],
+  [
+   "Puis-je limiter l'inscription à des invitations ou au domaine d'une école ?",
+   "Oui. Vous pouvez créer des codes et des liens d'invitation avec un nombre d'utilisations et un dernier jour, ou n'autoriser que certains domaines e-mail. Une invitation marche avec tous les choix sauf « Personne »."
+  ],
+  [
+   "Un nouvel utilisateur reçoit-il tout de suite un serveur ?",
+   "Seulement si vous l'activez. Le premier serveur est alors créé à partir d'un egg de votre choix, avec la mémoire, le disque et le CPU que vous fixez, un par personne et avec une limite pour tous ensemble."
+  ],
+  [
+   "Comment les robots et les adresses jetables sont-ils tenus à l'écart ?",
+   "L'extension limite les inscriptions par connexion et bloque une liste de domaines e-mail jetables que vous pouvez modifier. Cloudflare Turnstile ou hCaptcha peuvent être ajoutés avec vos propres clés."
+  ],
+  [
+   "Quelqu'un peut-il devenir administrateur par le formulaire ?",
+   "Non. Le formulaire ne peut jamais régler autre chose que les champs que les gens voient."
+  ]
+ ],
+ "limits": [
+  "Le panel doit envoyer des e-mails et son queue worker doit tourner, sinon personne ne reçoit de lien. Vous pouvez alors accepter les gens vous-même.",
+  "Le formulaire dit quand un nom d'utilisateur est pris, on peut donc découvrir des noms d'utilisateur en essayant, dans les limites fixées.",
+  "Un egg qui demande une valeur sans valeur par défaut ne peut pas servir pour le premier serveur. La page vous le dit.",
+  "Derrière un proxy, le panel doit le connaître (`TRUSTED_PROXIES`), sinon tout le monde compte comme une seule connexion.",
+  "Retirez l'extension pendant qu'elle est activée. Si vous la désactivez d'abord, ses deux tables restent."
+ ],
+ "features": {
+  "Start from the sign-in page": [
+   "Partir de la page de connexion",
+   "Un lien sous le formulaire mène au formulaire d'inscription."
+  ],
+  "Fill in the form": [
+   "Remplir le formulaire",
+   "Le formulaire a la même place et la même apparence que celui de connexion, avec vos propres questions."
+  ],
+  "Join with an invite": [
+   "Entrer avec une invitation",
+   "Le lien d'une invitation remplit le code tout seul."
+  ],
+  "Answer requests": [
+   "Répondre aux demandes",
+   "Chaque demande montre les réponses. Acceptez la personne ou refusez."
+  ],
+  "Refuse with a reason": [
+   "Refuser avec une raison",
+   ""
+  ],
+  "Let in somebody who did not confirm": [
+   "Accepter quelqu'un qui n'a pas confirmé",
+   "Sous « Non confirmés », vous pouvez accepter une personne vous-même."
+  ],
+  "See the invites": [
+   "Voir les invitations",
+   "Chacune montre combien de fois elle a servi et jusqu'à quand elle marche."
+  ],
+  "Make an invite": [
+   "Créer une invitation",
+   ""
+  ],
+  "Say who may join": [
+   "Dire qui peut entrer",
+   "Cinq choix, de personne à tout le monde."
+  ],
+  "Ask your own questions": [
+   "Poser vos propres questions",
+   "Une ligne de texte, un choix ou une case à cocher pour accepter."
+  ],
+  "Choose what happens after joining": [
+   "Choisir ce qui se passe après l'inscription",
+   "Un texte de bienvenue, et un premier serveur si vous l'activez."
+  ],
+  "Set the protection": [
+   "Régler la protection",
+   ""
+  ],
+  "Greet the new person": [
+   "Accueillir la nouvelle personne",
+   "Le texte de bienvenue reste au-dessus des serveurs jusqu'à ce qu'on le ferme."
+  ]
+ }
+}

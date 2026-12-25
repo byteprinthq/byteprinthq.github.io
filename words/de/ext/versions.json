@@ -1,0 +1,74 @@
+{
+ "title": "Minecraft-Version wechseln in Pterodactyl: Versions",
+ "description": "Minecraft-Version wechseln in Pterodactyl v2. Zwischen Paper, Purpur, Folia, Fabric, Vanilla, Velocity und mehr wechseln, mit Backup vorher und einem Weg zurück.",
+ "line": "Software und Version des Minecraft-Servers wechseln, mit Rückweg",
+ "problem": [
+  "Eine neue Minecraft-Version ist da. Von Hand suchst du die richtige Jar, lädst sie hoch, änderst den Start und das Java-Image und hoffst, dass die Welt es übersteht. Startet der Server nicht, versuchst du dich zu erinnern, was vorher dort stand.",
+  "Versions liest aus der Serverdatei selbst, was läuft, und lässt dich Software, Version und Build wählen. Eine Zusammenfassung sagt, welches Java nötig ist und was mit Welten, Plugins und Mods passiert. Die neue Datei wird geladen und geprüft, während der Server noch läuft, und die alte bleibt erhalten."
+ ],
+ "qa": [
+  [
+   "Welche Server-Software kann ich wählen?",
+   "Paper, Purpur, Folia, Vanilla, Fabric, Mohist, Velocity und Waterfall. Quilt, NeoForge und Forge gehen über ein Egg mit ihrem Installer, wenn der Betreiber des Panels den Wechsel dorthin erlaubt hat."
+  ],
+  [
+   "Kann ich zur alten Version zurück?",
+   "Ja. Die alten Dateien, der Startbefehl, das Image und die Variablen bleiben bis zum nächsten Wechsel erhalten. Es gibt einen Weg zurück, nicht mehrere."
+  ],
+  [
+   "Ändert es auch die Java-Version?",
+   "Ja, wenn es sein muss. Hat das Image nicht das nötige Java, bekommt der Server ein anderes Image aus seinem Egg."
+  ],
+  [
+   "Was passiert, wenn der Wechsel fehlschlägt?",
+   "Schlägt ein Schritt fehl, wird alles von selbst zurückgesetzt. Ein Server, der nicht innerhalb von drei Minuten stoppt, wird nicht gewaltsam beendet, und nichts wird angefasst."
+  ],
+  [
+   "Akzeptiert es die Minecraft-EULA für mich?",
+   "Nein. Hat ein Server sie nicht akzeptiert, startet Versions ihn nicht. Du startest ihn in der Konsole, wo das Panel fragt."
+  ]
+ ],
+ "limits": [
+  "Welten gehen nicht mit der Software auf eine ältere Version zurück, außer wo die Welt in einen anderen Aufbau überführt und die alte aufgehoben wurde. Für die anderen stelle das Backup wieder her.",
+  "Bedrock und Geyser sind nicht dabei.",
+  "Quilt, NeoForge und Forge brauchen ein Egg mit ihrem Installer. Dessen eigenes Skript entscheidet, was mit anderen Dateien passiert.",
+  "Alte Dateien liegen im Ordner `.versions` des Servers und zählen zu seinem Speicherplatz.",
+  "Bei Dateien, die älter als Minecraft 1.18 sind, kann die Seite Paper und Purpur nicht unterscheiden. Sie sagt Paper.",
+  "Sind auf einer Node Downloads aus dem Netz ausgeschaltet, lässt sich dort nur Fabric holen."
+ ],
+ "short": "Wechsle Software und Version eines Minecraft-Servers mit wenigen Klicks, und geh zurück, wenn es schiefgeht.",
+ "features": {
+  "See what runs and choose other software": [
+   "Sehen, was läuft, und andere Software wählen",
+   "Die Seite liest aus der Serverdatei, was läuft. Wähle die Software, dann Version und Build, und lies, was darin neu ist."
+  ],
+  "Read the summary first": [
+   "Zuerst die Zusammenfassung lesen",
+   "Bevor etwas passiert, siehst du, welches Java nötig ist und was mit Welten und Erweiterungen passiert, und kannst vorher ein Backup verlangen."
+  ],
+  "Watch the change": [
+   "Dem Wechsel zusehen",
+   "Jeder Schritt wird gezeigt. Du kannst die Seite schließen, der Wechsel läuft von selbst weiter."
+  ],
+  "See how it ended": [
+   "Sehen, wie es ausgegangen ist",
+   "Am Ende sagt die Seite, was jetzt läuft, und bietet den Weg zurück an."
+  ],
+  "Go back": [
+   "Zurückgehen",
+   "Die alten Dateien bleiben bis zum nächsten Wechsel. Eine Zusammenfassung sagt, was das Zurückgehen für Welten und Config-Dateien bedeutet."
+  ],
+  "Read the history": [
+   "Den Verlauf lesen",
+   "Jeder Wechsel steht mit Ergebnis, Person und Zeitpunkt in der Liste."
+  ],
+  "Settings for the owner": [
+   "Einstellungen für den Betreiber",
+   "Der Betreiber des Panels wählt die Software, die man nehmen darf, und wie die Listen aktuell bleiben."
+  ],
+  "Lists for one egg": [
+   "Listen für ein Egg",
+   "Auf der Seite jedes Eggs kann der Betreiber ihm eine eigene Softwareliste geben und Eggs nennen, zu denen andere Server wechseln dürfen."
+  ]
+ }
+}

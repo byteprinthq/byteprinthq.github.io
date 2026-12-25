@@ -1,0 +1,74 @@
+{
+ "title": "Pterodactyl: Egg wechseln und anderes Spiel spielen",
+ "description": "Egg wechseln in Pterodactyl v2: Nutze denselben Server für ein anderes Spiel und kehre zum vorigen zurück. Alte Dateien können bleiben, bei Fehlern geht es zurück.",
+ "line": "Das Egg eines Servers wechseln und das alte Spiel behalten",
+ "problem": [
+  "Deine Freunde wollen zwei Wochen lang etwas anderes spielen. Du brauchst einen zweiten Server, oder jemand muss das Egg wechseln, die Dateien leeren und neu installieren. Willst du dann die alte Welt zurück, ist sie oft weg.",
+  "Switch Game zeigt die Spiele, die der Betreiber anbietet, und sagt bei jedem, ob dieser Server genug Arbeitsspeicher, Speicherplatz und Ports dafür hat. Die alten Dateien können in einem eigenen Ordner warten, damit du ohne neue Installation zurückkannst. Schlägt ein Schritt fehl, geht alles zurück."
+ ],
+ "qa": [
+  [
+   "Was passiert beim Wechsel mit meinen alten Dateien?",
+   "Das entscheidest du. Sie warten in einem eigenen Ordner, sie werden nach einem Backup gelöscht oder sie werden sofort gelöscht. Gelöscht wird erst, wenn das neue Spiel an seinem Platz ist."
+  ],
+  [
+   "Kann ich zum vorigen Spiel zurück?",
+   "Ja, wenn du es behalten hast. Der Rückweg braucht keine Installation. Bevor sich etwas bewegt, werden die aufgehobenen Dateien mit einer Liste verglichen, und du erfährst, ob welche fehlen, neu oder geändert sind."
+  ],
+  [
+   "Welche Spiele stehen zur Wahl?",
+   "Nur die, die der Betreiber des Panels anbietet. Das kann jedes Egg des Panels sein, und solange keines freigegeben ist, kann niemand wechseln."
+  ],
+  [
+   "Was ist, wenn das neue Spiel mehr Ports braucht?",
+   "Es bekommt die zusätzlichen aus den freien Ports der Node, und danach werden sie zurückgegeben. Du kannst auch einen weiteren Port anfordern oder einen zurückgeben."
+  ],
+  [
+   "Wie oft kann ein Server das Spiel wechseln?",
+   "Voreingestellt fünfmal in 24 Stunden, mit bis zu drei aufgehobenen Spielen. Der Betreiber kann beide Zahlen ändern."
+  ]
+ ],
+ "limits": [
+  "Der Ordner mit den aufgehobenen Spielen ist kein Tresor. Wer auf dem Server SFTP benutzen oder Dateien hochladen darf, kommt trotzdem an ihn heran.",
+  "Aufgehobene Spiele zählen zum Speicherplatz des Servers.",
+  "Arbeitsspeicher, Festplatte und Prozessor eines Servers ändern sich nie. Hat ein Server weniger, als ein Spiel braucht, kann er nicht dorthin wechseln.",
+  "Ein Installationsskript lässt sich von außen nicht stoppen. Brichst du ab, kommen die Dateien zurück, sobald es zu Ende ist.",
+  "Wer ein Backup mit „alle Dateien löschen“ wiederherstellt, löscht auch die aufgehobenen Spiele.",
+  "Die Knöpfe zum Starten und Stoppen in der Konsole und SFTP lassen sich während eines Wechsels nicht sperren. Ein so gestarteter Server wird wieder gestoppt."
+ ],
+ "short": "Nutze denselben Server für ein anderes Spiel und kehre später zum vorigen zurück.",
+ "features": {
+  "See which games fit": [
+   "Sehen, welche Spiele passen",
+   "Jede Karte sagt, ob der Server genug Arbeitsspeicher, Speicherplatz und Ports für das Spiel hat."
+  ],
+  "Read before anything happens": [
+   "Lesen, bevor etwas passiert",
+   "Wähle, was aus den alten Dateien wird, und sieh, welche Ports dazukommen."
+  ],
+  "Watch the change": [
+   "Dem Wechsel zusehen",
+   "Schritt für Schritt. Du kannst die Seite schließen, es läuft von selbst weiter."
+  ],
+  "Come back to a game": [
+   "Zu einem Spiel zurückkehren",
+   "Aufgehobene Spiele warten unter Deine Spiele. Der Rückweg braucht keine Installation."
+  ],
+  "Look after the ports": [
+   "Sich um die Ports kümmern",
+   "Sieh die Ports des Servers, notiere, wofür jeder ist, und fordere einen weiteren an."
+  ],
+  "Choose the games on offer": [
+   "Die Spiele im Angebot wählen",
+   "Wähle die Eggs, zu denen man wechseln darf, und was jedes Spiel braucht."
+  ],
+  "Set up a game": [
+   "Ein Spiel einrichten",
+   "Ein Bild, ein Satz, eine Gruppe, das Mindeste an Arbeitsspeicher und Festplatte und die Ports, die das Spiel braucht."
+  ],
+  "See every change": [
+   "Jeden Wechsel sehen",
+   "Alle Wechsel auf allen Servern."
+  ]
+ }
+}

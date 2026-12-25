@@ -1,0 +1,18 @@
+{
+ "title": "Rust server on Pterodactyl v2: wipes, plugins, players",
+ "description": "Tools for a Rust server on Pterodactyl v2: planned map and blueprint wipes, Oxide and Carbon plugins, server.cfg as a form, kick, ban and admins.",
+ "line": "Wipe on time, keep plugins working, know who is on",
+ "problem": ["Most of the work with a Rust server comes back every month: the wipe, the plugins that no longer load after the update, and the players who need a kick or a ban. On Pterodactyl you do all of it with files and console commands.", "These extensions put it on pages. You see what will happen before it does, and a wipe can be taken back."],
+ "helps": {
+  "rusttools": "Wipes by plan or at once, with warnings in the game, the next map and a way back. Oxide and Carbon plugins, permission groups and the settings of the game.",
+  "players": "Who is online with name, id and ping. Message, kick, ban for a time, unban and make admins, with notes and history for each person.",
+  "config": "The settings in `server.cfg` as a form with plain names, and the file as it was before each save.",
+  "market": "Search uMod for plugins and install them. Tools for Rust can do this too, so you only need one of the two."
+ },
+ "qa": [
+  ["How do I set up a monthly wipe for a Rust server on Pterodactyl?", "Install Tools for Rust, open its page on the server and make a new plan. Choose the forced wipe or a rhythm of your own, tick the files that go, choose the next map and the messages. The page shows the next dates before you save."],
+  ["What is the difference between a map wipe and a blueprint wipe?", "A map wipe removes the world and what people built. A blueprint wipe also removes what they learned to craft. In Tools for Rust you tick each kind of file yourself."],
+  ["Do I need to know console commands?", "No. Kick, ban, permission groups, saving and messages are buttons. The console stays there for everything else."]
+ ],
+ "limits": ["Tools for Rust and Players were tried with servers that only pretend to be the game, not with a full Rust server.", "The list of who is online is not read all the time. Tools for Rust asks when you open the page and when you press the button."]
+}

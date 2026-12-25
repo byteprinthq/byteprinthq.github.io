@@ -1,0 +1,30 @@
+{
+ "title": "Valheim server on Pterodactyl v2: mods, worlds, admin lists",
+ "description": "Tools for a Valheim server on Pterodactyl v2: mods from Thunderstore, switch and back up worlds, startup options as a form, ban, allow and admin lists.",
+ "line": "Mods from Thunderstore, worlds with a way back",
+ "problem": [
+  "A Valheim server has no settings file and no list of who is on. What can be steered are the start options, the world files, the mods and three lists of names.",
+  "Our extensions put exactly these on pages, and say plainly what the game does not offer."
+ ],
+ "helps": {
+  "market": "Search Thunderstore and install mods, with a plan before anything is written.",
+  "saves": "Every world with size and date. Switch, copy, download, upload and wipe, with a way back.",
+  "config": "The start options as a form, since Valheim has no settings file.",
+  "players": "The ban list, the allowed list and the admins, changed in their files."
+ },
+ "qa": [
+  [
+   "Can I see who is online on a Valheim server?",
+   "No. The game does not tell it in a way the panel can read. The page says so."
+  ],
+  [
+   "Are characters part of the world save?",
+   "No. In Valheim characters live on the computers of the players. A world wipe does not touch them."
+  ]
+ ],
+ "limits": [
+  "Thunderstore packages that bring more than plugins have to be installed by hand.",
+  "Saves was tried on a real panel and node with made-up files in the documented places, not with a real server of this game. Look at your list of saves before the first wipe.",
+  "Players was built from documents and tried against pretended servers of this game, not against a real one. When an answer looks different from what is documented, the page shows the lines as they came."
+ ]
+}

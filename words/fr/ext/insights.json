@@ -1,0 +1,70 @@
+{
+ "title": "Statistiques Pterodactyl : graphiques processeur et mémoire",
+ "description": "Graphiques du processeur, de la mémoire, du disque, du réseau et des joueurs pour Pterodactyl v2, sur des heures, des jours ou des mois, plantages compris.",
+ "line": "Processeur, mémoire et joueurs en graphiques, par serveur et nœud",
+ "problem": [
+  "Le panel montre ce qu'un serveur utilise en ce moment. Si la mémoire était pleine hier soir, quand le lag a commencé ou combien de temps le disque va tenir, il ne peut pas vous le dire.",
+  "Insights note chaque minute ce que chaque serveur utilise et le dessine pour une heure, un jour, une semaine, un mois ou la période de votre choix, à côté de la même période une semaine plus tôt. Les démarrages, les plantages et les changements de version figurent à leur moment, et l'inhabituel est dit en une phrase. Les administrateurs voient la même chose pour les nœuds, et quels serveurs sont bien trop grands ou trop petits."
+ ],
+ "qa": [
+  [
+   "Puis-je voir le processeur et la mémoire d'un serveur dans le temps ?",
+   "Oui. Chaque serveur a une page avec le processeur, la mémoire, le disque, le réseau et les joueurs. Les premières valeurs sont là au bout d'une minute."
+  ],
+  [
+   "Est-ce que cela ralentit mes nœuds ?",
+   "Chaque nœud reçoit une requête par minute qui répond pour tous ses serveurs, jamais une par serveur. Avec 500 serveurs sur cinq nœuds, un relevé prenait 0,2 seconde en valeur médiane sur une machine de test."
+  ],
+  [
+   "Combien de temps les valeurs sont-elles gardées ?",
+   "Les heures et les jours pendant un an, ou 90 ou 180 jours si vous préférez. Les minutes restent un jour, les quarts d'heure deux semaines."
+  ],
+  [
+   "Des statistiques sont-elles envoyées quelque part ?",
+   "Non. Le panel interroge seulement vos propres nœuds, et les jeux qui y tournent pour le nombre de joueurs. Les noms des joueurs ne sont pas gardés."
+  ],
+  [
+   "Puis-je exporter les chiffres ?",
+   "Oui, les administrateurs peuvent télécharger les listes en CSV."
+  ]
+ ],
+ "limits": [
+  "Les joueurs ne sont comptés que pour les jeux qui répondent à la requête de Minecraft Java ou de Steam. Les autres n'ont pas ce graphique.",
+  "Un relevé par minute : ce qui dure quelques secondes n'est pas vu.",
+  "Un plantage est un arrêt que rien n'explique, pour autant que le panel et les dernières lignes de la console le disent.",
+  "La date où le disque sera plein est une ligne droite tirée d'au moins sept jours. Une nouvelle carte ou un nettoyage la change.",
+  "Java garde la mémoire qu'il a prise, un serveur peut donc avoir besoin de moins qu'il ne montre. Rien n'est modifié tout seul.",
+  "Le comptage n'a jamais été essayé avec de vrais joueurs, ni la page sur un vrai téléphone ou avec un lecteur d'écran."
+ ],
+ "short": "Ce que les serveurs et les nœuds ont utilisé sur des heures, des jours et des semaines, et ce qu'il faut en déduire.",
+ "features": {
+  "Point at a moment": [
+   "Pointer un moment",
+   "Tous les graphiques montrent le même moment, avec la souris, le doigt ou les flèches du clavier. Les flèches choisissent aussi la période au-dessus."
+  ],
+  "Read it as a table": [
+   "Lire sous forme de tableau",
+   "Les mêmes valeurs en texte, aussi pour les lecteurs d'écran."
+  ],
+  "Choose your own time": [
+   "Choisir sa propre période",
+   "Fixez le début et la fin, et tous les graphiques montrent cette période."
+  ],
+  "See your nodes": [
+   "Voir vos nœuds",
+   "Ce que chacun a, utilise et a promis, et quand il sera plein."
+  ],
+  "Find servers that do not fit": [
+   "Trouver les serveurs mal dimensionnés",
+   "Les serveurs bien trop grands ou trop petits, chacun avec une proposition."
+  ],
+  "Find the busiest": [
+   "Trouver les plus chargés",
+   "Les serveurs qui utilisent le plus, selon le processeur, la mémoire, le disque, le réseau, les joueurs ou les plantages."
+  ],
+  "A small box on the console page": [
+   "Un petit encadré sur la page de la console",
+   "Les dernières 24 heures sur une ligne, là où vous regardez d'abord. Il peut être désactivé."
+  ]
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "title": "Minecraft proxy network in Pterodactyl: Velocity, BungeeCord",
+ "description": "Connect Minecraft servers behind Velocity, BungeeCord or Waterfall in Pterodactyl v2. Forwarding and secret are filled in, and you see each line first.",
+ "line": "Velocity, BungeeCord and Waterfall networks without editing files",
+ "problem": [
+  "To put servers behind a proxy you edit files on both sides: addresses, forwarding, the shared secret and `online-mode`. One wrong line and nobody gets in, or a stranger joins past the proxy under the name of an operator.",
+  "Network draws the proxy and the servers behind it. You choose a server, and the page fills in the lines on both sides and shows each one before it writes. It checks whether a server can be reached without the proxy, says what still has to restart, and takes the last change back."
+ ],
+ "qa": [
+  [
+   "Which proxies and servers work?",
+   "Velocity, BungeeCord and Waterfall as the proxy. Behind them it knows the settings files of Paper and Spigot, and of Fabric with FabricProxy-Lite. On Paper 26 the switch for BungeeCord stands in `config/paper-global.yml`, and Network sets it there."
+  ],
+  [
+   "Is online-mode=false dangerous?",
+   "Yes, if somebody reaches the server without the proxy: they can join under any name. Behind Velocity, Paper 1.13 and newer and Fabric with FabricProxy-Lite ask for the shared secret. For others the way out is a private port, and Network can move the server there."
+  ],
+  [
+   "Can the servers be on different nodes?",
+   "Yes. Between nodes the public address and port of the server are used. The firewall between them is up to you."
+  ],
+  [
+   "Do players get thrown out when I change something?",
+   "Not for changes on a Velocity proxy alone, because it can read its settings while people play. Otherwise the page names what has to restart and does it one after the other, the proxy last."
+  ],
+  [
+   "Can I start or stop the whole network at once?",
+   "Yes, with \"Start all\" and \"Stop all\". The proxy starts last and stops first, so nobody lands on a server that is not there yet."
+  ],
+  [
+   "What if the forwarding secret got into the wrong hands?",
+   "One press makes a new secret and writes it into the proxy and every server behind it. It counts after a restart, and the page offers that."
+  ],
+  [
+   "Can I undo a change?",
+   "One press takes the last change back. What is needed for that is kept encrypted in the database of the panel for 30 days at most."
+  ]
+ ],
+ "limits": [
+  "With modern forwarding of Velocity, the secret lies on every server behind it. Whoever may read the files of one can use it, so add only servers whose people you trust.",
+  "Minecraft before 1.13 cannot check the secret of Velocity and is not added to it.",
+  "FabricProxy-Lite lets nobody in without a proxy. Remove the mod before you use such a server alone again.",
+  "A move to a private port can only be undone while the old port is free.",
+  "Settings of plugins and of a load balancer are left alone.",
+  "Files with YAML anchors or other rare forms are not changed, and the page says so."
+ ]
+}

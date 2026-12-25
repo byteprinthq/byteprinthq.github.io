@@ -1,0 +1,58 @@
+{
+ "title": "Pterodactyl Eggs für 242 Spiele und Apps: Game Library",
+ "description": "Fertige Eggs für Pterodactyl v2: 328 Eggs für Spiele, Bots, Datenbanken und Apps. Sieh, was jedes braucht, füge es mit einem Klick hinzu und lege einen Server an.",
+ "line": "Eggs für Spiele, Bots und Apps, mit einem Klick hinzugefügt",
+ "problem": [
+  "Für jedes neue Spiel suchst du eine Egg-Datei, lädst das JSON herunter und importierst es. Dann findest du heraus, ob es noch funktioniert, wie viel Arbeitsspeicher es will und was sein Installationsskript lädt. Oft erfährst du das erst, wenn ein Kunde wartet.",
+  "Game Library packt 328 Eggs aus den öffentlichen Sammlungen von Pterodactyl und Pelican auf eine Seite unter Admin. Jede Karte sagt, was das Spiel braucht, was geprüft wurde und woher das Egg kommt. Du klickst auf Hinzufügen, das Egg ist in deinem Panel, und du kannst gleich einen Server anlegen."
+ ],
+ "qa": [
+  [
+   "Welche Spiele sind dabei?",
+   "242 Karten mit 328 Eggs, darunter Minecraft, Rust, ARK, Counter-Strike und Valheim, dazu Sprachserver, Bots, Web und Datenbanken. Allein Minecraft hat 48 Arten, etwa Paper, Purpur, Fabric, Forge und Bedrock."
+  ],
+  [
+   "Überschreibt es Eggs, die ich schon habe?",
+   "Nein. Beim Hinzufügen entsteht immer ein neues Egg. Die Seite sagt, wenn ein Egg schon da ist, und auf Wunsch kannst du eine zweite Kopie hinzufügen."
+  ],
+  [
+   "Was passiert mit meinen Änderungen, wenn ein Egg ein Update bekommt?",
+   "Du siehst zuerst jeden Unterschied. Was du geändert hast, bleibt, außer du hakst es an, und das letzte Update lässt sich zurücknehmen. Neuere Eggs kommen mit neueren Versionen der Erweiterung."
+  ],
+  [
+   "Sind alle diese Eggs getestet?",
+   "Nein. Zweiundzwanzig wurden auf einem Testserver installiert und gestartet. Bei den anderen sagt die Seite, was geprüft wurde, zum Beispiel das Container-Image oder die Download-Adressen."
+  ],
+  [
+   "Braucht es das Internet?",
+   "Die Seite nicht, denn alle Eggs sind mit eingepackt. Beim Installieren eines Servers wird geladen, was das Skript des Eggs sagt, und dazu sein Container-Image."
+  ]
+ ],
+ "limits": [
+  "Nur zweiundzwanzig Eggs haben wir selbst gestartet. Die anderen können veraltet sein, vor allem die, die immer die neueste Version laden.",
+  "Die Angaben zu Arbeitsspeicher und Festplatte sind unser Vorschlag, nicht der der Hersteller.",
+  "115 Eggs bauen ihre Download-Adressen aus Variablen zusammen. Dort wurde nichts geprüft, und die Seite sagt das.",
+  "Spiele, die ein Konto, einen Schlüssel oder eine Lizenz brauchen, brauchen das weiterhin. Nichts wird für dich akzeptiert.",
+  "Für nginx gibt es kein Egg.",
+  "Die Seite ist nur für Administratoren."
+ ],
+ "short": "Bekannte Spiele, fertig vorbereitet: mit einem Klick hinzufügen, statt nach Egg-Dateien zu suchen.",
+ "features": {
+  "Find a game": [
+   "Ein Spiel finden",
+   "Such nach dem Namen oder wähle eine Gruppe. Jede Karte sagt, was das Spiel braucht."
+  ],
+  "Choose the kind": [
+   "Die Art wählen",
+   "Ein Spiel mit mehreren Arten zeigt sie in einer Liste, jede mit einem Satz, für wen sie passt. Eine wird für den Anfang empfohlen."
+  ],
+  "Read before you add it": [
+   "Lesen, bevor du es hinzufügst",
+   "Was das Spiel braucht, was geprüft wurde, was beim Installieren geladen wird, woher das Egg kommt und welche deiner Erweiterungen damit funktionieren."
+  ],
+  "See what your panel has": [
+   "Sehen, was dein Panel schon hat",
+   "In deinem Panel zeigt die Spiele, deren Egg du schon hast."
+  ]
+ }
+}

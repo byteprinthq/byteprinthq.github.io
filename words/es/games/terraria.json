@@ -1,0 +1,29 @@
+{
+ "title": "Servidor de Terraria en Pterodactyl v2: mundos, ajustes, TShock",
+ "description": "Herramientas para un servidor de Terraria en Pterodactyl v2: cambia y copia mundos, serverconfig.txt como formulario, jugadores de TShock con kick y ban. Y tModLoader.",
+ "line": "Mundos, ajustes y jugadores de TShock en el panel",
+ "problem": [
+  "Cambiar el mundo de un servidor de Terraria significa editar `serverconfig.txt` y esperar que la ruta sea correcta.",
+  "Saves muestra cada mundo como una tarjeta y lo cambia por ti, Config muestra los ajustes como formulario, y con TShock ves quién está."
+ ],
+ "helps": {
+  "saves": "Los mundos de Terraria y tModLoader: cambiar, copiar, renombrar, descargar, subir y hacer wipe, con vuelta atrás.",
+  "config": "`serverconfig.txt` como formulario con nombres sencillos.",
+  "players": "Con TShock: quién está, mensaje y expulsar. Banear y levantar bans cuando su REST está activado."
+ },
+ "qa": [
+  [
+   "¿Funciona sin TShock?",
+   "Saves y Config sí. La lista de jugadores necesita TShock, porque los comandos del servidor normal no se pudieron confirmar."
+  ],
+  [
+   "¿Puedo subir mi propio mundo?",
+   "Sí, como archivo de mundo, `.zip` o `.tar.gz`."
+  ]
+ ],
+ "limits": [
+  "Un juego puede leer su archivo de ajustes solo al arrancar, o escribirlo al pararse. La página dice cuándo hace falta un reinicio.",
+  "Saves se probó en un panel y un nodo reales con archivos inventados en los sitios documentados, no con un servidor real de este juego. Mira tu lista de partidas antes del primer wipe.",
+  "Players se hizo a partir de documentos y se probó contra servidores simulados de este juego, no contra uno real. Cuando una respuesta no es como está documentada, la página muestra las líneas tal como llegaron."
+ ]
+}

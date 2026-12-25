@@ -1,0 +1,82 @@
+{
+ "title": "Administrar un servidor ARK en Pterodactyl: mods, rates y wipes",
+ "description": "Gestor de servidores ARK para Pterodactyl v2: mapa, mods, rates, eventos de fin de semana, jugadores, wipes y clústeres para Survival Evolved y Survival Ascended.",
+ "line": "Mapas, mods, rates, wipes y clústeres de ARK en una página",
+ "problem": [
+  "Quieres rates dobles para el fin de semana. Así que paras el servidor de ARK, editas `GameUserSettings.ini` y `Game.ini`, lo arrancas otra vez y el domingo lo haces todo al revés. Si editas con el juego en marcha, este sobrescribe tu cambio al pararse.",
+  "Tools for ARK enseña cada rate que cambia, avisa a los jugadores, guarda, para el servidor, escribe los archivos y vuelve a arrancar. Un evento recupera solo los valores de antes cuando termina. El mapa, los mods, los jugadores, los wipes y los clústeres se llevan en la misma página."
+ ],
+ "qa": [
+  [
+   "¿Funciona con ARK: Survival Ascended?",
+   "Está hecho para Survival Evolved y Survival Ascended. Los dos se probaron solo contra un servidor simulado, no con el juego real."
+  ],
+  [
+   "¿Cómo hago un evento de fin de semana con rates más altos?",
+   "Elige un ajuste preparado o escribe tus valores y pon una duración, de 3 horas a una semana. Al final vuelven los valores de antes, con avisos y un reinicio. Un valor que alguien cambió entretanto se queda."
+  ],
+  [
+   "¿Puedo deshacer un wipe de ARK?",
+   "Sí. Los archivos del wipe se apartan y pueden volver. De entrada se guardan los tres últimos wipes durante 30 días, y cuentan en el espacio de disco."
+  ],
+  [
+   "¿Cómo añado mods?",
+   "Por su número o su dirección de Steam Workshop. Puedes ponerlos en orden de carga, quitarlos y escribir una nota en cada uno. En esta página no hay buscador de mods."
+  ],
+  [
+   "¿Puedo unir varios servidores de ARK en un clúster?",
+   "Sí. Reciben un mismo ID y una carpeta compartida, y cada servidor dice qué falta todavía. Un administrador tiene que dar a los servidores un montaje del panel en el mismo nodo."
+  ]
+ ],
+ "limits": [
+  "No se probó con un servidor de juego real. Todo se ejecutó contra uno simulado, en un panel real y un nodo real.",
+  "Los traslados entre servidores de un clúster no se probaron con un juego real.",
+  "Los rates y las reglas de traslado solo se escriben con el servidor apagado. Si no se para en 10 minutos, no se cambia nada.",
+  "Solo aparecen los bans hechos desde esta página, porque el juego lleva su propia lista.",
+  "No se muestra el día dentro del juego: ningún comando documentado lo dice.",
+  "El mapa de un mod necesita su nombre exacto, y con uno equivocado el juego no arranca."
+ ],
+ "short": "Mapa, mods, rates, jugadores, wipes y clústeres para servidores de ARK: Survival Evolved y Ascended.",
+ "features": {
+  "See how the server is doing": [
+   "Mira cómo está el servidor",
+   "El resumen muestra el mapa, los jugadores, los mods, el clúster y un evento en marcha, con los últimos cambios. Desde aquí puedes reiniciar con avisos, guardar el mundo y poner la hora del día."
+  ],
+  "Change the map": [
+   "Cambia el mapa",
+   "Aparecen los mapas de tu edición, con el que está en uso marcado. Cambiar el mapa no borra nada."
+  ],
+  "Keep the mod list": [
+   "Lleva la lista de mods",
+   "Los mods están en orden de carga, cada uno con tu nota. Añade uno por su número, muévelo o quítalo."
+  ],
+  "Set the rates": [
+   "Ajusta los rates",
+   "Elige un ajuste preparado o escribe los valores. El de ahora y el nuevo están uno al lado del otro antes de que se escriba nada."
+  ],
+  "See every change before you apply it": [
+   "Mira cada cambio antes de aplicarlo",
+   "La ventana lista cada valor que cambia. Con un límite de tiempo es un evento, y dice cuándo vuelven los valores de antes. Primero se avisa a los jugadores en el juego."
+  ],
+  "Follow a running event": [
+   "Sigue un evento en marcha",
+   "Mientras hay rates especiales, la página dice cuándo terminan. Puedes acabar el evento ahora o quedarte con los valores."
+  ],
+  "Look after the players": [
+   "Ocúpate de los jugadores",
+   "Mira quién está en línea, expulsa o banea, y lleva la whitelist y los administradores del juego."
+  ],
+  "Save and wipe": [
+   "Guarda y haz wipes",
+   "Aparecen los mundos y los archivos de guardado. Un wipe se puede deshacer desde «Vuelta atrás»."
+  ],
+  "Know which files go": [
+   "Mira qué archivos se van",
+   "Antes de un wipe ves qué se va y qué se queda. Los archivos se apartan, no se borran."
+  ],
+  "Link servers to a cluster": [
+   "Une servidores en un clúster",
+   "Cada servidor dice qué falta todavía para los traslados, y tú eliges qué puede viajar."
+  ]
+ }
+}

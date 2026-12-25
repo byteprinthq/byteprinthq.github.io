@@ -1,0 +1,337 @@
+{
+ "arktools": {
+  "sky": "#465c6e",
+  "edge": "#616e86",
+  "near": "#192c3c"
+ },
+ "rusttools": {
+  "sky": "#5f4b4d",
+  "edge": "#706371",
+  "near": "#2d1e2d"
+ },
+ "zomboidtools": {
+  "sky": "#464c55",
+  "edge": "#606376",
+  "near": "#181c27"
+ },
+ "satisfactorytools": {
+  "sky": "#574b55",
+  "edge": "#6b6376",
+  "near": "#242132"
+ },
+ "cfxtools": {
+  "sky": "#353156",
+  "edge": "#555277",
+  "near": "#191931"
+ },
+ "terraria": {
+  "sky": "#1f1d37",
+  "edge": "#464462",
+  "near": "#18172e"
+ },
+ "network": {
+  "sky": "#40516d",
+  "edge": "#5d6686",
+  "near": "#1e2c38"
+ },
+ "worlds": {
+  "sky": "#40516d",
+  "edge": "#5d6686",
+  "near": "#1e2c38"
+ },
+ "versions": {
+  "sky": "#40516d",
+  "edge": "#5d6686",
+  "near": "#1e2c38"
+ },
+ "market": {
+  "sky": "#40516d",
+  "edge": "#5d6686",
+  "near": "#1e2c38"
+ },
+ "motd": {
+  "sky": "#40516d",
+  "edge": "#5d6686",
+  "near": "#1e2c38"
+ },
+ "players": {
+  "sky": "#4b5e75",
+  "edge": "#646f8b",
+  "near": "#253442"
+ },
+ "alerts": {
+  "sky": "#222a44",
+  "edge": "#484d6b",
+  "near": "#161c30"
+ },
+ "apps": {
+  "sky": "#4d566c",
+  "edge": "#656a85",
+  "near": "#1c263c"
+ },
+ "automation": {
+  "sky": "#574b55",
+  "edge": "#6b6376",
+  "near": "#242132"
+ },
+ "commands": {
+  "sky": "#222a44",
+  "edge": "#484d6b",
+  "near": "#161c30"
+ },
+ "config": {
+  "sky": "#4e5a73",
+  "edge": "#656c8a",
+  "near": "#292d4c"
+ },
+ "eggs": {
+  "sky": "#4b5e75",
+  "edge": "#646f8b",
+  "near": "#253442"
+ },
+ "files": {
+  "sky": "#3a4263",
+  "edge": "#585d7f",
+  "near": "#181e36"
+ },
+ "fleet": {
+  "sky": "#4d566c",
+  "edge": "#656a85",
+  "near": "#1c263c"
+ },
+ "helper": {
+  "sky": "#4b5e75",
+  "edge": "#646f8b",
+  "near": "#253442"
+ },
+ "importer": {
+  "sky": "#664c55",
+  "edge": "#756376",
+  "near": "#201e38"
+ },
+ "insights": {
+  "sky": "#1f203c",
+  "edge": "#464666",
+  "near": "#363758"
+ },
+ "languages": {
+  "sky": "#465c6e",
+  "edge": "#616e86",
+  "near": "#192c3c"
+ },
+ "library": {
+  "sky": "#57536c",
+  "edge": "#6b6885",
+  "near": "#24203a"
+ },
+ "logs": {
+  "sky": "#5e565a",
+  "edge": "#6f6a7a",
+  "near": "#242532"
+ },
+ "news": {
+  "sky": "#312a4f",
+  "edge": "#524d73",
+  "near": "#17152e"
+ },
+ "node": {
+  "sky": "#1f203c",
+  "edge": "#464666",
+  "near": "#363758"
+ },
+ "pages": {
+  "sky": "#665755",
+  "edge": "#756b77",
+  "near": "#2f2730"
+ },
+ "plans": {
+  "sky": "#44546f",
+  "edge": "#5f6887",
+  "near": "#21243a"
+ },
+ "proxy": {
+  "sky": "#312a4f",
+  "edge": "#524d73",
+  "near": "#17152e"
+ },
+ "roost": {
+  "sky": "#3a4263",
+  "edge": "#585d7f",
+  "near": "#181e36"
+ },
+ "saves": {
+  "sky": "#57536c",
+  "edge": "#6b6885",
+  "near": "#24203a"
+ },
+ "scanner": {
+  "sky": "#5e565a",
+  "edge": "#6f6a7a",
+  "near": "#242532"
+ },
+ "seasons": {
+  "sky": "#3a4263",
+  "edge": "#585d7f",
+  "near": "#181e36"
+ },
+ "shop": {
+  "sky": "#312a4f",
+  "edge": "#524d73",
+  "near": "#17152e"
+ },
+ "signin": {
+  "sky": "#353156",
+  "edge": "#555277",
+  "near": "#191931"
+ },
+ "signup": {
+  "sky": "#4b5e75",
+  "edge": "#646f8b",
+  "near": "#253442"
+ },
+ "splitter": {
+  "sky": "#465c6e",
+  "edge": "#616e86",
+  "near": "#192c3c"
+ },
+ "staff": {
+  "sky": "#57536c",
+  "edge": "#6b6885",
+  "near": "#24203a"
+ },
+ "starter": {
+  "sky": "#665755",
+  "edge": "#756b77",
+  "near": "#2f2730"
+ },
+ "subdomains": {
+  "sky": "#664c55",
+  "edge": "#756376",
+  "near": "#201e38"
+ },
+ "support": {
+  "sky": "#222a44",
+  "edge": "#484d6b",
+  "near": "#161c30"
+ },
+ "trash": {
+  "sky": "#2e4b62",
+  "edge": "#52637f",
+  "near": "#142339"
+ },
+ "zrzurbot": {
+  "sky": "#1f203c",
+  "edge": "#464666",
+  "near": "#363758"
+ },
+ "backups-plus": {
+  "sky": "#4d566c",
+  "edge": "#656a85",
+  "near": "#1c263c"
+ },
+ "databases-plus": {
+  "sky": "#4d566c",
+  "edge": "#656a85",
+  "near": "#1c263c"
+ },
+ "game-minecraft": {
+  "sky": "#40516d",
+  "edge": "#5d6686",
+  "near": "#1e2c38"
+ },
+ "game-minecraft-bedrock": {
+  "sky": "#40516d",
+  "edge": "#5d6686",
+  "near": "#1e2c38"
+ },
+ "game-rust": {
+  "sky": "#5f4b4d",
+  "edge": "#706371",
+  "near": "#2d1e2d"
+ },
+ "game-ark": {
+  "sky": "#465c6e",
+  "edge": "#616e86",
+  "near": "#192c3c"
+ },
+ "game-fivem": {
+  "sky": "#353156",
+  "edge": "#555277",
+  "near": "#191931"
+ },
+ "game-satisfactory": {
+  "sky": "#574b55",
+  "edge": "#6b6376",
+  "near": "#242132"
+ },
+ "game-project-zomboid": {
+  "sky": "#464c55",
+  "edge": "#606376",
+  "near": "#181c27"
+ },
+ "game-palworld": {
+  "sky": "#4b5e75",
+  "edge": "#646f8b",
+  "near": "#253442"
+ },
+ "game-valheim": {
+  "sky": "#3a4263",
+  "edge": "#585d7f",
+  "near": "#181e36"
+ },
+ "game-terraria": {
+  "sky": "#1f1d37",
+  "edge": "#464462",
+  "near": "#18172e"
+ },
+ "game-7-days-to-die": {
+  "sky": "#464c55",
+  "edge": "#606376",
+  "near": "#181c27"
+ },
+ "game-dont-starve-together": {
+  "sky": "#323352",
+  "edge": "#535374",
+  "near": "#151426"
+ },
+ "game-conan-exiles": {
+  "sky": "#5f4b4d",
+  "edge": "#706371",
+  "near": "#2d1e2d"
+ },
+ "game-dayz": {
+  "sky": "#464c55",
+  "edge": "#606376",
+  "near": "#181c27"
+ },
+ "start": {
+  "sky": "#475376",
+  "edge": "#61688c",
+  "near": "#292747"
+ },
+ "extensions": {
+  "sky": "#4d566c",
+  "edge": "#656a85",
+  "near": "#1c263c"
+ },
+ "games": {
+  "sky": "#43555c",
+  "edge": "#5e697b",
+  "near": "#17252f"
+ },
+ "guides": {
+  "sky": "#664c55",
+  "edge": "#756376",
+  "near": "#201e38"
+ },
+ "new": {
+  "sky": "#312a4f",
+  "edge": "#524d73",
+  "near": "#17152e"
+ },
+ "lost": {
+  "sky": "#323352",
+  "edge": "#535374",
+  "near": "#151426"
+ }
+}

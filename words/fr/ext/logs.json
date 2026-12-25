@@ -1,0 +1,73 @@
+{
+ "short": "Trouvez pourquoi un serveur ne tourne pas : tous les journaux au même endroit, les problèmes connus en mots simples, et des liens pour ceux qui vous aident, sans données privées.",
+ "title": "Logs Pterodactyl : rapports de crash en mots simples",
+ "description": "Lecteur de logs pour Pterodactyl v2 : tous les journaux et rapports de crash d'un serveur sur une page, la cause en mots simples, des liens à partager sans mots de passe.",
+ "line": "Logs et rapports de crash expliqués, prêts à partager",
+ "problem": [
+  "Le serveur est éteint et la raison se trouve quelque part dans un journal de milliers de lignes, peut-être dans un fichier compressé d'hier. Et quand vous demandez de l'aide, vous collez le journal quelque part avec les adresses et les mots de passe encore dedans.",
+  "Logs trouve tous les journaux et rapports de crash d'un serveur et les liste par jour. 75 règles connaissent les problèmes habituels et disent quoi faire, avec la ligne qui le prouve. Quand vous partagez un journal, les adresses et les types de secrets connus sont d'abord retirés, et vous voyez ce que les autres verront."
+ ],
+ "qa": [
+  [
+   "Pourquoi mon serveur ne démarre-t-il pas ?",
+   "La page cherche les problèmes habituels dans le journal le plus récent, comme un port déjà utilisé, trop peu de mémoire, le mauvais Java ou un plugin manquant. Quand aucune règle ne correspond, elle le dit et montre les dernières erreurs au lieu de deviner."
+  ],
+  [
+   "Puis-je partager un journal avec quelqu'un qui n'a pas de compte ?",
+   "Oui, avec un lien qui expire quand vous le décidez, ou sous forme de fichier. Avant cela, vous pouvez retirer d'autres mots, et désactiver le lien plus tard."
+  ],
+  [
+   "Peut-on ouvrir de gros journaux et des fichiers .gz ?",
+   "Oui. Les gros fichiers sont lus par parties à partir de la fin, et les fichiers `.gz` s'ouvrent comme les autres. Au départ, les fichiers jusqu'à 1024 Mo sont ouverts, et le propriétaire peut changer cette valeur."
+  ],
+  [
+   "Mes journaux sont-ils envoyés à un autre service ?",
+   "Pas tant que mclo.gs est désactivé, et il l'est au départ. Si le propriétaire l'active, chacun peut le choisir pour un journal, après une question qui le dit."
+  ],
+  [
+   "Puis-je ajouter mes propres règles ?",
+   "Oui. Le propriétaire du panel les écrit sous forme de liste en JSON, avec un motif, un titre et ce qu'il faut faire. Chaque règle est vérifiée sur ses propres lignes de test avant d'être enregistrée."
+  ]
+ ],
+ "limits": [
+  "Le nettoyage connaît les formes habituelles de secrets. Un secret d'une forme que personne ne connaît reste, et les noms des joueurs restent aussi. Relisez l'aperçu.",
+  "Les règles viennent de sources publiques et de messages connus, elles n'ont pas été testées sur chaque version de chaque jeu.",
+  "Dans les gros fichiers, les problèmes connus sont cherchés dans les 512 premiers Ko et les 2 derniers Mo.",
+  "Un journal partagé contient au plus les 2 derniers Mo.",
+  "Pour lire la fin d'un gros journal, le nœud doit l'envoyer en entier au panel, les nouvelles lignes des fichiers de plus de 32 Mo arrivent donc toutes les 15 secondes ou plus rarement."
+ ],
+ "features": {
+  "See why the server does not run": [
+   "Voir pourquoi le serveur ne tourne pas",
+   "La page regarde le journal le plus récent et dit ce qui ne va pas, quoi faire et quelle ligne le prouve. Un serveur éteint à cause d'un tel problème le dit aussi sur sa page de console."
+  ],
+  "Read every log": [
+   "Lire tous les journaux",
+   "Tous les journaux et rapports de crash sont listés par jour. Les lignes sont colorées par niveau, les lignes répétées n'en font qu'une avec un nombre, et les traces sont repliées. Un rapport de crash s'ouvre de la même façon, avec sa propre réponse au-dessus."
+  ],
+  "Keep only the problems": [
+   "Ne garder que les problèmes",
+   "« Problèmes seulement » laisse les avertissements et les erreurs."
+  ],
+  "Search": [
+   "Chercher",
+   "La recherche marque chaque résultat, et les flèches passent de l'un à l'autre. Dans un gros fichier, vous pouvez chercher dans tout le fichier, même dans la partie qui n'est pas chargée."
+  ],
+  "Copy a part": [
+   "Copier une partie",
+   "Cliquez sur une ligne, puis sur une autre avec Maj, et copiez ce qui est entre les deux."
+  ],
+  "Share a log": [
+   "Partager un journal",
+   "Vous voyez le texte comme les autres le verront. Les adresses et les adresses e-mail sont déjà retirées. Vous pouvez retirer d'autres mots et choisir combien de temps le lien fonctionne. La personne qui a le lien n'a pas besoin de compte et voit les problèmes connus au-dessus du journal."
+  ],
+  "Take a link back": [
+   "Retirer un lien",
+   "La liste des liens montre qui a créé chacun et quand il expire."
+  ],
+  "Set it up for the panel": [
+   "Configurer l'extension pour le panel",
+   "Le propriétaire peut ajouter des emplacements de journaux, fixer la taille maximale d'un fichier, écrire ses propres règles et désactiver les liens."
+  ]
+ }
+}

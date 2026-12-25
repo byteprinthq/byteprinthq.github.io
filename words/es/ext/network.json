@@ -1,0 +1,114 @@
+{
+ "title": "Red de Minecraft con proxy en Pterodactyl: Velocity, BungeeCord",
+ "description": "Conecta servidores de Minecraft tras Velocity, BungeeCord o Waterfall en Pterodactyl v2. El forwarding y el secreto se rellenan solos, y antes ves cada línea.",
+ "line": "Redes Velocity, BungeeCord y Waterfall sin editar archivos",
+ "problem": [
+  "Para poner servidores detrás de un proxy editas archivos en los dos lados: direcciones, forwarding, el secreto compartido y `online-mode`. Una línea mal y no entra nadie, o un desconocido entra saltándose el proxy con el nombre de un operador.",
+  "Network dibuja el proxy y los servidores que tiene detrás. Eliges un servidor, y la página rellena las líneas en los dos lados y muestra cada una antes de escribirla. Comprueba si se puede llegar a un servidor sin el proxy, dice qué falta por reiniciar y deshace el último cambio."
+ ],
+ "qa": [
+  [
+   "¿Qué proxies y servidores funcionan?",
+   "Velocity, BungeeCord y Waterfall como proxy. Detrás conoce los archivos de ajustes de Paper y Spigot, y de Fabric con FabricProxy-Lite. En Paper 26 el interruptor de BungeeCord está en `config/paper-global.yml`, y Network lo activa ahí."
+  ],
+  [
+   "¿Es peligroso online-mode=false?",
+   "Sí, si alguien llega al servidor sin pasar por el proxy: puede entrar con cualquier nombre. Detrás de Velocity, Paper 1.13 y posteriores y Fabric con FabricProxy-Lite piden el secreto compartido. Para los demás la salida es un puerto privado, y Network puede mover el servidor allí."
+  ],
+  [
+   "¿Pueden estar los servidores en nodos distintos?",
+   "Sí. Entre nodos se usan la dirección pública y el puerto del servidor. Del firewall entre ellos te encargas tú."
+  ],
+  [
+   "¿Se echa a los jugadores cuando cambio algo?",
+   "No con cambios solo en un proxy Velocity, porque puede leer sus ajustes mientras la gente juega. En otros casos la página dice qué hay que reiniciar y lo hace uno tras otro, con el proxy al final."
+  ],
+  [
+   "¿Puedo iniciar o detener toda la red de una vez?",
+   "Sí, con un clic para iniciar todo o detener todo. El proxy arranca el último y se detiene el primero, para que nadie acabe en un servidor que aún no está."
+  ],
+  [
+   "¿Y si el secreto de forwarding cayó en malas manos?",
+   "Un clic crea un secreto nuevo y lo escribe en el proxy y en cada servidor de detrás. Vale tras un reinicio, y la página lo ofrece."
+  ],
+  [
+   "¿Puedo deshacer un cambio?",
+   "Un clic deshace el último cambio. Lo que hace falta para eso se guarda cifrado en la base de datos del panel, 30 días como mucho."
+  ]
+ ],
+ "limits": [
+  "Con el forwarding moderno de Velocity, el secreto está en cada servidor de detrás. Quien pueda leer los archivos de uno puede usarlo, así que añade solo servidores de gente en la que confíes.",
+  "Minecraft anterior a 1.13 no puede comprobar el secreto de Velocity y no se añade a él.",
+  "FabricProxy-Lite no deja entrar a nadie sin proxy. Quita el mod antes de volver a usar un servidor así por su cuenta.",
+  "El paso a un puerto privado solo se puede deshacer mientras el puerto viejo esté libre.",
+  "Los ajustes de plugins y de un balanceador de carga no se tocan.",
+  "Los archivos con anclas YAML u otras formas raras no se cambian, y la página lo dice."
+ ],
+ "short": "Conecta tus servidores de Minecraft tras un proxy Velocity o BungeeCord sin editar un archivo a mano. Si lo quitas mientras está activado, no queda nada de él.",
+ "features": {
+  "Start on a proxy": [
+   "Empieza en un proxy",
+   "Un proxy sin nada detrás ofrece añadir un servidor."
+  ],
+  "Add servers": [
+   "Añade servidores",
+   "Marca tus servidores de Minecraft y da a cada uno un nombre que la gente pueda escribir."
+  ],
+  "See every changed line first": [
+   "Mira antes cada línea que cambia",
+   "No se escribe nada antes de que lo hayas visto. Los secretos se muestran como puntos."
+  ],
+  "See the network": [
+   "Mira la red",
+   "El dibujo muestra el proxy, los servidores, su orden y si funcionan."
+  ],
+  "Restart what needs it": [
+   "Reinicia lo que lo necesita",
+   "La página dice qué funciona aún con los ajustes viejos y pregunta antes de reiniciarlo."
+  ],
+  "Watch the restart": [
+   "Sigue el reinicio",
+   "Los servidores se reinician uno tras otro, el proxy al final."
+  ],
+  "Work on one server": [
+   "Trabaja con un servidor",
+   "Cada servidor tiene un menú."
+  ],
+  "Change the order": [
+   "Cambia el orden",
+   "Arrastra un servidor o usa las flechas del teclado. Luego mira los cambios y guárdalos."
+  ],
+  "Name and direct addresses": [
+   "Nombre y direcciones directas",
+   "Cambia el nombre en la red y añade direcciones que llevan directamente a un servidor."
+  ],
+  "Take a server out": [
+   "Saca un servidor",
+   "El servidor y su mundo se quedan. Puedes dejar que la gente vuelva a entrar en él directamente."
+  ],
+  "Fix a problem": [
+   "Arregla un problema",
+   "Las comprobaciones dicen con palabras sencillas qué está mal y ofrecen un arreglo cuando es posible."
+  ],
+  "Set up the server list": [
+   "Prepara la lista de servidores",
+   "Escribe el texto, elige un icono y el número de jugadores. El último cambio se puede deshacer."
+  ],
+  "On a server behind the proxy": [
+   "En un servidor detrás del proxy",
+   "La misma página dice en qué red está el servidor."
+  ],
+  "Before there is a proxy": [
+   "Antes de que haya un proxy",
+   "Un servidor sin ningún proxy al que unirse dice qué hace falta."
+  ],
+  "Settings for the owner": [
+   "Ajustes para el dueño",
+   "El dueño del panel dice cómo llega el proxy a los servidores."
+  ],
+  "The kind of an egg": [
+   "El tipo de un egg",
+   "En la página de cada egg el dueño puede decir si sus servidores son proxies o van detrás de uno."
+  ]
+ }
+}

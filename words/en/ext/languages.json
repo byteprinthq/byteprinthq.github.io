@@ -1,0 +1,39 @@
+{
+ "title": "Pterodactyl translation: the whole panel in seven languages",
+ "description": "Translate Pterodactyl v2 into Arabic, German, French, Spanish, Russian or Chinese, with right to left for Arabic. Every text can be changed to your own.",
+ "line": "The panel in seven languages, Arabic from right to left",
+ "problem": [
+  "The panel has its texts in English in its own code. Customers who do not read English guess at buttons, at error messages and at the mails they get, and then they ask you what a word in the panel means.",
+  "Languages translates the panel itself: sign-in page, servers, account, admin area, error messages, activity log and mails. Everybody picks a language on the sign-in page or in the account. For Arabic the page is mirrored. If you do not like a word, you write your own."
+ ],
+ "qa": [
+  [
+   "Which languages does it bring?",
+   "English, Arabic, German, French, Spanish, Russian and Simplified Chinese, about 2,300 texts for each. You can add more with their two letters and fill them in yourself."
+  ],
+  [
+   "Does Pterodactyl work from right to left in Arabic?",
+   "Yes. The page, menus, arrows and bars are mirrored. Console, code, paths, addresses and numbers are not."
+  ],
+  [
+   "Can I change a translation?",
+   "Yes. Search any text in Admin, Languages and write your own, and go back to ours with one press. You can also export a language, give the file to a translator and import it again."
+  ],
+  [
+   "Does it change files of the panel?",
+   "No. It puts a dictionary into the page, and a small script replaces known texts before they are painted. Names of servers, files and everything in the console stay as they are."
+  ],
+  [
+   "Can visitors choose a language before they sign in?",
+   "Yes, in a small menu on the sign-in page. The choice moves to their account when they sign in."
+  ]
+ ],
+ "limits": [
+  "A text the list does not know stays English, and new versions of the panel bring new texts.",
+  "Other extensions speak only the languages they bring themselves.",
+  "Long choice lists you can type in are searched by their English words.",
+  "Answers of the API to programs and messages for developers stay English.",
+  "An added language starts empty and shows its two letters instead of a flag.",
+  "When you remove the extension, your own texts are deleted. Export them first."
+ ]
+}

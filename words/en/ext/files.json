@@ -1,0 +1,38 @@
+{
+ "title": "Search all server files in Pterodactyl, restore old versions",
+ "description": "File search for Pterodactyl v2: find text in all files of a server, see what takes the disk space, download from a URL and get earlier versions back.",
+ "line": "Search files, see disk usage, fetch from a URL, restore versions",
+ "problem": [
+  "You know the word stands in some settings file, but not in which one. The file manager shows one folder at a time and at most 250 entries. And when you save a wrong change, the text from before is gone.",
+  "Files adds a page that searches names and text over the whole server and opens the hit at its line. It keeps the earlier version of text files you save in the panel, so you can bring one back. It also shows which folders are the largest and loads files from an https link."
+ ],
+ "qa": [
+  [
+   "Can I search the text of all files on my server?",
+   "Yes, with the extension Node and its program on the machine. You can limit the search to a folder or some kinds of files, and use whole words or regular expressions. Without Node only names are searched, which is slower."
+  ],
+  [
+   "How do I get an old version of a config file back?",
+   "When a text file is saved in the panel, the one before is kept. You compare the two line by line and bring the old one back. At first 20 versions of a file are kept, for 30 days."
+  ],
+  [
+   "How do I see what takes the disk space of a server?",
+   "The page lists every folder with all that is in it, the largest first, and the 50 largest files below any folder. This needs the extension Node."
+  ],
+  [
+   "Can I download a file from a URL straight to the server?",
+   "Yes. Paste an https link, look at name and size, and choose the folder. The node loads the file, not your computer. The host has to say how large the file is."
+  ],
+  [
+   "Does it warn me about mistakes in YAML or JSON?",
+   "Yes. JSON, YAML and `.properties` are checked while you type and before saving, with the line of the mistake. You can save anyway."
+  ]
+ ],
+ "limits": [
+  "Versions are made only when a file is saved through the panel. Changes over SFTP, by the game or by a plugin are not seen.",
+  "Searching in text and adding up folders need the extension Node with its program on the machine.",
+  "A password you take out of a file is still in its earlier versions until their days are over or you delete them.",
+  "Passwords in hits and comparisons are covered by the name of their key. One in a sentence or under a harmless name is not recognised.",
+  "Files from addresses in private networks are refused."
+ ]
+}

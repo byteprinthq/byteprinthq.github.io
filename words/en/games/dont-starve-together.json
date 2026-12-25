@@ -1,0 +1,27 @@
+{
+ "title": "Don't Starve Together server on Pterodactyl v2: saves",
+ "description": "Tools for a Don't Starve Together server on Pterodactyl v2: wipe the surface, the caves or both with a way back, copy saves, kick and ban players.",
+ "line": "Surface and caves, wiped apart or together",
+ "problem": [
+  "A world in Don't Starve Together has two halves, the surface and the caves. Sometimes only one of them should start anew.",
+  "Saves knows both and moves them aside instead of deleting them. Players looks after the people."
+ ],
+ "helps": {
+  "saves": "See and copy the save, and wipe everything, only the surface or only the caves, by hand or by plan.",
+  "players": "Who is on with name and id. Message, kick, ban for a time, and the lists of admins, whitelist and bans."
+ },
+ "qa": [
+  [
+   "Can I reset only the caves?",
+   "Yes. You choose between everything, the surface and the caves, and see which files are moved before you press."
+  ],
+  [
+   "Can I lift a ban while the server runs?",
+   "No. For this game unban and the lists are changed while the server is off."
+  ]
+ ],
+ "limits": [
+  "Saves was tried on a real panel and node with made-up files in the documented places, not with a real server of this game. Look at your list of saves before the first wipe.",
+  "Players was built from documents and tried against pretended servers of this game, not against a real one. When an answer looks different from what is documented, the page shows the lines as they came."
+ ]
+}

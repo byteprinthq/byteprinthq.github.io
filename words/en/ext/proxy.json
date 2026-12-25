@@ -1,0 +1,38 @@
+{
+ "title": "Pterodactyl reverse proxy with https: Web Domains",
+ "description": "Reverse proxy for Pterodactyl v2. Give a map, shop or website on a game server its own domain with https. Set one DNS record, the certificate follows.",
+ "line": "Own domain with https for a map, shop or website",
+ "problem": [
+  "The web map of your server runs, but its address is a number with a port, and the browser warns that it is not secure. To change that, somebody has to set up a reverse proxy and certificates on the machine by hand.",
+  "With Web Domains you type a domain, choose the port and copy the DNS record the page shows. It watches the record and says in plain words what is still wrong. As soon as the record is right, the domain is switched on, with certificate, redirect to https and websockets."
+ ],
+ "qa": [
+  [
+   "What do I need to use it?",
+   "Pterodactyl v2, byp and the extension Node with its program on each node, set up for domains with Caddy. Ports 80 and 443 of the machine have to be free and reachable from the internet."
+  ],
+  [
+   "Which DNS record do I have to set?",
+   "The page shows it, with a button to copy each part. Sometimes a TXT record is needed as well to show that the domain is yours, and the page says why."
+  ],
+  [
+   "Does it work with Cloudflare?",
+   "\"DNS only\" is the simple way. Behind the proxy of Cloudflare a TXT record is needed, and how a domain behaves there was not tried with the real Cloudflare."
+  ],
+  [
+   "Can I protect the page with a password?",
+   "Yes, for the whole page. Choose a long one, because how often somebody may try is not limited. Map plugins and bots cannot open a page that asks for a password."
+  ],
+  [
+   "Can the owner of the panel limit who adds domains?",
+   "Yes: which eggs and nodes, how many domains for each server, which domains are blocked and how many new certificates may be asked for. At first a server may have 3 domains."
+  ]
+ ],
+ "limits": [
+  "It was tested with certificates of Caddy's own authority and of Pebble, a test server that speaks like Let's Encrypt, not with Let's Encrypt itself. Try one real domain before you tell people.",
+  "Domains lead only to ports of the server.",
+  "A certificate that does not come within 20 minutes is given up. The next tries are after 1, 6 and 24 hours, then only when somebody asks for it.",
+  "Certificates are listed publicly, so anybody can find the names of the domains.",
+  "The certificate of a removed domain stays on the node until 14 days after it has run out. Nothing is served with it any more."
+ ]
+}

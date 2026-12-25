@@ -1,0 +1,73 @@
+{
+ "short": "Trouver, installer, mettre à jour et retirer des plugins, mods, modpacks, packs de données et packs de ressources pour un serveur.",
+ "title": "Installer des plugins et mods Minecraft sur Pterodactyl : Market",
+ "description": "Installateur de plugins et de mods pour Pterodactyl v2. Cherchez sur Modrinth, Hangar, SpigotMC, uMod et CurseForge, installez des modpacks, annulez un changement.",
+ "line": "Installer plugins, mods et modpacks depuis le panel",
+ "problem": [
+  "Ajouter un plugin à la main, c'est trouver la bonne version, télécharger un jar, l'envoyer et espérer qu'il convient. Avec un modpack, on y passe la soirée.",
+  "Market ajoute au serveur une page où vous cherchez dans plusieurs sources à la fois. L'extension lit d'abord le logiciel et la version du serveur et montre ce qui convient. Avant toute écriture, vous voyez quels fichiers arrivent, ce dont ils ont besoin en plus et ce qui serait remplacé."
+ ],
+ "qa": [
+  [
+   "D'où viennent les plugins et les mods ?",
+   "De Modrinth, Hangar et SpigotMC, d'uMod pour Rust et de Thunderstore pour Valheim. CurseForge apparaît dès que le propriétaire du panel entre sa propre clé."
+  ],
+  [
+   "Puis-je annuler une mise à jour qui a cassé mon serveur ?",
+   "Oui. Les anciens fichiers attendent dans le dossier `.market` du serveur, et chaque changement peut être annulé pendant 14 jours, même un modpack entier. Le propriétaire peut changer le nombre de jours."
+  ],
+  [
+   "Est-ce que ça installe des modpacks ?",
+   "Oui, les packs `.mrpack` de Modrinth. Le pack est lu d'abord et rien ne change avant que vous ayez décidé pour une sauvegarde et pour les mods déjà présents. Les packs de CurseForge ne sont pas installés."
+  ],
+  [
+   "Les plugins que j'ai envoyés moi-même sont-ils vus ?",
+   "Oui. L'extension liste chaque fichier des dossiers et reconnaît ceux que Modrinth ou Hangar connaissent par leur somme de contrôle. Vous pouvez les mettre à jour, les désactiver ou les retirer."
+  ],
+  [
+   "Le propriétaire du panel peut-il limiter ce que les gens installent ?",
+   "Oui : quelles sources sont ouvertes, combien de fichiers un serveur peut avoir, quelle taille un fichier peut faire, et quels projets sont bloqués."
+  ]
+ ],
+ "limits": [
+  "L'extension ne change pas le logiciel du serveur. Quand un modpack en demande un autre, elle le dit.",
+  "SpigotMC n'indique pas de sommes de contrôle et seulement des versions approximatives. Les projets payants ne sont que des liens.",
+  "CurseForge a été construit d'après sa documentation et testé avec des réponses simulées, pas avec une vraie clé.",
+  "Les réglages qu'un plugin a écrits lui-même restent tels quels quand vous annulez un changement.",
+  "Les paquets Thunderstore qui apportent plus que des plugins doivent être installés à la main."
+ ],
+ "features": {
+  "Find add-ons for this server": [
+   "Trouver des add-ons pour ce serveur",
+   "La page connaît le logiciel et la version du serveur et montre ce qui lui convient."
+  ],
+  "Choose sources and kinds": [
+   "Choisir les sources et les types",
+   "Vous pouvez réduire la liste par type, source et ordre."
+  ],
+  "Search": [
+   "Chercher",
+   "Cherchez dans toutes les sources actives à la fois."
+  ],
+  "Read about a project": [
+   "Lire la page d'un projet",
+   "Un projet s'ouvre avec sa description et ses versions avant que vous l'installiez."
+  ],
+  "See the plan before installing": [
+   "Voir le plan avant d'installer",
+   "Vous voyez quels fichiers arrivent, d'où, et ce dont ils ont besoin, avant toute écriture."
+  ],
+  "See what is installed": [
+   "Voir ce qui est installé",
+   "Les fichiers déjà présents sur le serveur sont listés. Vous pouvez les mettre à jour, les désactiver ou les retirer."
+  ],
+  "Take a change back": [
+   "Annuler un changement",
+   "Chaque changement est gardé quelques jours et peut être annulé."
+  ],
+  "Settings for the owner": [
+   "Réglages pour le propriétaire",
+   "Le propriétaire du panel choisit les sources et fixe les limites."
+  ]
+ }
+}

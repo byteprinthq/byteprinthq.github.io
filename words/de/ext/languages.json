@@ -1,0 +1,70 @@
+{
+ "title": "Pterodactyl auf Deutsch: das ganze Panel in sieben Sprachen",
+ "description": "Pterodactyl v2 auf Deutsch, Arabisch, Französisch, Spanisch, Russisch oder Chinesisch, Arabisch von rechts nach links. Jeden Text kannst du durch deinen eigenen ersetzen.",
+ "line": "Das Panel in sieben Sprachen, Arabisch von rechts nach links",
+ "problem": [
+  "Das Panel hat seine Texte auf Englisch im eigenen Code. Kunden, die kein Englisch lesen, raten bei Knöpfen, bei Fehlermeldungen und bei den Mails, die sie bekommen, und fragen dann dich, was ein Wort im Panel bedeutet.",
+  "Languages übersetzt das Panel selbst: Anmeldeseite, Server, Konto, Adminbereich, Fehlermeldungen, Aktivitätsprotokoll und Mails. Jeder wählt seine Sprache auf der Anmeldeseite oder im Konto. Für Arabisch wird die Seite gespiegelt. Gefällt dir ein Wort nicht, schreibst du dein eigenes."
+ ],
+ "qa": [
+  [
+   "Welche Sprachen bringt es mit?",
+   "Englisch, Arabisch, Deutsch, Französisch, Spanisch, Russisch und vereinfachtes Chinesisch, je etwa 2.300 Texte. Weitere kannst du mit ihren zwei Buchstaben hinzufügen und selbst ausfüllen."
+  ],
+  [
+   "Funktioniert Pterodactyl auf Arabisch von rechts nach links?",
+   "Ja. Seite, Menüs, Pfeile und Leisten werden gespiegelt. Konsole, Code, Pfade, Adressen und Zahlen nicht."
+  ],
+  [
+   "Kann ich eine Übersetzung ändern?",
+   "Ja. Such unter Admin, Languages einen beliebigen Text und schreib deinen eigenen, und mit einem Klick kommst du zu unserem zurück. Du kannst eine Sprache auch exportieren, die Datei einem Übersetzer geben und sie wieder importieren."
+  ],
+  [
+   "Ändert es Dateien des Panels?",
+   "Nein. Es legt ein Wörterbuch in die Seite, und ein kleines Skript ersetzt bekannte Texte, bevor sie gezeichnet werden. Namen von Servern, Dateien und alles in der Konsole bleiben, wie sie sind."
+  ],
+  [
+   "Können Besucher vor dem Anmelden eine Sprache wählen?",
+   "Ja, in einem kleinen Menü auf der Anmeldeseite. Beim Anmelden wandert die Wahl in ihr Konto."
+  ]
+ ],
+ "limits": [
+  "Ein Text, den die Liste nicht kennt, bleibt englisch, und neue Versionen des Panels bringen neue Texte.",
+  "Andere Erweiterungen sprechen nur die Sprachen, die sie selbst mitbringen.",
+  "Lange Auswahllisten, in die man tippen kann, werden nach ihren englischen Wörtern durchsucht.",
+  "Antworten der API an Programme und Meldungen für Entwickler bleiben englisch.",
+  "Eine hinzugefügte Sprache beginnt leer und zeigt statt einer Flagge ihre zwei Buchstaben.",
+  "Entfernst du die Erweiterung, werden deine eigenen Texte gelöscht. Exportiere sie vorher."
+ ],
+ "short": "Das ganze Panel in sieben Sprachen, für Arabisch von rechts nach links, und jeden Text kannst du ändern.",
+ "features": {
+  "Choose what people see first": [
+   "Festlegen, was die Leute zuerst sehen",
+   "Die Sprache des Panels, was Besucher vor dem Anmelden sehen und welche Sprachen angeboten werden. Konten, die nie eine Sprache gewählt haben, lassen sich auf die des Panels umstellen."
+  ],
+  "Add a language": [
+   "Eine Sprache hinzufügen",
+   "Gib ihre zwei Buchstaben an. Sie beginnt leer: Übersetze sie hier, oder exportiere die Datei, fülle sie aus und importiere sie."
+  ],
+  "Read every text of a language": [
+   "Jeden Text einer Sprache lesen",
+   "Der englische Text steht neben der Übersetzung. Suche, zeige nur fehlende oder geänderte, exportiere und importiere."
+  ],
+  "Change a text": [
+   "Einen Text ändern",
+   "Klicke auf eine Zeile und schreib deine eigenen Worte."
+  ],
+  "Choose your own language": [
+   "Die eigene Sprache wählen",
+   "Jedes Konto wählt seine Sprache auf der Kontoseite. Auch die Mails richten sich danach."
+  ],
+  "Choose it before signing in": [
+   "Vor dem Anmelden wählen",
+   "Die Anmeldeseite hat ein kleines Menü für die Sprache."
+  ],
+  "The same panel in German": [
+   "Dasselbe Panel auf Deutsch",
+   ""
+  ]
+ }
+}

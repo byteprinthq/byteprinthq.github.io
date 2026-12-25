@@ -1,0 +1,38 @@
+{
+ "title": "Pterodactyl registration page with invites: Sign-up",
+ "description": "Registration for Pterodactyl v2. People make their own account, openly, with an invite, from certain email domains, or after you agree to their request.",
+ "line": "User registration with invites, approval and email check",
+ "problem": [
+  "Every new person on your panel means work for you: somebody writes, you open the admin area, type a name and an address, and send the details back. With a school class or a community that takes a whole evening.",
+  "Sign-up puts a link on the sign-in page. People fill in a form and confirm their email address, and only then is there an account. You decide who may join, ask up to ten questions of your own and say yes or no to each request."
+ ],
+ "qa": [
+  [
+   "Can I approve every new account myself?",
+   "Yes, that is how it starts. You see the answers of each person and let them in or refuse, with a reason if you like. Both get an email."
+  ],
+  [
+   "Can I limit registration to invites or a school domain?",
+   "Yes. You can make invite codes and links with a number of uses and a last day, or allow only certain email domains. An invite works with every choice except \"Nobody\"."
+  ],
+  [
+   "Does a new user get a server at once?",
+   "Only if you switch it on. Then the first server is made from an egg you choose, with your memory, disk and CPU, one per person and with a limit for all of them together."
+  ],
+  [
+   "How does it keep robots and throw-away addresses out?",
+   "It limits sign-ups per connection and blocks a list of throw-away email domains that you can change. Cloudflare Turnstile or hCaptcha can be added with your own keys."
+  ],
+  [
+   "Can somebody become an administrator through the form?",
+   "No. The form can never set anything but the fields people see."
+  ]
+ ],
+ "limits": [
+  "The panel has to send email and its queue worker has to run, or nobody gets a link. You can then let people in yourself.",
+  "The form says when a username is taken, so usernames can be found out by trying, within the limits.",
+  "An egg that needs a value without a standard cannot be used for the first server. The page tells you so.",
+  "Behind a proxy the panel has to know it (`TRUSTED_PROXIES`), or everybody counts as one connection.",
+  "Remove it while it is switched on. If you disable it first, its two tables stay behind."
+ ]
+}

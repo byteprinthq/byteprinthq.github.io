@@ -1,0 +1,82 @@
+{
+ "title": "Satisfactory-Server mit Pterodactyl verwalten: Spielstände",
+ "description": "Einen Satisfactory Dedicated Server mit Pterodactyl v2 betreiben: übernehmen, Spielstände laden und hochladen, Einstellungen ändern, Kopien von Gelöschtem.",
+ "line": "Satisfactory: Spielstände, Einstellungen und Zustand im Panel",
+ "problem": [
+  "Um dich um einen Satisfactory Dedicated Server zu kümmern, startest du das Spiel und öffnest dort den Server Manager. Löscht dort jemand den falschen Spielstand oder lädt einen alten über einen langen Abend, willst du eine Kopie, und oft gibt es keine.",
+  "Tools for Satisfactory bringt diese Arbeit ins Panel: den Server übernehmen, Spielstände laden und hochladen, Einstellungen ändern, neu starten. Vor dem Laden oder einem neuen Spiel wird die laufende Welt gespeichert. Bevor ein Spielstand gelöscht oder ersetzt wird, holt das Panel eine Kopie, die mit einem Klick zurückgeht."
+ ],
+ "qa": [
+  [
+   "Kann ich einen Satisfactory-Server übernehmen, ohne das Spiel zu starten?",
+   "Ja. Die Seite zeigt das Zertifikat des Servers und vergleicht es mit der Zeile in der Konsole. Du vertraust ihm einmal und gibst dem Server dann einen Namen und Passwörter, oder du meldest dich an."
+  ],
+  [
+   "Kann ich meinen eigenen Spielstand hochladen?",
+   "Ja. Uploads gehen durch das Panel, es zählt also dessen PHP-Upload-Grenze, und die liegt beim offiziellen Image bei 100 MB."
+  ],
+  [
+   "Bekomme ich einen gelöschten Spielstand zurück?",
+   "Ja, mit einem Klick, solange das Panel die Kopie aufhebt. Voreingestellt behält es bis zu 40 Kopien pro Server, zusammen 2000 MB, 30 Tage lang."
+  ],
+  [
+   "Schalten die erweiterten Spieleinstellungen Erfolge aus?",
+   "Ja, für immer, denn die Welt wechselt in den Kreativmodus. Das Panel sagt es vor der ersten, verlangt einen Haken und speichert vorher die Welt."
+  ],
+  [
+   "Ist das Admin-Passwort sicher?",
+   "Es wird mit dem Schlüssel des Panels verschlüsselt gespeichert, nie an einen Browser geschickt und nie ins Aktivitätsprotokoll geschrieben. Anfragen sind an das Zertifikat gebunden, dem du vertraut hast."
+  ]
+ ],
+ "limits": [
+  "Mit einem echten Spielserver wurde es nicht ausprobiert. Alles lief auf einem echten Panel und einer echten Node gegen einen nachgestellten Server, der so antwortet, wie es das API-Dokument des Spiels beschreibt.",
+  "Es gibt keine Spielerliste, keinen Kick und keinen Ban. Die API des Spiels kennt das nicht, nur eine Anzahl.",
+  "Mods werden nur aufgelistet. Installiere sie mit dem Mod-Manager des Spiels über SFTP.",
+  "Das Admin-Passwort wird im Spiel geändert, nicht hier.",
+  "Der Spielport muss vom Panel aus über TCP erreichbar sein.",
+  "Das ist kein offizielles Werkzeug. Es hat nichts mit Coffee Stain Studios zu tun."
+ ],
+ "short": "Übernimm den Server, sieh, wie es ihm geht, sichere seine Spielstände und ändere seine Einstellungen, über die eigene API des Spiels.",
+ "features": {
+  "Connect the panel to the game": [
+   "Das Panel mit dem Spiel verbinden",
+   "Die Seite zeigt das Zertifikat des Servers und sagt, ob die Konsole dasselbe nennt. Du vertraust ihm einmal, dann übernimmst du den Server oder meldest dich an."
+  ],
+  "See how the game is doing": [
+   "Sehen, wie es dem Spiel geht",
+   "Das laufende Spiel, Spieler, Stufe, Projektphase, Ticks pro Sekunde und Spielzeit. Was einen Blick braucht, wird genannt."
+  ],
+  "Look after saves": [
+   "Sich um Spielstände kümmern",
+   "Speichere die laufende Welt, lade einen Spielstand, lade ihn herunter oder lösche ihn, und wähle, welches Spiel beim Start lädt. Das Panel behält eine Kopie von allem, was gelöscht oder ersetzt wird."
+  ],
+  "Start a new game": [
+   "Ein neues Spiel starten",
+   "Gib ihm einen Namen und ein Startgebiet. Du erfährst, wessen Verbindung getrennt wird."
+  ],
+  "Load another save": [
+   "Einen anderen Spielstand laden",
+   "Die laufende Welt wird vorher gespeichert."
+  ],
+  "Delete a whole game": [
+   "Ein ganzes Spiel löschen",
+   "Das Panel behält vorher von jedem Spielstand eine Kopie."
+  ],
+  "Change settings": [
+   "Einstellungen ändern",
+   "Die Einstellungen, die der Server meldet, und die erweiterten Regeln der Welt, jede mit einem Satz."
+  ],
+  "Think before creative mode": [
+   "Vor dem Kreativmodus nachdenken",
+   "Die erste erweiterte Regel schaltet Erfolge für immer aus. Du musst es bestätigen."
+  ],
+  "Run the server": [
+   "Den Server betreiben",
+   "Speichern und neu starten, Konsolenbefehle senden, die Mods sehen, den Server umbenennen und das Spielerpasswort setzen."
+  ],
+  "Settings for the administrator": [
+   "Einstellungen für den Administrator",
+   "Lege fest, welche Eggs als dieses Spiel zählen, wie viele Sicherheitskopien bleiben, wie viel Platz sie bekommen und wie lange."
+  ]
+ }
+}

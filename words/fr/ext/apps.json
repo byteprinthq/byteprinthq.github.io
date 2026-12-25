@@ -1,0 +1,62 @@
+{
+ "short": "Pour les bots, les sites web et les programmes : code depuis Git, réglages, paquets, fichier de démarrage, et la raison d'un arrêt.",
+ "title": "Héberger un bot ou une app Node.js ou Python sur Pterodactyl",
+ "description": "Bots, sites web et programmes Node.js ou Python sur Pterodactyl v2 : déployer depuis Git, modifier le .env, gérer les paquets et voir pourquoi un programme s'est arrêté.",
+ "line": "Déploiement Git, réglages .env et paquets pour bots et sites web",
+ "problem": [
+  "Un bot ou un site web sur un panel fait pour les jeux, c'est envoyer les fichiers à la main, modifier `.env` comme du texte et deviner comment installer un paquet. Quand le programme s'arrête, la raison se cache quelque part dans la console.",
+  "Apps réunit le code, les réglages, les paquets et le fichier de démarrage sur une page. L'extension récupère votre dépôt par https et montre quels fichiers seraient ajoutés, modifiés ou supprimés avant d'écrire. Les pannes connues, comme un module manquant ou un mauvais jeton, sont dites en mots simples."
+ ],
+ "qa": [
+  [
+   "Comment déployer depuis Git sur Pterodactyl ?",
+   "Entrez l'adresse https et la branche de votre dépôt, public ou privé. Vous voyez ce qui va changer avant toute écriture, et les déploiements suivants peuvent se lancer par webhook ou à heure fixe."
+  ],
+  [
+   "Un déploiement écrase-t-il les fichiers que j'ai modifiés sur le serveur ?",
+   "Non, ils restent sauf si vous les cochez. Ce qui est remplacé ou supprimé est d'abord gardé dans `.appsx` sur le serveur, pour les cinq dernières fois. Un dépôt ne touche jamais à `.env` ni à `node_modules`."
+  ],
+  [
+   "Quels gestionnaires de paquets fonctionnent ?",
+   "npm, pnpm, yarn, bun, pip et composer. Vous pouvez ajouter, retirer, mettre à jour et réinstaller."
+  ],
+  [
+   "Le serveur s'arrête-t-il pendant l'installation des paquets ?",
+   "Oui. Le panel remplace la ligne de démarrage du serveur par la commande d'installation le temps d'un lancement, puis la remet. Il faut une image qui exécute la ligne de démarrage dans un shell, comme le font les images Pterodactyl habituelles."
+  ],
+  [
+   "Puis-je commencer avec un serveur vide ?",
+   "Oui. Il y a des modèles pour un bot Zrzur en JavaScript ou en Python, pour Express, pour Flask et pour un site statique. Les fichiers sont écrits, les paquets installés et le programme démarré."
+  ]
+ ],
+ "limits": [
+  "GitHub, GitLab et Gitea eux-mêmes n'ont pas été testés, seulement `git http-backend`, qui parle le même protocole.",
+  "Les deux modèles de bot n'ont été testés qu'avec un mauvais jeton, pas avec un vrai bot.",
+  "Un dépôt peut faire jusqu'à 40 Mo de téléchargement, 60 Mo de fichiers et 8000 fichiers.",
+  "Les liens et les sous-modules sont ignorés, et les fichiers Git LFS arrivent sous forme de fichiers pointeurs.",
+  "Les redémarrages sont comptés une fois par minute, les boucles de crash très rapides sont donc comptées à peu près.",
+  "Les sous-utilisateurs qui peuvent modifier des fichiers ou des paquets peuvent exécuter du code sur le serveur, comme avec le gestionnaire de fichiers du panel."
+ ],
+ "features": {
+  "Connect your code from Git": [
+   "Relier votre code depuis Git",
+   "L'adresse et la branche de votre dépôt, et si les nouveaux commits sont déployés tout seuls."
+  ],
+  "See what will change before it happens": [
+   "Voir ce qui va changer avant que cela arrive",
+   "Les fichiers nouveaux, modifiés et supprimés sont listés. Ceux que vous avez modifiés sur le serveur restent, sauf si vous les cochez."
+  ],
+  "Fill in the values of your program": [
+   "Remplir les valeurs de votre programme",
+   "Les valeurs qu'il lit sont listées, avec celles qui sont encore vides."
+  ],
+  "Manage packages": [
+   "Gérer les paquets",
+   "Voyez les paquets de votre programme, ajoutez-en ou retirez-en."
+  ],
+  "Choose how it starts": [
+   "Choisir comment il démarre",
+   "Le langage, le fichier de démarrage et la commande."
+  ]
+ }
+}

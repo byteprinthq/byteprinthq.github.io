@@ -1,0 +1,78 @@
+{
+ "title": "Project-Zomboid-Server mit Pterodactyl verwalten",
+ "description": "Project-Zomboid-Server in Pterodactyl v2 verwalten: Workshop-Mods in der richtigen Reihenfolge, Sandbox-Regeln als Formular, Spieler, Resets und Neustarts.",
+ "line": "Workshop-Mods, Sandbox-Einstellungen, Spieler und Neustarts",
+ "problem": [
+  "Eine Mod für Project Zomboid muss in `WorkshopItems` stehen, in `Mods` und manchmal in `Map`, jeweils in der richtigen Reihenfolge. Ein fehlender Name oder eine Karte zu weit unten, und du suchst in langen Zeilen nach dem Fehler.",
+  "Tools for Project Zomboid hält die drei Listen zusammen. Füge Workshop-Links oder eine Kollektion ein, und die Seite nennt, was nicht stimmt, und repariert die Reihenfolge mit einem Klick. Auf derselben Seite gibt es die Sandbox-Regeln als Formular, die Spieler, das Zurücksetzen der Welt und Neustarts mit Warnungen."
+ ],
+ "qa": [
+  [
+   "Wie füge ich meinem Server Workshop-Mods hinzu?",
+   "Füge Links, Nummern oder eine ganze Kollektion ein. Items, Mods und Karten bleiben zusammen, und wer ein Item entfernt, nimmt seine Mods und Karten mit heraus."
+  ],
+  [
+   "Kann ich die Sandbox-Einstellungen ändern, ohne die Datei zu bearbeiten?",
+   "Ja. Aus `SandboxVars.lua` wird ein Formular mit den Erklärungen des Spiels, und es gibt vier Vorlagen mit Vorschau. Neu geschrieben werden nur die Werte, die du änderst."
+  ],
+  [
+   "Kann der Server neu starten, wenn eine Mod aktualisiert wurde?",
+   "Ja, einmal pro Update, wenn du es einschaltest. Die Spieler können vor einem Neustart im Spiel gewarnt werden."
+  ],
+  [
+   "Kann ich ein Zurücksetzen der Welt rückgängig machen?",
+   "Ja. Nichts wird gelöscht. Die Dateien wandern in den Ordner `.zomboidtools` auf dem Server und lassen sich zurücklegen."
+  ],
+  [
+   "Kann ich Bans und die Whitelist verwalten?",
+   "Ja. Du siehst, wer online ist, die Konten und ihre Zugriffsstufen, und kannst kicken, bannen und Bans aufheben. Das geschieht mit den Befehlen des Spiels, und die Antwort des Servers wird angezeigt."
+  ]
+ ],
+ "limits": [
+  "Mit einem echten Server von Project Zomboid wurde es nicht ausprobiert. Es ist nach öffentlichen Beschreibungen gebaut und mit einem nachgestellten Server auf einem echten Panel und einer echten Node ausprobiert.",
+  "Einen Soft Reset gibt es nicht, weil das Spiel für Dedicated Server keinen verlässlichen hat.",
+  "Loot lässt sich nicht erneuern, während Gebäude bleiben. Das Zurücksetzen von „Erkundete Gebiete“ entfernt, was Spieler gebaut haben.",
+  "Beim Hinzufügen eines Spielers geht das Passwort als Konsolenbefehl hinaus, der Server schreibt es also vielleicht in seine Konsole.",
+  "Sicherheitskopien in `.zomboidtools` zählen zum Speicherplatz des Servers.",
+  "Das ist kein offizielles Werkzeug. Es hat nichts mit The Indie Stone oder Valve zu tun."
+ ],
+ "short": "Workshop-Mods im Gleichschritt, Sandbox-Regeln als Formular, Leute, Zurücksetzen der Welt mit Rückweg und Neustarts für Server von Project Zomboid.",
+ "features": {
+  "See how things stand": [
+   "Sehen, wie es steht",
+   "Ob er läuft, wer online ist, welcher Tag im Spiel ist, wie viele Mods an sind und worum du dich kümmern musst."
+  ],
+  "Keep mods in step": [
+   "Mods im Gleichschritt halten",
+   "Füge Workshop-Links, Nummern oder eine Kollektion ein. Items, Mods und Karten bleiben zusammen, und Probleme werden genannt."
+  ],
+  "Repair the order with one press": [
+   "Die Reihenfolge mit einem Klick reparieren",
+   "Die Änderung siehst du, bevor sie geschrieben wird, und die letzte lässt sich rückgängig machen."
+  ],
+  "Change the sandbox rules in a form": [
+   "Die Sandbox-Regeln in einem Formular ändern",
+   "Mit den Erklärungen und Auswahlmöglichkeiten des Spiels, aus deiner Datei genommen."
+  ],
+  "Use a preset, with a preview": [
+   "Eine Vorlage nehmen, mit Vorschau",
+   "Jeder Wert, der sich ändert, steht in der Liste. Nur diese Werte werden neu geschrieben."
+  ],
+  "Look after players": [
+   "Sich um die Spieler kümmern",
+   "Wer online ist, Konten und Whitelist, Zugriffsstufen, kicken, bannen und Bans aufheben."
+  ],
+  "Reset parts of the world": [
+   "Teile der Welt zurücksetzen",
+   "Wähle, was neu beginnt. Was geht, bleibt als Sicherheitskopie und lässt sich zurücklegen."
+  ],
+  "Read before you reset": [
+   "Lesen, bevor du zurücksetzt",
+   "Der Server muss aus sein. Der Dialog sagt, was bewegt wird."
+  ],
+  "Warn, then restart": [
+   "Warnen, dann neu starten",
+   "Sag allen etwas, starte mit Warnungen neu, oder lass ihn nach einem Mod-Update von selbst neu starten."
+  ]
+ }
+}

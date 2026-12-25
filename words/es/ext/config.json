@@ -1,0 +1,74 @@
+{
+ "title": "Editor de configuración para Pterodactyl: server.properties",
+ "description": "Editor de configuración para Pterodactyl v2: server.properties y otros archivos de Minecraft, Rust, ARK y Palworld como formularios claros, con versiones anteriores.",
+ "line": "Edita server.properties y otros ajustes como un formulario",
+ "problem": [
+  "Quieres cambiar un ajuste, abres un archivo de texto largo y no sabes qué significa la mitad de las líneas. Basta un carácter equivocado para que el servidor no arranque. Y lo que había antes ya no está.",
+  "Config encuentra los archivos de ajustes del servidor y los muestra como un formulario con nombres sencillos, explicaciones cortas y el valor habitual. Antes de guardar ves cada cambio. El archivo tal como estaba se conserva cada vez, así que puedes volver a él."
+ ],
+ "qa": [
+  [
+   "¿Qué juegos conoce?",
+   "Minecraft Java y Bedrock, Palworld, ARK: Survival Evolved, Valheim, Rust, Counter-Strike 2, Garry's Mod, Terraria, Satisfactory, Factorio, Project Zomboid, y FiveM o RedM. El dueño del panel puede añadir otros juegos con un pequeño archivo JSON."
+  ],
+  [
+   "¿Puedo volver a una versión anterior de un archivo?",
+   "Sí. El archivo se conserva como estaba antes de cada guardado, de entrada 20 versiones de cada uno. Ves qué cambiaría al volver antes de hacerlo."
+  ],
+  [
+   "¿Va a estropear mis comentarios en el archivo?",
+   "No. Solo se escriben los valores que cambias. Los comentarios, el orden, los espacios y los ajustes desconocidos se quedan como estaban."
+  ],
+  [
+   "¿Puedo cambiar el MOTD y el icono de mi servidor de Minecraft?",
+   "Sí. El texto de la lista de servidores tiene botones para los colores y una vista previa, y cualquier imagen se convierte en el icono de 64 por 64."
+  ],
+  [
+   "¿Puedo evitar que la gente cambie el puerto?",
+   "Sí. El dueño puede bloquear ajustes como el puerto o el número de jugadores y dar un motivo. El bloqueo vale en el formulario, para todos menos los administradores."
+  ]
+ ],
+ "limits": [
+  "Un bloqueo no vale en el editor de texto del panel ni por SFTP.",
+  "Los formularios explican los ajustes más usados. Los demás aparecen con el nombre que usa el juego, sin explicación.",
+  "Los archivos de más de 1 MB no se abren.",
+  "`SandboxVars.lua` de Project Zomboid es un programa, no un archivo de ajustes, y no se muestra.",
+  "En los juegos que escriben ellos mismos su archivo de ajustes, hay que parar el servidor antes de guardar.",
+  "Muchos ajustes solo cuentan después de un reinicio. La página lo dice y tiene el botón para hacerlo."
+ ],
+ "short": "Los archivos de ajustes de un servidor de juegos como formularios claros, para Minecraft, Rust, ARK, Palworld y más.",
+ "features": {
+  "Change a setting without the file": [
+   "Cambia un ajuste sin tocar el archivo",
+   "Un valor cambiado queda marcado, «Deshacer» lo devuelve, y «Predeterminado» pone el valor propio del juego. Una barra cuenta lo que aún no está guardado."
+  ],
+  "Find a setting": [
+   "Encuentra un ajuste",
+   "La búsqueda recorre todos los ajustes de todos los archivos."
+  ],
+  "See what will change before you save": [
+   "Mira qué va a cambiar antes de guardar",
+   "La lista muestra el antes y el después, y las líneas del archivo si las quieres. Un servidor en marcha toma muchos ajustes solo tras un reinicio. La página lo dice y tiene el botón."
+  ],
+  "Go back to an earlier version": [
+   "Vuelve a una versión anterior",
+   "Cada guardado conserva el archivo como estaba."
+  ],
+  "Fill the form with a preset": [
+   "Rellena el formulario con valores preparados",
+   ""
+  ],
+  "The message and the icon of the server list": [
+   "El mensaje y el icono de la lista de servidores",
+   "Los colores y estilos son botones, y la vista previa muestra el resultado. Cualquier imagen se convierte en el icono de 64 por 64."
+  ],
+  "Lock a setting for everybody": [
+   "Bloquea un ajuste para todos",
+   "El dueño del panel elige un ajuste y dice por qué, en Admin, Config."
+  ],
+  "Choose how many versions are kept": [
+   "Elige cuántas versiones se guardan",
+   ""
+  ]
+ }
+}

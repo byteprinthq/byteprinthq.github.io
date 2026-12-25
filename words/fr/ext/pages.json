@@ -1,0 +1,54 @@
+{
+ "title": "Mentions légales, confidentialité et CGU sur Pterodactyl",
+ "description": "Ajoutez à Pterodactyl v2 des mentions légales, une page de confidentialité, des CGU, un règlement ou une aide. Écrivez, reliez et demandez l'accord des gens.",
+ "line": "Mentions légales, confidentialité, CGU et règlement sur le panel",
+ "problem": [
+  "Votre panel a besoin de mentions légales, d'une page de confidentialité ou d'un règlement, et il n'a pas de place pour cela. Ces textes finissent sur un autre site, et personne ne trouve le lien.",
+  "Pages vous donne un éditeur dans l'administration, avec l'aperçu à côté. Chaque page a sa propre adresse, s'ouvre sans connexion et peut être reliée en bas, dans le menu ou sur la page de connexion. Une page peut aussi demander l'accord des gens avant la suite."
+ ],
+ "qa": [
+  [
+   "Est-ce que l'extension écrit mes mentions légales ?",
+   "Non. Vous recevez un plan vide avec des titres et des notes sur ce qu'on y met d'habitude. Ce que vos pages doivent dire dépend de vous et du droit qui s'applique à vous."
+  ],
+  [
+   "Peut-on demander d'accepter les CGU ?",
+   "Oui, page par page. Qui a accepté quelle version et quand est conservé et s'exporte en CSV. Jusque-là, les serveurs de ces personnes restent fermés."
+  ],
+  [
+   "Puis-je me bloquer moi-même avec cette question ?",
+   "Non. Les administrateurs ne sont jamais interrogés ni arrêtés."
+  ],
+  [
+   "Une page peut-elle exister en plusieurs langues ?",
+   "Oui, en sept : anglais, arabe, allemand, français, espagnol, russe et chinois simplifié. S'il manque un texte, la page s'affiche dans la langue que vous avez choisie."
+  ],
+  [
+   "Puis-je reprendre un ancien texte ?",
+   "Oui. Les 50 dernières versions sont gardées, et les visiteurs ne voient que ce que vous avez publié."
+  ]
+ ],
+ "limits": [
+  "Elle ne donne pas de conseil juridique, n'écrit pas de texte juridique et ne vérifie pas les vôtres.",
+  "Le fichier `public/robots.txt` du panel éloigne les moteurs de recherche de tout le panel. Pour que vos pages soient trouvées, autorisez-y `/pages/`.",
+  "Les images ne s'envoient pas ici. Utilisez des images qui sont déjà sur le panel.",
+  "Au plus 100 pages, et 60 000 caractères par langue.",
+  "Les clés API et le SFTP continuent de marcher pour qui n'a pas encore accepté.",
+  "Si vous la retirez, les pages, versions et accords sont supprimés. Exportez d'abord les accords."
+ ],
+ "short": "Vos propres pages sur le panel : mentions légales, confidentialité, CGU, règlement et aide.",
+ "features": {
+  "The list, in your order": [
+   "La liste, dans votre ordre",
+   "Tirez une page par sa poignée ou déplacez-la avec les flèches du clavier. Les liens suivent cet ordre sur votre panel."
+  ],
+  "Read a page without signing in": [
+   "Lire une page sans se connecter",
+   "Chaque page est produite sur le serveur, sans script. Elle a les couleurs de votre panel."
+  ],
+  "Agreeing to a page": [
+   "Accepter une page",
+   "Les gens voient la question à leur prochaine visite. Ils acceptent ou se déconnectent."
+  ]
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "title": "Conan Exiles Server mit Pterodactyl v2: Spielstand und Wipe",
+ "description": "Werkzeuge für einen Conan-Exiles-Server auf Pterodactyl v2: Spielstand kopieren, laden und wipen, auch nach Plan, mit Weg zurück, und über RCON sehen, wer online ist.",
+ "line": "Wipes nach Plan und eine Liste, wer online ist",
+ "problem": [
+  "Die Welt von Conan Exiles liegt in einer einzigen Datenbankdatei. Ein Wipe von Hand heißt: sie finden, den Server stoppen und die richtige löschen.",
+  "Saves stoppt zuerst den Server, legt den Spielstand zur Seite und startet wieder. Players liest über RCON, wer online ist."
+ ],
+ "helps": {
+  "saves": "Den Spielstand ansehen, kopieren, wechseln, herunterladen und hochladen, dazu wipen von Hand oder nach Plan, mit einem Weg zurück.",
+  "players": "Wer online ist, mit Name und ID, und die Bans, wie das Spiel sie ausgibt. Nur zum Lesen."
+ },
+ "qa": [
+  [
+   "Kann ich im Panel kicken oder bannen?",
+   "Nein. Bei Conan Exiles liest die Seite Players nur."
+  ],
+  [
+   "Ist die Verbindung über RCON sicher?",
+   "RCON ist nicht verschlüsselt. Lass Panel und Node in Netzen, denen du vertraust. Das Passwort kommt aus den Einstellungen des Servers und wird nie angezeigt."
+  ]
+ ],
+ "limits": [
+  "Der Name der Datenbank ist vom Hersteller des Spiels nicht bestätigt.",
+  "Saves wurde auf einem echten Panel und einer echten Node mit erfundenen Dateien an den dokumentierten Stellen ausprobiert, nicht mit einem echten Server dieses Spiels. Sieh dir vor dem ersten Wipe die Liste deiner Spielstände an.",
+  "Players ist nach Dokumenten gebaut und mit nachgestellten Servern dieses Spiels ausprobiert, nicht mit einem echten. Sieht eine Antwort anders aus als dokumentiert, zeigt die Seite die Zeilen so, wie sie kamen."
+ ]
+}

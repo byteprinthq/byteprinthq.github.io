@@ -1,0 +1,50 @@
+{
+ "title": "Pterodactyl Wings ergänzen, für Suche und Backups: Node",
+ "description": "Ein Begleitprogramm für Wings in Pterodactyl v2: Es sucht, holt und sichert Serverdateien auf der Node für andere Erweiterungen. Wings bleibt, wie es ist.",
+ "line": "Ein Programm neben Wings für Suche, Import und Backups",
+ "problem": [
+  "Wings startet Server und verwaltet ihre Dateien, aber manches kann es nicht: den Text aller Dateien durchsuchen, Ordner zusammenzählen, einen Server per SFTP von einem anderen Host holen. Eine Erweiterung im Panel allein kann das auch nicht.",
+  "Node ist ein kleines Programm, das neben Wings läuft und diese Arbeit für andere Erweiterungen macht. Als Administrator verbindest du eine Maschine mit einem Befehl und siehst auf einer Seite, ob ihr Programm antwortet und welche Version es ist. Alles, was es kann, hat einen Schalter."
+ ],
+ "qa": [
+  [
+   "Brauche ich diese Erweiterung?",
+   "Nur, wenn eine andere danach verlangt, etwa Files für die Suche im Text oder Importer für SFTP. Für sich allein hat sie eine Seite für Administratoren."
+  ],
+  [
+   "Was kann das Programm auf der Node?",
+   "Es durchsucht Dateien, zählt Ordner zusammen, holt Dateien und macht verschlüsselte Backups mit restic. Außerdem setzt es mit Caddy Namen mit Zertifikaten vor Ports, beantwortet die Minecraft-Serverliste, während ein Server aus ist, und sucht nach schädlichen Dateien."
+  ],
+  [
+   "Ändert oder ersetzt es Wings?",
+   "Nein. Es läuft neben Wings, und Wings bleibt, wie es ist. Mit Wings in Docker geht es auch."
+  ],
+  [
+   "Kann ich es sicher auf meiner Maschine laufen lassen?",
+   "Das Programm ist nicht root und auf den Ordner der Server und zwei eigene beschränkt. Es tut nur, was dein Panel unterschrieben hat. Der Installer läuft allerdings als root, wer das Panel beherrscht, beherrscht also auch, was er tut."
+  ],
+  [
+   "Was braucht die Maschine?",
+   "Linux mit systemd auf x86_64 oder arm64, und das Panel muss sie auf Port 8446 erreichen. Backups und Git brauchen Linux 6.2 oder neuer."
+  ]
+ ],
+ "limits": [
+  "Für sich allein gibt es den Leuten nichts zu benutzen. Was sie sehen, kommt aus anderen Erweiterungen.",
+  "Die Regeln für schädliche Dateien finden Bekanntes und übliche Tricks. Kein Fund heißt nicht sauber.",
+  "Dateien, die sich während des Backups eines laufenden Servers ändern, passen vielleicht nicht zusammen, wie bei den Backups von Wings.",
+  "Updates sind noch nicht signiert. Wer das Panel beherrscht, beherrscht, was der Installer auf der Maschine tut.",
+  "Bei einer Seite hinter dem Passwort eines Namens gibt es keine Grenze für falsche Versuche. Nimm ein langes Passwort.",
+  "Das verlorene Passwort eines Backups kann niemand ersetzen."
+ ],
+ "short": "Ein kleines Programm neben Wings, das für andere Erweiterungen Dateien sucht, holt und sichert.",
+ "features": {
+  "Add parts and update": [
+   "Teile hinzufügen und aktualisieren",
+   "Die Seite zeigt den Befehl für die Maschine. Backups und Namen mit Zertifikaten kommen mit einem Schalter dazu."
+  ],
+  "Disconnect a machine": [
+   "Eine Maschine trennen",
+   "Die Rückfrage nennt die Erweiterungen, die dann auf dieser Node aufhören, und zeigt den Befehl, der das Programm entfernt."
+  ]
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "short": "Wipes planifiés ou immédiats, plugins, réglages, joueurs et actions rapides pour les serveurs Rust.",
+ "title": "Gérer un serveur Rust sur Pterodactyl : wipes et plugins",
+ "description": "Planifiez les wipes Rust dans Pterodactyl v2, même le jour du wipe forcé. Plugins Oxide et Carbon, groupes de permissions, réglages, joueurs et retour en arrière.",
+ "line": "Wipes, plugins, réglages et joueurs Rust sur une page",
+ "problem": [
+  "Un serveur Rust veut un wipe au moins chaque mois, à la bonne heure, avec les bons fichiers, une nouvelle carte et un mot aux joueurs avant. À la main, c'est une liste d'étapes à faire le soir, et un seul mauvais fichier emporte les blueprints de tout le monde.",
+  "Tools for Rust planifie le wipe, prévient les joueurs dans le jeu, met les anciens fichiers de côté, règle la carte suivante et redémarre le serveur. La même page s'occupe des plugins, des groupes de permissions, des réglages du jeu et des joueurs."
+ ],
+ "qa": [
+  [
+   "Peut-elle wiper le jour du wipe forcé ?",
+   "Oui. Un plan peut suivre le wipe forcé : le premier jeudi du mois à 19:00 à Londres, heure d'été comprise. Ou il tourne chaque semaine, toutes les deux semaines ou chaque mois, dans n'importe quel fuseau horaire."
+  ],
+  [
+   "Qu'est-ce qui est gardé quand je wipe seulement la carte ?",
+   "C'est vous qui décidez. La page liste les fichiers qu'elle a vraiment trouvés, dit ce qu'est chacun, et vous les cochez. Les fichiers qu'elle ne connaît pas restent, sauf si vous les cochez par leur nom. Le dossier `cfg` reste toujours."
+  ],
+  [
+   "Puis-je annuler un wipe ?",
+   "Oui. Les anciens fichiers vont dans le dossier `.rusttools` sur le serveur et reviennent avec leur seed et leur taille. Au départ, les deux derniers mondes sont gardés, 30 jours au plus."
+  ],
+  [
+   "Est-ce que ça marche avec Oxide et Carbon ?",
+   "Oui, avec les deux. Vous voyez si un plugin s'est vraiment chargé, vous cherchez et installez depuis uMod, mettez à jour, retirez, et changez ses réglages dans un formulaire."
+  ],
+  [
+   "Que se passe-t-il si le serveur ne s'arrête pas ?",
+   "S'il n'est pas éteint en 10 minutes, aucun fichier n'est déplacé et il n'est pas tué, car cela peut abîmer un monde. L'historique le dit."
+  ]
+ ],
+ "limits": [
+  "Des wipes complets ont été testés sur un vrai panel et un vrai nœud, mais avec un serveur qui fait seulement semblant d'être le jeu.",
+  "Quels fichiers vont avec quel wipe n'est écrit officiellement nulle part. Là où les guides que nous avons comparés diffèrent, rien n'est coché pour vous et la page dit pourquoi.",
+  "Il n'y a pas de bouton pour un airdrop : nous n'avons pas pu confirmer que la commande fonctionne depuis la console.",
+  "Pour bannir quelqu'un, le serveur doit tourner. Lever un bannissement marche aussi quand il est éteint.",
+  "Si le panel a été absent plus d'une heure au moment prévu par un plan, ce wipe est sauté, pas fait en retard."
+ ],
+ "features": {
+  "Plan your wipes": [
+   "Planifier vos wipes",
+   "Les plans, un calendrier de ce qui vient et l'historique sont sur une page. Au-dessus des onglets se trouvent les actions rapides : sauvegarder, message, jour et nuit."
+  ],
+  "Choose when": [
+   "Choisir quand",
+   "Avec le wipe forcé, chaque semaine, toutes les deux semaines ou chaque mois. Les prochaines dates sont montrées avant que vous enregistriez."
+  ],
+  "See which files go": [
+   "Voir quels fichiers partent",
+   "La page liste les fichiers trouvés, dit ce qu'est chacun et vous laisse les cocher."
+  ],
+  "Pick the next map": [
+   "Choisir la carte suivante",
+   "Une nouvelle seed au hasard, votre propre seed, votre propre carte depuis une adresse ou la même encore une fois, et la taille."
+  ],
+  "Read it before it happens": [
+   "Lire avant que cela arrive",
+   "La dernière étape résume tout. Les anciens fichiers sont mis de côté et peuvent revenir."
+  ],
+  "Look after plugins": [
+   "S'occuper des plugins",
+   "Voyez ce qui est là et si cela s'est vraiment chargé. Cherchez, mettez à jour, déchargez ou retirez."
+  ],
+  "Change plugin settings in a form": [
+   "Changer les réglages des plugins dans un formulaire",
+   "Seul ce que vous touchez est changé. Vous pouvez aussi modifier le fichier, vérifié avant d'être enregistré."
+  ],
+  "Manage permission groups": [
+   "Gérer les groupes de permissions",
+   "Donnez des permissions à des groupes et placez-y des joueurs sans les commandes."
+  ],
+  "Change the game's settings": [
+   "Changer les réglages du jeu",
+   "Chaque réglage a une phrase, la valeur habituelle et un moyen d'y revenir."
+  ],
+  "Look after people": [
+   "S'occuper des joueurs",
+   "Voyez qui est en ligne, excluez, bannissez, et donnez les rôles de propriétaire et de modérateur."
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "title": "Pterodactyl egg changer: switch the game of a server",
+ "description": "Egg changer for Pterodactyl v2: use the same server for another game and come back to the one before. Old files can be kept, and a failed change goes back.",
+ "line": "Change the egg of a server and keep the old game's files",
+ "problem": [
+  "Your friends want to play another game for two weeks. You need a second server, or somebody has to change the egg, clear the files and install again. When you want the old world back, it is often gone.",
+  "Switch Game shows the games the owner offers and says whether this server has enough memory, disk space and ports for each. The old files can wait in a folder of their own, so you can come back without a new installation. If a step fails, everything goes back."
+ ],
+ "qa": [
+  [
+   "What happens to my old files when I switch?",
+   "You choose. They wait in a folder of their own, they are deleted after a backup, or they are deleted right away. Nothing is deleted until the new game is in place."
+  ],
+  [
+   "Can I go back to the game before?",
+   "Yes, if you kept it. Going back needs no installation. Before anything moves, the kept files are compared with a list, and you are told if some are missing, new or changed."
+  ],
+  [
+   "Which games can people choose?",
+   "Only those the owner of the panel offers. Every egg of the panel can be one, and nobody can switch until some are shown."
+  ],
+  [
+   "What if the new game needs more ports?",
+   "It gets the extra ones from the free ports of the node, and they are given back afterwards. People can also ask for one more port or give one back."
+  ],
+  [
+   "How often can a server change its game?",
+   "Five times within 24 hours at first, with up to three kept games. The owner can change both numbers."
+  ]
+ ],
+ "limits": [
+  "The folder of kept games is not a safe. Whoever may use SFTP or upload files on the server can still reach it.",
+  "Kept games count towards the disk of the server.",
+  "Memory, disk and processor of a server never change. A server with less than a game needs cannot switch to it.",
+  "An installer cannot be stopped from outside. If you cancel, the files come back once it has ended.",
+  "Restoring a backup with \"delete all files\" deletes kept games too.",
+  "The start and stop buttons of the console and SFTP cannot be refused during a change. A server started that way is stopped again."
+ ]
+}

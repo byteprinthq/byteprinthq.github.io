@@ -1,0 +1,82 @@
+{
+ "title": "Tema para Pterodactyl con 30 diseños y editor: Roost",
+ "description": "Tema para Pterodactyl v2 con aspecto de juego. 30 diseños, un paisaje para cada servidor, oscuro y claro, y un estudio para cambiar cualquier parte del panel.",
+ "line": "Tema de juegos para todo el panel, con un estudio para cambiarlo",
+ "problem": [
+  "Tu panel se ve como todos los demás. Quieres tus colores, tu logo y una lista de servidores que vaya con tus juegos, pero eso significa editar archivos, compilar el panel otra vez y descubrir después qué ya no encaja.",
+  "Roost da a cada servidor un paisaje que va con su juego y ordena las páginas en mosaicos. En Loupe, su estudio, ves tu panel real, pulsas cualquier parte y cambias sus palabras, colores, forma o lugar. Nadie más ve un cambio en el diseño hasta que guardas."
+ ],
+ "qa": [
+  [
+   "¿Cómo cambio los colores de Pterodactyl?",
+   "Abre Loupe desde Admin, Byteprint. Hay ocho paletas, un mezclador con tres controles y cada color por separado. Te dice cuándo un texto se vuelve difícil de leer."
+  ],
+  [
+   "¿Tengo que empezar de cero?",
+   "No. Hay 30 diseños completos, para bloques, fábricas, shooters, carreras, bots, webs y más. Pulsa uno para probarlo en tu panel real. Tus palabras, imágenes y enlaces se quedan."
+  ],
+  [
+   "¿Funciona el tema con otras extensiones?",
+   "Sí. Conservan todos sus sitios, y lo que construyen con las piezas y colores del panel toma el nuevo aspecto. Las extensiones con colores propios muy marcados los conservan."
+  ],
+  [
+   "¿Puedo volver a un diseño anterior?",
+   "Sí. Puedes guardar hasta 30 diseños con un nombre y volver a cualquiera de los últimos 15 guardados. `byp undo roost` vuelve al aspecto de antes de Roost."
+  ],
+  [
+   "¿Hay un aspecto claro, y uno para móviles?",
+   "Los dos. Cada paleta está hecha para el aspecto oscuro y el claro, y los móviles tienen una barra abajo y un menú completo."
+  ]
+ ],
+ "limits": [
+  "Es nuevo. Se probó en Chrome con el panel 2.0.0 y servidores de prueba, todavía no en muchos paneles reales, ni en Safari, ni en un móvil real.",
+  "Las traducciones no las leyeron hablantes nativos.",
+  "Todo se cambia en Loupe. La página Temas del propio panel no tiene formulario de ajustes para Roost.",
+  "Las imágenes, los iconos y las fuentes van al panel en cuanto los eliges. Todo lo demás espera a Guardar.",
+  "No muestra cuántos jugadores hay en línea, porque Pterodactyl no lo sabe.",
+  "La línea de los últimos minutos empieza cuando abres la página. El panel no guarda un historial propio."
+ ],
+ "short": "Cada servidor es un mundo propio. Un aspecto de juego para todo el panel, con cada color en tus manos.",
+ "features": {
+  "A server is a place": [
+   "Un servidor es un lugar",
+   "El paisaje va con el juego, los números son mosaicos, y arrancar, parar y reiniciar están siempre en la misma esquina."
+  ],
+  "Loupe: try a whole design": [
+   "Loupe: prueba un diseño entero",
+   "Pulsa uno de los 30 diseños y está al momento en tu panel real. Nadie más lo ve hasta que guardas."
+  ],
+  "Press any part and change it": [
+   "Pulsa cualquier parte y cámbiala",
+   "Palabras, icono, colores, borde, forma y lugar de un botón, un título o un mosaico, también de una extensión."
+  ],
+  "Colours": [
+   "Colores",
+   "Ocho paletas, un mezclador y cada color por separado."
+  ],
+  "Worlds": [
+   "Mundos",
+   "23 paisajes. Roost encuentra solo el de cada juego, o haces una regla, y puedes cambiar sus colores."
+  ],
+  "Letters": [
+   "Letras",
+   ""
+  ],
+  "Add what is missing": [
+   "Añade lo que falta",
+   ""
+  ],
+  "Arrange the page": [
+   "Ordena la página",
+   "Mantén pulsado un bloque y ponlo donde quieras, o tira de su esquina."
+  ],
+  "The light look": [
+   "El aspecto claro",
+   ""
+  ],
+  "Signing in": [
+   "Inicio de sesión",
+   ""
+  ]
+ }
+}

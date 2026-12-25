@@ -1,0 +1,39 @@
+{
+ "title": "Pterodactyl eggs for 242 games and apps: Game Library",
+ "description": "Ready-made eggs for Pterodactyl v2: 328 eggs for games, bots, databases and apps. See what each one needs, add it with a press and create a server.",
+ "line": "Eggs for games, bots and apps, added with one press",
+ "problem": [
+  "For every new game you look for an egg file, download the JSON and import it. Then you find out whether it still works, how much memory it wants, and what its installation script loads. Often you learn that only when a customer waits.",
+  "Game Library packs 328 eggs from the public collections of Pterodactyl and Pelican into one page under Admin. Each card says what the game needs, what was checked and where the egg comes from. You press Add and the egg is in your panel, and you can create a server right away."
+ ],
+ "qa": [
+  [
+   "Which games are in it?",
+   "242 cards with 328 eggs, among them Minecraft, Rust, ARK, Counter-Strike and Valheim, and also voice servers, bots, web and databases. Minecraft alone has 48 kinds, such as Paper, Purpur, Fabric, Forge and Bedrock."
+  ],
+  [
+   "Does it overwrite eggs I already have?",
+   "No. Add always makes a new egg. The page says when an egg is already there, and you can add a second copy if you want one."
+  ],
+  [
+   "What happens to my changes when an egg gets an update?",
+   "You see every difference first. What you changed stays unless you tick it, and the last update can be taken back. Newer eggs come with newer releases of the extension."
+  ],
+  [
+   "Have all these eggs been tested?",
+   "No. Twenty-two were installed and started on a test server. For the others the page says what was checked, for example the container image or the download addresses."
+  ],
+  [
+   "Does it need the internet?",
+   "The page does not, because all eggs are packed with it. Installing a server downloads what the script of the egg says and pulls its container image."
+  ]
+ ],
+ "limits": [
+  "Only twenty-two eggs were started by us. The others may have gone stale, above all those that download the newest version.",
+  "The figures for memory and disk are our suggestion, not those of the makers.",
+  "115 eggs build their download addresses from variables. Nothing was checked there, and the page says so.",
+  "Games that need an account, a key or a licence still need it. Nothing is accepted for you.",
+  "There is no egg for nginx.",
+  "The page is for administrators only."
+ ]
+}

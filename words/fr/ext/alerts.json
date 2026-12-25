@@ -1,0 +1,66 @@
+{
+ "short": "Soyez averti tout de suite quand il arrive quelque chose à votre serveur : sur Zrzur, par e-mail ou à votre propre adresse.",
+ "title": "Alertes serveur Pterodactyl : crash et disque plein",
+ "description": "Alertes pour Pterodactyl v2 : soyez averti quand un serveur de jeu plante, reste hors ligne ou se remplit, sur Zrzur, par e-mail ou à votre propre adresse webhook.",
+ "line": "Alertes de crash, hors ligne et disque plein, webhook ou e-mail",
+ "problem": [
+  "Votre serveur de jeu plante la nuit et personne ne le remarque. Le matin, les joueurs vous le disent, ou ils sont déjà partis ailleurs. C'est pareil avec un disque plein ou une sauvegarde ratée : vous l'apprenez quand il est trop tard.",
+  "Alerts ajoute à chaque serveur une page où une alerte est une phrase, par exemple : quand le serveur plante, prévenir l'équipe. Le message part vers un webhook Zrzur, votre e-mail ou une adresse https à vous. Des crashs répétés deviennent un seul message avec un compteur, et les heures calmes retiennent le reste."
+ ],
+ "qa": [
+  [
+   "Comment recevoir un message quand mon serveur plante ?",
+   "Choisissez une destination et prenez l'ensemble tout prêt pour les problèmes, ou créez votre propre alerte. Le nœud ne signale pas les crashs, l'extension les déduit donc de ce qui s'est passé. Cela prend deux à trois minutes."
+  ],
+  [
+   "De quoi d'autre peut-elle m'avertir ?",
+   "Démarrage, arrêt, serveur qui reste hors ligne puis revient, mémoire, disque ou processeur au-dessus d'une valeur pendant quelques minutes, installations et sauvegardes terminées ou échouées. Elle peut aussi signaler certains événements du journal d'activité, comme un nouvel assistant ou des fichiers supprimés."
+  ],
+  [
+   "Vais-je être inondé si un serveur plante sans arrêt ?",
+   "Non. Des crashs répétés font un seul message avec un compteur. Il y a des heures calmes dans votre fuseau horaire, une limite par heure et une pause avant qu'un avertissement soit répété."
+  ],
+  [
+   "Puis-je envoyer les alertes à mon propre webhook ?",
+   "Oui. Toute adresse https publique reçoit un POST avec du JSON et une signature que vous pouvez vérifier. Si elle ne répond pas, l'envoi est retenté après 1, 5, 15 et 60 minutes, mais la plupart des réponses 4xx et les redirections ne sont pas retentées."
+  ],
+  [
+   "Le propriétaire du panel peut-il surveiller tous les serveurs à la fois ?",
+   "Oui. La même page existe sous Admin, Alerts, pour tous les serveurs ensemble et pour les nœuds qui ne répondent pas."
+  ]
+ ],
+ "limits": [
+  "Zrzur et l'adresse web n'ont été testés qu'avec un destinataire simulé qui répond comme le dit la documentation, jamais avec les vrais services.",
+  "L'e-mail n'a été testé qu'avec le mode d'envoi qui écrit dans le journal.",
+  "Les crashs ont été testés avec un jeu simulé sur un vrai nœud, pas avec un vrai serveur Minecraft.",
+  "Un jeu qui se ferme tout seul sans un mot ressemble à un crash.",
+  "Ce qui s'est passé pendant qu'un nœud ou le panel était absent plus de trois minutes n'est pas deviné.",
+  "Seules les adresses publiques en https sur le port 443 sont appelées, sauf si le propriétaire du panel autorise d'autres ports."
+ ],
+ "features": {
+  "Take a ready set": [
+   "Prendre un ensemble tout prêt",
+   "Choisissez la destination et cliquez sur l'un des quatre ensembles."
+  ],
+  "Add a place": [
+   "Ajouter une destination",
+   "Un webhook Zrzur ou votre propre adresse, avec langue, fuseau horaire et heures calmes."
+  ],
+  "Make an alert": [
+   "Créer une alerte",
+   "C'est une phrase : ce qui se passe, et qui doit le savoir."
+  ],
+  "See alerts and places": [
+   "Voir les alertes et les destinations",
+   "Chaque alerte peut être désactivée. Chaque destination peut être testée."
+  ],
+  "See what was sent": [
+   "Voir ce qui a été envoyé",
+   "Messages envoyés, en attente et échoués, avec la raison."
+  ],
+  "Watch the whole panel": [
+   "Surveiller tout le panel",
+   "Le propriétaire a la même page pour tous les serveurs ensemble, et pour les nœuds."
+  ]
+ }
+}

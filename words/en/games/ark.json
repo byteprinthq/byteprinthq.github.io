@@ -1,0 +1,38 @@
+{
+ "title": "ARK server on Pterodactyl v2: mods, rates, wipes, clusters",
+ "description": "Tools for ARK: Survival Evolved and Ascended on Pterodactyl v2: mod order, rates, events, wild dino wipe, clusters, players and planned restarts.",
+ "line": "Mods, rates, wipes and clusters in one place",
+ "problem": [
+  "ARK writes its settings files itself when it stops. Whoever edits `GameUserSettings.ini` while the server runs finds the old values back afterwards. Mods have an order that matters, and a cluster only works when every server says the same.",
+  "Tools for ARK writes at the right moment: it warns the players, saves, stops, changes only the lines you changed, and starts again."
+ ],
+ "helps": {
+  "arktools": "Map, mods in loading order, rates with presets, events that end by themselves, a wipe of wild creatures or of the world with a way back, and clusters. For Survival Evolved and Survival Ascended.",
+  "players": "Who is online with name and id. Message, kick, ban, unban and whitelist, with notes and history for each person.",
+  "config": "The settings of `GameUserSettings.ini` and `Game.ini` of Survival Evolved, one by one."
+ },
+ "qa": [
+  [
+   "Why do my changes in GameUserSettings.ini disappear?",
+   "The game writes this file when it stops and overwrites what was changed while it ran. Tools for ARK therefore writes only while the server is off, and does the stopping and starting for you."
+  ],
+  [
+   "Can I raise the rates only for a weekend?",
+   "Yes. An event lasts from 3 hours to a week. At the end the old values come back by themselves, with warnings and a restart."
+  ],
+  [
+   "Can I remove only the wild dinos?",
+   "Yes, that is one of the wipes. You can also wipe one map or everything, after seeing which files go and which stay."
+  ],
+  [
+   "How do I build an ARK cluster on Pterodactyl?",
+   "Link the servers on the cluster page: one ID, one shared folder, and what may travel. An administrator has to give both servers a mount on the same node, and each server says what is still missing."
+  ]
+ ],
+ "limits": [
+  "Transfers between servers of a cluster were not tried with a real game.",
+  "The whitelist of Ascended follows the wiki and was not tried with a real server.",
+  "Mods are added by number or Workshop address. There is no search.",
+  "Players was built from documents and tried against pretended servers of this game, not against a real one. When an answer looks different from what is documented, the page shows the lines as they came."
+ ]
+}

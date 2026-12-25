@@ -1,0 +1,27 @@
+{
+ "title": "Servidor de 7 Days to Die en Pterodactyl v2: partidas y jugadores",
+ "description": "Herramientas para un servidor de 7 Days to Die en Pterodactyl v2: mira, copia, cambia y haz wipe de partidas a mano o por plan, y jugadores con kick y ban temporal.",
+ "line": "Partidas y jugadores de un servidor de 7 Days to Die",
+ "problem": [
+  "En 7 Days to Die una partida pertenece a un mundo y a un nombre, y los dos tienen que ser correctos para que un wipe acierte con la carpeta.",
+  "Saves las encuentra, muestra cuál está en uso y aparta la vieja en vez de borrarla. Players se ocupa de la gente."
+ ],
+ "helps": {
+  "saves": "Cada partida como mundo y nombre, con tamaño y fecha. Cambia, copia, descarga y haz wipe a mano o el día que elijas.",
+  "players": "Quién está, con nombre, id y ping. Mensaje, expulsar, banear por un tiempo y levantar el ban."
+ },
+ "qa": [
+  [
+   "¿Se puede hacer un wipe del servidor cada mes sin intervenir?",
+   "Sí. Un plan puede correr cada semana, cada dos semanas o cada mes, por ejemplo el primer jueves, con avisos donde se le puede decir algo al juego."
+  ],
+  [
+   "¿Puedo recuperar una partida después de un wipe?",
+   "Sí. Espera en la página y vuelve con un clic."
+  ]
+ ],
+ "limits": [
+  "Saves se probó en un panel y un nodo reales con archivos inventados en los sitios documentados, no con un servidor real de este juego. Mira tu lista de partidas antes del primer wipe.",
+  "Players se hizo a partir de documentos y se probó contra servidores simulados de este juego, no contra uno real. Cuando una respuesta no es como está documentada, la página muestra las líneas tal como llegaron."
+ ]
+}

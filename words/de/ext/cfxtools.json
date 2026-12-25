@@ -1,0 +1,82 @@
+{
+ "title": "FiveM- und RedM-Server mit Pterodactyl verwalten",
+ "description": "FiveM- oder RedM-Server in Pterodactyl v2 verwalten: Ressourcen, Rechte, Spieler, Bans und Server-Builds, ohne die server.cfg von Hand zu bearbeiten.",
+ "line": "Ressourcen, Rechte, Spieler und Server-Builds für FiveM",
+ "problem": [
+  "Eine neue Ressource für FiveM heißt: Zip entpacken, Ordner hochladen, an der richtigen Stelle eine Zeile in `server.cfg` schreiben und hoffen, dass nichts fehlt, was sie braucht. Startet sie nicht, suchst du den Grund im Log.",
+  "Tools for FiveM listet jede Ressource mit Version, Autor und dem, was sie braucht, und nennt, was fehlt. Du installierst von einer GitHub-Adresse oder aus einer Zip und siehst vorher, was drin ist. Rechte stehen in normalen Worten da, und die Server-Builds kommen aus der offiziellen Liste."
+ ],
+ "qa": [
+  [
+   "Wie installiere ich eine FiveM-Ressource?",
+   "Gib eine Adresse von GitHub oder einem Archiv an, oder lade eine Zip hoch. Du siehst, was drin ist, bevor sich auf dem Server etwas ändert."
+  ],
+  [
+   "Ändert es meine server.cfg?",
+   "Nur die Zeilen zwischen seinen beiden Markierungen. Überlässt du ihm die Startreihenfolge, werden deine eigenen Zeilen auskommentiert, und es kann dir die Datei Byte für Byte zurückgeben."
+  ],
+  [
+   "Kann ich nach dem Update einer Ressource zurück?",
+   "Ja. Bei einem Update oder beim Entfernen bleibt eine Sicherheitskopie, die letzten drei von jeder Ressource, und du kannst sie samt Startzeile zurückholen. Mit der Erweiterung Trash landet Entferntes stattdessen dort."
+  ],
+  [
+   "Richtet es ESX, QBCore oder Ox ein?",
+   "Es holt auf Knopfdruck ihre Teile aus ihren eigenen Repositorys und zeigt die Lizenz. Geld, Jobs, Gegenstände und Charaktere gehören zum Framework und werden nicht angefasst."
+  ],
+  [
+   "Kann ich Spieler kicken und bannen?",
+   "Ja, mit der kleinen Ressource `cfxtl-people` aus den fertigen Paketen. Ein Ban hat einen Grund und eine Dauer. Die Bans stehen in einer eigenen Datei, es sind nicht die von txAdmin."
+  ]
+ ],
+ "limits": [
+  "Mit einem echten FiveM-Server wurde es nicht ausprobiert, nur mit einem nachgestellten auf einem echten Panel und einer echten Node. Teste es zuerst auf einem Server, den du zur Not reparieren kannst.",
+  "Es ist kein offizielles Werkzeug und nicht mit Cfx.re oder Rockstar Games verbunden.",
+  "Verwarnungen, Whitelists und geplante Neustarts gehören nicht dazu. Die bleiben bei txAdmin.",
+  "Kicken, Nachrichten und Bans brauchen die kleine Ressource auf dem Server.",
+  "Ohne das Recht auf die Konsole werden nur Dateien geändert, und der laufende Server erfährt davon erst beim nächsten Start.",
+  "Es braucht PHP 8.4 auf dem Panel."
+ ],
+ "short": "Ressourcen, Rechte, Leute und Builds eines FiveM- oder RedM-Servers, ohne Dateien von Hand zu bearbeiten.",
+ "features": {
+  "See what needs attention": [
+   "Sehen, worum du dich kümmern musst",
+   "Die Übersicht zeigt Spieler und Plätze, den Build, ob ein Lizenzschlüssel gesetzt ist und wie viele Ressourcen starten. Probleme stehen in klaren Worten da."
+  ],
+  "Look after your resources": [
+   "Sich um die Ressourcen kümmern",
+   "Jeder Ordner steht mit Version, Autor und dem, was er braucht, in der Liste. Starte, stoppe, entferne ihn oder starte ihn neu. Fehlt eine Ressource, wird sie genannt."
+  ],
+  "Look before you install": [
+   "Vor dem Installieren nachsehen",
+   "Gib eine Adresse von GitHub oder einer Zip an, oder lade eine Zip hoch. Du siehst, was drin ist, bevor sich auf dem Server etwas ändert."
+  ],
+  "Manage the start list": [
+   "Die Startliste verwalten",
+   "Zeilen, die du selbst geschrieben hast, werden nur auskommentiert und lassen sich zurückgeben."
+  ],
+  "Give permissions in words": [
+   "Rechte in normalen Worten vergeben",
+   "Sag, wer kicken, bannen oder mehr darf, und stecke Leute in Gruppen. Die Seite fügt nur hinzu und nimmt nur zurück, was sie selbst hinzugefügt hat."
+  ],
+  "See who is on": [
+   "Sehen, wer online ist",
+   "Schreib einem Spieler oder kicke ihn, und sieh die Bans, die hier gemacht wurden."
+  ],
+  "Ban with a reason and a time": [
+   "Mit Grund und Dauer bannen",
+   "Die Person liest den Grund."
+  ],
+  "Choose the server build": [
+   "Den Server-Build wählen",
+   "Empfohlen, optional und neuester kommen aus der offiziellen Liste."
+  ],
+  "Start from a ready made set": [
+   "Mit einem fertigen Paket anfangen",
+   "Ein schlichter Start, die kleine Ressource für Leute oder die Teile von Ox, ESX und QBCore, mit angezeigter Lizenz."
+  ],
+  "Settings for the administrator": [
+   "Einstellungen für den Administrator",
+   "Lege fest, welche Eggs als dieses Spiel zählen, wie groß ein Ressourcen-Archiv sein darf und wo die Spielserver abgefragt werden."
+  ]
+ }
+}

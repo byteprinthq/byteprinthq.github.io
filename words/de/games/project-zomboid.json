@@ -1,0 +1,37 @@
+{
+ "title": "Project Zomboid Server mit Pterodactyl v2: Mods, Sandbox",
+ "description": "Werkzeuge für einen Project-Zomboid-Server auf Pterodactyl v2: Workshop-Mods richtig sortiert, Sandbox-Regeln als Formular, Spieler, Resets, Neustart bei Mod-Updates.",
+ "line": "Workshop-Mods im Gleichschritt, Sandbox-Regeln als Formular",
+ "problem": [
+  "Drei Zeilen in den Einstellungen eines Project-Zomboid-Servers müssen zusammenpassen: `WorkshopItems`, `Mods` und `Map`. Fehlt ein Name, wird die Mod heruntergeladen, tut aber nichts.",
+  "Tools for Project Zomboid nimmt Workshop-Links oder eine ganze Kollektion, hält die drei Zeilen zusammen und sagt in klaren Worten, was nicht stimmt."
+ ],
+ "helps": {
+  "zomboidtools": "Workshop-Mods und Kollektionen, Sandbox-Regeln mit Erklärungen, Spieler und Zugriffsstufen, Zurücksetzen mit einem Weg zurück und ein Neustart von selbst, wenn eine Mod aktualisiert wurde.",
+  "players": "Wer online ist, mit Nachricht, Kick, Ban, Whitelist und Admins, dazu Notizen und Verlauf für jede Person.",
+  "config": "Die Einstellungsdatei des Servers (`Zomboid/Server/*.ini`) als Formular mit verständlichen Namen."
+ },
+ "qa": [
+  [
+   "Wie füge ich einem Project-Zomboid-Server auf Pterodactyl Workshop-Mods hinzu?",
+   "Füge die Links, Nummern oder eine Kollektion auf der Seite Mods ein. Sie füllt `WorkshopItems`, `Mods` und `Map` zusammen aus und zeigt die Änderung, bevor sie geschrieben wird."
+  ],
+  [
+   "Warum funktioniert eine Mod nicht, obwohl sie heruntergeladen wurde?",
+   "Die Seite liest, was der Server heruntergeladen hat, und nennt den Grund: eine Mod, die nicht eingeschaltet ist, die vor einer steht, die sie braucht, oder eine Karte, die zu weit unten steht. Ein Klick repariert Reihenfolge und Doppeltes."
+  ],
+  [
+   "Kann ich den Loot erneuern, ohne Gebäude zu verlieren?",
+   "Nein. Das Spiel hat dafür keinen verlässlichen Weg. Das Zurücksetzen der erkundeten Gebiete entfernt auch, was Spieler gebaut haben, und die Seite sagt das."
+  ],
+  [
+   "Startet der Server neu, wenn eine Mod aktualisiert wurde?",
+   "Das kann er, wenn du es einschaltest: mit Warnungen, einmal pro Update."
+  ]
+ ],
+ "limits": [
+  "Die Namen und Erklärungen der Sandbox-Einstellungen sind in der Sprache, in der der Server sie geschrieben hat, meistens Englisch.",
+  "Beim Hinzufügen eines Spielers geht das Passwort als Konsolenbefehl hinaus, der Server schreibt es also vielleicht in seine Konsole.",
+  "Players ist nach Dokumenten gebaut und mit nachgestellten Servern dieses Spiels ausprobiert, nicht mit einem echten. Sieht eine Antwort anders aus als dokumentiert, zeigt die Seite die Zeilen so, wie sie kamen."
+ ]
+}

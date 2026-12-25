@@ -1,0 +1,62 @@
+{
+ "title": "Bots, Node.js und Python auf Pterodactyl hosten",
+ "description": "Bots, Websites und Programme in Node.js oder Python auf Pterodactyl v2: Code aus Git holen, .env bearbeiten, Pakete verwalten und sehen, warum ein Programm stoppt.",
+ "line": "Git-Deploy, .env und Pakete für Bots und Websites",
+ "problem": [
+  "Ein Bot oder eine Website auf einem Panel für Spiele, das heißt: Dateien von Hand hochladen, `.env` als Text bearbeiten und raten, wie man ein Paket installiert. Wenn das Programm stehen bleibt, versteckt sich der Grund irgendwo in der Konsole.",
+  "Apps bringt Code, Einstellungen, Pakete und Startdatei auf eine Seite. Es holt dein Repository über https und zeigt, welche Dateien neu dazukommen, geändert oder entfernt würden, bevor es etwas schreibt. Bekannte Fehler wie ein fehlendes Modul oder ein falsches Token stehen dort in klaren Worten."
+ ],
+ "qa": [
+  [
+   "Wie bringe ich Code aus Git auf Pterodactyl?",
+   "Gib die https-Adresse und den Branch deines Repositorys ein, öffentlich oder privat. Du siehst, was sich ändert, bevor etwas geschrieben wird. Spätere Deploys können per Webhook oder nach Zeit laufen."
+  ],
+  [
+   "Überschreibt ein Deploy Dateien, die ich auf dem Server geändert habe?",
+   "Nein, sie bleiben, außer du hakst sie an. Was ersetzt oder entfernt wird, landet vorher in `.appsx` auf dem Server, für die letzten fünf Male. `.env` und `node_modules` werden von einem Repository nie angefasst."
+  ],
+  [
+   "Welche Paketmanager funktionieren?",
+   "npm, pnpm, yarn, bun, pip und composer. Du kannst Pakete hinzufügen, entfernen, aktualisieren und neu installieren."
+  ],
+  [
+   "Stoppt der Server, während Pakete installiert werden?",
+   "Ja. Das Panel tauscht die Startzeile des Servers für einen Lauf gegen den Installationsbefehl und setzt sie danach zurück. Dafür braucht es ein Image, das die Startzeile mit einer Shell ausführt, so wie die üblichen Pterodactyl-Images."
+  ],
+  [
+   "Kann ich mit einem leeren Server anfangen?",
+   "Ja. Es gibt Vorlagen für einen Zrzur-Bot in JavaScript oder Python, für Express, für Flask und für eine statische Website. Die Dateien werden geschrieben, die Pakete installiert und das Programm gestartet."
+  ]
+ ],
+ "limits": [
+  "GitHub, GitLab und Gitea selbst wurden nicht ausprobiert, nur `git http-backend`, das dasselbe Protokoll spricht.",
+  "Die zwei Bot-Vorlagen wurden nur mit einem falschen Token ausprobiert, nicht mit einem echten Bot.",
+  "Ein Repository darf höchstens 40 MB Download, 60 MB Dateien und 8000 Dateien haben.",
+  "Links und Submodule werden ausgelassen, und Dateien aus Git LFS kommen nur als ihre Zeigerdateien an.",
+  "Neustarts werden einmal pro Minute gezählt, sehr schnelle Absturzschleifen also nur ungefähr.",
+  "Subuser, die Dateien oder Pakete ändern dürfen, können auf dem Server Code ausführen, genau wie mit dem Dateimanager des Panels."
+ ],
+ "short": "Für Bots, Websites und Programme: Code aus Git, Einstellungen, Pakete, Startdatei und der Grund, warum etwas stehen blieb.",
+ "features": {
+  "Connect your code from Git": [
+   "Deinen Code aus Git verbinden",
+   "Die Adresse und der Branch deines Repositorys, und ob neue Commits von selbst übernommen werden."
+  ],
+  "See what will change before it happens": [
+   "Vorher sehen, was sich ändert",
+   "Neue, geänderte und entfernte Dateien stehen in einer Liste. Dateien, die du auf dem Server bearbeitet hast, bleiben, außer du hakst sie an."
+  ],
+  "Fill in the values of your program": [
+   "Die Werte deines Programms ausfüllen",
+   "Alle Werte, die es liest, stehen in einer Liste, auch die noch leeren."
+  ],
+  "Manage packages": [
+   "Pakete verwalten",
+   "Sieh die Pakete deines Programms, füge welche hinzu oder entferne sie."
+  ],
+  "Choose how it starts": [
+   "Festlegen, wie es startet",
+   "Die Sprache, die Startdatei und der Befehl."
+  ]
+ }
+}

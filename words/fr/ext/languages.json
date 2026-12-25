@@ -1,0 +1,70 @@
+{
+ "short": "Tout le panel en sept langues, de droite à gauche pour l'arabe, et chaque texte modifiable à votre goût.",
+ "title": "Traduire Pterodactyl en français : tout le panel en 7 langues",
+ "description": "Traduisez Pterodactyl v2 en français, arabe, allemand, espagnol, russe ou chinois, de droite à gauche pour l'arabe. Chaque texte peut être remplacé par le vôtre.",
+ "line": "Le panel en sept langues, l'arabe de droite à gauche",
+ "problem": [
+  "Le panel a ses textes en anglais dans son propre code. Les clients qui ne lisent pas l'anglais devinent le sens des boutons, des messages d'erreur et des e-mails qu'ils reçoivent, puis vous demandent ce que veut dire tel mot du panel.",
+  "Languages traduit le panel lui-même : page de connexion, serveurs, compte, administration, messages d'erreur, journal d'activité et e-mails. Chacun choisit sa langue sur la page de connexion ou dans son compte. Pour l'arabe, la page est inversée. Si un mot ne vous plaît pas, vous écrivez le vôtre."
+ ],
+ "qa": [
+  [
+   "Quelles langues sont fournies ?",
+   "Anglais, arabe, allemand, français, espagnol, russe et chinois simplifié, environ 2 300 textes pour chacune. Vous pouvez en ajouter d'autres avec leurs deux lettres et les remplir vous-même."
+  ],
+  [
+   "Pterodactyl fonctionne-t-il de droite à gauche en arabe ?",
+   "Oui. La page, les menus, les flèches et les barres sont inversés. La console, le code, les chemins, les adresses et les nombres ne le sont pas."
+  ],
+  [
+   "Puis-je modifier une traduction ?",
+   "Oui. Cherchez n'importe quel texte dans Admin, Languages et écrivez le vôtre, et revenez au nôtre en un clic. Vous pouvez aussi exporter une langue, donner le fichier à un traducteur et le réimporter."
+  ],
+  [
+   "Est-ce que ça modifie des fichiers du panel ?",
+   "Non. L'extension met un dictionnaire dans la page, et un petit script remplace les textes connus avant leur affichage. Les noms des serveurs, les fichiers et tout ce qui est dans la console restent comme ils sont."
+  ],
+  [
+   "Les visiteurs peuvent-ils choisir une langue avant de se connecter ?",
+   "Oui, dans un petit menu sur la page de connexion. Le choix passe à leur compte quand ils se connectent."
+  ]
+ ],
+ "limits": [
+  "Un texte que la liste ne connaît pas reste en anglais, et les nouvelles versions du panel apportent de nouveaux textes.",
+  "Les autres extensions ne parlent que les langues qu'elles apportent elles-mêmes.",
+  "Les longues listes de choix où l'on peut taper se cherchent avec leurs mots anglais.",
+  "Les réponses de l'API aux programmes et les messages pour les développeurs restent en anglais.",
+  "Une langue ajoutée commence vide et montre ses deux lettres au lieu d'un drapeau.",
+  "Quand vous retirez l'extension, vos propres textes sont supprimés. Exportez-les d'abord."
+ ],
+ "features": {
+  "Choose what people see first": [
+   "Choisir ce que les gens voient d'abord",
+   "La langue du panel, ce que les visiteurs voient avant de se connecter, et les langues proposées. Les comptes qui n'ont jamais choisi de langue peuvent passer à celle du panel."
+  ],
+  "Add a language": [
+   "Ajouter une langue",
+   "Donnez ses deux lettres. Elle commence vide : traduisez-la ici, ou exportez le fichier, remplissez-le et importez-le."
+  ],
+  "Read every text of a language": [
+   "Lire tous les textes d'une langue",
+   "Le texte anglais est à côté de la traduction. Cherchez, n'affichez que les textes manquants ou modifiés, exportez et importez."
+  ],
+  "Change a text": [
+   "Modifier un texte",
+   "Cliquez sur une ligne et écrivez vos propres mots."
+  ],
+  "Choose your own language": [
+   "Choisir votre propre langue",
+   "Chaque compte choisit sa langue sur la page du compte. Les e-mails l'utilisent aussi."
+  ],
+  "Choose it before signing in": [
+   "La choisir avant de se connecter",
+   "La page de connexion a un petit menu pour la langue."
+  ],
+  "The same panel in German": [
+   "Le même panel en allemand",
+   ""
+  ]
+ }
+}

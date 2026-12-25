@@ -1,0 +1,28 @@
+{
+ "title": "Serveur Conan Exiles sur Pterodactyl v2 : sauvegarde et wipe",
+ "description": "Outils pour un serveur Conan Exiles sur Pterodactyl v2 : copier, télécharger et wiper la sauvegarde, à la main ou selon un plan, et voir par RCON qui est en ligne.",
+ "line": "Des wipes planifiés, et la liste des joueurs en ligne",
+ "problem": [
+  "Le monde de Conan Exiles tient dans un seul fichier de base de données. Pour un wipe à la main, il faut le trouver, arrêter le serveur et supprimer le bon.",
+  "Saves arrête d'abord le serveur, met la sauvegarde de côté et redémarre. Players lit par RCON qui est en ligne."
+ ],
+ "helps": {
+  "saves": "Voir, copier, activer, télécharger et envoyer la sauvegarde, et la wiper à la main ou selon un plan, avec retour en arrière.",
+  "players": "Qui est en ligne, avec nom et identifiant, et les bannissements tels que le jeu les affiche. En lecture seule."
+ },
+ "qa": [
+  [
+   "Puis-je exclure ou bannir depuis le panel ?",
+   "Non. Pour Conan Exiles, la page Players ne fait que lire."
+  ],
+  [
+   "La connexion par RCON est-elle sûre ?",
+   "RCON n'est pas chiffré. Gardez le panel et le nœud sur des réseaux de confiance. Le mot de passe est pris dans les réglages du serveur et n'est jamais affiché."
+  ]
+ ],
+ "limits": [
+  "Le nom de la base de données n'est pas confirmé par l'éditeur du jeu.",
+  "Saves a été testé sur un vrai panel et un vrai nœud, avec des fichiers inventés aux emplacements documentés, pas avec un vrai serveur de ce jeu. Vérifiez votre liste de sauvegardes avant le premier wipe.",
+  "Players a été construit d'après des documentations et testé avec des serveurs simulés de ce jeu, pas avec un vrai. Quand une réponse ne ressemble pas à ce qui est documenté, la page affiche les lignes telles qu'elles sont arrivées."
+ ]
+}

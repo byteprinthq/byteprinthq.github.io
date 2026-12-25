@@ -1,0 +1,114 @@
+{
+ "short": "Reliez vos serveurs Minecraft derrière un même proxy Velocity ou BungeeCord sans modifier un fichier à la main. Si vous la retirez pendant qu'elle est activée, il n'en reste rien.",
+ "title": "Réseau proxy Minecraft sur Pterodactyl : Velocity, BungeeCord",
+ "description": "Reliez des serveurs Minecraft derrière Velocity, BungeeCord ou Waterfall dans Pterodactyl v2. La redirection et le secret sont remplis, vous voyez d'abord chaque ligne.",
+ "line": "Réseaux Velocity, BungeeCord et Waterfall sans toucher aux fichiers",
+ "problem": [
+  "Pour mettre des serveurs derrière un proxy, vous modifiez des fichiers des deux côtés : les adresses, la redirection, le secret partagé et `online-mode`. Une ligne fausse et personne n'entre, ou un inconnu contourne le proxy et entre sous le nom d'un opérateur.",
+  "Network dessine le proxy et les serveurs derrière lui. Vous choisissez un serveur, et la page remplit les lignes des deux côtés et montre chacune avant de l'écrire. Elle vérifie si un serveur est joignable sans le proxy, dit ce qui doit encore redémarrer et annule le dernier changement."
+ ],
+ "qa": [
+  [
+   "Quels proxys et quels serveurs fonctionnent ?",
+   "Velocity, BungeeCord et Waterfall comme proxy. Derrière, l'extension connaît les fichiers de réglages de Paper et de Spigot, et ceux de Fabric avec FabricProxy-Lite. Avec Paper 26, le réglage pour BungeeCord se trouve dans `config/paper-global.yml`, et Network l'y active."
+  ],
+  [
+   "Est-ce que online-mode=false est dangereux ?",
+   "Oui, si quelqu'un atteint le serveur sans le proxy : il peut entrer sous n'importe quel nom. Derrière Velocity, Paper à partir de 1.13 et Fabric avec FabricProxy-Lite demandent le secret partagé. Pour les autres, la solution est un port privé, et Network peut y déplacer le serveur."
+  ],
+  [
+   "Les serveurs peuvent-ils être sur des nœuds différents ?",
+   "Oui. Entre les nœuds, l'adresse publique et le port du serveur sont utilisés. Le pare-feu entre eux reste à votre charge."
+  ],
+  [
+   "Les joueurs sont-ils éjectés quand je change quelque chose ?",
+   "Pas pour des changements sur un proxy Velocity seul, car il peut relire ses réglages pendant que les gens jouent. Sinon, la page nomme ce qui doit redémarrer et le fait l'un après l'autre, le proxy en dernier."
+  ],
+  [
+   "Puis-je démarrer ou arrêter tout le réseau d'un coup ?",
+   "Oui, un clic suffit pour tout démarrer ou tout arrêter. Le proxy démarre en dernier et s'arrête en premier, pour que personne n'arrive sur un serveur qui n'est pas encore là."
+  ],
+  [
+   "Et si le secret de redirection est tombé entre de mauvaises mains ?",
+   "Un clic crée un nouveau secret et l'écrit dans le proxy et dans chaque serveur derrière lui. Il vaut après un redémarrage, que la page propose."
+  ],
+  [
+   "Puis-je annuler un changement ?",
+   "Un clic annule le dernier changement. Ce qu'il faut pour cela est gardé chiffré dans la base de données du panel pendant 30 jours au plus."
+  ]
+ ],
+ "limits": [
+  "Avec la redirection moderne de Velocity, le secret se trouve sur chaque serveur derrière lui. Une personne qui peut lire les fichiers de l'un d'eux peut s'en servir, n'ajoutez donc que des serveurs dont les gens ont votre confiance.",
+  "Minecraft avant 1.13 ne peut pas vérifier le secret de Velocity et n'y est pas ajouté.",
+  "FabricProxy-Lite ne laisse entrer personne sans proxy. Retirez le mod avant de réutiliser seul un tel serveur.",
+  "Un déplacement vers un port privé ne peut être annulé que tant que l'ancien port est libre.",
+  "Les réglages des plugins et d'un répartiteur de charge ne sont pas touchés.",
+  "Les fichiers avec des ancres YAML ou d'autres formes rares ne sont pas modifiés, et la page le dit."
+ ],
+ "features": {
+  "Start on a proxy": [
+   "Commencer sur un proxy",
+   "Un proxy qui n'a rien derrière lui propose d'ajouter un serveur."
+  ],
+  "Add servers": [
+   "Ajouter des serveurs",
+   "Cochez vos serveurs Minecraft et donnez à chacun un nom que les joueurs peuvent taper."
+  ],
+  "See every changed line first": [
+   "Voir d'abord chaque ligne modifiée",
+   "Rien n'est écrit avant que vous l'ayez vu. Les secrets s'affichent en points."
+  ],
+  "See the network": [
+   "Voir le réseau",
+   "Le dessin montre le proxy, les serveurs, leur ordre et s'ils tournent."
+  ],
+  "Restart what needs it": [
+   "Redémarrer ce qui en a besoin",
+   "La page nomme ce qui tourne encore avec d'anciens réglages et demande avant de redémarrer."
+  ],
+  "Watch the restart": [
+   "Suivre le redémarrage",
+   "Les serveurs redémarrent l'un après l'autre, le proxy en dernier."
+  ],
+  "Work on one server": [
+   "Travailler sur un serveur",
+   "Chaque serveur a un menu."
+  ],
+  "Change the order": [
+   "Changer l'ordre",
+   "Faites glisser un serveur, ou utilisez les flèches du clavier. Regardez ensuite les changements et enregistrez-les."
+  ],
+  "Name and direct addresses": [
+   "Nom et adresses directes",
+   "Changez le nom dans le réseau et ajoutez des adresses qui mènent directement à un serveur."
+  ],
+  "Take a server out": [
+   "Retirer un serveur",
+   "Le serveur et son monde restent. Vous pouvez de nouveau laisser les joueurs le rejoindre directement."
+  ],
+  "Fix a problem": [
+   "Corriger un problème",
+   "Des contrôles disent en mots simples ce qui ne va pas et proposent une réparation quand c'est possible."
+  ],
+  "Set up the server list": [
+   "Régler la liste des serveurs",
+   "Écrivez le texte, choisissez une icône et le nombre de joueurs. Le dernier changement peut être annulé."
+  ],
+  "On a server behind the proxy": [
+   "Sur un serveur derrière le proxy",
+   "La même page dit dans quel réseau se trouve le serveur."
+  ],
+  "Before there is a proxy": [
+   "Avant d'avoir un proxy",
+   "Un serveur sans proxy à rejoindre dit ce qu'il faut."
+  ],
+  "Settings for the owner": [
+   "Réglages pour le propriétaire",
+   "Le propriétaire du panel dit comment le proxy atteint les serveurs."
+  ],
+  "The kind of an egg": [
+   "Le type d'un egg",
+   "Sur la page de chaque egg, le propriétaire peut dire si ses serveurs sont des proxys ou vont derrière un proxy."
+  ]
+ }
+}

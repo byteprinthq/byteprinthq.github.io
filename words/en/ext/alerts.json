@@ -1,0 +1,39 @@
+{
+ "title": "Pterodactyl server alerts for crashes and full disks",
+ "description": "Server alerts for Pterodactyl v2: hear when a game server crashes, stays offline or runs full, on Zrzur, by email or at a webhook address of your own.",
+ "line": "Crash, offline and full disk alerts by webhook or email",
+ "problem": [
+  "Your game server crashes at night and nobody notices. In the morning the players tell you, or they have already gone somewhere else. The same happens with a full disk or a failed backup: you learn of it when it is too late.",
+  "Alerts puts a page on every server where an alert is one sentence, such as when the server crashes, tell the team. The message goes to a Zrzur webhook, your email or an https address of your own. Repeated crashes become one message with a count, and quiet hours hold the rest back."
+ ],
+ "qa": [
+  [
+   "How do I get a message when my server crashes?",
+   "Choose a place and take the ready set for trouble, or make an alert of your own. The node does not report a crash, so it is concluded from what happened. That takes two to three minutes."
+  ],
+  [
+   "What else can it tell me about?",
+   "Start, stop, staying offline and coming back, memory, disk or processor over a value for some minutes, and installations and backups that finished or failed. It can also report chosen things from the activity log, such as a new helper or deleted files."
+  ],
+  [
+   "Will I be flooded when a server crashes again and again?",
+   "No. Repeated crashes are one message with a count. There are quiet hours in your time zone, a limit per hour and a pause before a warning is repeated."
+  ],
+  [
+   "Can I send alerts to my own webhook?",
+   "Yes. Any public https address gets a POST with JSON and a signature you can check. If it does not answer, it is tried again after 1, 5, 15 and 60 minutes, but most 4xx answers and redirects are not tried again."
+  ],
+  [
+   "Can the owner of the panel watch all servers at once?",
+   "Yes. The same page stands under Admin, Alerts, for all servers together and for nodes that do not answer."
+  ]
+ ],
+ "limits": [
+  "Zrzur and the web address were only tried with a pretended receiver that answers as the documentation says, never with the real services.",
+  "Email was only tried with the mailer that writes into the log.",
+  "Crashes were tried with a pretended game on a real node, not with a real Minecraft server.",
+  "A game that closes itself without a word looks like a crash.",
+  "What happened while a node or the panel was away for more than three minutes is not guessed.",
+  "Only https on port 443 and public addresses are called, unless the owner of the panel allows more ports."
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "title": "Alle Dateien in Pterodactyl durchsuchen, alte Version holen",
+ "description": "Dateisuche für Pterodactyl v2: Finde Text in allen Dateien eines Servers, sieh, was den Speicherplatz belegt, lade von einer URL und hole frühere Versionen zurück.",
+ "line": "Dateien durchsuchen, Platz prüfen, von URL laden, Version holen",
+ "problem": [
+  "Du weißt, dass das Wort in irgendeiner Einstellungsdatei steht, aber nicht in welcher. Der Dateimanager zeigt immer nur einen Ordner und höchstens 250 Einträge. Und wenn du eine falsche Änderung speicherst, ist der Text von vorher weg.",
+  "Files bringt eine Seite, die Namen und Text auf dem ganzen Server durchsucht und den Treffer an seiner Zeile öffnet. Von Textdateien, die du im Panel speicherst, hebt es die frühere Version auf, damit du sie zurückholen kannst. Es zeigt auch, welche Ordner am größten sind, und lädt Dateien von einem https-Link."
+ ],
+ "qa": [
+  [
+   "Kann ich den Text aller Dateien auf meinem Server durchsuchen?",
+   "Ja, mit der Erweiterung Node und ihrem Programm auf der Maschine. Du kannst die Suche auf einen Ordner oder bestimmte Dateiarten begrenzen und ganze Wörter oder reguläre Ausdrücke benutzen. Ohne Node werden nur Namen durchsucht, und das ist langsamer."
+  ],
+  [
+   "Wie bekomme ich eine alte Version einer Config-Datei zurück?",
+   "Wird eine Textdatei im Panel gespeichert, bleibt die vorige erhalten. Du vergleichst beide Zeile für Zeile und holst die alte zurück. Voreingestellt bleiben 20 Versionen einer Datei 30 Tage lang."
+  ],
+  [
+   "Wie sehe ich, was den Speicherplatz eines Servers belegt?",
+   "Die Seite listet jeden Ordner mit allem, was darin liegt, den größten zuerst, und unter jedem Ordner die 50 größten Dateien. Dafür braucht es die Erweiterung Node."
+  ],
+  [
+   "Kann ich eine Datei von einer URL direkt auf den Server laden?",
+   "Ja. Füge einen https-Link ein, sieh dir Name und Größe an und wähle den Ordner. Die Node lädt die Datei, nicht dein Computer. Der Host muss sagen, wie groß die Datei ist."
+  ],
+  [
+   "Warnt es mich vor Fehlern in YAML oder JSON?",
+   "Ja. JSON, YAML und `.properties` werden beim Tippen und vor dem Speichern geprüft, mit der Zeile des Fehlers. Speichern kannst du trotzdem."
+  ]
+ ],
+ "limits": [
+  "Versionen entstehen nur, wenn eine Datei über das Panel gespeichert wird. Änderungen über SFTP, durch das Spiel oder durch ein Plugin werden nicht gesehen.",
+  "Die Suche im Text und das Zusammenzählen von Ordnern brauchen die Erweiterung Node mit ihrem Programm auf der Maschine.",
+  "Ein Passwort, das du aus einer Datei nimmst, steht noch in ihren früheren Versionen, bis deren Tage um sind oder du sie löschst.",
+  "Passwörter in Treffern und Vergleichen werden am Namen ihres Schlüssels erkannt und verdeckt. Eines in einem Satz oder unter einem harmlosen Namen wird nicht erkannt.",
+  "Dateien von Adressen in privaten Netzwerken werden abgelehnt."
+ ],
+ "short": "Durchsuche alle Dateien eines Servers, sieh, was den Platz belegt, hole Dateien von einer Adresse und bekomme frühere Versionen zurück.",
+ "features": {
+  "Find things in the file manager": [
+   "Im Dateimanager etwas finden",
+   "Das Feld über der Liste sucht in allem, was im Ordner liegt, auch in dem, was das Panel weglässt. Die letzte Zeile sucht dieselben Wörter in allen Dateien."
+  ],
+  "Keep folders and files close": [
+   "Ordner und Dateien griffbereit halten",
+   "Markiere einen Ordner als Favorit. Die zuletzt geöffneten Dateien stehen neben den Favoriten."
+  ],
+  "Look at pictures and packed logs": [
+   "Bilder und gepackte Logs ansehen",
+   "Sieh ein Bild, ohne es herunterzuladen. Ein als `.gz` gepacktes Log wird entpackt und vom Ende her gezeigt."
+  ],
+  "Do more with one file": [
+   "Mehr mit einer Datei tun",
+   "Im Menü einer Datei gibt es jetzt frühere Versionen und das Kopieren des Pfads. Einen Ordner kannst du dort zum Favoriten machen."
+  ],
+  "Start from a template": [
+   "Mit einer Vorlage anfangen",
+   "Wähle eine Vorlage, sieh dir ihren Text an und gib der Datei einen Namen. Die Vorlagen schreibt der Betreiber des Panels."
+  ],
+  "Rename several files at once": [
+   "Mehrere Dateien auf einmal umbenennen",
+   "Suchen und ersetzen, Text davor oder dahinter setzen, Groß- und Kleinschreibung ändern oder Nummern anhängen. Die neuen Namen siehst du, bevor sich etwas ändert."
+  ],
+  "Search all files": [
+   "Alle Dateien durchsuchen",
+   "Namen, Text oder beides, in einem Ordner oder überall, auch nur bestimmte Dateiarten. Treffer sind nach Datei gruppiert, mit der Zeile drumherum, und ein Klick öffnet die Datei an dieser Zeile. Die Suche im Text braucht die Erweiterung Node."
+  ],
+  "See mistakes before saving": [
+   "Fehler vor dem Speichern sehen",
+   "JSON, YAML und `.properties` werden beim Tippen geprüft. Beim Speichern einer kaputten Datei wird gefragt, und du kannst trotzdem speichern."
+  ],
+  "Get an earlier version back": [
+   "Eine frühere Version zurückholen",
+   "Bei jeder im Panel gespeicherten Textdatei bleibt die vorige erhalten. Die Liste zeigt die Dateien, von denen es Versionen gibt."
+  ],
+  "Compare two versions": [
+   "Zwei Versionen vergleichen",
+   "Wähle eine Version und vergleiche sie Zeile für Zeile mit der jetzigen Datei. Hole sie zurück oder entferne sie."
+  ],
+  "Delete the versions": [
+   "Die Versionen löschen",
+   "Entferne alle früheren Versionen, wenn sie nicht lesbar bleiben sollen. Die Dateien selbst bleiben."
+  ],
+  "See what takes the space": [
+   "Sehen, was den Platz belegt",
+   "Jeder Ordner mit allem, was darin liegt, der größte zuerst, und darunter die größten Dateien. Braucht die Erweiterung Node."
+  ],
+  "Fetch a file from an address": [
+   "Eine Datei von einer Adresse holen",
+   "Füge einen https-Link ein und sieh ihn dir erst an: Name, Größe und Host. Dann wähle den Ordner. Die Node lädt die Datei."
+  ],
+  "Set the limits": [
+   "Die Grenzen festlegen",
+   "Der Betreiber des Panels legt unter Admin, Extensions die Grenzen fest und schaltet Teile aus."
+  ]
+ }
+}

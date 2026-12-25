@@ -1,0 +1,50 @@
+{
+ "short": "Un petit programme à côté de Wings qui cherche, récupère et sauvegarde des fichiers pour d'autres extensions.",
+ "title": "Compagnon de Wings pour Pterodactyl, recherche et backup : Node",
+ "description": "Un programme à côté de Wings pour Pterodactyl v2 : il cherche, récupère et sauvegarde des fichiers sur le nœud pour d'autres extensions. Wings reste comme il est.",
+ "line": "Un programme à côté de Wings pour chercher, importer, sauvegarder",
+ "problem": [
+  "Wings démarre les serveurs et gère leurs fichiers, mais il y a des choses qu'il ne sait pas faire : chercher dans le texte de tous les fichiers, calculer la taille des dossiers, récupérer un serveur par SFTP chez un autre hébergeur. Une extension dans le panel seul ne peut pas le faire non plus.",
+  "Node est un petit programme qui tourne à côté de Wings et fait ce travail pour d'autres extensions. En tant qu'administrateur, vous reliez une machine avec une commande et voyez sur une page si son programme répond et quelle version il a. Chaque chose qu'il sait faire a son interrupteur."
+ ],
+ "qa": [
+  [
+   "Ai-je besoin de cette extension ?",
+   "Seulement si une autre extension la demande, comme Files pour chercher dans le texte ou Importer pour SFTP. Seule, elle a une page pour les administrateurs."
+  ],
+  [
+   "Que peut faire le programme sur le nœud ?",
+   "Il cherche des fichiers, calcule la taille des dossiers, récupère des fichiers et fait des sauvegardes chiffrées avec restic. Il met aussi des noms avec certificats devant des ports avec Caddy, répond à la liste des serveurs Minecraft quand un serveur est éteint, et cherche des fichiers malveillants."
+  ],
+  [
+   "Est-ce que ça modifie ou remplace Wings ?",
+   "Non. Le programme tourne à côté de Wings, et Wings reste comme il est. Wings dans Docker fonctionne aussi."
+  ],
+  [
+   "Est-ce sans danger sur ma machine ?",
+   "Le programme n'est pas root et reste limité au dossier des serveurs et à deux dossiers à lui. Il ne fait que ce que votre panel a signé. L'installateur, lui, tourne en root : la personne qui contrôle le panel contrôle donc ce qu'il fait."
+  ],
+  [
+   "Que faut-il sur la machine ?",
+   "Linux avec systemd sur x86_64 ou arm64, et le panel doit pouvoir la joindre sur le port 8446. Les sauvegardes et Git demandent Linux 6.2 ou plus récent."
+  ]
+ ],
+ "limits": [
+  "Seule, l'extension n'apporte rien aux utilisateurs. Ce qu'ils voient vient d'autres extensions.",
+  "Les règles pour les fichiers malveillants trouvent des choses connues et des astuces habituelles. Ne rien trouver ne veut pas dire que tout est propre.",
+  "Les fichiers qui changent pendant la sauvegarde d'un serveur en marche peuvent ne pas correspondre entre eux, comme avec les sauvegardes de Wings.",
+  "Les mises à jour ne sont pas encore signées. La personne qui contrôle le panel contrôle ce que l'installateur fait sur la machine.",
+  "Une page protégée par le mot de passe d'un nom n'a pas de limite d'essais. Prenez un mot de passe long.",
+  "Personne ne peut remplacer le mot de passe perdu d'une sauvegarde."
+ ],
+ "features": {
+  "Add parts and update": [
+   "Ajouter des parties et mettre à jour",
+   "La page montre la commande pour la machine. Les sauvegardes et les noms avec certificats s'ajoutent avec un interrupteur."
+  ],
+  "Disconnect a machine": [
+   "Déconnecter une machine",
+   "La question nomme les extensions qui s'arrêteront alors sur ce nœud, et montre la commande qui retire le programme."
+  ]
+ }
+}

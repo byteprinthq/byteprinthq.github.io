@@ -1,0 +1,38 @@
+{
+ "title": "Minecraft MOTD while the server is off in Pterodactyl",
+ "description": "Minecraft MOTD for Pterodactyl v2: write what players read in the server list while your server is off, starting or suspended. Joining can start it.",
+ "line": "A Minecraft MOTD for when your server is off or starting",
+ "problem": [
+  "When your Minecraft server is off, the list of the game only says that it cannot connect. Players do not know whether it comes back in ten minutes or never, so they ask around or remove it from their list.",
+  "Server List gives the server a second address that also answers while it is off, starting, installing or suspended. You write a text for each state and see it as the game shows it. If you allow it, somebody who tries to join starts the server, and it can stop when nobody is on."
+ ],
+ "qa": [
+  [
+   "Do my players need a new address?",
+   "Yes. The old address still works, but shows nothing while the server is off. With a domain of your own nobody sees a port, and the page shows the SRV record to add."
+  ],
+  [
+   "Can players start the server by joining?",
+   "Yes, if you switch it on: people from the whitelist, or anybody if you and the owner of the panel allow it. At first there are at least 10 minutes between two such starts and at most 12 a day for each server."
+  ],
+  [
+   "Can the server stop when nobody is playing?",
+   "Yes, after as many minutes as you like, 10 at least at first. It does not stop while a backup, a schedule or another of our extensions works on it. A server that does not tell its number of players is never stopped."
+  ],
+  [
+   "Can I show when the server comes back?",
+   "Yes. The value `{next_start}` takes the time from the schedules of the server, from a rule of the extension Automation or from the end you wrote down for the work."
+  ],
+  [
+   "What do I need to install?",
+   "The extension Node, 1.1 or newer, with its program on each node, and a free port there for each server that uses this. Open these ports in the firewall."
+  ]
+ ],
+ "limits": [
+  "It was tried with a pretended game server and a small client of our own, not with the real game.",
+  "Bedrock Edition is not supported.",
+  "Names are not proven before the server runs. Whoever knows a name from your whitelist can start the server with it, but not get in.",
+  "To the server, everybody on the new address seems to come from the node, so a ban by IP address would hit all of them. The real address can be sent only to servers that have the PROXY protocol switched on.",
+  "When the panel cannot be reached, nobody can start the server by joining."
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "title": "Subdomains für Gameserver in Pterodactyl, mit SRV-Einträgen",
+ "description": "Subdomains für Pterodactyl v2. Spieler treten über survival.example.com bei statt über IP und Port. DNS bei Cloudflare, Hetzner, OVHcloud, Porkbun und mehr.",
+ "line": "Gameservern einen Namen geben statt IP und Port",
+ "problem": [
+  "Spieler müssen sich eine IP-Adresse und einen Port merken, und wenn der Server umzieht, ist die Adresse überall falsch. Um jedem Server einen Namen zu geben, öffnest du den DNS-Anbieter und legst jeden Eintrag von Hand an.",
+  "Mit Subdomains tippen die Leute auf der Seite ihres Servers einen Namen ein, sehen sofort, ob er frei ist, und legen ihn an. Ändert sich die Hauptadresse des Servers, zieht der Name mit. Du fügst deine Domains hinzu, sagst, wer Namen bekommt, und siehst alle in einer Liste."
+ ],
+ "qa": [
+  [
+   "Welche DNS-Anbieter funktionieren?",
+   "Cloudflare, deSEC, Hetzner, DigitalOcean, Porkbun, OVHcloud (Europa) und PowerDNS. Du kannst so viele Domains hinzufügen, wie du willst, jede bei ihrem eigenen Anbieter."
+  ],
+  [
+   "Müssen Spieler den Port trotzdem eintippen?",
+   "Nicht bei Minecraft Java, TeamSpeak 3, Mumble, FiveM und RedM, Factorio und Vintage Story. Die finden den Port über einen SRV-Eintrag. Bei Minecraft Bedrock, Rust und allem anderen tippt man `name:port`, außer der Server liegt auf dem üblichen Port des Spiels."
+  ],
+  [
+   "Fasst es meine anderen DNS-Einträge an?",
+   "Nein. Es schreibt jeden Eintrag auf, bevor es ihn anlegt, und ändert oder entfernt nie Einträge, die andere angelegt haben. Steht etwas im Weg, sagt es das und wartet."
+  ],
+  [
+   "Kann ich verhindern, dass jemand Namen wie admin oder www nimmt?",
+   "Ja. Namen, die offiziell aussehen, sind von Anfang an gesperrt, auch Schreibweisen wie `4dmin`. Du kannst Wörter und eine eigene Regel hinzufügen."
+  ],
+  [
+   "Woher weiß ich, dass mein API-Schlüssel die richtigen Rechte hat?",
+   "Bevor etwas gespeichert wird, findet ein Test die Domain, liest sie, legt einen Eintrag an und entfernt ihn. Fehlt ein Recht, sagt er, welches."
+  ]
+ ],
+ "limits": [
+  "Getestet wurde es mit Nachbauten der Anbieter-APIs nach deren Dokumentation, nicht mit den echten. Teste deinen Schlüssel und einen Namen, bevor du es den Leuten sagst.",
+  "Bei Porkbun sagt die Dokumentation nicht genau, wie ein SRV-Eintrag geschrieben wird.",
+  "Ein Name versteckt die Adresse des Servers nicht. Bei Cloudflare werden die Einträge als „Nur DNS“ angelegt, weil der Proxy dort keinen Spielverkehr durchlässt.",
+  "deSEC erlaubt wenige Änderungen: etwa 15 pro Minute und 300 am Tag für jede Domain.",
+  "Entfernst du die Erweiterung, bleiben die DNS-Einträge bei deinem Anbieter. Sollen sie auch weg, klicke vorher auf „Alle Einträge entfernen“."
+ ],
+ "short": "Spieler treten über survival.example.com bei statt über eine Adresse mit Port. Die Leute wählen den Namen, um die DNS-Einträge kümmert sich das Panel.",
+ "features": {
+  "Add a domain, with the key tried first": [
+   "Eine Domain hinzufügen, der Schlüssel wird zuerst geprüft",
+   "Der Test findet die Domain, liest sie, legt einen Eintrag an und entfernt ihn wieder. Fehlt ein Recht, sagt er, welches."
+  ],
+  "Decide who gets names, and which": [
+   "Entscheiden, wer welche Namen bekommt",
+   "Für jede Domain: wer sie benutzen darf, wie viele Namen ein Server hat, welche Namen gesperrt sind und wohin die Einträge führen."
+  ],
+  "Choose a name": [
+   "Einen Namen wählen",
+   "Tippe einen Namen ein und sieh sofort, ob er frei ist. Die Seite sagt, ob man den Port eintippen muss, und danach, ob der Name antwortet."
+  ],
+  "Remove a name": [
+   "Einen Namen entfernen",
+   "Vor dem Entfernen wird gefragt."
+  ],
+  "See every name on your panel": [
+   "Jeden Namen auf deinem Panel sehen",
+   "Alle Namen in einer Liste mit Suche, und ein Knopf, der alle Einträge entfernt."
+  ]
+ }
+}

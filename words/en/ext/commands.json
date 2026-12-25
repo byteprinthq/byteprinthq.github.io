@@ -1,0 +1,38 @@
+{
+ "title": "Better console for Pterodactyl with command buttons",
+ "description": "A better console for Pterodactyl v2: your own command buttons, suggestions while you type, search in the output, and a small console on every server page.",
+ "line": "Command buttons, suggestions and search for the console",
+ "problem": [
+  "You type the same long commands every day and look up how they are written each time. An error scrolls past before you can read it, and to send one word from the file manager you have to leave the page.",
+  "Console Tools puts your own buttons under the console, and a button can ask for the player or the number before it sends. The line suggests commands of the game, the output can be searched, and a small console opens on every page of the server."
+ ],
+ "qa": [
+  [
+   "How do I make a button for a command?",
+   "Give it a name, a command, an icon and a colour. Write a word in braces, such as `{player}`, and the button asks for it. Players who are online are offered."
+  ],
+  [
+   "Can one button send several commands?",
+   "Yes, up to 20 in a row, with pauses of up to an hour. The panel sends them, so you may close the page, and what is still waiting can be cancelled."
+  ],
+  [
+   "Which games have ready commands?",
+   "Minecraft Java, Rust, Counter-Strike 2 and other Source games, Palworld, ARK, Terraria with TShock, and FiveM or RedM. For Minecraft Bedrock there are the allow list and permissions."
+  ],
+  [
+   "Can I give the same buttons to every server?",
+   "Yes. The owner of the panel adds them to an egg, and every server of that egg has them. Others are for everybody on one server, or for you only."
+  ],
+  [
+   "Does it ask before a dangerous command?",
+   "Buttons that send `stop`, `ban`, `op` or a wipe always ask first. The commands of every plugin are not known, so you can switch the question on for others. What you type into the line yourself is sent at once."
+  ]
+ ],
+ "limits": [
+  "Suggestions and ready commands were made from public documentation and not tried with a real server of each game.",
+  "Minecraft Bedrock servers get no suggestions.",
+  "Lines from before you opened the page are at most the last 100, and without a time.",
+  "There are at most 200 buttons for each place, and 5 rows of commands may wait on a server.",
+  "Do not put passwords into a button. Everybody who sees the button can read its commands."
+ ]
+}

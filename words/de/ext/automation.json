@@ -1,0 +1,62 @@
+{
+ "title": "Pterodactyl automatisieren: Neustart, Backup, Absturz",
+ "description": "Automatische Regeln für Pterodactyl v2: jede Nacht mit Warnung neu starten, nach einem Absturz wieder starten, Backups machen und Befehle senden, ohne Cron-Zeile.",
+ "line": "Geplante Neustarts, Backups und Absturzregeln ohne Cron",
+ "problem": [
+  "Ein Neustart in der Nacht braucht eine Cron-Zeile, und die Spieler sollten vorher gewarnt werden. Ein Start nach einem Absturz oder ein Stopp, wenn niemand spielt, hängt gar nicht an der Uhr. Also sitzt jemand davor und macht es von Hand.",
+  "In Automation ist eine Regel ein Satz: wenn das passiert, auf Wunsch nur unter einer Bedingung, dann ein Schritt nach dem anderen. Du stellst sie durch Auswählen zusammen oder nimmst eine fertige. Ein Test zeigt, was jetzt passieren würde, ohne es zu tun, und ein Verlauf sagt, was schiefging."
+ ],
+ "qa": [
+  [
+   "Wie starte ich meinen Server jede Nacht mit einer Warnung neu?",
+   "Nimm die fertige Regel dafür. Die Warnung kommt zuerst: Eine Regel um 04:00 Uhr, die zehn Minuten lang warnt, startet um 04:10 Uhr neu, und das steht auch im Satz der Regel."
+  ],
+  [
+   "Kann es den Server nach einem Absturz wieder starten?",
+   "Ja. Eine fertige Regel macht das und sagt dir Bescheid, höchstens dreimal pro Stunde. Ein Absturz wird innerhalb von zwei bis drei Minuten erkannt, und oft startet die Node selbst den Server schon vorher."
+  ],
+  [
+   "Was kann eine Regel auslösen?",
+   "Eine Uhrzeit, ein Start, ein Stopp oder ein Absturz, hohe Last bei Prozessor, Arbeitsspeicher oder Festplatte, ein Text in der Konsole, niemand online oder ein Backup, das fertig oder fehlgeschlagen ist. Du kannst sie auch von Hand ausführen."
+  ],
+  [
+   "Kann ich meine Zeitpläne aus dem Panel übernehmen?",
+   "Ja, als Regeln. Die Zeitpläne selbst bleiben, wie sie sind, und die Seite des Panels funktioniert wie vorher."
+  ],
+  [
+   "Kann ein Helfer mit einer Regel mehr tun, als er darf?",
+   "Nein. Eine Regel kann nur, was die Person, die sie zuletzt gespeichert oder eingeschaltet hat, auf diesem Server darf. Das wird vor jedem Schritt neu geprüft."
+  ]
+ ],
+ "limits": [
+  "Ganze Abläufe wurden auf einem echten Panel und einer echten Node ausprobiert, aber mit einem Server, der das Spiel nur nachstellt.",
+  "Ob niemand online ist, weiß es nur bei Servern von Minecraft Java.",
+  "Von der Konsole werden dreimal pro Minute die letzten 100 Zeilen gelesen. Wird mehr geschrieben, bleiben manche Zeilen ungesehen, und die Seite sagt das.",
+  "War das Panel länger als 10 Minuten weg, fällt ein geplanter Zeitpunkt aus und wird nicht nachgeholt.",
+  "Alte Dateien werden endgültig gelöscht, außer die Erweiterung Trash ist da und hebt sie auf.",
+  "Eine Regel hat bis zu 15 Schritte, und voreingestellt darf ein Server 20 Regeln haben."
+ ],
+ "short": "Wenn das passiert, mach das: Regeln für einen Server, zusammengestellt durch Auswählen.",
+ "features": {
+  "Take a ready rule": [
+   "Eine fertige Regel nehmen",
+   "Ein Server ohne Regeln bietet fertige an. Nimm eine, wie sie ist, oder ändere sie vorher. Der Editor zeigt die Regel als einen Satz, darunter die Auswahl, aus der sie besteht."
+  ],
+  "Make your own rule": [
+   "Eine eigene Regel bauen",
+   "Wähle, wann es passiert, auf Wunsch eine Bedingung, dann die Schritte."
+  ],
+  "Try it before it counts": [
+   "Ausprobieren, bevor es zählt",
+   "„Ausprobieren“ zeigt, was jetzt passieren würde, ohne es zu tun. „Jetzt ausführen“ tut es, nach einer Rückfrage."
+  ],
+  "See what happened": [
+   "Sehen, was passiert ist",
+   "Jede Regel hat einen Verlauf: wann, warum und wie lange es gedauert hat."
+  ],
+  "Set the limits for the panel": [
+   "Die Grenzen für das Panel festlegen",
+   ""
+  ]
+ }
+}

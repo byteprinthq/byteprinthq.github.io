@@ -1,0 +1,97 @@
+{
+ "title": "Buscar en los archivos de Pterodactyl y recuperar versiones",
+ "description": "Búsqueda de archivos para Pterodactyl v2: encuentra texto en todo el servidor, mira qué ocupa el disco, descarga desde una URL y recupera versiones anteriores.",
+ "line": "Busca en archivos, mira el uso del disco y recupera versiones",
+ "problem": [
+  "Sabes que la palabra está en algún archivo de ajustes, pero no en cuál. El gestor de archivos muestra una carpeta cada vez y como mucho 250 entradas. Y cuando guardas un cambio equivocado, el texto de antes ya no está.",
+  "Files añade una página que busca nombres y texto en todo el servidor y abre el resultado en su línea. Conserva la versión anterior de los archivos de texto que guardas en el panel, para que puedas recuperarla. También muestra qué carpetas son las más grandes y trae archivos desde un enlace https."
+ ],
+ "qa": [
+  [
+   "¿Puedo buscar en el texto de todos los archivos de mi servidor?",
+   "Sí, con la extensión Node y su programa en la máquina. Puedes limitar la búsqueda a una carpeta o a algunos tipos de archivo, y usar palabras completas o expresiones regulares. Sin Node solo se buscan nombres, y va más lento."
+  ],
+  [
+   "¿Cómo recupero una versión vieja de un archivo de configuración?",
+   "Cuando un archivo de texto se guarda en el panel, se conserva el anterior. Comparas los dos línea por línea y recuperas el viejo. De entrada se guardan 20 versiones por archivo durante 30 días."
+  ],
+  [
+   "¿Cómo veo qué ocupa el disco de un servidor?",
+   "La página lista cada carpeta con todo lo que contiene, la más grande primero, y los 50 archivos más grandes por debajo de cualquier carpeta. Para eso hace falta la extensión Node."
+  ],
+  [
+   "¿Puedo descargar un archivo de una URL directamente al servidor?",
+   "Sí. Pega un enlace https, mira el nombre y el tamaño, y elige la carpeta. El archivo lo descarga el nodo, no tu equipo. El host tiene que decir cuánto ocupa el archivo."
+  ],
+  [
+   "¿Me avisa de errores en YAML o JSON?",
+   "Sí. JSON, YAML y `.properties` se comprueban mientras escribes y antes de guardar, con la línea del error. Puedes guardar de todos modos."
+  ]
+ ],
+ "limits": [
+  "Solo se crean versiones cuando un archivo se guarda desde el panel. Los cambios por SFTP, del juego o de un plugin no se ven.",
+  "Buscar en el texto y sumar carpetas necesita la extensión Node con su programa en la máquina.",
+  "Una contraseña que quitas de un archivo sigue en sus versiones anteriores hasta que pasen sus días o las borres.",
+  "Las contraseñas en resultados y comparaciones se tapan por el nombre de su clave. Una dentro de una frase o con un nombre inofensivo no se reconoce.",
+  "Los archivos de direcciones en redes privadas se rechazan."
+ ],
+ "short": "Busca en todos los archivos de un servidor, mira qué ocupa el espacio, trae archivos desde una dirección y recupera versiones anteriores.",
+ "features": {
+  "Find things in the file manager": [
+   "Encuentra cosas en el gestor de archivos",
+   "El campo encima de la lista busca en todo lo que hay en la carpeta, también en lo que el panel deja fuera. La última línea busca las mismas palabras en todos los archivos."
+  ],
+  "Keep folders and files close": [
+   "Ten cerca carpetas y archivos",
+   "Marca una carpeta como favorita. Los últimos archivos abiertos aparecen junto a los favoritos."
+  ],
+  "Look at pictures and packed logs": [
+   "Mira imágenes y logs comprimidos",
+   "Mira una imagen sin descargarla. Un log comprimido como `.gz` se descomprime y se muestra desde el final."
+  ],
+  "Do more with one file": [
+   "Haz más con un archivo",
+   "El menú de un archivo tiene además las versiones anteriores y copiar la ruta. Una carpeta se puede marcar ahí como favorita."
+  ],
+  "Start from a template": [
+   "Empieza con una plantilla",
+   "Elige una plantilla, mira su texto y dale un nombre al archivo. Las plantillas las escribe el dueño del panel."
+  ],
+  "Rename several files at once": [
+   "Cambia el nombre de varios archivos a la vez",
+   "Busca y reemplaza, pon texto delante o detrás, cambia mayúsculas y minúsculas o añade números. Los nombres nuevos se muestran antes de que cambie nada."
+  ],
+  "Search all files": [
+   "Busca en todos los archivos",
+   "Nombres, texto o las dos cosas, en una carpeta o en todas partes, solo en algunos tipos de archivo. Los resultados se agrupan por archivo con la línea de alrededor; un clic abre el archivo en esa línea. Buscar en el texto necesita la extensión Node."
+  ],
+  "See mistakes before saving": [
+   "Ve los errores antes de guardar",
+   "JSON, YAML y `.properties` se comprueban mientras escribes. Al guardar un archivo con errores se pregunta antes, y puedes guardar de todos modos."
+  ],
+  "Get an earlier version back": [
+   "Recupera una versión anterior",
+   "Cada archivo de texto guardado en el panel conserva el de antes. La lista muestra los archivos que tienen versiones."
+  ],
+  "Compare two versions": [
+   "Compara dos versiones",
+   "Elige una versión y compárala línea por línea con el archivo de ahora. Recupérala o quítala."
+  ],
+  "Delete the versions": [
+   "Borra las versiones",
+   "Quita todas las versiones anteriores cuando no deban seguir siendo legibles. Los archivos en sí se quedan."
+  ],
+  "See what takes the space": [
+   "Mira qué ocupa el espacio",
+   "Cada carpeta con todo lo que contiene, la más grande primero, y los archivos más grandes por debajo. Necesita la extensión Node."
+  ],
+  "Fetch a file from an address": [
+   "Trae un archivo desde una dirección",
+   "Pega un enlace https y míralo primero: nombre, tamaño y host. Luego elige la carpeta. El archivo lo descarga el nodo."
+  ],
+  "Set the limits": [
+   "Pon los límites",
+   "El dueño del panel pone los límites y desactiva partes en Admin, Extensiones."
+  ]
+ }
+}

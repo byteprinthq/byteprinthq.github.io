@@ -1,0 +1,38 @@
+{
+ "title": "Pterodactyl extension permissions per egg and game: Plans",
+ "description": "Decide in Pterodactyl v2 which eggs and servers get which extension, and how much of it. One plan for many extensions, exceptions, and an undo.",
+ "line": "Choose which games and servers get which extension",
+ "problem": [
+  "You install an extension for Minecraft, and its menu entry can turn up on servers it was never meant for. A small server may use as much of it as a large one, and you would rather give each its own share.",
+  "Plans lets you say it per extension: for these eggs it is automatic, open or closed, and they get this much of it. A small plan may make one address, a large one ten. You can choose eggs once for several extensions, and set an exception for a single server."
+ ],
+ "qa": [
+  [
+   "What happens to extensions when I have not made a plan yet?",
+   "Every extension is open where it fits the game, with its usual limits. An extension that does not say which games it fits is open everywhere until you close it."
+  ],
+  [
+   "What does a person see when an extension is closed?",
+   "Extensions made to work with Plans hide their menu entry. An extension of another maker keeps its entry, but opening it is refused with a 403, for administrators too."
+  ],
+  [
+   "Do I have to make a plan for every game by hand?",
+   "No. Plans can suggest one plan for each game found on your panel, and you see what would be saved before anything is."
+  ],
+  [
+   "Why does a server not get an extension?",
+   "Look the server up. For each extension the page says whether it is open and gives the reason in words."
+  ],
+  [
+   "Can I move my plans to another panel?",
+   "Yes. Download everything as one file and read it on the other panel. Eggs are matched by their id or name."
+  ]
+ ],
+ "limits": [
+  "Plans only takes away. A person without the right for a page does not get it because a plan is open.",
+  "An egg nobody knows is \"Not recognised\". Only extensions made for every game are open there, until you say what it is.",
+  "What already exists, such as a backup or an address, stays when an extension is closed. Only new things are refused.",
+  "Account pages and scheduled jobs are for each extension itself to check. Those made for Plans do.",
+  "Only the last change can be undone."
+ ]
+}

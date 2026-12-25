@@ -1,0 +1,53 @@
+{
+ "title": "Imprint, privacy and terms pages for Pterodactyl: Pages",
+ "description": "Add an imprint, privacy policy, terms, rules or help page to Pterodactyl v2. Write it in the admin area, link it where people look, and ask for agreement.",
+ "line": "Imprint, privacy, terms and rules on your own panel",
+ "problem": [
+  "Your panel needs an imprint, a privacy page or rules for the servers, and the panel has no place for them. So they lie on another website, and nobody finds the link.",
+  "Pages gives you an editor in the admin area with a preview beside it. Each page has its own address, opens without signing in, and is linked at the foot, in the menu or on the sign-in page. A page can also ask people to agree before they go on."
+ ],
+ "qa": [
+  [
+   "Does it write my privacy policy or imprint for me?",
+   "No. You get an empty outline with headings and notes about what usually belongs there. What your pages must say depends on you and on the law that applies to you."
+  ],
+  [
+   "Can people be asked to agree to the terms?",
+   "Yes, for each page. Who agreed to which version and when is kept and can be exported as CSV. Until people agree, their servers stay closed."
+  ],
+  [
+   "Can I lock myself out with that question?",
+   "No. Administrators are never asked and never held."
+  ],
+  [
+   "Can one page be in several languages?",
+   "Yes, in seven: English, Arabic, German, French, Spanish, Russian and Simplified Chinese. Where a text is missing, the page shows the language you chose."
+  ],
+  [
+   "Can I bring back an older text?",
+   "Yes. The last 50 versions are kept, and visitors only see what you published."
+  ]
+ ],
+ "limits": [
+  "It gives no legal advice, writes no legal text and does not check yours.",
+  "The panel's `public/robots.txt` tells search engines to stay away from the whole panel. To have your pages found, allow `/pages/` there.",
+  "Pictures are not uploaded here. Use pictures that are on the panel already.",
+  "At most 100 pages, and 60,000 characters for each language.",
+  "API keys and SFTP keep working for people who have not agreed yet.",
+  "Pages, versions and agreements are deleted when you remove it. Export the agreements first."
+ ],
+ "features": {
+  "The list, in your order": [
+   "The list, in your order",
+   "Drag a page by its handle or move it with the arrow keys. In this order the links stand on your panel."
+  ],
+  "Read a page without signing in": [
+   "Read a page without signing in",
+   "Each page is made on the server and uses no script. It has the colours of your panel."
+  ],
+  "Agreeing to a page": [
+   "Agreeing to a page",
+   "People see the question at their next visit. They agree or sign out."
+  ]
+ }
+}

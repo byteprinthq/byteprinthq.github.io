@@ -1,0 +1,33 @@
+{
+ "title": "Servidor de Rust en Pterodactyl v2: wipes, plugins y jugadores",
+ "description": "Herramientas para un servidor de Rust en Pterodactyl v2: wipes programados de mapa y planos, plugins de Oxide y Carbon, server.cfg como formulario, kick y ban.",
+ "line": "Wipe a tiempo, plugins que funcionan y saber quién está",
+ "problem": [
+  "La mayor parte del trabajo con un servidor de Rust vuelve cada mes: el wipe, los plugins que ya no cargan después de la actualización, y los jugadores que se ganan un kick o un ban. En Pterodactyl haces todo eso con archivos y comandos de consola.",
+  "Estas extensiones lo ponen en páginas. Ves qué va a pasar antes de que pase, y un wipe se puede deshacer."
+ ],
+ "helps": {
+  "rusttools": "Wipes por plan o al momento, con avisos en el juego, el siguiente mapa y vuelta atrás. Plugins de Oxide y Carbon, grupos de permisos y los ajustes del juego.",
+  "players": "Quién está en línea, con nombre, id y ping. Mensaje, expulsar, banear por un tiempo, levantar bans y nombrar administradores, con notas e historial de cada persona.",
+  "config": "Los ajustes de `server.cfg` como formulario con nombres sencillos, y el archivo como estaba antes de cada guardado.",
+  "market": "Busca plugins en uMod e instálalos. Tools for Rust también puede hacerlo, así que solo necesitas una de las dos."
+ },
+ "qa": [
+  [
+   "¿Cómo programo un wipe mensual en un servidor de Rust en Pterodactyl?",
+   "Instala Tools for Rust, abre su página en el servidor y crea un plan nuevo. Elige el wipe forzado o un ritmo propio, marca los archivos que se van, y elige el siguiente mapa y los mensajes. La página muestra las próximas fechas antes de guardar."
+  ],
+  [
+   "¿Qué diferencia hay entre un wipe de mapa y un wipe de planos?",
+   "Un wipe de mapa quita el mundo y lo que la gente construyó. Un wipe de planos quita además lo que aprendieron a fabricar. En Tools for Rust marcas tú cada tipo de archivo."
+  ],
+  [
+   "¿Tengo que saber comandos de consola?",
+   "No. Expulsar, banear, los grupos de permisos, guardar y los mensajes son botones. La consola sigue ahí para todo lo demás."
+  ]
+ ],
+ "limits": [
+  "Tools for Rust y Players se probaron con servidores que solo fingen ser el juego, no con un servidor de Rust completo.",
+  "La lista de quién está en línea no se lee todo el tiempo. Tools for Rust pregunta cuando abres la página y cuando pulsas el botón."
+ ]
+}

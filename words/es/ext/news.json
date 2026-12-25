@@ -1,0 +1,94 @@
+{
+ "title": "Página de estado y anuncios para Pterodactyl: News",
+ "description": "Anuncios y página de estado para Pterodactyl v2: informa de novedades, mantenimiento y problemas, y muestra a los visitantes si tus nodos responden.",
+ "line": "Anuncios, mantenimiento programado y página de estado pública",
+ "problem": [
+  "Un nodo está caído y todos te preguntan lo mismo: ¿está caído o soy yo? Tenías los trabajos previstos para esta noche y lo avisaste en algún sitio, pero quien solo abre el panel no lo vio.",
+  "News pone una línea discreta en el borde del panel, para todos o solo para los servidores de los que trata una nota. Escribes información, trabajos previstos, problemas con sus novedades o buenas noticias. Los visitantes tienen una página de estado si la activas, con los últimos 90 días de cada nodo que elijas."
+ ],
+ "qa": [
+  [
+   "¿Se da cuenta cuando un nodo se cae?",
+   "Sí. Cuando un nodo no responde durante 5 minutos, escribe un borrador, o publica una nota al momento si así lo quieres. Cierra la nota cuando el nodo vuelve. Puedes cambiar los minutos."
+  ],
+  [
+   "¿Puedo anunciar un mantenimiento con antelación?",
+   "Sí. Los trabajos previstos tienen un principio y un final, se anuncian unas horas o días antes y se pueden repetir cada día, semana o mes."
+  ],
+  [
+   "¿Puede ver la página de estado quien no tiene cuenta?",
+   "Sí, en cuanto la activas. Está en `/status` en tu panel y muestra solo los nodos y las notas que marcaste para ella. También hay un feed Atom y JSON."
+  ],
+  [
+   "¿Puede enviar correos?",
+   "Sí, en las notas donde lo actives, a la gente de la que trata la nota y al ritmo que elijas. Cada uno puede desactivar estos correos en su cuenta."
+  ],
+  [
+   "¿Puede escribir las notas otra persona?",
+   "Sí. Nombras a las personas en los ajustes, y reciben una página para escribir novedades sin el resto de la administración. Escriben para todos o para los servidores que tienen o comparten, y para los nodos y eggs de estos."
+  ]
+ ],
+ "limits": [
+  "La página de estado está en el panel. Cuando se cae el panel, también se cae la página.",
+  "«Respondió» significa que el panel llegó al nodo. No dice nada de un servidor de juego concreto en él.",
+  "Los correos salen una vez por nota, no con sus novedades.",
+  "Las repeticiones son cada día, semana o mes. No existe «el primer domingo del mes».",
+  "Quien tiene el panel abierto ve una nota nueva en unos dos minutos, no al momento.",
+  "Con un solo nodo nadie puede saber si está caído el nodo o la red del panel."
+ ],
+ "short": "Informa de novedades, trabajos previstos y problemas allí donde la gente ya mira, y muestra a los visitantes en una página de estado si un nodo responde.",
+ "features": {
+  "Read what is going on": [
+   "Lee qué pasa",
+   "Una línea discreta está en el borde de la página. No le quita sitio. Varias notas se pliegan en una línea con un número."
+  ],
+  "Open the line": [
+   "Abre la línea",
+   "Un clic abre las notas completas. Una nota que se puede cerrar tiene un botón que la oculta para ti."
+  ],
+  "Read it on the server it is about": [
+   "Léelo en el servidor del que trata",
+   "En un servidor ves también las notas escritas para ese servidor."
+  ],
+  "Look back": [
+   "Mira atrás",
+   "En News, dentro de la cuenta, está todo lo que hubo. Ahí puedes desactivar los correos."
+  ],
+  "Read it before signing in": [
+   "Léelo antes de iniciar sesión",
+   "Una nota marcada para la página de inicio de sesión la ven los visitantes, con un enlace a la página de estado."
+  ],
+  "Look at the status page": [
+   "Mira la página de estado",
+   "Los visitantes ven si responden los nodos elegidos, los últimos 90 días, los problemas y los trabajos previstos. Está apagada hasta que el dueño la activa."
+  ],
+  "See all notes": [
+   "Mira todas las notas",
+   "Los borradores, lo que la gente ve ahora y lo pasado. Una nota se puede terminar para todos."
+  ],
+  "Write a note": [
+   "Escribe una nota",
+   "Elige el tipo, escribe en siete idiomas y ve al lado exactamente lo que leerá la gente."
+  ],
+  "Tell about a trouble": [
+   "Cuenta un problema",
+   "Un problema tiene novedades, así que la gente lee qué ha pasado desde entonces."
+  ],
+  "Add an update": [
+   "Añade una novedad",
+   "Di cómo están las cosas y añade una frase."
+  ],
+  "Set up the status page": [
+   "Prepara la página de estado",
+   "Elige los nodos que ven los visitantes y el nombre que leen para cada uno."
+  ],
+  "Change the settings": [
+   "Cambia los ajustes",
+   "Dónde está la línea, qué pasa cuando un nodo deja de responder, a qué ritmo salen los correos y quién puede escribir."
+  ],
+  "Let others write": [
+   "Deja que escriban otros",
+   "Las personas que nombra el dueño reciben la página «Escribir novedades»."
+  ]
+ }
+}

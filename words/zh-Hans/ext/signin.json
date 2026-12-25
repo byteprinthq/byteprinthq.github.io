@@ -1,0 +1,38 @@
+{
+ "title": "Pterodactyl 第三方登录和 SSO：OIDC",
+ "description": "Pterodactyl v2 的第三方登录和 SSO：用 Zrzur、Google、GitHub，或你自己的 OpenID Connect、OAuth 2 登录，规则分别设置。",
+ "line": "用 Zrzur、Google、GitHub 或你自己的服务登录",
+ "problem": [
+  "你的用户早就有别处的账号，比如 Google、GitHub，或者你自己的 Keycloak。为了面板，他们还要多记一个密码，然后就忘了。于是他们来找你，你手动帮他们重置。",
+  "Sign-in 在登录页为每个登录服务放一个按钮。添加一个服务只要四步，重定向地址可以直接复制，检查功能会告诉你哪里不对。你来决定谁可以用，以及新来的人能不能得到账号。密码登录始终保留。"
+ ],
+ "qa": [
+  ["可以用哪些登录服务？", "Zrzur、Google、GitHub、任何用密钥签名的 OpenID Connect 服务，以及只支持 OAuth 2 的服务。同一种可以添加多个。"],
+  ["新来的人能自己得到账号吗？", "只有你为那个服务打开了才行。默认只有在这里有账号的人，绑定之后才能用这个按钮。新账号永远不会是管理员。"],
+  ["别人能用相同的邮箱地址盗走账号吗？", "光有邮箱地址永远不够。第一次绑定前，要输入发到那个邮箱的验证码和账号密码。管理员只能手动绑定。"],
+  ["还需要两步验证吗？", "需要。通过登录服务之后，面板的两步验证照样会问。"],
+  ["能用自己内网里的登录服务吗？", "能，在面板的环境变量里用 `SIGNIN_PRIVATE_ORIGINS` 允许它的准确地址就行。没有这一行，就只能用公网 https 地址。"]
+ ],
+ "limits": [
+  "Google、GitHub、Authentik、Keycloak 和 Paymenter 都还没有用真实的账号试过。它是用模拟的登录服务，以及我们一台电脑上的 Zrzur 27.0.0 试的。",
+  "在登录服务那边删掉一个人，不会删除这里的账号，已经打开的会话也会继续。",
+  "面板不能锁定账号，所以这个扩展也不能。",
+  "只要还有人绑定着某个登录服务，它的地址就不能改。",
+  "面板需要 https 地址，而且 `APP_URL` 必须和大家打开的地址完全一致。",
+  "用客户端密钥签名（HS256）的 OpenID Connect 服务会被拒绝。"
+ ],
+ "short": "大家用已有的账号登录面板：Zrzur、Google、GitHub，或你自己的 OpenID Connect、OAuth 2 服务。",
+ "features": {
+  "Add a provider": ["添加登录服务", "五种类型，Zrzur 排在第一。"],
+  "Copy the redirect address and enter the keys": ["复制重定向地址并填写密钥", "输入框上方有简短的说明。"],
+  "Use your own provider": ["使用自己的登录服务", "OpenID Connect 会问它的地址，还可以放上你自己的图片。"],
+  "Change a provider later": ["以后修改登录服务", "客户端密钥不会再显示出来。"],
+  "Say who may use it": ["设置谁可以用", ""],
+  "See who is linked": ["查看谁绑定了", "可以解绑某个人，也可以允许解绑过的人重新绑定。"],
+  "Delete a provider": ["删除登录服务", ""],
+  "Sign in with one press": ["一键登录", "作为主要方式的登录服务排在最前，点一下就能换成密码登录。"],
+  "Use the password all the same": ["仍然用密码登录", ""],
+  "Link your own accounts": ["绑定自己的账号", "账户页面显示每种登录方式，以及上次使用的时间。"],
+  "Unlink with your password": ["用密码解绑", ""]
+ }
+}

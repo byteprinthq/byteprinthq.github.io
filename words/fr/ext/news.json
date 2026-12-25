@@ -1,0 +1,94 @@
+{
+ "short": "Informez les gens des nouveautés, des travaux prévus et des problèmes là où ils regardent de toute façon, et montrez aux visiteurs sur une page de statut si un nœud répond.",
+ "title": "Page de statut et annonces pour Pterodactyl : News",
+ "description": "Annonces et page de statut pour Pterodactyl v2 : informez des nouveautés, des maintenances prévues et des pannes, et montrez aux visiteurs si vos nœuds répondent.",
+ "line": "Annonces, maintenances prévues et page de statut pour visiteurs",
+ "problem": [
+  "Un nœud est en panne et tout le monde pose la même question : c'est en panne, ou c'est moi ? Vous aviez prévu les travaux pour ce soir et l'aviez dit quelque part, mais ceux qui n'ouvrent que le panel ne l'ont jamais vu.",
+  "News met une ligne discrète au bord du panel, pour tout le monde ou seulement pour les serveurs concernés. Vous écrivez des informations, des travaux prévus, des problèmes avec leur suivi ou de bonnes nouvelles. Les visiteurs ont une page de statut si vous l'activez, avec les 90 derniers jours de chaque nœud que vous choisissez."
+ ],
+ "qa": [
+  [
+   "Est-ce que ça remarque quand un nœud tombe ?",
+   "Oui. Quand un nœud ne répond pas pendant 5 minutes, l'extension écrit un brouillon, ou publie tout de suite une annonce si vous le voulez. Elle la termine quand le nœud est de retour. Vous pouvez changer le nombre de minutes."
+  ],
+  [
+   "Puis-je annoncer une maintenance à l'avance ?",
+   "Oui. Des travaux prévus ont un début et une fin, sont annoncés quelques heures ou jours avant, et peuvent se répéter chaque jour, semaine ou mois."
+  ],
+  [
+   "Peut-on voir la page de statut sans compte ?",
+   "Oui, dès que vous l'activez. Elle se trouve à `/status` sur votre panel et ne montre que les nœuds et les annonces que vous avez choisis pour elle. Il y a aussi un flux Atom et du JSON."
+  ],
+  [
+   "Peut-elle envoyer des e-mails ?",
+   "Oui, pour les annonces où vous l'activez, aux personnes concernées et au rythme que vous choisissez. Chacun peut désactiver ces e-mails dans son compte."
+  ],
+  [
+   "Quelqu'un d'autre peut-il écrire les annonces ?",
+   "Oui. Vous désignez des personnes dans les réglages, et elles ont une page pour écrire des annonces sans le reste de l'administration. Elles écrivent pour tout le monde ou pour les serveurs qu'elles possèdent ou partagent, et pour les nœuds et eggs de ceux-ci."
+  ]
+ ],
+ "limits": [
+  "La page de statut se trouve sur le panel. Quand le panel lui-même est en panne, elle l'est aussi.",
+  "« A répondu » veut dire que le panel a atteint le nœud. Cela ne dit rien d'un serveur de jeu précis sur ce nœud.",
+  "Les e-mails partent une fois par annonce, pas pour ses mises à jour.",
+  "Les répétitions sont chaque jour, semaine ou mois. Il n'y a pas de « premier dimanche du mois ».",
+  "Une personne qui a le panel ouvert voit une nouvelle annonce en deux minutes environ, pas tout de suite.",
+  "Avec un seul nœud, personne ne peut dire si c'est le nœud ou le réseau du panel qui est en panne."
+ ],
+ "features": {
+  "Read what is going on": [
+   "Lire ce qui se passe",
+   "Une ligne discrète se tient au bord de la page. Elle ne prend pas de place à la page. Plusieurs annonces se replient en une ligne avec un nombre."
+  ],
+  "Open the line": [
+   "Ouvrir la ligne",
+   "Un clic ouvre les annonces en entier. Une annonce qui peut être fermée a un bouton qui la masque pour vous."
+  ],
+  "Read it on the server it is about": [
+   "La lire sur le serveur concerné",
+   "Sur un serveur, vous voyez aussi les annonces écrites pour lui."
+  ],
+  "Look back": [
+   "Regarder en arrière",
+   "Sous News, dans le compte, se trouve tout ce qui a été annoncé. Vous pouvez y désactiver les e-mails."
+  ],
+  "Read it before signing in": [
+   "La lire avant de se connecter",
+   "Une annonce prévue pour la page de connexion y est visible par les visiteurs, avec un lien vers la page de statut."
+  ],
+  "Look at the status page": [
+   "Regarder la page de statut",
+   "Les visiteurs voient si les nœuds choisis répondent, les 90 derniers jours, les problèmes et les travaux prévus. Elle est désactivée jusqu'à ce que le propriétaire l'active."
+  ],
+  "See all notes": [
+   "Voir toutes les annonces",
+   "Les brouillons, ce que les gens voient maintenant et ce qui est passé. Une annonce peut être terminée pour tout le monde."
+  ],
+  "Write a note": [
+   "Écrire une annonce",
+   "Choisissez le type, écrivez en sept langues, et voyez à côté exactement ce que les gens liront."
+  ],
+  "Tell about a trouble": [
+   "Annoncer un problème",
+   "Un problème a des mises à jour, les gens lisent donc ce qui s'est passé depuis."
+  ],
+  "Add an update": [
+   "Ajouter une mise à jour",
+   "Dites où en sont les choses et ajoutez une phrase."
+  ],
+  "Set up the status page": [
+   "Configurer la page de statut",
+   "Choisissez les nœuds que les visiteurs voient et le nom qu'ils lisent pour chacun."
+  ],
+  "Change the settings": [
+   "Changer les réglages",
+   "Où se tient la ligne, ce qui se passe quand un nœud ne répond plus, à quelle vitesse partent les e-mails et qui peut écrire."
+  ],
+  "Let others write": [
+   "Laisser d'autres personnes écrire",
+   "Les personnes désignées par le propriétaire ont la page « Rédiger des actualités »."
+  ]
+ }
+}

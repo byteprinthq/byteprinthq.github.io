@@ -1,0 +1,39 @@
+{
+ "title": "Pterodactyl theme with 30 designs and an editor: Roost",
+ "description": "Theme for Pterodactyl v2 with a game look. 30 designs, a landscape for every server, dark and light, and a studio to change any part of the panel.",
+ "line": "Game theme for the whole panel, with a studio to change it",
+ "problem": [
+  "Your panel looks like every other panel. You want your colours, your logo and a server list that fits your games, but that means editing files, building the panel again and finding out afterwards what no longer fits.",
+  "Roost gives every server a landscape that fits its game and sets the pages in tiles. In Loupe, its studio, you see your real panel, press any part and change its words, colours, shape or place. Nobody else sees a change to the design until you save."
+ ],
+ "qa": [
+  [
+   "How do I change the colours of Pterodactyl?",
+   "Open Loupe from Admin, Byteprint. There are eight palettes, a mixer with three sliders and every single colour on its own. It tells you when text gets hard to read."
+  ],
+  [
+   "Do I have to start from nothing?",
+   "No. There are 30 complete designs, for blocks, factories, shooters, racing, bots, websites and more. Press one to try it on your real panel. Your words, pictures and links stay."
+  ],
+  [
+   "Does the theme work with other extensions?",
+   "Yes. They keep all their places, and what they build with the parts and colours of the panel takes on the look. Extensions with strong colours of their own keep those."
+  ],
+  [
+   "Can I go back to an earlier design?",
+   "Yes. You can keep up to 30 designs under a name and go back to any of the last 15 saves. `byp undo roost` goes back to the look from before Roost."
+  ],
+  [
+   "Is there a light look, and one for phones?",
+   "Both. Every palette is made for the dark and the light look, and phones get a bar at the bottom and a full menu."
+  ]
+ ],
+ "limits": [
+  "It is new. It was tried in Chrome on the panel 2.0.0 with test servers, not yet on many real panels, not in Safari, and not on a real phone.",
+  "The translations were not read by native speakers.",
+  "Everything is changed in Loupe. The panel's own page Themes has no settings form for Roost.",
+  "Pictures, icons and fonts go to the panel as soon as you choose them. Everything else waits for Save.",
+  "It does not show how many players are online, because Pterodactyl does not know it.",
+  "The line of the last minutes starts when you open the page. The panel keeps no history of its own."
+ ]
+}

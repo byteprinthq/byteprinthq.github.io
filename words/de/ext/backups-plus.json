@@ -1,0 +1,82 @@
+{
+ "title": "Verschlüsselte, inkrementelle Backups für Pterodactyl mit S3",
+ "description": "Verschlüsselte, inkrementelle Backups für Pterodactyl v2 auf S3, SFTP oder der Node. Hole einzelne Dateien zurück, plane, was bleibt, und lass Backups regelmäßig prüfen.",
+ "line": "Inkrementelle Backups auf S3 oder SFTP, einzelne Dateien zurück",
+ "problem": [
+  "Jemand hat einen Ordner gelöscht, und der einzige Weg zurück ist ein ganzes Archiv, das auch alles mitnimmt, was seitdem gebaut wurde. Oder das Archiv ist genau an dem Tag kaputt, an dem du es brauchst, weil nie jemand nachgesehen hat.",
+  "Backups speichert nur, was sich seit dem letzten Mal geändert hat, verschlüsselt, in einem Ordner auf der Node, auf S3 oder über SFTP. Du schaust in ein Backup hinein, hakst einzelne Dateien an und holst sie zurück. Die Speicher werden regelmäßig geprüft, auch mit einer Probe, die wirklich ein paar Dateien zurückholt."
+ ],
+ "qa": [
+  [
+   "Kann ich eine einzelne Datei wiederherstellen?",
+   "Ja. Öffne das Backup wie einen Dateimanager und hake Dateien oder Ordner an. Sie können neben die jetzigen Dateien, darüber oder nur dorthin, wo die jetzige Datei älter ist."
+  ],
+  [
+   "Kann ich eine Wiederherstellung rückgängig machen?",
+   "Ja. Vorher wird ein Sicherheits-Backup gemacht und voreingestellt 14 Tage behalten. Enthält es nicht jede Datei, die verloren ginge, wird nichts geändert, bis du entscheidest."
+  ],
+  [
+   "Sichert es auch Datenbanken?",
+   "Ja, voreingestellt bis 200 MB pro Datenbank, der Betreiber kann das ändern. Größere werden ausgelassen, und das Backup sagt es. Die Maschine des Panels braucht das Dump-Programm von MariaDB oder MySQL, das im Docker-Image des Panels schon drin ist."
+  ],
+  [
+   "Kann ich die Backups öffnen, wenn das Panel verloren ist?",
+   "Ja, mit den Schlüsseln, die dir beim Hinzufügen des Speichers gezeigt wurden. Jeder Speicher ist ein gewöhnliches restic-Repository, und restic 0.17 oder neuer öffnet es."
+  ],
+  [
+   "Funktionieren die Backups des Panels weiter?",
+   "Ja. Sie bleiben unberührt, und du kannst beides nebeneinander benutzen."
+  ]
+ ],
+ "limits": [
+  "Es braucht die Erweiterung Node mit ihrem Programm auf jeder Node, die Backups machen soll.",
+  "Ohne die Schlüssel kann niemand die Backups öffnen, wenn das Panel verloren ist. Bewahre das Blatt mit den Schlüsseln woanders auf.",
+  "Ein Ordner auf der Node geht mit der Node verloren. Nimm für Wichtiges einen zweiten Speicher.",
+  "Wer in eine Node einbricht, kann die Backups anderer Nodes nicht lesen, sie aber auf einem gemeinsamen Speicher löschen.",
+  "Was ein Server aus seinen Backups auslässt, lässt sich nicht zurückholen.",
+  "Bei anderen Spielen als Minecraft trägst du die Befehle selbst ein, mit denen das Spiel vor einem Backup speichert."
+ ],
+ "short": "Verschlüsselte Backups, die nur speichern, was sich geändert hat, mit einzelnen Dateien zum Zurückholen, einem Plan und regelmäßigen Prüfungen.",
+ "features": {
+  "Make a backup now": [
+   "Jetzt ein Backup machen",
+   "Eine Notiz sagt später, warum es gemacht wurde. Bei Minecraft speichert das Spiel vorher und schreibt nicht, während die Dateien gelesen werden."
+  ],
+  "Plan backups and say what stays": [
+   "Backups planen und sagen, was bleibt",
+   "Wähle, wie oft, die Uhrzeit und die Zeitzone, wie viele Tage, Wochen und Monate bleiben und was ausgelassen wird. Die Seite sagt, welche Backups bleiben."
+  ],
+  "Look inside a backup": [
+   "In ein Backup hineinsehen",
+   "Öffne seine Ordner und hake an, was du brauchst. Auf dem Server ändert sich noch nichts."
+  ],
+  "Bring files back": [
+   "Dateien zurückholen",
+   "Neben die jetzigen Dateien, darüber oder nur dort, wo die jetzige Datei älter ist. Auf diesen Server oder einen anderen von dir."
+  ],
+  "Compare two backups": [
+   "Zwei Backups vergleichen",
+   "Sieh, was zwischen zwei Backups dazukam, geändert oder entfernt wurde."
+  ],
+  "Delete one": [
+   "Eines löschen",
+   "Vor dem Löschen wird gefragt. Ein gesperrtes Backup lässt sich nicht löschen."
+  ],
+  "See every server, as the owner of the panel": [
+   "Als Betreiber des Panels jeden Server sehen",
+   "In der Verwaltung: welche Server ein gutes Backup haben, welche einen Blick brauchen, und die Grenzen für jeden."
+  ],
+  "Add a storage": [
+   "Einen Speicher hinzufügen",
+   "Ein Ordner auf der Node, S3 oder SFTP. Vor dem Speichern wird er von den Nodes aus ausprobiert, danach werden seine Schlüssel einmal gezeigt."
+  ],
+  "Look after the storages": [
+   "Sich um die Speicher kümmern",
+   "Wie viel dort liegt, ein Test der Verbindung und eine Prüfung, ob die Backups lesbar sind."
+  ],
+  "Tell other games to save": [
+   "Anderen Spielen sagen, dass sie speichern sollen",
+   "Lege für Eggs außer Minecraft fest, was vor und nach einem Backup an die Konsole geht."
+  ]
+ }
+}

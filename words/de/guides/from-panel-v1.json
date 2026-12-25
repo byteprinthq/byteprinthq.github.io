@@ -1,0 +1,24 @@
+{
+ "name": "Umstieg von Panel v1",
+ "title": "Erweiterungen von Pterodactyl v1 auf v2 umziehen",
+ "description": "Erweiterungen von Pterodactyl v1 laufen nicht auf v2. Wie du eigene mit byp convert herüberholst, was es für dich ändert und was du noch von Hand machen musst.",
+ "line": "Was aus deinen Erweiterungen wird und wie eigene mitkommen",
+ "blocks": [
+  ["h", "Was sich mit v2 ändert"],
+  ["p", "Panel v2 lädt Erweiterungen anders als v1. Was auf v1 installiert war, läuft auf v2 nicht so, wie es ist. Es braucht eine Version für v2, oder es muss umgewandelt werden."],
+  ["h", "Wenn du ein Panel betreibst"],
+  ["steps", ["Schreib auf, welche Erweiterungen du auf v1 benutzt und wofür.", "Such jede davon in [allen Erweiterungen](/extensions), sortiert nach dem, was du tun willst.", "Stell ein Panel v2 neben das alte und probiere es dort aus. `byp lab` startet auf einer Maschine mit Docker ein Übungspanel.", "Zieh die Server um, wenn du dir sicher bist. Die Erweiterung [Importer](/extensions/importer) holt einen Server aus einem anderen Panel herüber, per SFTP, FTP, Archiv oder Git, mit einer Prüfung am Ende."]],
+  ["h", "Wenn du eine Erweiterung gemacht hast"],
+  ["p", "`byp convert` nimmt eine `.blueprint`-Datei oder den Ordner einer Erweiterung, schreibt einen neuen Ordner und lässt deinen in Ruhe."],
+  ["code", "byp convert my-extension.blueprint\ncd my-extension\nbyp dev"],
+  ["p", "Es stellt PHP auf die Namen um, die v2 benutzt, bringt viele Komponenten aus v1 zum Laufen, schlägt jede Klasse des Panels nach, die du benutzt, und listet auf, was für dich übrig bleibt."],
+  ["h", "Was für dich übrig bleibt"],
+  ["list", ["Installationsskripte laufen auf v2 nicht. Die [Rezepte](https://github.com/byteprinthq/byteprint/blob/main/docs/recipes.md) zeigen, wie du jede ihrer Aufgaben erledigst.", "Ganze Seiten des Adminbereichs von v1 und jQuery müssen neu geschrieben werden.", "CSS, das das ganze Panel umfärbt, wird in einer Erweiterung abgelehnt. Auf v2 ist das ein Theme.", "Es kann nicht wissen, ob alles noch tut, was du gemeint hast. Geh die Seiten einmal durch.", "Prüfe die Lizenz, bevor du eine umgewandelte Version der Erweiterung von jemand anderem weitergibst."]],
+  ["h", "Die ganze Liste"],
+  ["p", "Jede geänderte Adresse, Option und jeder geänderte Befehl steht in [Umstieg von Blueprint](https://github.com/byteprinthq/byteprint/blob/main/docs/from-blueprint.md)."]
+ ],
+ "qa": [
+  ["Kann ich meine v1-Erweiterungen ohne Änderungen auf v2 benutzen?", "Nein. Sie müssen umgewandelt oder ersetzt werden."],
+  ["Gehört Byteprint zu Blueprint?", "Nein. Es ist ein eigenes Projekt mit eigenem Code und hat nichts mit Blueprint oder Pterodactyl zu tun."]
+ ]
+}

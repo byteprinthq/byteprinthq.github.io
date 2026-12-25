@@ -1,0 +1,94 @@
+{
+ "title": "Pterodactyl Statusseite und Ankündigungen: News",
+ "description": "Ankündigungen und Statusseite für Pterodactyl v2: Melde Neuigkeiten, geplante Wartung und Störungen, und zeig Gästen, ob deine Nodes antworten.",
+ "line": "Ankündigungen, geplante Wartung und eine Statusseite für Gäste",
+ "problem": [
+  "Eine Node ist ausgefallen, und alle stellen dieselbe Frage: Ist sie weg, oder liegt es an mir? Die Arbeiten heute Abend hattest du geplant und irgendwo angekündigt, aber wer nur das Panel öffnet, hat es nie gesehen.",
+  "News setzt eine ruhige Zeile an den Rand des Panels, für alle oder nur für die Server, um die es geht. Du schreibst Hinweise, geplante Arbeiten, Störungen mit Updates oder gute Nachrichten. Gäste bekommen eine Statusseite, wenn du sie einschaltest, mit den letzten 90 Tagen jeder Node, die du auswählst."
+ ],
+ "qa": [
+  [
+   "Merkt es, wenn eine Node ausfällt?",
+   "Ja. Antwortet eine Node 5 Minuten lang nicht, schreibt es einen Entwurf oder veröffentlicht sofort eine Meldung, wenn du das willst. Ist die Node wieder da, beendet es die Meldung. Die Minuten kannst du ändern."
+  ],
+  [
+   "Kann ich Wartung im Voraus ankündigen?",
+   "Ja. Geplante Arbeiten haben Anfang und Ende, werden einige Stunden oder Tage vorher angekündigt und können sich täglich, wöchentlich oder monatlich wiederholen."
+  ],
+  [
+   "Können Leute ohne Konto die Statusseite sehen?",
+   "Ja, sobald du sie einschaltest. Sie liegt unter `/status` auf deinem Panel und zeigt nur die Nodes und Meldungen, die du dafür markiert hast. Es gibt auch einen Atom-Feed und JSON."
+  ],
+  [
+   "Kann es E-Mails verschicken?",
+   "Ja, bei Meldungen, für die du es einschaltest, an die Leute, die es betrifft, und so schnell, wie du es festlegst. Jeder kann diese E-Mails in seinem Konto abschalten."
+  ],
+  [
+   "Kann auch jemand anderes die Meldungen schreiben?",
+   "Ja. Du nennst Leute in den Einstellungen, und sie bekommen eine Seite zum Schreiben, ohne den restlichen Adminbereich. Sie schreiben für alle oder für Server, die ihnen gehören oder die sie mitbenutzen, und für deren Nodes und Eggs."
+  ]
+ ],
+ "limits": [
+  "Die Statusseite liegt auf dem Panel. Ist das Panel selbst weg, ist es auch die Seite.",
+  "„Hat geantwortet“ heißt, dass das Panel die Node erreicht hat. Über einen einzelnen Gameserver darauf sagt es nichts.",
+  "E-Mails gehen einmal pro Meldung hinaus, nicht für ihre Updates.",
+  "Wiederholungen gibt es täglich, wöchentlich oder monatlich. Einen „ersten Sonntag im Monat“ gibt es nicht.",
+  "Wer das Panel offen hat, sieht eine neue Meldung innerhalb von etwa zwei Minuten, nicht sofort.",
+  "Bei einer einzigen Node kann niemand sagen, ob die Node oder das Netz des Panels ausgefallen ist."
+ ],
+ "short": "Erzähle von Neuigkeiten, geplanten Arbeiten und Störungen dort, wo die Leute sowieso hinsehen, und zeig Gästen auf einer Statusseite, ob eine Node antwortet.",
+ "features": {
+  "Read what is going on": [
+   "Lesen, was los ist",
+   "Eine ruhige Zeile steht am Rand der Seite. Sie nimmt der Seite keinen Platz weg. Mehrere Meldungen falten sich zu einer Zeile mit Anzahl."
+  ],
+  "Open the line": [
+   "Die Zeile öffnen",
+   "Ein Klick öffnet die Meldungen ganz. Eine Meldung, die man schließen darf, hat einen Knopf, der sie für dich ausblendet."
+  ],
+  "Read it on the server it is about": [
+   "Sie auf dem betroffenen Server lesen",
+   "Auf einem Server bekommst du auch die Meldungen, die für diesen Server geschrieben sind."
+  ],
+  "Look back": [
+   "Zurückblättern",
+   "Unter News im Konto steht alles, was war. Dort kannst du die E-Mails abschalten."
+  ],
+  "Read it before signing in": [
+   "Vor dem Anmelden lesen",
+   "Eine Meldung, die für die Anmeldeseite markiert ist, sehen auch Gäste, mit einem Link zur Statusseite."
+  ],
+  "Look at the status page": [
+   "Die Statusseite ansehen",
+   "Gäste sehen, ob die ausgewählten Nodes antworten, die letzten 90 Tage, Störungen und geplante Arbeiten. Sie ist aus, bis der Betreiber sie einschaltet."
+  ],
+  "See all notes": [
+   "Alle Meldungen sehen",
+   "Entwürfe, was die Leute gerade sehen und was vorbei ist. Eine Meldung lässt sich für alle beenden."
+  ],
+  "Write a note": [
+   "Eine Meldung schreiben",
+   "Wähle die Art, schreib in sieben Sprachen und sieh daneben genau, was die Leute lesen werden."
+  ],
+  "Tell about a trouble": [
+   "Von einer Störung berichten",
+   "Eine Störung hat Updates, damit die Leute lesen, was seitdem passiert ist."
+  ],
+  "Add an update": [
+   "Ein Update hinzufügen",
+   "Sag, wie es steht, und schreib einen Satz dazu."
+  ],
+  "Set up the status page": [
+   "Die Statusseite einrichten",
+   "Wähle die Nodes, die Gäste sehen, und den Namen, den sie für jede lesen."
+  ],
+  "Change the settings": [
+   "Die Einstellungen ändern",
+   "Wo die Zeile steht, was passiert, wenn eine Node nicht mehr antwortet, wie schnell E-Mails hinausgehen und wer schreiben darf."
+  ],
+  "Let others write": [
+   "Andere schreiben lassen",
+   "Leute, die der Betreiber nennt, bekommen eine eigene Seite zum Schreiben von Neuigkeiten."
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "title": "MySQL and MariaDB database manager for Pterodactyl",
+ "description": "Database manager for Pterodactyl v2: look into MySQL and MariaDB tables, change rows, run SQL, import, export and copy databases inside the panel.",
+ "line": "Browse tables, run SQL, import and export in the panel",
+ "problem": [
+  "A plugin keeps its data in a database, and you need to correct one value for one player. The panel gives you an address and a password, but no way to look inside. So you set up another program for a single row.",
+  "Databases shows the tables in the panel. You search for a row, change it, see old and new side by side and can undo it for 15 seconds. You can also run your own SQL, import and export files, copy a database into another one of the same server or empty it."
+ ],
+ "qa": [
+  [
+   "Can I import an SQL file into my database?",
+   "Yes, `.sql` and `.sql.gz`, up to 512 MiB at first. Before it begins, the page says which tables the file replaces, deletes or adds to."
+  ],
+  [
+   "Do I still need phpMyAdmin?",
+   "Not for what this page does. If you run a phpMyAdmin of your own, you can set up a button that opens it with one press, and no password passes through the browser."
+  ],
+  [
+   "What protects me from a wrong statement?",
+   "Statements that change or delete something say what they will hit and wait for your yes. After changing a row there is an undo for 15 seconds, where it can be promised."
+  ],
+  [
+   "Which formats can I export?",
+   "`.sql` or `.csv`, the whole database or chosen tables, packed if you like. Views, triggers, procedures and functions come along."
+  ],
+  [
+   "Can my helpers see the database without changing it?",
+   "Yes. Subusers have six rights of their own, and seeing is separate from changing. Each also needs the right of the panel to list databases."
+  ]
+ ],
+ "limits": [
+  "It works with MySQL and MariaDB. Files of PostgreSQL and SQLite are not read.",
+  "The panel must be able to reach the database host, and the database must accept connections from the address of the panel.",
+  "Tables without a primary key can be read, but not changed row by row.",
+  "An import that stops half way leaves behind what came before the line it names.",
+  "While an export runs, the game may go on writing, so tables can differ by those moments.",
+  "Values longer than 1 MiB can be exported, but not edited in the page."
+ ]
+}

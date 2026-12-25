@@ -1,0 +1,27 @@
+{
+ "title": "Serveur 7 Days to Die sur Pterodactyl v2 : parties, joueurs",
+ "description": "Outils pour un serveur 7 Days to Die sur Pterodactyl v2 : voir, copier, activer et wiper les sauvegardes à la main ou selon un plan, exclure ou bannir des joueurs.",
+ "line": "Sauvegardes et joueurs d'un serveur 7 Days to Die",
+ "problem": [
+  "Dans 7 Days to Die, une sauvegarde est liée à un monde et à un nom, et les deux doivent être justes pour que le wipe touche le bon dossier.",
+  "Saves les trouve, montre laquelle est utilisée et met l'ancienne de côté au lieu de la supprimer. Players s'occupe des joueurs."
+ ],
+ "helps": {
+  "saves": "Chaque sauvegarde avec son monde et son nom, sa taille et sa date. Activer, copier, télécharger, et wiper à la main ou le jour de votre choix.",
+  "players": "Qui est en ligne, avec nom, identifiant et ping. Message, exclusion, bannissement temporaire, débannissement."
+ },
+ "qa": [
+  [
+   "Le serveur peut-il être wipé tout seul chaque mois ?",
+   "Oui. Un plan peut tourner chaque semaine, toutes les deux semaines ou chaque mois, par exemple le premier jeudi, avec des avertissements là où le jeu permet d'envoyer un message."
+  ],
+  [
+   "Puis-je récupérer une sauvegarde wipée ?",
+   "Oui. Elle attend sur la page et revient en un clic."
+  ]
+ ],
+ "limits": [
+  "Saves a été testé sur un vrai panel et un vrai nœud, avec des fichiers inventés aux emplacements documentés, pas avec un vrai serveur de ce jeu. Vérifiez votre liste de sauvegardes avant le premier wipe.",
+  "Players a été construit d'après des documentations et testé avec des serveurs simulés de ce jeu, pas avec un vrai. Quand une réponse ne ressemble pas à ce qui est documenté, la page affiche les lignes telles qu'elles sont arrivées."
+ ]
+}

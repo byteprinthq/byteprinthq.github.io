@@ -1,0 +1,30 @@
+{
+ "title": "Palworld-Server mit Pterodactyl v2: Einstellungen, Spielstände",
+ "description": "Werkzeuge für einen Palworld-Server auf Pterodactyl v2: PalWorldSettings.ini als Formular, Spielstände wechseln und kopieren, Wipes nach Plan, Spieler, Kick und Ban.",
+ "line": "PalWorldSettings.ini als Formular, Spielstände mit Rückweg",
+ "problem": [
+  "Palworld bewahrt seine Einstellungen in einer einzigen, sehr langen Zeile in `PalWorldSettings.ini` auf. Fehlt eine Klammer, startet der Server mit den Standardwerten.",
+  "Config zeigt diese Zeile als Formular mit verständlichen Namen. Saves kümmert sich um die Welten und Players um die Leute."
+ ],
+ "helps": {
+  "config": "`PalWorldSettings.ini` als Formular: Gruppen, verständliche Namen, der übliche Wert und die Datei, wie sie vor jedem Speichern war.",
+  "saves": "Spielstände ansehen, kopieren, wechseln, herunterladen und hochladen. Den ganzen Spielstand oder nur die Spieler wipen, von Hand oder nach Plan.",
+  "players": "Wer online ist, mit Name und ID. Nachricht senden, kicken, bannen und entbannen über die Konsole."
+ },
+ "qa": [
+  [
+   "Wie ändere ich die Palworld-Einstellungen auf Pterodactyl?",
+   "Installiere Config und öffne es auf dem Server. Du siehst jede Änderung vor dem Speichern, und ein Klick zeigt, was das Zurückgehen ändern würde."
+  ],
+  [
+   "Kann ich meinen Palworld-Spielstand auf den Server umziehen?",
+   "Ja. Saves nimmt eine `.zip` oder `.tar.gz` und prüft sie vor dem Entpacken."
+  ]
+ ],
+ "limits": [
+  "Manche Spiele lesen ihre Einstellungsdatei nur beim Start oder schreiben sie beim Stoppen. Die Seite sagt, wann ein Neustart nötig ist.",
+  "Wo Palworld seine Spielstände ablegt, stammt aus Anleitungen von Hostern.",
+  "Saves wurde auf einem echten Panel und einer echten Node mit erfundenen Dateien an den dokumentierten Stellen ausprobiert, nicht mit einem echten Server dieses Spiels. Sieh dir vor dem ersten Wipe die Liste deiner Spielstände an.",
+  "Players ist nach Dokumenten gebaut und mit nachgestellten Servern dieses Spiels ausprobiert, nicht mit einem echten. Sieht eine Antwort anders aus als dokumentiert, zeigt die Seite die Zeilen so, wie sie kamen."
+ ]
+}

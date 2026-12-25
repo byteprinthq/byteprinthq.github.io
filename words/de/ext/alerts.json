@@ -1,0 +1,66 @@
+{
+ "title": "Pterodactyl: Benachrichtigung bei Absturz und voller Festplatte",
+ "description": "Benachrichtigungen für Pterodactyl v2: Erfahre auf Zrzur, per E-Mail oder über deinen eigenen Webhook, wenn ein Gameserver abstürzt, offline bleibt oder vollläuft.",
+ "line": "Meldung bei Absturz, Ausfall und voller Platte, auch per E-Mail",
+ "problem": [
+  "Dein Gameserver stürzt nachts ab und niemand merkt es. Am Morgen sagen es dir die Spieler, oder sie sind schon woanders. Mit einer vollen Festplatte oder einem fehlgeschlagenen Backup ist es genauso: Du erfährst davon, wenn es zu spät ist.",
+  "Alerts bringt eine Seite auf jeden Server. Dort ist eine Benachrichtigung ein Satz, zum Beispiel: Wenn der Server abstürzt, sag dem Team Bescheid. Die Nachricht geht an einen Zrzur-Webhook, an deine E-Mail oder an eine eigene https-Adresse. Aus wiederholten Abstürzen wird eine Nachricht mit Anzahl, und in den Ruhezeiten wartet der Rest."
+ ],
+ "qa": [
+  [
+   "Wie bekomme ich eine Nachricht, wenn mein Server abstürzt?",
+   "Wähle ein Ziel und nimm das fertige Paket für Probleme, oder lege selbst eine Benachrichtigung an. Die Node meldet einen Absturz nicht, deshalb wird er aus dem Ablauf geschlossen. Das dauert zwei bis drei Minuten."
+  ],
+  [
+   "Was kann es mir noch melden?",
+   "Start, Stopp, längeren Ausfall und Rückkehr, Arbeitsspeicher, Festplatte oder Prozessor einige Minuten lang über einem Wert, dazu fertige oder fehlgeschlagene Installationen und Backups. Auch ausgewählte Einträge aus dem Aktivitätsprotokoll gehen, etwa ein neuer Helfer oder gelöschte Dateien."
+  ],
+  [
+   "Werde ich zugeschüttet, wenn ein Server immer wieder abstürzt?",
+   "Nein. Wiederholte Abstürze sind eine Nachricht mit Anzahl. Es gibt Ruhezeiten in deiner Zeitzone, eine Grenze pro Stunde und eine Pause, bevor sich eine Warnung wiederholt."
+  ],
+  [
+   "Kann ich Benachrichtigungen an meinen eigenen Webhook schicken?",
+   "Ja. Jede öffentliche https-Adresse bekommt einen POST mit JSON und einer Signatur, die du prüfen kannst. Kommt keine Antwort, wird es nach 1, 5, 15 und 60 Minuten noch einmal versucht. Bei den meisten 4xx-Antworten und bei Weiterleitungen gibt es keinen neuen Versuch."
+  ],
+  [
+   "Kann der Betreiber des Panels alle Server auf einmal im Blick haben?",
+   "Ja. Dieselbe Seite gibt es unter Admin, Alerts, für alle Server zusammen und für Nodes, die nicht antworten."
+  ]
+ ],
+ "limits": [
+  "Zrzur und die Webadresse wurden nur mit einem nachgestellten Empfänger ausprobiert, der so antwortet, wie es in der Dokumentation steht, nie mit den echten Diensten.",
+  "E-Mail wurde nur mit dem Mailer ausprobiert, der ins Protokoll schreibt.",
+  "Abstürze wurden mit einem nachgestellten Spiel auf einer echten Node ausprobiert, nicht mit einem echten Minecraft-Server.",
+  "Ein Spiel, das sich ohne ein Wort selbst beendet, sieht wie ein Absturz aus.",
+  "Was passiert ist, während eine Node oder das Panel länger als drei Minuten weg war, wird nicht erraten.",
+  "Aufgerufen werden nur https auf Port 443 und öffentliche Adressen, außer der Betreiber des Panels erlaubt weitere Ports."
+ ],
+ "short": "Erfahre sofort, wenn mit deinem Server etwas passiert: auf Zrzur, per E-Mail oder an einer eigenen Adresse.",
+ "features": {
+  "Take a ready set": [
+   "Ein fertiges Paket nehmen",
+   "Wähle das Ziel und klicke auf eines von vier Paketen."
+  ],
+  "Add a place": [
+   "Ein Ziel hinzufügen",
+   "Ein Zrzur-Webhook oder eine eigene Adresse, mit Sprache, Zeitzone und Ruhezeiten."
+  ],
+  "Make an alert": [
+   "Eine Benachrichtigung anlegen",
+   "Sie ist ein Satz: was passiert und wer davon erfahren soll."
+  ],
+  "See alerts and places": [
+   "Benachrichtigungen und Ziele sehen",
+   "Jede Benachrichtigung lässt sich ausschalten. Jedes Ziel lässt sich testen."
+  ],
+  "See what was sent": [
+   "Sehen, was verschickt wurde",
+   "Verschickte, wartende und fehlgeschlagene Nachrichten, mit dem Grund."
+  ],
+  "Watch the whole panel": [
+   "Das ganze Panel im Blick haben",
+   "Der Betreiber hat dieselbe Seite für alle Server zusammen und für die Nodes."
+  ]
+ }
+}

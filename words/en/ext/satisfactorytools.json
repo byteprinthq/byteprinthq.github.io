@@ -1,0 +1,39 @@
+{
+ "title": "Satisfactory server manager for Pterodactyl: saves",
+ "description": "Run a Satisfactory dedicated server from Pterodactyl v2: claim it, load and upload saves, change settings, restart, and keep copies of what is deleted.",
+ "line": "Satisfactory saves, settings and server state in the panel",
+ "problem": [
+  "To look after a Satisfactory dedicated server you start the game and open its Server Manager. When somebody deletes the wrong save there, or loads an old one over a long evening, you want a copy, and often there is none.",
+  "Tools for Satisfactory brings that work into the panel: claim the server, load and upload saves, change settings, restart. Before a load or a new game the running world is saved. Before a save is deleted or replaced, the panel fetches a copy that goes back with one press."
+ ],
+ "qa": [
+  [
+   "Can I claim a Satisfactory server without starting the game?",
+   "Yes. The page shows the certificate of the server and compares it with the line in the console. You trust it once, then give the server a name and passwords, or sign in."
+  ],
+  [
+   "Can I upload my own save?",
+   "Yes. Uploads go through the panel, so its PHP upload limit counts, which is 100 MB on the official image."
+  ],
+  [
+   "Can I get a deleted save back?",
+   "Yes, with one press, as long as the panel keeps the copy. At first it keeps up to 40 copies per server, 2000 MB in all, for 30 days."
+  ],
+  [
+   "Do the advanced game settings switch off achievements?",
+   "Yes, for good, because the world goes to creative mode. The panel says so before the first one, asks for a tick and saves the world first."
+  ],
+  [
+   "Is the admin password safe?",
+   "It is stored encrypted with the panel's key, never sent to a browser and never written into the activity log. Requests are tied to the certificate you trusted."
+  ]
+ ],
+ "limits": [
+  "It has not been tried with a real game server. Everything was run on a real panel and node against a pretended server that answers as the game's API document describes.",
+  "There is no player list, kick or ban. The game's API has none, only a count.",
+  "Mods are only listed. Install them with the game's mod manager over SFTP.",
+  "The admin password is changed in the game, not here.",
+  "The game port has to be reachable from the panel over TCP.",
+  "This is not an official tool. It has nothing to do with Coffee Stain Studios."
+ ]
+}

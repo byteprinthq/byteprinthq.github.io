@@ -1,0 +1,61 @@
+{
+ "short": "Les joueurs se connectent à survival.example.com au lieu d'une adresse avec un port. On choisit le nom, les enregistrements DNS se gèrent tout seuls.",
+ "title": "Sous-domaines pour serveurs de jeu Pterodactyl, avec SRV",
+ "description": "Sous-domaines pour Pterodactyl v2. Les joueurs utilisent survival.example.com au lieu d'une IP et d'un port. DNS par Cloudflare, Hetzner, OVHcloud, Porkbun et d'autres.",
+ "line": "Donner aux serveurs de jeu un nom au lieu d'une IP et d'un port",
+ "problem": [
+  "Les joueurs doivent retenir une adresse IP et un port, et quand le serveur déménage, l'adresse est fausse partout. Pour donner un nom à chaque serveur, vous ouvrez le fournisseur DNS et créez chaque enregistrement à la main.",
+  "Avec Subdomains, on tape un nom sur la page de son serveur, on voit tout de suite s'il est libre, et on le crée. Quand l'adresse principale du serveur change, le nom suit. Vous ajoutez vos domaines, dites qui a droit à des noms et les voyez tous dans une liste."
+ ],
+ "qa": [
+  [
+   "Quels fournisseurs DNS fonctionnent ?",
+   "Cloudflare, deSEC, Hetzner, DigitalOcean, Porkbun, OVHcloud (Europe) et PowerDNS. Vous pouvez ajouter autant de domaines que vous voulez, chacun chez son propre fournisseur."
+  ],
+  [
+   "Les joueurs doivent-ils encore taper le port ?",
+   "Pas pour Minecraft Java, TeamSpeak 3, Mumble, FiveM et RedM, Factorio et Vintage Story. Ils trouvent le port par un enregistrement SRV. Pour Minecraft Bedrock, Rust et tout le reste, on tape `name:port`, sauf si le serveur est sur le port habituel du jeu."
+  ],
+  [
+   "Est-ce que ça touche à mes autres enregistrements DNS ?",
+   "Non. L'extension note chaque enregistrement avant de le créer et ne modifie ni ne supprime jamais ceux que d'autres ont créés. Si quelque chose gêne, elle le dit et attend."
+  ],
+  [
+   "Puis-je empêcher des noms comme admin ou www ?",
+   "Oui. Les noms qui ont l'air officiels sont bloqués dès le départ, même des écritures comme `4dmin`. Vous pouvez ajouter des mots et votre propre règle."
+  ],
+  [
+   "Comment savoir si ma clé API a les bons droits ?",
+   "Avant tout enregistrement, un test trouve le domaine, le lit, crée un enregistrement et le retire. Quand un droit manque, il dit lequel."
+  ]
+ ],
+ "limits": [
+  "L'extension a été testée avec des copies des API des fournisseurs faites d'après leur documentation, pas avec les vraies. Testez votre clé et un nom avant d'en parler à vos utilisateurs.",
+  "Pour Porkbun, la documentation ne dit pas exactement comment s'écrit un enregistrement SRV.",
+  "Un nom ne cache pas l'adresse du serveur. Pour Cloudflare, les enregistrements sont créés en « DNS only », car son proxy ne transporte pas le trafic des jeux.",
+  "deSEC autorise peu de changements : environ 15 par minute et 300 par jour pour chaque domaine.",
+  "Retirer l'extension laisse les enregistrements DNS chez votre fournisseur. Cliquez d'abord sur « Retirer tous les enregistrements » s'ils doivent partir aussi."
+ ],
+ "features": {
+  "Add a domain, with the key tried first": [
+   "Ajouter un domaine, avec la clé testée d'abord",
+   "Le test trouve le domaine, le lit, crée un enregistrement et le retire. Quand un droit manque, il dit lequel."
+  ],
+  "Decide who gets names, and which": [
+   "Décider qui a des noms, et lesquels",
+   "Pour chaque domaine : qui peut l'utiliser, combien de noms a un serveur, quels noms sont bloqués, et où mènent les enregistrements."
+  ],
+  "Choose a name": [
+   "Choisir un nom",
+   "Tapez un nom et voyez tout de suite s'il est libre. La page dit s'il faut taper le port, et ensuite si le nom répond."
+  ],
+  "Remove a name": [
+   "Retirer un nom",
+   "Une question est posée avant le retrait."
+  ],
+  "See every name on your panel": [
+   "Voir tous les noms de votre panel",
+   "Tous les noms dans une liste avec recherche, et un bouton qui retire tous les enregistrements."
+  ]
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "title": "MySQL und MariaDB in Pterodactyl verwalten",
+ "description": "Datenbanken in Pterodactyl v2 verwalten: Tabellen von MySQL und MariaDB ansehen, Zeilen ändern, SQL ausführen, Datenbanken importieren, exportieren und kopieren.",
+ "line": "Tabellen ansehen, SQL ausführen, Import und Export im Panel",
+ "problem": [
+  "Ein Plugin legt seine Daten in einer Datenbank ab, und du musst bei einem Spieler einen Wert korrigieren. Das Panel gibt dir eine Adresse und ein Passwort, aber keinen Blick hinein. Also richtest du für eine einzige Zeile ein weiteres Programm ein.",
+  "Databases zeigt die Tabellen direkt im Panel. Du suchst eine Zeile, änderst sie, siehst alt und neu nebeneinander und kannst es 15 Sekunden lang rückgängig machen. Du kannst auch eigenes SQL ausführen, Dateien importieren und exportieren, eine Datenbank in eine andere desselben Servers kopieren oder sie leeren."
+ ],
+ "qa": [
+  [
+   "Kann ich eine SQL-Datei in meine Datenbank importieren?",
+   "Ja, `.sql` und `.sql.gz`, voreingestellt bis 512 MiB. Bevor es losgeht, sagt die Seite, welche Tabellen die Datei ersetzt, löscht oder ergänzt."
+  ],
+  [
+   "Brauche ich phpMyAdmin noch?",
+   "Nicht für das, was diese Seite kann. Hast du ein eigenes phpMyAdmin, kannst du einen Knopf einrichten, der es mit einem Klick öffnet, und dabei geht kein Passwort durch den Browser."
+  ],
+  [
+   "Was schützt mich vor einer falschen Anweisung?",
+   "Anweisungen, die etwas ändern oder löschen, sagen, was sie treffen, und warten auf dein Ja. Nach dem Ändern einer Zeile gibt es 15 Sekunden lang ein Rückgängig, wo es sich versprechen lässt."
+  ],
+  [
+   "In welche Formate kann ich exportieren?",
+   "`.sql` oder `.csv`, die ganze Datenbank oder ausgewählte Tabellen, auf Wunsch gepackt. Views, Trigger, Prozeduren und Funktionen kommen mit."
+  ],
+  [
+   "Können meine Helfer die Datenbank sehen, ohne sie zu ändern?",
+   "Ja. Für Subuser gibt es sechs eigene Rechte, und Sehen ist von Ändern getrennt. Jedes braucht zusätzlich das Recht des Panels, Datenbanken aufzulisten."
+  ]
+ ],
+ "limits": [
+  "Es funktioniert mit MySQL und MariaDB. Dateien von PostgreSQL und SQLite werden nicht gelesen.",
+  "Das Panel muss den Datenbank-Host erreichen können, und die Datenbank muss Verbindungen von der Adresse des Panels annehmen.",
+  "Tabellen ohne Primärschlüssel lassen sich lesen, aber nicht Zeile für Zeile ändern.",
+  "Bricht ein Import auf halbem Weg ab, bleibt stehen, was vor der genannten Zeile kam.",
+  "Während ein Export läuft, schreibt das Spiel vielleicht weiter, deshalb können Tabellen um diese Momente voneinander abweichen.",
+  "Werte über 1 MiB lassen sich exportieren, aber nicht auf der Seite bearbeiten."
+ ],
+ "short": "Arbeite im Panel mit den Datenbanken eines Servers: Tabellen ansehen, Zeilen ändern, SQL ausführen, importieren, exportieren und kopieren.",
+ "features": {
+  "Open the tools": [
+   "Die Werkzeuge öffnen",
+   "Die Seite Datenbanken eines Servers bekommt einen Knopf, der hierher führt."
+  ],
+  "Find and change rows": [
+   "Zeilen finden und ändern",
+   "Suche in einer Spalte oder in allen. Ein Klick öffnet eine Zeile zum Ändern oder Löschen."
+  ],
+  "See how a table is built": [
+   "Sehen, wie eine Tabelle aufgebaut ist",
+   ""
+  ],
+  "Run your own SQL": [
+   "Eigenes SQL ausführen",
+   "Eine Anweisung, die etwas löscht, sagt, was sie trifft, und wartet auf dein Ja."
+  ],
+  "Export and import": [
+   "Exportieren und importieren",
+   "Ein fertiger Export steht zum Herunterladen bereit. Vor einem Import sagt die Seite, welche Tabellen die Datei ersetzt."
+  ],
+  "Copy or empty a database": [
+   "Eine Datenbank kopieren oder leeren",
+   "Vor dem Leeren musst du den Namen der Datenbank eingeben."
+  ],
+  "Switch parts off for the panel": [
+   "Teile für das Panel ausschalten",
+   ""
+  ]
+ }
+}

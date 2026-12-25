@@ -1,0 +1,74 @@
+{
+ "title": "Cambiar la versión de Minecraft en Pterodactyl: Versions",
+ "description": "Cambia la versión de Minecraft en Pterodactyl v2. Pasa de Paper a Purpur, Folia, Fabric, Vanilla, Velocity y más, con copia de seguridad antes y vuelta atrás.",
+ "line": "Cambia el software y la versión de Minecraft, con vuelta atrás",
+ "problem": [
+  "Ha salido una versión nueva de Minecraft. A mano buscas el jar correcto, lo subes, cambias el arranque y la imagen de Java, y esperas que el mundo sobreviva. Si el servidor no arranca, intentas recordar qué había antes.",
+  "Versions lee del propio archivo del servidor qué está funcionando y te deja elegir software, versión y build. Un resumen dice qué Java necesita y qué pasa con los mundos, plugins y mods. El archivo nuevo se descarga y se comprueba mientras el servidor aún funciona, y el viejo se conserva."
+ ],
+ "qa": [
+  [
+   "¿Qué software de servidor puedo elegir?",
+   "Paper, Purpur, Folia, Vanilla, Fabric, Mohist, Velocity y Waterfall. Quilt, NeoForge y Forge funcionan a través de un egg con su instalador, si el dueño del panel ha permitido el paso a él."
+  ],
+  [
+   "¿Puedo volver a la versión anterior?",
+   "Sí. Los archivos viejos, el comando de inicio, la imagen y las variables se conservan hasta el siguiente cambio. Se guarda una vuelta atrás, no más."
+  ],
+  [
+   "¿Cambia también la versión de Java?",
+   "Sí, si hace falta. Cuando la imagen no tiene el Java necesario, el servidor recibe otra imagen de su egg."
+  ],
+  [
+   "¿Qué pasa si el cambio falla?",
+   "Si falla un paso, todo vuelve solo a como estaba. A un servidor que no se para en tres minutos no se le fuerza el cierre, y no se toca nada."
+  ],
+  [
+   "¿Acepta el EULA de Minecraft por mí?",
+   "No. Si un servidor no lo ha aceptado, Versions no lo arranca. Lo arrancas tú en la consola, donde el panel pregunta."
+  ]
+ ],
+ "limits": [
+  "Los mundos no vuelven a una versión anterior con el software, salvo cuando el mundo pasó a otra estructura y se conservó la vieja. Para los demás, restaura la copia de seguridad.",
+  "Bedrock y Geyser no están incluidos.",
+  "Quilt, NeoForge y Forge necesitan un egg con su instalador. El script de ese egg decide qué pasa con los demás archivos.",
+  "Los archivos viejos están en la carpeta `.versions` del servidor y cuentan en su espacio de disco.",
+  "La página no distingue Paper de Purpur cuando el archivo es anterior a Minecraft 1.18. Dice Paper.",
+  "Si las descargas remotas están desactivadas en un nodo, allí solo se puede traer Fabric."
+ ],
+ "short": "Cambia el software y la versión de un servidor de Minecraft en unos clics, y vuelve si sale mal.",
+ "features": {
+  "See what runs and choose other software": [
+   "Mira qué funciona y elige otro software",
+   "La página lee del archivo del servidor qué está funcionando. Elige el software, luego la versión y la build, y lee qué trae de nuevo."
+  ],
+  "Read the summary first": [
+   "Lee antes el resumen",
+   "Antes de que pase nada ves el Java que necesita y qué pasa con los mundos y complementos, y puedes pedir una copia de seguridad previa."
+  ],
+  "Watch the change": [
+   "Sigue el cambio",
+   "Se muestra cada paso. Puedes cerrar la página, el cambio sigue solo."
+  ],
+  "See how it ended": [
+   "Mira cómo terminó",
+   "Al acabar, la página dice qué hay puesto y ofrece la vuelta atrás."
+  ],
+  "Go back": [
+   "Vuelve atrás",
+   "Los archivos viejos se guardan hasta el siguiente cambio. Un resumen dice qué significa volver para los mundos y los archivos de configuración."
+  ],
+  "Read the history": [
+   "Lee el historial",
+   "Cada cambio aparece con su resultado, quién lo hizo y cuándo."
+  ],
+  "Settings for the owner": [
+   "Ajustes para el dueño",
+   "El dueño del panel elige el software que se puede escoger y cómo se llevan las listas."
+  ],
+  "Lists for one egg": [
+   "Listas para un egg",
+   "En la página de cada egg el dueño puede darle su propia lista de software y nombrar los eggs a los que otros servidores pueden pasar."
+  ]
+ }
+}

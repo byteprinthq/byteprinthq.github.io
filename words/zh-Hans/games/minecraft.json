@@ -1,0 +1,29 @@
+{
+ "title": "Pterodactyl 我的世界服务器：插件、版本、世界",
+ "description": "Pterodactyl v2（翼龙面板）的 Minecraft 开服工具：换版本，装插件、模组和整合包，管理世界和玩家，修改配置和 MOTD。",
+ "line": "版本、插件、世界和玩家，一个 jar 都不用上传",
+ "problem": [
+  "在 Pterodactyl 上开一台 Minecraft 服务器很快，活都在后面：换 Paper 版本、某个插件和新版本不兼容、世界要回到昨天、`server.properties` 里有一行没人记得是干什么的。",
+  "这些扩展每个负责其中一件事。只装你需要的，或者用 `byp kit minecraft` 全部装上。"
+ ],
+ "helps": {
+  "versions": "Paper、Purpur、Folia、Vanilla、Fabric、Mohist、Velocity 和 Waterfall。新文件在服务器还运行时就会检查好，点一下就能退回之前的版本。",
+  "market": "来自 Modrinth、Hangar、SpigotMC 和 CurseForge 的插件、模组、整合包、数据包和资源包。只显示适合你服务端和版本的内容。",
+  "worlds": "每个世界的大小、种子和版本。切换、新建、复制、上传，只重置下界或末地，还能在地图上清理没人去过的区域。",
+  "players": "谁在线、谁来过。白名单、管理员、封禁，还有玩家穿戴和携带的物品，服务器关着时也能看。",
+  "config": "用表单修改 `server.properties`、`bukkit.yml`、`spigot.yml`、Paper 的配置文件和 `velocity.toml`，名称易懂。",
+  "motd": "服务器关闭、启动或维护时，玩家在服务器列表里看到的文字。加入就能唤醒它。",
+  "network": "用一个 Velocity 或 BungeeCord 代理把几台服务器连在一起。共享密钥和每一行配置都会在两边填好。"
+ },
+ "qa": [
+  ["怎么在 Pterodactyl 上更换 Minecraft 版本？", "安装 Versions，打开服务器上的页面，选择服务端和版本，看完摘要后确认。世界和插件会保留。只要有一步失败，就会自动全部恢复。"],
+  ["怎么不上传文件就装插件？", "用 Market。它同时搜索 Modrinth、Hangar 和 SpigotMC，由节点来下载文件。更新和移除也在同一个页面。"],
+  ["能一次装好所有 Minecraft 扩展吗？", "能：`byp kit minecraft` 会一起安装 Versions、Market、Worlds、Players、Config 和 Server List。套装要么全部装好，要么一个都不装。"],
+  ["支持 Forge 和 NeoForge 吗？", "部分支持。Versions 会设好版本，再由 Egg 的安装脚本来完成，所以服务器需要带有那个安装程序的 Egg。"]
+ ],
+ "limits": [
+  "Market 里的 CurseForge 只用模拟的响应测试过，没有用真实的密钥。",
+  "Versions 从不替任何人同意 Mojang 的许可协议。你要在控制台里自己同意，面板会在那里问你。",
+  "代理后面的服务器不再向 Mojang 核实玩家身份。Network 会检查能不能绕过代理访问它；节点之间的防火墙由你负责。"
+ ]
+}

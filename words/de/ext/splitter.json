@@ -1,0 +1,66 @@
+{
+ "title": "Pterodactyl Server aufteilen: RAM, CPU und Festplatte",
+ "description": "Server aufteilen in Pterodactyl v2. Aus einem Server werden mehrere kleinere, die sich Arbeitsspeicher, Prozessor und Festplatte teilen, nie mehr als das Ganze.",
+ "line": "Einen Gameserver in mehrere teilen, mit gemeinsamen Ressourcen",
+ "problem": [
+  "Jemand hat einen Server mit 8 GB und hätte gern eine Lobby und einen Testserver daneben. Heute muss er dich fragen, und du legst jeden Server von Hand an und rechnest die Zahlen so aus, dass die Summe noch passt.",
+  "Splitter bringt eine Seite auf den Server, auf der sein Besitzer die kleineren anlegt, ohne dich zu fragen. Arbeitsspeicher, Prozessor und Festplatte werden mit Reglern verschoben, und was niemand nimmt, bleibt beim Hauptserver. Du legst fest, welche Server geteilt werden dürfen, in wie viele Teile und was darauf laufen darf."
+ ],
+ "qa": [
+  [
+   "Können Leute mehr Ressourcen bekommen, als sie bezahlt haben?",
+   "Nein. Zusammen haben die Server nie mehr, als das Ganze bekommen hat. Antwortet eine Node mitten in einer Änderung nicht mehr, haben sie für einen Moment zu wenig, nie zu viel."
+  ],
+  [
+   "Was passiert mit den Dateien, wenn ich einen Server teile?",
+   "Nichts wird verschoben. Ein neuer Teil beginnt leer, und der Hauptserver behält seine Dateien."
+  ],
+  [
+   "Funktioniert es mit WHMCS oder Paymenter?",
+   "Solche Programme kennen nur den Hauptserver, und was sie dort tun, meint das Ganze: Sperren, Größe ändern oder Löschen gilt auch für die Teile. Getestet wurde das mit den Anfragen, die so ein Programm schickt, nicht mit einem echten WHMCS oder Paymenter."
+  ],
+  [
+   "Kann auf einem Teil ein anderes Spiel laufen?",
+   "Wenn du es erlaubst. Voreingestellt läuft auf einem Teil dasselbe Egg wie auf seinem Hauptserver. Du kannst bestimmte Eggs oder alle freigeben."
+  ],
+  [
+   "Was passiert, wenn ein Teil gelöscht wird?",
+   "Sein Anteil geht an den Hauptserver zurück. Seine Dateien werden erst gelöscht, wenn man seinen Namen eintippt, und das Panel bietet vorher ein Backup an."
+  ]
+ ],
+ "limits": [
+  "Getestet wurde es an der eigenen API des Panels mit den Anfragen eines Abrechnungsprogramms, nicht mit einem echten WHMCS oder Paymenter.",
+  "Ein Teil lässt sich nicht noch einmal teilen.",
+  "Ein Programm erfährt erst beim Start, wie viel Arbeitsspeicher es hat. Die Seite sagt, welcher Server einen Neustart braucht.",
+  "Solange eine Node weg ist, lässt sich keine Festplatte verkleinern, weil niemand sagen kann, wie voll sie ist.",
+  "Ein Server, der gerade installiert, wiederhergestellt oder verschoben wird, lässt sich auf dieser Seite erst danach ändern.",
+  "Die Datenbank muss MySQL oder MariaDB sein."
+ ],
+ "short": "Man macht aus einem Server mehrere kleinere und teilt Arbeitsspeicher, Prozessor und Festplatte unter ihnen auf, nie mehr, als er bekommen hat.",
+ "features": {
+  "See what there is to share": [
+   "Sehen, was es zu teilen gibt",
+   "Ein ungeteilter Server zeigt, was er hat, und einen Knopf zum Anfangen."
+  ],
+  "Add a server": [
+   "Einen Server hinzufügen",
+   "Gib ihm einen Namen und seinen Anteil an Arbeitsspeicher, Prozessor und Festplatte. Er beginnt leer."
+  ],
+  "Delete a part": [
+   "Einen Teil löschen",
+   "Was der Teil hatte, geht an den Hauptserver zurück. Der Dialog bietet vorher ein Backup an und fragt nach dem Namen."
+  ],
+  "Look at a part": [
+   "Einen Teil ansehen",
+   "Ein Teil zeigt seinen eigenen Anteil und führt zum Hauptserver zurück."
+  ],
+  "Watch over all split servers": [
+   "Alle geteilten Server im Blick haben",
+   "Alle geteilten Server an einem Ort, mit einer Prüfung jeder Summe."
+  ],
+  "Set the rules": [
+   "Die Regeln festlegen",
+   "Welche Server geteilt werden dürfen, in wie viele Teile, wie klein ein Teil sein darf und was darauf laufen darf."
+  ]
+ }
+}

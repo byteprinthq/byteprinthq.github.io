@@ -1,0 +1,29 @@
+{
+ "title": "Terraria server on Pterodactyl v2: worlds, settings, TShock",
+ "description": "Tools for a Terraria server on Pterodactyl v2: switch and copy worlds, serverconfig.txt as a form, TShock players with kick and ban. Also for tModLoader worlds.",
+ "line": "Worlds, settings and TShock players in the panel",
+ "problem": [
+  "Switching the world of a Terraria server means editing `serverconfig.txt` and hoping the path is right.",
+  "Saves shows every world as a card and switches it for you, Config shows the settings as a form, and with TShock you see who is on."
+ ],
+ "helps": {
+  "saves": "The worlds of Terraria and tModLoader: switch, copy, rename, download, upload, wipe, with a way back.",
+  "config": "`serverconfig.txt` as a form with plain names.",
+  "players": "With TShock: who is on, message and kick. Ban and unban when its REST is switched on."
+ },
+ "qa": [
+  [
+   "Does it work without TShock?",
+   "Saves and Config do. The list of players needs TShock, because the commands of the plain server could not be confirmed."
+  ],
+  [
+   "Can I upload my own world?",
+   "Yes, as a world file, `.zip` or `.tar.gz`."
+  ]
+ ],
+ "limits": [
+  "A game may read its settings file only when it starts, or write it when it stops. The page says when a restart is needed.",
+  "Saves was tried on a real panel and node with made-up files in the documented places, not with a real server of this game. Look at your list of saves before the first wipe.",
+  "Players was built from documents and tried against pretended servers of this game, not against a real one. When an answer looks different from what is documented, the page shows the lines as they came."
+ ]
+}

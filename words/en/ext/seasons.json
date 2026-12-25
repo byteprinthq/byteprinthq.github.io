@@ -1,0 +1,39 @@
+{
+ "title": "Pterodactyl seasonal theme: Ramadan, Christmas, snow",
+ "description": "Seasonal decoration for Pterodactyl v2: Ramadan, Eid, Christmas, New Year and more. Thirty celebrations, the right days every year, and an off switch.",
+ "line": "Decorate the panel for Ramadan, Eid, Christmas and more",
+ "problem": [
+  "You would like lanterns on your panel in Ramadan or snow at Christmas. That means looking up the days every year, putting the decoration in by hand and remembering to take it out again. And some people do not want it at all.",
+  "Seasons has thirty celebrations, and you switch on the ones you want. Your panel works out their days for every year. Nothing that moves is drawn over words, fields or buttons. Whoever does not like it presses \"Without decoration\", and it is off on all their devices."
+ ],
+ "qa": [
+  [
+   "How does it know when Ramadan and Eid begin?",
+   "The panel works it out by the rule of the Umm al-Qura calendar of Mecca. In your country it may be a day earlier or later, so you can move the days by up to two."
+  ],
+  [
+   "Can people switch the decoration off?",
+   "Yes, everybody for themselves, with one press on the leaf in the bar or in the menu. The leaf stays, dimmed, and brings it back."
+  ],
+  [
+   "Does it make the panel slow?",
+   "When nothing is on, people load about 4 KB of code and a small stylesheet. The movement stops when the tab is hidden, the battery is low and not charging, or pages get slow."
+  ],
+  [
+   "Can I add my own celebration?",
+   "Yes, with its own days, movement, strength and a greeting in each language. You can also dress the panel right now, until a day you choose."
+  ],
+  [
+   "Does anything change right after I install it?",
+   "No. Nothing changes until you switch a plan on."
+  ]
+ ],
+ "limits": [
+  "The days of Ramadan and Eid depend on the moon being seen, so the calculated days can differ from those in your country.",
+  "Diwali and Holi may be off by a day, because regions differ.",
+  "National days show colours and nothing else, and not every country is in the list.",
+  "In a browser that does not allow drawing, the page stays plain.",
+  "In a theme with boxes of its own making, the snow may not find all of them.",
+  "It needs PHP 8.4."
+ ]
+}

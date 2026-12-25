@@ -1,0 +1,82 @@
+{
+ "title": "ARK-Server mit Pterodactyl verwalten: Mods, Raten, Wipes",
+ "description": "ARK-Server auf Pterodactyl v2 verwalten: Karte, Mods, Raten, Wochenend-Events, Spieler, Wipes und Cluster für ARK: Survival Evolved und Survival Ascended.",
+ "line": "Karten, Mods, Raten, Wipes und Cluster für ARK auf einer Seite",
+ "problem": [
+  "Du willst fürs Wochenende doppelte Raten. Also stoppst du den ARK-Server, bearbeitest `GameUserSettings.ini` und `Game.ini`, startest ihn wieder und machst am Sonntag alles rückwärts. Bearbeitest du die Dateien, während das Spiel läuft, überschreibt es deine Änderung beim Stoppen.",
+  "Tools for ARK zeigt jede Rate, die sich ändert, warnt die Spieler, speichert, stoppt den Server, schreibt die Dateien und startet wieder. Ein Event holt am Ende die alten Werte von selbst zurück. Um Karte, Mods, Spieler, Wipes und Cluster kümmerst du dich auf derselben Seite."
+ ],
+ "qa": [
+  [
+   "Funktioniert es mit ARK: Survival Ascended?",
+   "Es ist für Survival Evolved und Survival Ascended gemacht. Beide wurden nur mit einem nachgestellten Server ausprobiert, nicht mit dem echten Spiel."
+  ],
+  [
+   "Wie mache ich ein Wochenend-Event mit höheren Raten?",
+   "Nimm eine Vorlage oder gib deine Werte ein und wähle eine Dauer von 3 Stunden bis zu einer Woche. Am Ende kommen die alten Werte mit Warnungen und einem Neustart zurück. Ein Wert, den jemand zwischendurch geändert hat, bleibt."
+  ],
+  [
+   "Kann ich einen ARK-Wipe rückgängig machen?",
+   "Ja. Gewipte Dateien werden zur Seite gelegt und können zurückkommen. Voreingestellt bleiben die letzten drei Wipes 30 Tage lang, und sie zählen zum Speicherplatz."
+  ],
+  [
+   "Wie füge ich Mods hinzu?",
+   "Mit ihrer Nummer oder ihrer Adresse im Steam Workshop. Du kannst sie in die Ladereihenfolge bringen, entfernen und zu jeder eine Notiz schreiben. Eine Mod-Suche gibt es auf dieser Seite nicht."
+  ],
+  [
+   "Kann ich mehrere ARK-Server zu einem Cluster verbinden?",
+   "Ja. Sie bekommen eine gemeinsame ID und einen gemeinsamen Ordner, und jeder Server sagt, was noch fehlt. Ein Administrator muss den Servern einen Mount des Panels auf derselben Node geben."
+  ]
+ ],
+ "limits": [
+  "Mit einem echten Spielserver wurde es nicht ausprobiert. Alles lief gegen einen nachgestellten, auf einem echten Panel und einer echten Node.",
+  "Transfers zwischen den Servern eines Clusters wurden nicht mit einem echten Spiel ausprobiert.",
+  "Raten und Transferregeln werden nur geschrieben, solange der Server aus ist. Stoppt er nicht innerhalb von 10 Minuten, wird nichts geändert.",
+  "Aufgelistet werden nur Bans, die über diese Seite kamen, denn das Spiel führt seine eigene Liste.",
+  "Der Tag im Spiel wird nicht angezeigt: Kein dokumentierter Befehl verrät ihn.",
+  "Die Karte einer Mod braucht ihren genauen Namen, und mit einem falschen startet das Spiel nicht."
+ ],
+ "short": "Karte, Mods, Raten, Spieler, Wipes und Cluster für Server von ARK: Survival Evolved und Ascended.",
+ "features": {
+  "See how the server is doing": [
+   "Sehen, wie es dem Server geht",
+   "Die Übersicht zeigt Karte, Spieler, Mods, Cluster und ein laufendes Event, dazu die letzten Änderungen. Hier kannst du mit Warnungen neu starten, die Welt speichern und die Tageszeit setzen."
+  ],
+  "Change the map": [
+   "Die Karte wechseln",
+   "Die Karten deiner Edition stehen in einer Liste, die aktuelle ist markiert. Ein Kartenwechsel löscht nichts."
+  ],
+  "Keep the mod list": [
+   "Die Mod-Liste pflegen",
+   "Mods stehen in der Ladereihenfolge, jede mit deiner eigenen Notiz. Füge eine über ihre Nummer hinzu, verschiebe oder entferne sie."
+  ],
+  "Set the rates": [
+   "Die Raten einstellen",
+   "Nimm eine Vorlage oder gib Werte ein. Jetzt und neu stehen nebeneinander, bevor etwas geschrieben wird."
+  ],
+  "See every change before you apply it": [
+   "Jede Änderung sehen, bevor sie gilt",
+   "Der Dialog listet jeden Wert auf, der sich ändert. Mit einer Dauer wird daraus ein Event, und er sagt, wann die alten Werte zurückkommen. Die Spieler werden vorher im Spiel gewarnt."
+  ],
+  "Follow a running event": [
+   "Ein laufendes Event verfolgen",
+   "Solange besondere Raten laufen, sagt die Seite, wann sie enden. Du kannst das Event sofort beenden oder die Werte behalten."
+  ],
+  "Look after the players": [
+   "Sich um die Spieler kümmern",
+   "Sieh, wer online ist, kicke oder banne, und pflege die Whitelist und die Admins des Spiels."
+  ],
+  "Save and wipe": [
+   "Speichern und wipen",
+   "Die Welten und die Dateien der Spielstände stehen in einer Liste. Ein Wipe lässt sich über die Wege zurück rückgängig machen."
+  ],
+  "Know which files go": [
+   "Wissen, welche Dateien gehen",
+   "Vor einem Wipe siehst du, was geht und was bleibt. Die Dateien werden zur Seite gelegt, nicht gelöscht."
+  ],
+  "Link servers to a cluster": [
+   "Server zu einem Cluster verbinden",
+   "Jeder Server sagt, was für Transfers noch fehlt, und du bestimmst, was mitreisen darf."
+  ]
+ }
+}

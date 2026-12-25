@@ -1,0 +1,66 @@
+{
+ "title": "Dividir un servidor en Pterodactyl: memoria, CPU y disco",
+ "description": "Dividir servidores en Pterodactyl v2. La gente hace servidores más pequeños de uno y reparte su memoria, procesador y disco, nunca más de lo que tenía el total.",
+ "line": "Divide un servidor de juegos en varios y reparte sus recursos",
+ "problem": [
+  "Alguien tiene un servidor con 8 GB y quiere además un lobby y un servidor de pruebas. Hoy te lo tiene que pedir, y tú creas cada servidor a mano y haces las cuentas para que la suma siga cuadrando.",
+  "Splitter pone en el servidor una página donde su dueño crea los más pequeños sin pedírtelo. La memoria, el procesador y el disco se mueven con controles deslizantes, y lo que nadie toma se queda en el servidor principal. Tú decides qué servidores se pueden dividir, en cuántas partes y qué puede correr en ellas."
+ ],
+ "qa": [
+  [
+   "¿Puede la gente conseguir más recursos de los que pagó?",
+   "No. Los servidores juntos nunca tienen más de lo que recibió el total. Cuando un nodo deja de responder en mitad de un cambio, tienen por un momento de menos, nunca de más."
+  ],
+  [
+   "¿Qué pasa con los archivos cuando divido un servidor?",
+   "No se mueve nada. Una parte nueva empieza vacía y el servidor principal conserva sus archivos."
+  ],
+  [
+   "¿Funciona con WHMCS o Paymenter?",
+   "Esos programas solo conocen el servidor principal, y lo que hacen allí vale para el conjunto: suspender, cambiar el tamaño o borrar cuenta también para las partes. Se probó con las peticiones que envía un programa así, no con un WHMCS o Paymenter real."
+  ],
+  [
+   "¿Puede una parte tener otro juego?",
+   "Si lo permites. Al principio una parte usa el mismo egg que su servidor principal. Puedes abrir ciertos eggs o todos."
+  ],
+  [
+   "¿Qué pasa cuando se borra una parte?",
+   "Lo suyo vuelve al servidor principal. Sus archivos solo se borran después de escribir su nombre, y el panel ofrece antes una copia de seguridad."
+  ]
+ ],
+ "limits": [
+  "Se probó contra la API del propio panel con las peticiones de un programa de facturación, no con un WHMCS o Paymenter real.",
+  "Una parte no se puede volver a dividir.",
+  "Un programa solo se entera de cuánta memoria tiene cuando arranca. La página dice qué servidor necesita un reinicio.",
+  "Mientras un nodo está ausente no se puede reducir ningún disco, porque nadie puede saber cuánto está lleno.",
+  "Un servidor que se está instalando, restaurando o moviendo no se puede cambiar en esta página hasta que termine.",
+  "La base de datos tiene que ser MySQL o MariaDB."
+ ],
+ "short": "La gente hace servidores más pequeños de uno solo y reparte entre ellos su memoria, procesador y disco, nunca más de lo que recibió.",
+ "features": {
+  "See what there is to share": [
+   "Mira qué hay para repartir",
+   "Un servidor sin dividir muestra lo que tiene y un botón para empezar."
+  ],
+  "Add a server": [
+   "Añade un servidor",
+   "Dale un nombre y su parte de memoria, procesador y disco. Empieza vacío."
+  ],
+  "Delete a part": [
+   "Borra una parte",
+   "Lo que tenía la parte vuelve al servidor principal. La ventana ofrece antes una copia de seguridad y pide el nombre."
+  ],
+  "Look at a part": [
+   "Mira una parte",
+   "Una parte muestra lo suyo y lleva de vuelta al servidor principal."
+  ],
+  "Watch over all split servers": [
+   "Vigila todos los servidores divididos",
+   "Todos los servidores divididos en un sitio, con una comprobación de cada suma."
+  ],
+  "Set the rules": [
+   "Pon las reglas",
+   "Qué servidores se pueden dividir, en cuántas partes, lo pequeña que puede ser una parte y qué puede correr en ella."
+  ]
+ }
+}

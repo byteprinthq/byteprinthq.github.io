@@ -1,0 +1,7 @@
+cache/
+out/
+.venv/
+shots/
+__pycache__/
+out-moved/
+.test-*/

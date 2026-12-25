@@ -1,0 +1,118 @@
+{
+ "title": "Gestor de mundos de Minecraft para Pterodactyl: Worlds",
+ "description": "Gestor de mundos de Minecraft para Pterodactyl v2. Mira, cambia, crea, copia, descarga, sube y reinicia mundos en una página, y recupera lo que se borró.",
+ "line": "Sube, cambia, reinicia y descarga mundos de Minecraft",
+ "problem": [
+  "Quien quiere subir un mapa o reiniciar el End tiene que saber qué carpetas son del mundo, qué dice `server.properties` y dónde está el Nether. Una carpeta mal borrada, y las construcciones de todos desaparecen.",
+  "Worlds muestra cada mundo del servidor como una tarjeta con su tamaño, versión, semilla y modo de juego. Desde ahí cambias de mundo, creas, renombras, copias, subes y descargas, o reinicias solo una parte. Lo que se borra o reinicia espera en la página y vuelve con un clic."
+ ],
+ "qa": [
+  [
+   "¿Cómo subo un mundo a mi servidor?",
+   "Elige un `.zip` o `.tar.gz`, o un archivo comprimido que ya esté en el servidor. Se comprueba antes de descomprimirlo, y el mundo se encuentra en cualquier carpeta del archivo donde esté."
+  ],
+  [
+   "¿Puedo reiniciar solo el Nether o el End?",
+   "Sí, el Nether, el End con su dragón, o solo los jugadores. Lo que había se conserva."
+  ],
+  [
+   "¿Puedo recuperar un mundo borrado?",
+   "Sí, de entrada durante 14 días. El dueño del panel puede cambiarlo. Cuando está instalada la extensión Trash, los mundos borrados van allí."
+  ],
+  [
+   "¿Puede hacer más pequeño un mundo grande?",
+   "Sí. Dibuja un mapa a partir de los archivos de región, y tú limpias las regiones que nadie visitó. Ves en el mapa qué se iría antes de que pase nada."
+  ],
+  [
+   "¿Funciona con mundos de Bedrock?",
+   "Se muestran y se pueden descargar, nada más. Todo lo demás es para la edición Java."
+  ]
+ ],
+ "limits": [
+  "Nunca se probó con un servidor de Minecraft real ni con mundos creados por el juego real, solo con mundos hechos por nuestro propio programa y un servidor simulado. Haz una copia de seguridad antes de usarlo con un mundo que importa.",
+  "La estructura de Minecraft 26.1 y posteriores está hecha a partir de descripciones públicas.",
+  "Los plugins que llevan varios mundos, como Multiverse, tienen sus propias listas. Renombrar, borrar y reiniciar no las cambian.",
+  "Con plugins o mods en el servidor, tiene que estar apagado para renombrar, copiar, descargar, limpiar, reiniciar, borrar y recuperar.",
+  "La imagen del mapa funciona con chunks de 1.18 y posteriores, y no en el Nether.",
+  "Lo que se conserva está en la carpeta `.worlds` del servidor y ocupa su espacio."
+ ],
+ "short": "Mira, cambia, crea, copia, descarga, sube y limpia los mundos de un servidor de Minecraft, con vuelta atrás.",
+ "features": {
+  "See every world of a server": [
+   "Mira todos los mundos de un servidor",
+   "Cada mundo es una tarjeta con su tamaño, cómo se reparte entre las dimensiones, la versión, la última vez que se jugó, el modo de juego, la dificultad y la semilla. El que está en uso está marcado."
+  ],
+  "Make a new world": [
+   "Crea un mundo nuevo",
+   "Elige nombre, semilla, tipo de mundo, modo de juego y dificultad. El servidor lo usa desde entonces y el viejo se queda."
+  ],
+  "Upload a world": [
+   "Sube un mundo",
+   "Elige un `.zip` o `.tar.gz`, o un archivo comprimido que ya esté en el servidor. Se comprueba antes de descomprimirlo."
+  ],
+  "Switch to another world": [
+   "Cambia a otro mundo",
+   "La ventana dice qué puede salir mal, por ejemplo con un mundo más antiguo, y ofrece antes una copia."
+  ],
+  "Do more with a world": [
+   "Haz más con un mundo",
+   "El menú de una tarjeta tiene renombrar, copiar, descargar, reiniciar y borrar."
+  ],
+  "Rename a world": [
+   "Renombra un mundo",
+   "Todas sus dimensiones reciben el nombre nuevo."
+  ],
+  "Copy a world": [
+   "Copia un mundo",
+   "La ventana dice cuánto ocupa el mundo antes de que lo copies."
+  ],
+  "Download a world": [
+   "Descarga un mundo",
+   "El mundo se empaqueta en un archivo comprimido que espera 24 horas."
+  ],
+  "Delete a world": [
+   "Borra un mundo",
+   "Cuando está instalada la extensión Trash, el mundo va allí."
+  ],
+  "Reset the Nether, the End or the players": [
+   "Reinicia el Nether, el End o los jugadores",
+   "Solo esa parte empieza de nuevo. Lo que había se conserva."
+  ],
+  "Change the settings of a world": [
+   "Cambia los ajustes de un mundo",
+   "Dificultad, modo de juego, hora, tiempo, punto de aparición y las reglas del juego. Con el servidor en marcha se envían como comandos."
+  ],
+  "Read the map": [
+   "Lee el mapa",
+   "El mapa se dibuja a partir de los archivos de región. Sigue cuando sales de la página y se puede cancelar."
+  ],
+  "See the world from above": [
+   "Mira el mundo desde arriba",
+   "Mira el overworld, el Nether o el End, y amplía la imagen."
+  ],
+  "Clear regions nobody visited": [
+   "Limpia regiones que nadie visitó",
+   "Elige un límite y mira en el mapa qué se iría."
+  ],
+  "Confirm before anything happens": [
+   "Confirma antes de que pase nada",
+   "Ves cuántas regiones son y cuánto espacio."
+  ],
+  "Bring something back": [
+   "Recupera algo",
+   "Lo que se reinició, limpió, borró o cambió espera en la página hasta que se borra para siempre."
+  ],
+  "Choose what to bring back": [
+   "Elige qué recuperar",
+   "Lo que hay ahora se conserva a cambio."
+  ],
+  "See what was done": [
+   "Mira qué se hizo",
+   "Cada cambio, con quién lo hizo y cuándo."
+  ],
+  "Set the limits for your panel": [
+   "Pon los límites de tu panel",
+   "En Admin, Extensiones, Worlds: tamaños de archivos comprimidos, cuánto tiempo se guardan las cosas y el mapa."
+  ]
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "short": "Voir, activer, créer, copier, télécharger, envoyer et nettoyer les mondes d'un serveur Minecraft, avec retour en arrière.",
+ "title": "Gérer les mondes Minecraft sur Pterodactyl : Worlds",
+ "description": "Gestion des mondes Minecraft pour Pterodactyl v2. Voir, activer, créer, copier, télécharger, envoyer et réinitialiser des mondes, et récupérer ce qui a été supprimé.",
+ "line": "Envoyer, activer, réinitialiser, télécharger des mondes Minecraft",
+ "problem": [
+  "Pour envoyer une carte ou réinitialiser l'End, il faut savoir quels dossiers font partie du monde, ce qui est écrit dans `server.properties` et où se trouve le Nether. Un mauvais dossier supprimé, et les constructions de tout le monde ont disparu.",
+  "Worlds montre chaque monde du serveur sous forme de carte avec sa taille, sa version, sa seed et son mode de jeu. De là, vous activez, créez, renommez, copiez, envoyez et téléchargez, ou réinitialisez une seule partie. Ce qui est supprimé ou réinitialisé attend sur la page et revient en un clic."
+ ],
+ "qa": [
+  [
+   "Comment envoyer un monde sur mon serveur ?",
+   "Choisissez un `.zip` ou un `.tar.gz`, ou une archive déjà présente sur le serveur. Elle est vérifiée avant d'être décompressée, et le monde est trouvé quel que soit son dossier dans l'archive."
+  ],
+  [
+   "Puis-je réinitialiser seulement le Nether ou l'End ?",
+   "Oui, le Nether, l'End avec son dragon, ou seulement les joueurs. Ce qui était là est gardé."
+  ],
+  [
+   "Puis-je récupérer un monde supprimé ?",
+   "Oui, pendant 14 jours au départ. Le propriétaire du panel peut changer cette durée. Quand l'extension Trash est installée, les mondes supprimés y vont à la place."
+  ],
+  [
+   "Peut-on réduire la taille d'un grand monde ?",
+   "Oui. L'extension dessine une carte à partir des fichiers de région, et vous nettoyez les régions que personne n'a visitées. Vous voyez sur la carte ce qui partirait avant que quoi que ce soit arrive."
+  ],
+  [
+   "Est-ce que ça marche avec des mondes Bedrock ?",
+   "Ils sont affichés et peuvent être téléchargés, rien d'autre. Tout le reste est pour l'édition Java."
+  ]
+ ],
+ "limits": [
+  "L'extension n'a jamais été testée avec un vrai serveur Minecraft ni avec des mondes créés par le vrai jeu, seulement avec des mondes de notre propre générateur et un serveur simulé. Faites une sauvegarde avant de l'utiliser sur un monde qui compte.",
+  "L'organisation des fichiers de Minecraft 26.1 et des versions suivantes est construite d'après des descriptions publiques.",
+  "Les plugins qui gèrent plusieurs mondes, comme Multiverse, tiennent leurs propres listes. Renommer, supprimer et réinitialiser ne les changent pas.",
+  "Avec des plugins ou des mods, le serveur doit être éteint pour renommer, copier, télécharger, nettoyer, réinitialiser, supprimer et restaurer.",
+  "L'image de la carte fonctionne pour les chunks de 1.18 et après, et pas dans le Nether.",
+  "Ce qui est gardé se trouve dans le dossier `.worlds` du serveur et prend sur son espace."
+ ],
+ "features": {
+  "See every world of a server": [
+   "Voir tous les mondes d'un serveur",
+   "Chaque monde est une carte avec sa taille, sa répartition entre les dimensions, sa version, la dernière partie, le mode de jeu, la difficulté et la seed. Celui qui est utilisé est marqué."
+  ],
+  "Make a new world": [
+   "Créer un nouveau monde",
+   "Choisissez un nom, une seed, un type de monde, un mode de jeu et une difficulté. Le serveur l'utilise à partir de là et l'ancien reste."
+  ],
+  "Upload a world": [
+   "Envoyer un monde",
+   "Choisissez un `.zip` ou un `.tar.gz`, ou une archive déjà présente sur le serveur. Elle est vérifiée avant d'être décompressée."
+  ],
+  "Switch to another world": [
+   "Passer à un autre monde",
+   "La fenêtre dit ce qui peut mal se passer, par exemple un monde plus ancien, et propose d'abord une copie."
+  ],
+  "Do more with a world": [
+   "Faire plus avec un monde",
+   "Le menu d'une carte permet de renommer, copier, télécharger, réinitialiser et supprimer."
+  ],
+  "Rename a world": [
+   "Renommer un monde",
+   "Toutes ses dimensions reçoivent le nouveau nom."
+  ],
+  "Copy a world": [
+   "Copier un monde",
+   "La fenêtre dit quelle taille fait le monde avant que vous le copiiez."
+  ],
+  "Download a world": [
+   "Télécharger un monde",
+   "Le monde est réuni dans une archive qui attend 24 heures."
+  ],
+  "Delete a world": [
+   "Supprimer un monde",
+   "Quand l'extension Trash est installée, le monde y va."
+  ],
+  "Reset the Nether, the End or the players": [
+   "Réinitialiser le Nether, l'End ou les joueurs",
+   "Seule cette partie repart de zéro. Ce qui était là est gardé."
+  ],
+  "Change the settings of a world": [
+   "Changer les réglages d'un monde",
+   "Difficulté, mode de jeu, heure, météo, point d'apparition et règles du jeu. Quand le serveur tourne, ils sont envoyés sous forme de commandes."
+  ],
+  "Read the map": [
+   "Lire la carte",
+   "La carte est dessinée à partir des fichiers de région. Le dessin continue quand vous quittez la page et peut être annulé."
+  ],
+  "See the world from above": [
+   "Voir le monde d'en haut",
+   "Regardez la surface, le Nether ou l'End, et agrandissez l'image."
+  ],
+  "Clear regions nobody visited": [
+   "Nettoyer les régions que personne n'a visitées",
+   "Choisissez une limite et voyez sur la carte ce qui partirait."
+  ],
+  "Confirm before anything happens": [
+   "Confirmer avant que quoi que ce soit arrive",
+   "Vous voyez combien de régions et combien de place."
+  ],
+  "Bring something back": [
+   "Récupérer quelque chose",
+   "Ce qui a été réinitialisé, nettoyé, supprimé ou modifié attend sur la page jusqu'à sa suppression définitive."
+  ],
+  "Choose what to bring back": [
+   "Choisir ce qu'il faut récupérer",
+   "Ce qui est là maintenant est gardé en échange."
+  ],
+  "See what was done": [
+   "Voir ce qui a été fait",
+   "Chaque changement avec qui l'a fait et quand."
+  ],
+  "Set the limits for your panel": [
+   "Fixer les limites pour votre panel",
+   "Sous Admin, Extensions, Worlds : la taille des archives, la durée de conservation et la carte."
+  ]
+ }
+}

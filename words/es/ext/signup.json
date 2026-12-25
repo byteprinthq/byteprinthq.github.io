@@ -1,0 +1,93 @@
+{
+ "title": "Página de registro con invitaciones para Pterodactyl: Sign-up",
+ "description": "Registro para Pterodactyl v2. La gente crea su propia cuenta: libremente, con invitación, desde ciertos dominios de correo o después de que aceptes su solicitud.",
+ "line": "Registro de usuarios con invitaciones, aprobación y correo",
+ "problem": [
+  "Cada persona nueva en tu panel es trabajo para ti: alguien escribe, abres la administración, escribes un nombre y una dirección y devuelves los datos. Con una clase o una comunidad se te va una tarde entera.",
+  "Sign-up pone un enlace en la página de inicio de sesión. La gente rellena un formulario y confirma su dirección de correo, y solo entonces hay una cuenta. Tú decides quién puede unirse, haces hasta diez preguntas propias y dices sí o no a cada solicitud."
+ ],
+ "qa": [
+  [
+   "¿Puedo aprobar yo cada cuenta nueva?",
+   "Sí, así empieza. Ves las respuestas de cada persona y la dejas entrar o la rechazas, con un motivo si quieres. En los dos casos recibe un correo."
+  ],
+  [
+   "¿Puedo limitar el registro a invitaciones o al dominio de una escuela?",
+   "Sí. Puedes crear códigos y enlaces de invitación con un número de usos y un último día, o permitir solo ciertos dominios de correo. Una invitación funciona con todas las opciones menos «Nadie»."
+  ],
+  [
+   "¿Recibe un usuario nuevo un servidor enseguida?",
+   "Solo si lo activas. Entonces el primer servidor se crea con un egg que tú eliges, con tu memoria, disco y CPU, uno por persona y con un límite para todos juntos."
+  ],
+  [
+   "¿Cómo deja fuera a los robots y las direcciones desechables?",
+   "Limita los registros por conexión y bloquea una lista de dominios de correo desechables que puedes cambiar. Se pueden añadir Cloudflare Turnstile o hCaptcha con tus propias claves."
+  ],
+  [
+   "¿Puede alguien hacerse administrador con el formulario?",
+   "No. El formulario nunca puede poner nada más que los campos que ve la gente."
+  ]
+ ],
+ "limits": [
+  "El panel tiene que enviar correo y su proceso de colas (queue worker) tiene que estar funcionando, o nadie recibe un enlace. En ese caso puedes dejar entrar tú a la gente.",
+  "El formulario dice cuándo un nombre de usuario está ocupado, así que se pueden averiguar nombres probando, dentro de los límites.",
+  "Un egg que necesita un valor sin uno predeterminado no sirve para el primer servidor. La página te lo dice.",
+  "Detrás de un proxy el panel tiene que conocerlo (`TRUSTED_PROXIES`), o todos cuentan como una sola conexión.",
+  "Quítala mientras está activada. Si la desactivas antes, sus dos tablas se quedan."
+ ],
+ "short": "La gente crea su propia cuenta: libremente, con una invitación, desde ciertos dominios de correo o después de que un administrador acepte.",
+ "features": {
+  "Start from the sign-in page": [
+   "Empieza en la página de inicio de sesión",
+   "Un enlace debajo del formulario lleva al formulario de registro."
+  ],
+  "Fill in the form": [
+   "Rellena el formulario",
+   "El formulario está en el mismo sitio y con el mismo aspecto que el de inicio de sesión, con tus propias preguntas."
+  ],
+  "Join with an invite": [
+   "Únete con una invitación",
+   "El enlace de una invitación pone el código solo."
+  ],
+  "Answer requests": [
+   "Responde a las solicitudes",
+   "Cada solicitud muestra las respuestas. Deja entrar a la persona o recházala."
+  ],
+  "Refuse with a reason": [
+   "Rechaza con un motivo",
+   ""
+  ],
+  "Let in somebody who did not confirm": [
+   "Deja entrar a quien no confirmó",
+   "En «Sin confirmar» puedes dejar entrar tú a una persona."
+  ],
+  "See the invites": [
+   "Mira las invitaciones",
+   "Cada una muestra cuántas veces se usó y hasta cuándo funciona."
+  ],
+  "Make an invite": [
+   "Crea una invitación",
+   ""
+  ],
+  "Say who may join": [
+   "Di quién puede unirse",
+   "Cinco opciones, de nadie a todos."
+  ],
+  "Ask your own questions": [
+   "Haz tus propias preguntas",
+   "Una línea de texto, una elección o una casilla para aceptar."
+  ],
+  "Choose what happens after joining": [
+   "Elige qué pasa después de unirse",
+   "Un texto de bienvenida, y un primer servidor si lo activas."
+  ],
+  "Set the protection": [
+   "Pon la protección",
+   ""
+  ],
+  "Greet the new person": [
+   "Saluda a la persona nueva",
+   "El texto de bienvenida está encima de los servidores hasta que se cierra."
+  ]
+ }
+}

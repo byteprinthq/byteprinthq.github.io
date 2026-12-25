@@ -1,0 +1,118 @@
+{
+ "title": "Minecraft-Welten in Pterodactyl verwalten: Worlds",
+ "description": "Minecraft-Welten in Pterodactyl v2 verwalten. Welten auf einer Seite ansehen, wechseln, erstellen, kopieren, hochladen, zurücksetzen und Gelöschtes zurückholen.",
+ "line": "Minecraft-Welten hoch- und herunterladen, wechseln, zurücksetzen",
+ "problem": [
+  "Wer eine Map hochladen oder das Ende zurücksetzen will, muss wissen, welche Ordner zur Welt gehören, was in `server.properties` steht und wo der Nether liegt. Ein falscher Ordner gelöscht, und die Bauten von allen sind weg.",
+  "Worlds zeigt jede Welt des Servers als Karte mit Größe, Version, Seed und Spielmodus. Von dort aus kannst du sie wechseln, erstellen, umbenennen, kopieren, hochladen und herunterladen oder nur einen Teil zurücksetzen. Was gelöscht oder zurückgesetzt wurde, wartet auf der Seite und kommt mit einem Klick zurück."
+ ],
+ "qa": [
+  [
+   "Wie lade ich eine Welt auf meinen Server?",
+   "Wähle eine `.zip` oder `.tar.gz` oder ein Archiv, das schon auf dem Server liegt. Es wird vor dem Entpacken geprüft, und die Welt wird gefunden, egal in welchem Ordner des Archivs sie liegt."
+  ],
+  [
+   "Kann ich nur den Nether oder das Ende zurücksetzen?",
+   "Ja, den Nether, das Ende mit seinem Drachen oder nur die Spieler. Was vorher da war, wird aufgehoben."
+  ],
+  [
+   "Kann ich eine gelöschte Welt zurückholen?",
+   "Ja, voreingestellt 14 Tage lang. Der Betreiber des Panels kann das ändern. Ist die Erweiterung Trash installiert, kommen gelöschte Welten stattdessen dorthin."
+  ],
+  [
+   "Kann es eine große Welt kleiner machen?",
+   "Ja. Es zeichnet eine Karte aus den Region-Dateien, und du räumst Regionen weg, in denen niemand war. Auf der Karte siehst du, was ginge, bevor etwas passiert."
+  ],
+  [
+   "Funktioniert es mit Bedrock-Welten?",
+   "Sie werden angezeigt und lassen sich herunterladen, sonst nichts. Alles andere ist für die Java Edition."
+  ]
+ ],
+ "limits": [
+  "Es wurde nie mit einem echten Minecraft-Server oder mit Welten aus dem echten Spiel ausprobiert, nur mit Welten aus unserem eigenen Programm und einem nachgestellten Server. Mach ein Backup, bevor du es an einer Welt benutzt, die dir wichtig ist.",
+  "Der Aufbau von Minecraft 26.1 und neuer ist nach öffentlichen Beschreibungen nachgebaut.",
+  "Plugins, die mehrere Welten verwalten, etwa Multiverse, führen eigene Listen. Umbenennen, Löschen und Zurücksetzen ändern die nicht.",
+  "Mit Plugins oder Mods auf dem Server muss er zum Umbenennen, Kopieren, Herunterladen, Aufräumen, Zurücksetzen, Löschen und Zurückholen aus sein.",
+  "Das Kartenbild funktioniert für Chunks ab 1.18 und nicht im Nether.",
+  "Was aufgehoben wird, liegt im Ordner `.worlds` des Servers und nimmt seinen Platz."
+ ],
+ "short": "Die Welten eines Minecraft-Servers ansehen, wechseln, erstellen, kopieren, herunterladen, hochladen und aufräumen, mit einem Weg zurück.",
+ "features": {
+  "See every world of a server": [
+   "Jede Welt eines Servers sehen",
+   "Jede Welt ist eine Karte mit Größe, Verteilung auf die Dimensionen, Version, letzter Spielzeit, Spielmodus, Schwierigkeit und Seed. Die aktuelle ist markiert."
+  ],
+  "Make a new world": [
+   "Eine neue Welt erstellen",
+   "Wähle Name, Seed, Art der Welt, Spielmodus und Schwierigkeit. Der Server benutzt sie ab dann, und die alte bleibt."
+  ],
+  "Upload a world": [
+   "Eine Welt hochladen",
+   "Wähle eine `.zip` oder `.tar.gz` oder ein Archiv, das schon auf dem Server liegt. Es wird vor dem Entpacken geprüft."
+  ],
+  "Switch to another world": [
+   "Zu einer anderen Welt wechseln",
+   "Der Dialog sagt, was schiefgehen kann, zum Beispiel bei einer älteren Welt, und bietet vorher eine Kopie an."
+  ],
+  "Do more with a world": [
+   "Mehr mit einer Welt tun",
+   "Im Menü einer Karte stehen Umbenennen, Kopieren, Herunterladen, Zurücksetzen und Löschen."
+  ],
+  "Rename a world": [
+   "Eine Welt umbenennen",
+   "Alle ihre Dimensionen bekommen den neuen Namen."
+  ],
+  "Copy a world": [
+   "Eine Welt kopieren",
+   "Der Dialog sagt, wie groß die Welt ist, bevor du sie kopierst."
+  ],
+  "Download a world": [
+   "Eine Welt herunterladen",
+   "Die Welt wird in ein Archiv gepackt, das 24 Stunden lang wartet."
+  ],
+  "Delete a world": [
+   "Eine Welt löschen",
+   "Ist die Erweiterung Trash installiert, kommt die Welt dorthin."
+  ],
+  "Reset the Nether, the End or the players": [
+   "Den Nether, das Ende oder die Spieler zurücksetzen",
+   "Nur dieser Teil beginnt neu. Was vorher da war, wird aufgehoben."
+  ],
+  "Change the settings of a world": [
+   "Die Einstellungen einer Welt ändern",
+   "Schwierigkeit, Spielmodus, Zeit, Wetter, Spawn und die Spielregeln. Läuft der Server, werden sie als Befehle gesendet."
+  ],
+  "Read the map": [
+   "Die Karte lesen",
+   "Die Karte wird aus den Region-Dateien gezeichnet. Das läuft weiter, wenn du die Seite verlässt, und lässt sich abbrechen."
+  ],
+  "See the world from above": [
+   "Die Welt von oben sehen",
+   "Sieh dir die Oberwelt, den Nether oder das Ende an und vergrößere das Bild."
+  ],
+  "Clear regions nobody visited": [
+   "Regionen aufräumen, in denen niemand war",
+   "Wähle eine Grenze und sieh auf der Karte, was ginge."
+  ],
+  "Confirm before anything happens": [
+   "Bestätigen, bevor etwas passiert",
+   "Du siehst, wie viele Regionen und wie viel Platz."
+  ],
+  "Bring something back": [
+   "Etwas zurückholen",
+   "Was zurückgesetzt, aufgeräumt, gelöscht oder geändert wurde, wartet auf der Seite, bis es endgültig gelöscht wird."
+  ],
+  "Choose what to bring back": [
+   "Wählen, was zurückkommt",
+   "Was jetzt da ist, wird im Tausch aufgehoben."
+  ],
+  "See what was done": [
+   "Sehen, was gemacht wurde",
+   "Jede Änderung, mit wer und wann."
+  ],
+  "Set the limits for your panel": [
+   "Die Grenzen für dein Panel festlegen",
+   "Unter Admin, Extensions, Worlds: Größe der Archive, wie lange etwas aufgehoben wird und die Karte."
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "title": "FiveM and RedM server manager for Pterodactyl",
+ "description": "Manage a FiveM or RedM server in Pterodactyl v2: resources, permissions, players, bans and server builds, without editing server.cfg by hand.",
+ "line": "FiveM resources, permissions, players and server builds",
+ "problem": [
+  "A new resource for FiveM means unpacking a zip, uploading the folder, adding a line to `server.cfg` in the right place and hoping nothing it needs is missing. If it fails to start, you search the log for the reason.",
+  "Tools for FiveM lists every resource with its version, its author and what it needs, and names what is missing. You install from a GitHub address or a zip and see what is inside first. Permissions are written in words, and server builds come from the official list."
+ ],
+ "qa": [
+  [
+   "How do I install a FiveM resource?",
+   "Give a GitHub or archive address, or upload a zip. You see what is inside before anything changes on the server."
+  ],
+  [
+   "Does it change my server.cfg?",
+   "Only the lines between its two marks. If you let it take over the start order, your own lines are commented out, and it can give the file back byte for byte."
+  ],
+  [
+   "Can I go back after an update of a resource?",
+   "Yes. An update or a removal keeps a safety copy, the last three of each resource, and you can bring it back with its start line. With the extension Trash, removed things go there instead."
+  ],
+  [
+   "Does it set up ESX, QBCore or Ox?",
+   "It fetches their parts from their own repositories when you press, and shows the licence. Money, jobs, items and characters belong to the framework and are not touched."
+  ],
+  [
+   "Can I kick and ban players?",
+   "Yes, with the small resource `cfxtl-people` from the ready made sets. A ban has a reason and a time. Its bans are its own file, not those of txAdmin."
+  ]
+ ],
+ "limits": [
+  "It was not tried with a real FiveM server, only with a pretended one on a real panel and node. Try it first on a server you can afford to repair.",
+  "It is not an official tool and not affiliated with Cfx.re or Rockstar Games.",
+  "Warnings, whitelists and scheduled restarts are not part of it. They stay with txAdmin.",
+  "Kicking, messages and bans need the small resource on the server.",
+  "Without the right to use the console only files are changed, and the running server learns of it at its next start.",
+  "It needs PHP 8.4 on the panel."
+ ]
+}

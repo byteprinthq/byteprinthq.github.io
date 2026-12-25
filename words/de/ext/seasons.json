@@ -1,0 +1,58 @@
+{
+ "title": "Pterodactyl Theme für Weihnachten, Ramadan und Schnee",
+ "description": "Festlicher Schmuck für Pterodactyl v2: Ramadan, Eid, Weihnachten, Neujahr und mehr. Dreißig Feste, jedes Jahr die richtigen Tage und ein Schalter zum Ausschalten.",
+ "line": "Das Panel für Ramadan, Eid, Weihnachten und mehr schmücken",
+ "problem": [
+  "Du hättest im Ramadan gern Laternen auf deinem Panel oder zu Weihnachten Schnee. Das heißt: jedes Jahr die Tage nachschlagen, den Schmuck von Hand einbauen und daran denken, ihn wieder herauszunehmen. Und manche Leute wollen ihn gar nicht.",
+  "Seasons hat dreißig Feste, und du schaltest die ein, die du willst. Dein Panel rechnet ihre Tage für jedes Jahr aus. Nichts, was sich bewegt, wird über Wörter, Felder oder Knöpfe gezeichnet. Wer es nicht mag, klickt auf „Ohne Schmuck“, und es ist auf allen seinen Geräten aus."
+ ],
+ "qa": [
+  [
+   "Woher weiß es, wann Ramadan und Eid beginnen?",
+   "Das Panel rechnet es nach der Regel des Umm-al-Qura-Kalenders von Mekka aus. In deinem Land kann es einen Tag früher oder später sein, deshalb kannst du die Tage um bis zu zwei verschieben."
+  ],
+  [
+   "Können Leute den Schmuck ausschalten?",
+   "Ja, jeder für sich, mit einem Klick auf das Blatt in der Leiste oder im Menü. Das Blatt bleibt, abgeblendet, und holt ihn zurück."
+  ],
+  [
+   "Macht es das Panel langsam?",
+   "Ist nichts an, laden die Leute etwa 4 KB Code und ein kleines Stylesheet. Die Bewegung stoppt, wenn der Tab verdeckt ist, der Akku fast leer ist und nicht lädt oder Seiten langsam werden."
+  ],
+  [
+   "Kann ich ein eigenes Fest hinzufügen?",
+   "Ja, mit eigenen Tagen, eigener Bewegung und Stärke und einem Gruß in jeder Sprache. Du kannst das Panel auch sofort schmücken, bis zu einem Tag, den du wählst."
+  ],
+  [
+   "Ändert sich gleich nach dem Installieren etwas?",
+   "Nein. Es ändert sich nichts, bis du einen Plan einschaltest."
+  ]
+ ],
+ "limits": [
+  "Die Tage von Ramadan und Eid hängen davon ab, ob der Mond gesehen wird, deshalb können die berechneten Tage von denen in deinem Land abweichen.",
+  "Diwali und Holi können um einen Tag danebenliegen, weil sich die Regionen unterscheiden.",
+  "Nationalfeiertage zeigen nur Farben und sonst nichts, und nicht jedes Land steht in der Liste.",
+  "In einem Browser, der das Zeichnen nicht erlaubt, bleibt die Seite schlicht.",
+  "In einem Theme mit selbst gebauten Kästen findet der Schnee vielleicht nicht alle.",
+  "Es braucht PHP 8.4."
+ ],
+ "short": "Schmücke dein Panel für Ramadan, beide Eid-Feste, Weihnachten, Neujahr und 25 weitere Feste oder für die Jahreszeit. Die richtigen Tage kommen von selbst, und jeder kann es ausschalten.",
+ "features": {
+  "Choose what is celebrated": [
+   "Wählen, was gefeiert wird",
+   "Schalte ein Fest ein, und es kommt jedes Jahr wieder. Eine Vorschau neben der Liste zeigt, wie es aussieht."
+  ],
+  "Change one plan": [
+   "Einen Plan ändern",
+   "Seine Tage, wie viel gezeigt wird und der Gruß."
+  ],
+  "Christmas": [
+   "Weihnachten",
+   "Kugeln hängen über der Serverliste, Schnee fällt, und oben steht der Gruß."
+  ],
+  "Ramadan": [
+   "Ramadan",
+   "Laternen auf den Einstellungen eines Servers."
+  ]
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "name": "Coming from panel v1",
+ "title": "Move extensions from Pterodactyl v1 to v2",
+ "description": "Extensions of Pterodactyl v1 do not run on v2. How to bring your own over with byp convert, what it changes for you, and what is left to do by hand.",
+ "line": "What happens to your extensions, and how to bring your own over",
+ "blocks": [
+  ["h", "What changes with v2"],
+  ["p", "Panel v2 loads extensions in another way than v1. What was installed on v1 does not run on v2 as it is. It needs a version made for v2, or it has to be converted."],
+  ["h", "If you run a panel"],
+  ["steps", ["Write down which extensions you use on v1 and what for.", "Look for each of them in [all extensions](/extensions), sorted by what you want to do.", "Set up a panel v2 beside the old one and try there. `byp lab` starts a practice panel on a machine with Docker.", "Move servers when you are sure. The extension [Importer](/extensions/importer) brings a server over from another panel, by SFTP, FTP, an archive or git, with a check at the end."]],
+  ["h", "If you made an extension"],
+  ["p", "`byp convert` takes a `.blueprint` file or the folder of an extension, writes a new folder and leaves yours alone."],
+  ["code", "byp convert my-extension.blueprint\ncd my-extension\nbyp dev"],
+  ["p", "It moves PHP to the names v2 uses, lets many v1 components run, looks up every class of the panel you use, and lists what is left for you."],
+  ["h", "What is left for you"],
+  ["list", ["Install scripts do not run on v2. The [recipes](https://github.com/byteprinthq/byteprint/blob/main/docs/recipes.md) show how to do each of their jobs.", "Whole pages of the v1 admin area and jQuery have to be written anew.", "CSS that repaints the whole panel is refused in an extension. On v2 that is a theme.", "It cannot know whether everything still does what you meant. Go through the pages once.", "Check the licence before you share a converted version of somebody else's extension."]],
+  ["h", "The whole list"],
+  ["p", "Every changed address, flag and command stands in [Coming from Blueprint](https://github.com/byteprinthq/byteprint/blob/main/docs/from-blueprint.md)."]
+ ],
+ "qa": [
+  ["Can I use my v1 extensions on v2 without changes?", "No. They have to be converted or replaced."],
+  ["Is Byteprint part of Blueprint?", "No. It is a separate project with its own code and has nothing to do with Blueprint or Pterodactyl."]
+ ]
+}

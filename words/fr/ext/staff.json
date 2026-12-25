@@ -1,0 +1,90 @@
+{
+ "short": "Vos assistants reçoivent exactement les droits qu'il leur faut, et pas un de plus. Tout ce qu'ils font est noté.",
+ "title": "Rôles et permissions d'équipe pour Pterodactyl : Staff",
+ "description": "Rôles d'équipe pour Pterodactyl v2. Vos assistants reçoivent juste les droits nécessaires, pour des serveurs et une durée choisis, et tout ce qu'ils font est noté.",
+ "line": "Rôles et permissions d'admin pour assistants, avec journal",
+ "problem": [
+  "Sur un panel Pterodactyl, on est soit administrateur complet, soit personne. Quelqu'un qui doit seulement lire une console et redémarrer un serveur reçoit les clés de tout, ou doit vous appeler à chaque fois.",
+  "Staff ajoute des rôles entre les deux. Vous cochez des droits écrits en phrases simples, choisissez les nœuds, les eggs, les propriétaires ou les serveurs où le rôle compte, et dites quand il se termine. Les assistants travaillent sur leur propre page, et vous voyez qui a fait quoi, avec quel rôle et sur quel serveur."
+ ],
+ "qa": [
+  [
+   "Un assistant peut-il redémarrer des serveurs sans être administrateur ?",
+   "Oui. Le rôle tout prêt « Aide » lit la console et redémarre, rien de plus. Taper des commandes, arrêter et forcer l'arrêt sont des droits à part."
+  ],
+  [
+   "Puis-je limiter un rôle à certains serveurs ?",
+   "Oui, à des nœuds, eggs, propriétaires ou serveurs choisis. Les serveurs des administrateurs sont exclus jusqu'à ce que vous disiez le contraire."
+  ],
+  [
+   "Un rôle peut-il se terminer tout seul ?",
+   "Oui. Donnez-le pour un jour, une semaine ou jusqu'à une date. La personne reçoit un e-mail avant la fin."
+  ],
+  [
+   "Un assistant peut-il se nommer administrateur ?",
+   "Non. Aucun rôle ne peut nommer quelqu'un administrateur, modifier un administrateur, ni créer ou distribuer des rôles."
+  ],
+  [
+   "Puis-je voir ce que voit un assistant ?",
+   "Oui. Vous pouvez regarder le panel à travers un rôle. Vous restez vous-même, et rien ne peut être changé avant que vous arrêtiez."
+  ]
+ ],
+ "limits": [
+  "Les pages d'administration du panel restent fermées aux assistants. Ils ont leur propre page à la place.",
+  "Les assistants ne peuvent pas utiliser SFTP, les tâches planifiées ni la liste des utilisateurs du serveur de quelqu'un d'autre.",
+  "Les autres extensions gardent leurs pages fermées aux assistants, même sur les serveurs qu'un assistant peut ouvrir.",
+  "Les emplacements, les montages, les hôtes de bases de données, les thèmes, le déplacement de serveurs et la création de nœuds ou d'eggs restent aux administrateurs.",
+  "Une personne qui peut modifier les fichiers d'un serveur peut y exécuter des programmes et lire les mots de passe qui se trouvent dans ses fichiers.",
+  "Une personne a un seul rôle."
+ ],
+ "features": {
+  "Begin with a ready role": [
+   "Commencer avec un rôle tout prêt",
+   "Quatre rôles tout prêts disent ce qu'ils peuvent faire. Prenez-en un, modifiez-le et enregistrez-le, ou partez d'un rôle vide."
+  ],
+  "Choose the rights": [
+   "Choisir les droits",
+   "Chaque droit est une phrase simple, classée par groupes."
+  ],
+  "Say where the role counts": [
+   "Dire où le rôle compte",
+   "Partout, ou seulement pour des nœuds, eggs, propriétaires ou serveurs choisis. Les serveurs des administrateurs sont exclus jusqu'à ce que vous disiez le contraire."
+  ],
+  "Give a role": [
+   "Donner un rôle",
+   "Choisissez la personne, le rôle et la date de fin."
+  ],
+  "See who has a role": [
+   "Voir qui a un rôle",
+   ""
+  ],
+  "See who may do what": [
+   "Voir qui peut faire quoi",
+   "Tous les rôles sont côte à côte."
+  ],
+  "See what they did": [
+   "Voir ce qu'ils ont fait",
+   "Chaque entrée dit qui, avec quel rôle et sur quel serveur."
+  ],
+  "See the panel as a role": [
+   "Voir le panel à travers un rôle",
+   "Vous restez vous-même et rien ne peut être changé avant que vous arrêtiez."
+  ],
+  "Work as a helper": [
+   "Travailler comme assistant",
+   "La page Staff dans le compte montre ce que couvre le rôle : les serveurs, et les utilisateurs, les nœuds, les eggs et le journal si le rôle les autorise."
+  ],
+  "See what the role allows": [
+   "Voir ce que le rôle permet",
+   ""
+  ],
+  "Find a person": [
+   "Trouver une personne",
+   "Avec le droit de voir les utilisateurs, un assistant cherche par nom ou par adresse e-mail. Un assistant ne peut pas modifier un administrateur."
+  ],
+  "Open a server": [
+   "Ouvrir un serveur",
+   "La console, les fichiers et les autres pages du serveur s'ouvrent aussi loin que va le rôle."
+  ]
+ }
+}

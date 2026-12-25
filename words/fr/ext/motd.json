@@ -1,0 +1,77 @@
+{
+ "short": "Ce que les joueurs lisent dans leur liste de serveurs Minecraft quand votre serveur est éteint, démarre, est arrêté pour travaux, s'installe ou est suspendu. Le rejoindre peut le réveiller.",
+ "title": "MOTD Minecraft quand le serveur est éteint, sur Pterodactyl",
+ "description": "MOTD Minecraft pour Pterodactyl v2 : écrivez ce que les joueurs lisent quand votre serveur est éteint, démarre ou est suspendu. Le rejoindre peut le démarrer.",
+ "line": "Un MOTD Minecraft pour un serveur éteint ou qui démarre",
+ "problem": [
+  "Quand votre serveur Minecraft est éteint, la liste du jeu dit seulement que la connexion est impossible. Les joueurs ne savent pas s'il revient dans dix minutes ou jamais, alors ils posent la question autour d'eux ou le retirent de leur liste.",
+  "Server List donne au serveur une deuxième adresse qui répond aussi quand il est éteint, démarre, s'installe ou est suspendu. Vous écrivez un texte pour chaque état et le voyez comme le jeu l'affiche. Si vous l'autorisez, une personne qui essaie de rejoindre démarre le serveur, et il peut s'arrêter quand personne n'est en ligne."
+ ],
+ "qa": [
+  [
+   "Mes joueurs ont-ils besoin d'une nouvelle adresse ?",
+   "Oui. L'ancienne adresse fonctionne encore, mais n'affiche rien quand le serveur est éteint. Avec votre propre domaine, personne ne voit de port, et la page montre l'enregistrement SRV à ajouter."
+  ],
+  [
+   "Les joueurs peuvent-ils démarrer le serveur en le rejoignant ?",
+   "Oui, si vous l'activez : les joueurs de la liste blanche, ou n'importe qui si vous et le propriétaire du panel l'autorisez. Au départ, il y a au moins 10 minutes entre deux démarrages de ce type et au plus 12 par jour et par serveur."
+  ],
+  [
+   "Le serveur peut-il s'arrêter quand personne ne joue ?",
+   "Oui, après autant de minutes que vous voulez, 10 au minimum au départ. Il ne s'arrête pas pendant qu'une sauvegarde, une tâche planifiée ou une autre de nos extensions y travaille. Un serveur qui ne dit pas son nombre de joueurs n'est jamais arrêté."
+  ],
+  [
+   "Puis-je afficher quand le serveur revient ?",
+   "Oui. La valeur `{next_start}` prend l'heure dans les tâches planifiées du serveur, dans une règle de l'extension Automation ou dans la fin que vous avez notée pour les travaux."
+  ],
+  [
+   "Que faut-il installer ?",
+   "L'extension Node, 1.1 ou plus récente, avec son programme sur chaque nœud, et là un port libre pour chaque serveur qui s'en sert. Ouvrez ces ports dans le pare-feu."
+  ]
+ ],
+ "limits": [
+  "L'extension a été testée avec un serveur de jeu simulé et un petit client à nous, pas avec le vrai jeu.",
+  "L'édition Bedrock n'est pas prise en charge.",
+  "Les noms ne sont pas vérifiés avant que le serveur tourne. Une personne qui connaît un nom de votre liste blanche peut démarrer le serveur avec, mais pas y entrer.",
+  "Pour le serveur, tous ceux qui passent par la nouvelle adresse semblent venir du nœud, un bannissement par adresse IP les toucherait donc tous. La vraie adresse ne peut être transmise qu'aux serveurs où le protocole PROXY est activé.",
+  "Quand le panel n'est pas joignable, personne ne peut démarrer le serveur en le rejoignant."
+ ],
+ "features": {
+  "Switch it on and give out the address": [
+   "L'activer et donner l'adresse",
+   "Un interrupteur donne au serveur une deuxième adresse. La page la montre, avec ce qui fonctionne encore sur l'ancienne."
+  ],
+  "See each state as the game shows it": [
+   "Voir chaque état comme le jeu l'affiche",
+   "Choisissez un état, comme « Démarre », et voyez l'entrée de la liste et le message à la connexion."
+  ],
+  "Start from a ready text": [
+   "Partir d'un texte tout prêt",
+   "Les textes tout prêts existent en sept langues. Rien ne compte avant que vous enregistriez."
+  ],
+  "Write your own": [
+   "Écrire le vôtre",
+   "Sélectionnez des mots et donnez-leur une couleur ou un style. Ajoutez le nom, le prochain démarrage ou la raison des travaux."
+  ],
+  "Icon, numbers and hover": [
+   "Icône, nombres et survol",
+   "Choisissez une image, les nombres affichés et les lignes qui apparaissent au survol."
+  ],
+  "Stopped for work": [
+   "Arrêté pour travaux",
+   "Donnez une raison et une heure, et les joueurs les lisent tant que le serveur est éteint."
+  ],
+  "Start by joining": [
+   "Démarrer en rejoignant",
+   "Dites qui peut démarrer le serveur en essayant de le rejoindre."
+  ],
+  "Stop answering": [
+   "Ne plus répondre",
+   "La page demande avant que la deuxième adresse cesse de fonctionner."
+  ],
+  "Settings for the owner": [
+   "Réglages pour le propriétaire",
+   "Le propriétaire du panel dit ce que les gens peuvent changer."
+  ]
+ }
+}

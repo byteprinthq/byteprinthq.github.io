@@ -1,0 +1,30 @@
+{
+ "title": "Valheim-Server mit Pterodactyl v2: Mods, Welten, Admins",
+ "description": "Werkzeuge für einen Valheim-Server auf Pterodactyl v2: Mods von Thunderstore, Welten wechseln und sichern, Startoptionen als Formular, Listen für Bans, Erlaubte und Admins.",
+ "line": "Mods von Thunderstore, Welten mit einem Weg zurück",
+ "problem": [
+  "Ein Valheim-Server hat keine Einstellungsdatei und keine Liste, wer online ist. Steuern lassen sich die Startoptionen, die Weltdateien, die Mods und drei Listen mit Namen.",
+  "Unsere Erweiterungen bringen genau das auf Seiten und sagen offen, was das Spiel nicht hergibt."
+ ],
+ "helps": {
+  "market": "Durchsuche Thunderstore und installiere Mods, mit einem Plan, bevor etwas geschrieben wird.",
+  "saves": "Jede Welt mit Größe und Datum. Wechseln, kopieren, herunterladen, hochladen und wipen, mit einem Weg zurück.",
+  "config": "Die Startoptionen als Formular, denn eine Einstellungsdatei hat Valheim nicht.",
+  "players": "Die Ban-Liste, die Liste der Erlaubten und die Admins, geändert in ihren Dateien."
+ },
+ "qa": [
+  [
+   "Kann ich sehen, wer auf einem Valheim-Server online ist?",
+   "Nein. Das Spiel sagt es nicht so, dass das Panel es lesen kann. Die Seite sagt das."
+  ],
+  [
+   "Gehören Charaktere zum Spielstand der Welt?",
+   "Nein. In Valheim liegen die Charaktere auf den Computern der Spieler. Ein Wipe der Welt fasst sie nicht an."
+  ]
+ ],
+ "limits": [
+  "Pakete von Thunderstore, die mehr als Plugins mitbringen, musst du von Hand installieren.",
+  "Saves wurde auf einem echten Panel und einer echten Node mit erfundenen Dateien an den dokumentierten Stellen ausprobiert, nicht mit einem echten Server dieses Spiels. Sieh dir vor dem ersten Wipe die Liste deiner Spielstände an.",
+  "Players ist nach Dokumenten gebaut und mit nachgestellten Servern dieses Spiels ausprobiert, nicht mit einem echten. Sieht eine Antwort anders aus als dokumentiert, zeigt die Seite die Zeilen so, wie sie kamen."
+ ]
+}

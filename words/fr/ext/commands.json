@@ -1,0 +1,69 @@
+{
+ "short": "Une console agréable à utiliser : vos propres boutons de commandes, des suggestions pendant la saisie, une recherche, des couleurs et une petite console sur chaque page.",
+ "title": "Une meilleure console pour Pterodactyl, avec boutons de commandes",
+ "description": "Une meilleure console pour Pterodactyl v2 : vos boutons de commandes, des suggestions pendant la saisie, une recherche et une petite console sur chaque page du serveur.",
+ "line": "Boutons de commandes, suggestions et recherche dans la console",
+ "problem": [
+  "Vous tapez chaque jour les mêmes longues commandes et vous cherchez à chaque fois comment elles s'écrivent. Une erreur défile avant que vous ayez pu la lire, et pour envoyer un mot depuis le gestionnaire de fichiers, il faut quitter la page.",
+  "Console Tools met vos propres boutons sous la console, et un bouton peut demander le joueur ou le nombre avant d'envoyer. La ligne de saisie suggère les commandes du jeu, on peut chercher dans la sortie, et une petite console s'ouvre sur chaque page du serveur."
+ ],
+ "qa": [
+  [
+   "Comment créer un bouton pour une commande ?",
+   "Donnez-lui un nom, une commande, une icône et une couleur. Écrivez un mot entre accolades, comme `{player}`, et le bouton le demande. Les joueurs en ligne sont proposés."
+  ],
+  [
+   "Un bouton peut-il envoyer plusieurs commandes ?",
+   "Oui, jusqu'à 20 à la suite, avec des pauses d'une heure au plus. C'est le panel qui les envoie, vous pouvez donc fermer la page, et ce qui attend encore peut être annulé."
+  ],
+  [
+   "Pour quels jeux y a-t-il des commandes toutes prêtes ?",
+   "Minecraft Java, Rust, Counter-Strike 2 et d'autres jeux Source, Palworld, ARK, Terraria avec TShock, et FiveM ou RedM. Pour Minecraft Bedrock, il y a la liste d'autorisation et les permissions."
+  ],
+  [
+   "Puis-je donner les mêmes boutons à tous les serveurs ?",
+   "Oui. Le propriétaire du panel les ajoute à un egg, et chaque serveur de cet egg les a. D'autres sont pour tout le monde sur un serveur, ou pour vous seul."
+  ],
+  [
+   "Une question est-elle posée avant une commande dangereuse ?",
+   "Les boutons qui envoient `stop`, `ban`, `op` ou un wipe demandent toujours d'abord. Les commandes de chaque plugin ne sont pas connues, vous pouvez donc activer la question pour d'autres. Ce que vous tapez vous-même dans la ligne part tout de suite."
+  ]
+ ],
+ "limits": [
+  "Les suggestions et les commandes toutes prêtes viennent de documentations publiques et n'ont pas été testées avec un vrai serveur de chaque jeu.",
+  "Les serveurs Minecraft Bedrock n'ont pas de suggestions.",
+  "Les lignes d'avant l'ouverture de la page sont au plus les 100 dernières, et sans heure.",
+  "Il y a au plus 200 boutons par emplacement, et 5 suites de commandes peuvent attendre sur un serveur.",
+  "Ne mettez pas de mots de passe dans un bouton. Toute personne qui voit le bouton peut lire ses commandes."
+ ],
+ "features": {
+  "Press a button to send a command": [
+   "Cliquer sur un bouton pour envoyer une commande",
+   "Les boutons sont sous la console, en groupes, avec leurs icônes et leurs couleurs. Un bouton qui peut faire sortir des joueurs du jeu demande d'abord et montre ce qu'il va envoyer. Les commandes avec pauses montrent ce qui attend encore, et vous pouvez annuler le reste."
+  ],
+  "Make your own buttons": [
+   "Créer vos propres boutons",
+   "La page « Commandes rapides » liste ce qui est pour tout le monde sur le serveur, ce qui est pour vous seul et ce qui vient du propriétaire du panel. Un mot entre accolades devient une question. Vous choisissez son type, le nom du bouton, son icône et sa couleur. Ou prenez des commandes toutes prêtes pour votre jeu."
+  ],
+  "Type with help": [
+   "Taper avec de l'aide",
+   "La ligne suggère des commandes du jeu et dit ce qu'elles font. Ce que vous avez déjà envoyé est gardé dans votre navigateur."
+  ],
+  "Find and read in the output": [
+   "Chercher et lire dans la sortie",
+   "La recherche marque les résultats et passe de l'un à l'autre. Réglez la taille des lettres, colorez vos propres mots et masquez les lignes inutiles."
+  ],
+  "Keep the console at hand on other pages": [
+   "Garder la console à portée de main sur les autres pages",
+   "La petite console s'ouvre depuis le coin de chaque page d'un serveur."
+  ],
+  "Give buttons to every server of an egg": [
+   "Donner des boutons à tous les serveurs d'un egg",
+   "Un administrateur les ajoute sous Admin, Eggs, onglet « Commandes rapides »."
+  ],
+  "Set it up for the panel": [
+   "Configurer l'extension pour le panel",
+   ""
+  ]
+ }
+}

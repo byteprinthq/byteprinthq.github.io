@@ -1,0 +1,70 @@
+{
+ "title": "Server-Statistik für Pterodactyl: CPU und RAM als Graph",
+ "description": "Graphen für CPU, RAM, Festplatte, Netzwerk und Spieler in Pterodactyl v2, über Stunden, Tage und Monate. Mit Abstürzen, vollen Platten und zu großen Servern.",
+ "line": "CPU, RAM und Spieler als Graph, je Server und Node",
+ "problem": [
+  "Das Panel zeigt, was ein Server gerade verbraucht. Ob der Speicher gestern Abend voll war, wann das Ruckeln begann oder wie lange die Festplatte noch reicht, kann es dir nicht sagen.",
+  "Insights schreibt jede Minute auf, was jeder Server verbraucht, und zeichnet es für eine Stunde, einen Tag, eine Woche, einen Monat oder deine eigene Zeit, daneben dieselbe Zeit eine Woche früher. Starts, Abstürze und neue Versionen stehen an ihrem Zeitpunkt, und Ungewöhnliches steht in einem Satz da. Administratoren sehen dasselbe für Nodes und welche Server viel zu groß oder zu klein sind."
+ ],
+ "qa": [
+  [
+   "Kann ich CPU und RAM eines Servers im Verlauf sehen?",
+   "Ja. Jeder Server bekommt eine Seite mit Prozessor, Speicher, Festplatte, Netzwerk und Spielern. Die ersten Werte sind nach einer Minute da."
+  ],
+  [
+   "Bremst das meine Nodes?",
+   "Jede Node bekommt eine Anfrage pro Minute, die für alle ihre Server antwortet, nie eine je Server. Bei 500 Servern auf fünf Nodes dauerte das auf einem Testrechner im Mittel 0,2 Sekunden."
+  ],
+  [
+   "Wie lange bleiben die Werte?",
+   "Stunden und Tage ein Jahr, auf Wunsch 90 oder 180 Tage. Minuten bleiben einen Tag, Viertelstunden zwei Wochen."
+  ],
+  [
+   "Werden Statistiken irgendwohin geschickt?",
+   "Nein. Das Panel fragt nur deine eigenen Nodes und die Spiele darauf nach der Zahl der Spieler. Namen von Spielern werden nicht gespeichert."
+  ],
+  [
+   "Kann ich die Zahlen exportieren?",
+   "Ja, Administratoren können die Listen als CSV herunterladen."
+  ]
+ ],
+ "limits": [
+  "Spieler werden nur bei Spielen gezählt, die auf die Abfrage von Minecraft Java oder Steam antworten. Andere haben diesen Graphen nicht.",
+  "Es schaut einmal pro Minute. Was nur Sekunden dauert, wird nicht gesehen.",
+  "Ein Absturz ist ein Ende, das nichts erklärt, soweit das Panel und die letzten Zeilen der Konsole es verraten.",
+  "Wann die Festplatte voll ist, ist eine gerade Linie durch mindestens sieben Tage. Eine neue Karte oder Aufräumen ändert das.",
+  "Java behält Speicher, den es einmal genommen hat. Ein Server braucht also vielleicht weniger, als er zeigt. Von selbst wird nichts geändert.",
+  "Das Zählen wurde nie mit echten Spielern ausprobiert, die Seite nicht auf einem echten Handy und nicht mit einem Screenreader."
+ ],
+ "short": "Was Server und Nodes über Stunden, Tage und Wochen verbraucht haben und was daraus folgt.",
+ "features": {
+  "Point at a moment": [
+   "Auf einen Zeitpunkt zeigen",
+   "Alle Graphen zeigen denselben Zeitpunkt, mit Maus, Finger oder Pfeiltasten. Mit den Pfeiltasten wählst du auch die Zeitspanne darüber."
+  ],
+  "Read it as a table": [
+   "Als Tabelle lesen",
+   "Dieselben Werte als Text, auch für Screenreader."
+  ],
+  "Choose your own time": [
+   "Eigene Zeit wählen",
+   "Lege Anfang und Ende selbst fest, und alle Graphen zeigen diese Zeit."
+  ],
+  "See your nodes": [
+   "Die Nodes sehen",
+   "Was jede hat, verbraucht und versprochen hat, und wann sie voll ist."
+  ],
+  "Find servers that do not fit": [
+   "Server finden, die nicht passen",
+   "Viel zu große und viel zu kleine Server als Liste, jeder mit einem Vorschlag."
+  ],
+  "Find the busiest": [
+   "Die meistbeschäftigten finden",
+   "Die Server mit dem höchsten Verbrauch, nach Prozessor, Speicher, Festplatte, Netzwerk, Spielern oder Abstürzen."
+  ],
+  "A small box on the console page": [
+   "Ein kleiner Kasten auf der Konsolenseite",
+   "Die letzten 24 Stunden in einer Zeile, dort, wo du zuerst hinsiehst. Lässt sich ausschalten."
+  ]
+ }
+}

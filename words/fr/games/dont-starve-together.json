@@ -1,0 +1,27 @@
+{
+ "title": "Serveur Don't Starve Together sur Pterodactyl v2 : wipes",
+ "description": "Outils pour un serveur Don't Starve Together sur Pterodactyl v2 : wiper la surface, les grottes ou les deux avec retour en arrière, copier la partie, gérer les joueurs.",
+ "line": "Surface et grottes, wipées séparément ou ensemble",
+ "problem": [
+  "Un monde de Don't Starve Together a deux moitiés, la surface et les grottes. Parfois, une seule des deux doit repartir de zéro.",
+  "Saves connaît les deux et les met de côté au lieu de les supprimer. Players s'occupe des joueurs."
+ ],
+ "helps": {
+  "saves": "Voir et copier la sauvegarde, et tout wiper, ou seulement la surface ou les grottes, à la main ou selon un plan.",
+  "players": "Qui est en ligne, avec nom et identifiant. Message, exclusion, bannissement temporaire, et les listes des admins, de la liste blanche et des bannis."
+ },
+ "qa": [
+  [
+   "Puis-je réinitialiser seulement les grottes ?",
+   "Oui. Vous choisissez entre tout, la surface et les grottes, et vous voyez quels fichiers sont déplacés avant de cliquer."
+  ],
+  [
+   "Puis-je lever un bannissement pendant que le serveur tourne ?",
+   "Non. Pour ce jeu, le débannissement et les listes se modifient serveur éteint."
+  ]
+ ],
+ "limits": [
+  "Saves a été testé sur un vrai panel et un vrai nœud, avec des fichiers inventés aux emplacements documentés, pas avec un vrai serveur de ce jeu. Vérifiez votre liste de sauvegardes avant le premier wipe.",
+  "Players a été construit d'après des documentations et testé avec des serveurs simulés de ce jeu, pas avec un vrai. Quand une réponse ne ressemble pas à ce qui est documenté, la page affiche les lignes telles qu'elles sont arrivées."
+ ]
+}

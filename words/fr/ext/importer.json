@@ -1,0 +1,70 @@
+{
+ "short": "Amenez un serveur ici depuis un autre hébergeur : depuis un autre panel, par SFTP, FTP, une archive ou git, avec un contrôle à la fin.",
+ "title": "Transférer un serveur de jeu vers Pterodactyl : Importer",
+ "description": "Import de serveur pour Pterodactyl v2 : transférez un serveur de jeu depuis un autre panel ou hébergeur par SFTP, FTP, archive ou Git. Les deux côtés sont comparés.",
+ "line": "Importer un serveur par SFTP, FTP, archive ou Git",
+ "problem": [
+  "Changer d'hébergeur, c'est d'habitude télécharger tout le serveur sur votre ordinateur puis le renvoyer. Avec un grand monde, cela prend des heures, et si la connexion coupe entre-temps, vous ne savez pas quels fichiers manquent.",
+  "Importer amène les fichiers directement de l'ancien hébergeur au nouveau serveur, sans passer par votre ordinateur. Vous cochez ce qu'il faut prendre et pouvez fermer la page pendant ce temps. Ensuite, l'extension compare le nombre et la taille, et montre les lignes des réglages qui nomment encore l'ancien hébergeur."
+ ],
+ "qa": [
+  [
+   "Puis-je transférer un serveur depuis un autre panel Pterodactyl ou Pelican ?",
+   "Oui. Avec l'adresse et votre clé API client, l'extension liste vos serveurs là-bas et remplit les données SFTP. Il vous faut quand même le mot de passe de votre compte là-bas pour les fichiers. Rien n'est changé de l'autre côté."
+  ],
+  [
+   "Que se passe-t-il si l'import s'interrompt ?",
+   "Vous pouvez continuer plus tard, et ce qui est arrivé n'est pas récupéré une deuxième fois. Certains serveurs FTP ne disent pas quand un fichier a été modifié ; dans ce cas, tout est récupéré de nouveau."
+  ],
+  [
+   "Mes bases de données sont-elles transférées aussi ?",
+   "Non. Elles sont seulement listées, et la page explique quoi faire."
+  ],
+  [
+   "Les fichiers déjà présents ici seront-ils écrasés ?",
+   "Vous choisissez : les remplacer, les garder, ou laisser gagner le plus récent. Si vous voulez, une sauvegarde est faite d'abord et le serveur est vidé."
+  ],
+  [
+   "Le mot de passe de mon ancien hébergeur est-il enregistré ?",
+   "Il est enregistré chiffré tant qu'un import en a besoin. Après un import arrêté ou incomplet, il est gardé jusqu'à 24 heures au départ, pour que vous puissiez continuer, et vous pouvez le faire oublier tout de suite."
+  ]
+ ],
+ "limits": [
+  "Les bases de données sont seulement listées, pas transférées.",
+  "SFTP, FTP et Git ont besoin de l'extension Node avec son programme sur la machine. Sans elle, seule une archive depuis une adresse fonctionne.",
+  "Le serveur doit être éteint pendant l'arrivée des fichiers, et il n'est pas redémarré ensuite.",
+  "Le contrôle de la fin compare le nombre et la taille, pas le contenu. Les archives et Git ne peuvent pas être comparés à ce qui est ici.",
+  "Les anciennes adresses sont cherchées dans 40 fichiers au plus, de 512 Kio au plus chacun. Vérifiez le reste vous-même.",
+  "Les liens et les fichiers que l'egg masque sont laissés de côté."
+ ],
+ "features": {
+  "Say where the files are now": [
+   "Dire où sont les fichiers maintenant",
+   "Un autre panel Pterodactyl ou Pelican, SFTP, FTP, une archive depuis une adresse, ou Git. Pour un autre panel, donnez son adresse et une clé API que vous avez là-bas."
+  ],
+  "Check that it is the right machine": [
+   "Vérifier que c'est la bonne machine",
+   "La première fois, la clé de la machine est affichée et vous la confirmez."
+  ],
+  "Pick what to bring": [
+   "Choisir ce qu'il faut prendre",
+   "Cochez des dossiers et des fichiers, ou rien du tout pour tout prendre."
+  ],
+  "Say what happens here": [
+   "Dire ce qui se passe ici",
+   "Le dossier, s'il faut d'abord vider le serveur, qui gagne quand un fichier est déjà là, et une sauvegarde avant."
+  ],
+  "Look once more, or only compare": [
+   "Regarder encore une fois, ou seulement comparer",
+   ""
+  ],
+  "Watch it go": [
+   "Suivre l'avancement",
+   "Vous pouvez fermer la page. L'import continue."
+  ],
+  "See what is left to do": [
+   "Voir ce qui reste à faire",
+   "Le résultat dit ce qui est arrivé. Les lignes de l'ancien hébergeur qui ne conviennent plus sont proposées avec leur nouvelle valeur, et les bases de données sont listées."
+  ]
+ }
+}

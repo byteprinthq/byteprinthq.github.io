@@ -1,0 +1,39 @@
+{
+ "title": "Pterodactyl SSO and social login: Google, GitHub, OIDC",
+ "description": "Social login and SSO for Pterodactyl v2. Sign in with Zrzur, Google, GitHub, or your own OpenID Connect or OAuth 2 provider, with rules for each one.",
+ "line": "Sign in with Zrzur, Google, GitHub or your own provider",
+ "problem": [
+  "Your people already have an account somewhere, at Google, GitHub or in your own Keycloak. For the panel they need one more password, and they forget it. Then they write to you, and you reset it by hand.",
+  "Sign-in puts one button per provider on the sign-in page. You add a provider in four steps, with the redirect address to copy, and a check says what is wrong. You decide who may use it and whether new people get an account. The password form always stays."
+ ],
+ "qa": [
+  [
+   "Which providers can I use?",
+   "Zrzur, Google, GitHub, any OpenID Connect provider that signs with a key, and services that only speak OAuth 2. You can add several of the same kind."
+  ],
+  [
+   "Can new people get an account by themselves?",
+   "Only if you switch it on for that provider. At first only people with an account here can use the button, after linking it. New accounts are never administrators."
+  ],
+  [
+   "Can somebody take over an account with the same e-mail address?",
+   "An address alone is never enough. Before the first link the person enters a code sent to that address and the password of the account. Administrators link by hand only."
+  ],
+  [
+   "Is two-factor still asked?",
+   "Yes. The two-factor step of the panel comes after the provider as well."
+  ],
+  [
+   "Can I use a provider in my own network?",
+   "Yes, when you allow its exact address in the environment of the panel with `SIGNIN_PRIVATE_ORIGINS`. Without that line only public https addresses work."
+  ]
+ ],
+ "limits": [
+  "Google, GitHub, Authentik, Keycloak and Paymenter have not been tried with a real account yet. It was tried with a pretended provider and with a Zrzur 27.0.0 on a computer of ours.",
+  "Removing somebody at the provider does not delete the account here, and sessions that are open go on.",
+  "The panel cannot lock accounts, so this extension cannot either.",
+  "The address of a provider cannot change while people are linked with it.",
+  "The panel needs an https address, and `APP_URL` has to be exactly the address people open.",
+  "OpenID Connect providers that sign with the client secret (HS256) are refused."
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "name": "Venir du panel v1",
+ "title": "Passer ses extensions de Pterodactyl v1 à v2",
+ "description": "Les extensions de Pterodactyl v1 ne fonctionnent pas sur la v2. Comment convertir les vôtres avec byp convert, ce qu'il change pour vous et ce qui reste à faire à la main.",
+ "line": "Ce que deviennent vos extensions, et comment convertir les vôtres",
+ "blocks": [
+  [
+   "h",
+   "Ce qui change avec la v2"
+  ],
+  [
+   "p",
+   "Le panel v2 charge les extensions autrement que la v1. Ce qui était installé sur la v1 ne fonctionne pas tel quel sur la v2. Il faut une version faite pour la v2, ou une conversion."
+  ],
+  [
+   "h",
+   "Si vous gérez un panel"
+  ],
+  [
+   "steps",
+   [
+    "Notez quelles extensions vous utilisez sur la v1, et pour quoi faire.",
+    "Cherchez chacune d'elles dans [toutes les extensions](/extensions), classées selon ce que vous voulez faire.",
+    "Installez un panel v2 à côté de l'ancien et faites vos essais là. `byp lab` lance un panel d'entraînement sur une machine avec Docker.",
+    "Déplacez les serveurs quand vous êtes sûr de vous. L'extension [Importer](/extensions/importer) transfère un serveur depuis un autre panel, par SFTP, FTP, une archive ou git, avec un contrôle à la fin."
+   ]
+  ],
+  [
+   "h",
+   "Si vous avez créé une extension"
+  ],
+  [
+   "p",
+   "`byp convert` prend un fichier `.blueprint` ou le dossier d'une extension, écrit un nouveau dossier et ne touche pas au vôtre."
+  ],
+  [
+   "code",
+   "byp convert my-extension.blueprint\ncd my-extension\nbyp dev"
+  ],
+  [
+   "p",
+   "Il adapte le PHP aux noms de la v2, permet à beaucoup de composants v1 de fonctionner, vérifie chaque classe du panel que vous utilisez et liste ce qu'il vous reste à faire."
+  ],
+  [
+   "h",
+   "Ce qu'il vous reste à faire"
+  ],
+  [
+   "list",
+   [
+    "Les scripts d'installation ne s'exécutent pas sur la v2. Les [recettes](https://github.com/byteprinthq/byteprint/blob/main/docs/recipes.md) montrent comment faire chacune de leurs tâches.",
+    "Les pages entières de l'administration v1 et le code jQuery sont à réécrire.",
+    "Le CSS qui repeint tout le panel est refusé dans une extension. Sur la v2, c'est le rôle d'un thème.",
+    "Il ne peut pas savoir si tout fait encore ce que vous vouliez. Parcourez les pages une fois.",
+    "Vérifiez la licence avant de partager la version convertie de l'extension de quelqu'un d'autre."
+   ]
+  ],
+  [
+   "h",
+   "La liste complète"
+  ],
+  [
+   "p",
+   "Toutes les adresses, options et commandes qui ont changé sont dans [Venir de Blueprint](https://github.com/byteprinthq/byteprint/blob/main/docs/from-blueprint.md)."
+  ]
+ ],
+ "qa": [
+  [
+   "Puis-je utiliser mes extensions v1 sur la v2 sans rien changer ?",
+   "Non. Il faut les convertir ou les remplacer."
+  ],
+  [
+   "Byteprint fait-il partie de Blueprint ?",
+   "Non. C'est un projet séparé, avec son propre code, et il n'a rien à voir avec Blueprint ni avec Pterodactyl."
+  ]
+ ]
+}

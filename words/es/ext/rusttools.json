@@ -1,0 +1,81 @@
+{
+ "title": "Administrar un servidor de Rust en Pterodactyl: wipes y plugins",
+ "description": "Programa wipes de Rust en Pterodactyl v2, también el día del wipe forzado. Plugins de Oxide y Carbon, grupos de permisos, ajustes, jugadores y vuelta atrás.",
+ "line": "Calendario de wipes, plugins, ajustes y jugadores de Rust",
+ "problem": [
+  "Un servidor de Rust pide un wipe al menos cada mes, a la hora correcta, con los archivos correctos, un mapa nuevo y un aviso previo a los jugadores. A mano es una lista de pasos por la noche, y un archivo equivocado se lleva los planos de todos.",
+  "Tools for Rust programa el wipe, avisa a los jugadores en el juego, aparta los archivos viejos, pone el siguiente mapa y vuelve a arrancar el servidor. La misma página se ocupa de los plugins, los grupos de permisos, los ajustes del juego y la gente."
+ ],
+ "qa": [
+  [
+   "¿Puede hacer el wipe el día del wipe forzado?",
+   "Sí. Un plan puede seguir el wipe forzado: el primer jueves del mes a las 19:00 de Londres, contando el horario de verano. O corre cada semana, cada dos semanas o cada mes, en cualquier zona horaria."
+  ],
+  [
+   "¿Qué se conserva cuando hago wipe solo del mapa?",
+   "Tú decides. La página lista los archivos que encontró de verdad, dice qué es cada uno, y tú los marcas. Los archivos que no conoce se quedan salvo que los marques por su nombre. La carpeta `cfg` se queda siempre."
+  ],
+  [
+   "¿Puedo deshacer un wipe?",
+   "Sí. Los archivos viejos pasan a la carpeta `.rusttools` del servidor y vuelven con su semilla y su tamaño. De entrada se guardan los dos últimos mundos, 30 días como mucho."
+  ],
+  [
+   "¿Funciona con Oxide y Carbon?",
+   "Sí, con los dos. Ves si un plugin se cargó de verdad, buscas e instalas desde uMod, actualizas, quitas y cambias sus ajustes en un formulario."
+  ],
+  [
+   "¿Qué pasa si el servidor no se para?",
+   "Si no está apagado en 10 minutos, no se mueve ningún archivo y no se fuerza su cierre, porque eso puede dañar un mundo. El historial lo dice."
+  ]
+ ],
+ "limits": [
+  "Se probaron wipes completos en un panel y un nodo reales, pero con un servidor que solo finge ser el juego.",
+  "Qué archivos corresponden a cada wipe no está escrito oficialmente en ningún sitio. Donde las guías que comparamos no coinciden, no se marca nada por ti y la página dice por qué.",
+  "No hay botón para un airdrop: no pudimos confirmar que el comando funcione desde la consola.",
+  "Para banear a alguien el servidor tiene que estar en marcha. Levantar un ban funciona también con él apagado.",
+  "Si el panel estuvo ausente más de una hora a la hora de un plan, ese wipe se salta, no se hace tarde."
+ ],
+ "short": "Wipes por plan o al momento, plugins, ajustes, gente y acciones rápidas para servidores de Rust.",
+ "features": {
+  "Plan your wipes": [
+   "Programa tus wipes",
+   "Los planes, un calendario de lo que viene y el historial están en una página. Encima de las pestañas están las acciones rápidas: guardar, mensaje, día y noche."
+  ],
+  "Choose when": [
+   "Elige cuándo",
+   "Con el wipe forzado, cada semana, cada dos semanas o cada mes. Las próximas fechas se muestran antes de guardar."
+  ],
+  "See which files go": [
+   "Mira qué archivos se van",
+   "La página lista los archivos que encontró, dice qué es cada uno y te deja marcarlos."
+  ],
+  "Pick the next map": [
+   "Elige el siguiente mapa",
+   "Una semilla nueva al azar, tu propia semilla, tu propio mapa desde una dirección o el mismo otra vez, y el tamaño."
+  ],
+  "Read it before it happens": [
+   "Léelo antes de que pase",
+   "El último paso lo resume todo. Los archivos viejos se apartan y pueden volver."
+  ],
+  "Look after plugins": [
+   "Ocúpate de los plugins",
+   "Mira qué hay y si se cargó de verdad. Busca, actualiza, descarga de memoria o quita."
+  ],
+  "Change plugin settings in a form": [
+   "Cambia los ajustes de un plugin en un formulario",
+   "Solo cambia lo que tocas. También puedes editar el archivo, que se comprueba antes de guardarlo."
+  ],
+  "Manage permission groups": [
+   "Gestiona grupos de permisos",
+   "Da permisos a los grupos y mete a la gente en ellos sin los comandos."
+  ],
+  "Change the game's settings": [
+   "Cambia los ajustes del juego",
+   "Cada ajuste tiene una frase, lo que es habitual y una forma de volver a eso."
+  ],
+  "Look after people": [
+   "Ocúpate de la gente",
+   "Mira quién está en línea, expulsa, banea y da los roles de dueño y moderador."
+  ]
+ }
+}

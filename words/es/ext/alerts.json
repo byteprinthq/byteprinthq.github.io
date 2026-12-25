@@ -1,0 +1,66 @@
+{
+ "title": "Alertas para servidores Pterodactyl: caídas y disco lleno",
+ "description": "Alertas para Pterodactyl v2: entérate cuando un servidor de juegos se cae, sigue apagado o se queda sin espacio, por Zrzur, por correo o en tu propio webhook.",
+ "line": "Avisos de caídas, apagados y disco lleno por webhook o correo",
+ "problem": [
+  "Tu servidor de juegos se cae de noche y nadie se da cuenta. Por la mañana te lo dicen los jugadores, o ya se han ido a otro sitio. Con un disco lleno o una copia de seguridad fallida pasa lo mismo: te enteras cuando ya es tarde.",
+  "Alerts pone en cada servidor una página donde una alerta es una frase, por ejemplo: cuando el servidor se caiga, avisa al equipo. El mensaje va a un webhook de Zrzur, a tu correo o a una dirección https tuya. Varias caídas seguidas se juntan en un solo mensaje con su número, y las horas de silencio retienen lo demás."
+ ],
+ "qa": [
+  [
+   "¿Cómo recibo un mensaje cuando mi servidor se cae?",
+   "Elige un destino y toma el conjunto preparado para problemas, o crea tu propia alerta. El nodo no informa de una caída, así que se deduce de lo que ha pasado. Eso tarda de dos a tres minutos."
+  ],
+  [
+   "¿De qué más me puede avisar?",
+   "De arranques, paradas, servidores que siguen apagados o que vuelven, de memoria, disco o procesador por encima de un valor durante unos minutos, y de instalaciones y copias de seguridad que terminaron o fallaron. También puede avisar de cosas concretas del registro de actividad, como un ayudante nuevo o archivos borrados."
+  ],
+  [
+   "¿Me llenará de mensajes si un servidor se cae una y otra vez?",
+   "No. Las caídas repetidas son un solo mensaje con su número. Hay horas de silencio en tu zona horaria, un límite por hora y una pausa antes de repetir un aviso."
+  ],
+  [
+   "¿Puedo enviar las alertas a mi propio webhook?",
+   "Sí. Cualquier dirección https pública recibe un POST con JSON y una firma que puedes comprobar. Si no responde, se vuelve a intentar después de 1, 5, 15 y 60 minutos, pero con la mayoría de las respuestas 4xx y con las redirecciones no se reintenta."
+  ],
+  [
+   "¿Puede el dueño del panel vigilar todos los servidores a la vez?",
+   "Sí. La misma página está en Admin, Alerts, para todos los servidores juntos y para los nodos que no responden."
+  ]
+ ],
+ "limits": [
+  "Zrzur y la dirección web solo se probaron con un receptor simulado que responde como dice la documentación, nunca con los servicios reales.",
+  "El correo solo se probó con el modo de envío que escribe en el log.",
+  "Las caídas se probaron con un juego simulado en un nodo real, no con un servidor de Minecraft real.",
+  "Un juego que se cierra solo sin decir nada parece una caída.",
+  "Lo que pasó mientras un nodo o el panel estuvo ausente más de tres minutos no se adivina.",
+  "Solo se llama a direcciones públicas por https en el puerto 443, salvo que el dueño del panel permita más puertos."
+ ],
+ "short": "Entérate enseguida cuando le pase algo a tu servidor: por Zrzur, por correo o en una dirección tuya.",
+ "features": {
+  "Take a ready set": [
+   "Toma un conjunto preparado",
+   "Elige el destino y pulsa uno de los cuatro conjuntos."
+  ],
+  "Add a place": [
+   "Añade un destino",
+   "Un webhook de Zrzur o una dirección tuya, con idioma, zona horaria y horas de silencio."
+  ],
+  "Make an alert": [
+   "Crea una alerta",
+   "Es una frase: qué pasa y quién debe enterarse."
+  ],
+  "See alerts and places": [
+   "Mira alertas y destinos",
+   "Cada alerta se puede apagar. Cada destino se puede probar."
+  ],
+  "See what was sent": [
+   "Mira qué se envió",
+   "Mensajes enviados, en espera y fallidos, con el motivo."
+  ],
+  "Watch the whole panel": [
+   "Vigila todo el panel",
+   "El dueño tiene la misma página para todos los servidores juntos y para los nodos."
+  ]
+ }
+}

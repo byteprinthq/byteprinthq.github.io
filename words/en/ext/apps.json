@@ -1,0 +1,39 @@
+{
+ "title": "Host bots and Node.js or Python apps in Pterodactyl",
+ "description": "Run bots, websites and Node.js or Python programs on Pterodactyl v2: deploy from Git, edit .env settings, manage packages and see why a program stopped.",
+ "line": "Git deploy, .env settings and packages for bots and websites",
+ "problem": [
+  "A bot or website on a panel made for games means uploading files by hand, editing `.env` as text and guessing how to install a package. When the program stops, the reason hides somewhere in the console.",
+  "Apps puts the code, the settings, the packages and the start file on one page. It fetches your repository over https and shows which files would be added, changed or removed before it writes. Known faults, such as a missing module or a wrong token, are said in plain words."
+ ],
+ "qa": [
+  [
+   "How do I deploy from Git to Pterodactyl?",
+   "Enter the https address and the branch of your repository, public or private. You see what will change before anything is written, and later deploys can run by webhook or by time."
+  ],
+  [
+   "Does a deploy overwrite files I changed on the server?",
+   "No, they stay unless you tick them. What is replaced or removed is saved first in `.appsx` on the server, for the last five times. `.env` and `node_modules` are never touched by a repository."
+  ],
+  [
+   "Which package managers work?",
+   "npm, pnpm, yarn, bun, pip and composer. You can add, remove, update and install again."
+  ],
+  [
+   "Does the server stop while packages are installed?",
+   "Yes. The panel swaps the start line of the server for the install command for one run, then puts it back. This needs an image that runs the start line with a shell, as the usual Pterodactyl images do."
+  ],
+  [
+   "Can I begin with an empty server?",
+   "Yes. There are templates for a Zrzur bot in JavaScript or Python, for Express, for Flask and for a static site. The files are written, the packages installed and the program started."
+  ]
+ ],
+ "limits": [
+  "GitHub, GitLab and Gitea themselves were not tried, only `git http-backend`, which speaks the same protocol.",
+  "The two bot templates were tried only with a wrong token, not with a real bot.",
+  "A repository may have up to 40 MB of download, 60 MB of files and 8000 files.",
+  "Links and submodules are left out, and Git LFS files arrive as their pointer files.",
+  "Restarts are counted once a minute, so very fast crash loops are counted roughly.",
+  "Subusers who may change files or packages can run code on the server, as with the file manager of the panel."
+ ]
+}

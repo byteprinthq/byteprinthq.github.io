@@ -1,0 +1,39 @@
+{
+ "title": "Minecraft world manager for Pterodactyl: Worlds",
+ "description": "Minecraft world manager for Pterodactyl v2. See, switch, create, copy, download, upload and reset worlds on one page, and bring back what was deleted.",
+ "line": "Upload, switch, reset and download Minecraft worlds",
+ "problem": [
+  "Whoever wants to upload a map or reset the End has to know which folders belong to the world, what stands in `server.properties` and where the Nether lies. One wrong folder deleted, and the builds of everybody are gone.",
+  "Worlds shows every world of the server as a card with its size, version, seed and game mode. From there you switch, create, rename, copy, upload and download, or reset only one part. What is deleted or reset waits on the page and comes back with one press."
+ ],
+ "qa": [
+  [
+   "How do I upload a world to my server?",
+   "Pick a `.zip` or `.tar.gz`, or an archive that is already on the server. It is checked before it is unpacked, and the world is found in whatever folder of the archive it lies."
+  ],
+  [
+   "Can I reset only the Nether or the End?",
+   "Yes, the Nether, the End with its dragon, or only the players. What was there is kept."
+  ],
+  [
+   "Can I bring back a deleted world?",
+   "Yes, for 14 days at first. The owner of the panel can change that. When the extension Trash is installed, deleted worlds go there instead."
+  ],
+  [
+   "Can it make a large world smaller?",
+   "Yes. It draws a map from the region files, and you clear regions nobody visited. You see on the map what would go before anything happens."
+  ],
+  [
+   "Does it work with Bedrock worlds?",
+   "They are shown and can be downloaded, nothing else. Everything else is for the Java edition."
+  ]
+ ],
+ "limits": [
+  "It was never tried with a real Minecraft server or with worlds made by the real game, only with worlds of our own writer and a pretended server. Make a backup before you use it on a world that matters.",
+  "The layout of Minecraft 26.1 and later is built from public descriptions of it.",
+  "Plugins that manage several worlds, such as Multiverse, keep lists of their own. Rename, delete and reset do not change those.",
+  "With plugins or mods on the server it has to be off for renaming, copying, downloading, clearing, resetting, deleting and bringing back.",
+  "The picture of the map works for chunks of 1.18 and later, and not in the Nether.",
+  "What is kept lies in the folder `.worlds` of the server and takes its space."
+ ]
+}

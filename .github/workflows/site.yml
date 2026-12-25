@@ -1,0 +1,48 @@
+# Builds the site from the public repositories and publishes it on GitHub Pages: after every change here, every night, and when somebody presses Run workflow.
+# Needed once: Settings, Pages, Source: GitHub Actions. Actions are pinned to a commit; the tag stands behind it.
+name: Site
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    # Reads what others wrote, so it may do nothing but read
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with: { python-version: "3.12" }
+      - run: pip install --require-hashes --only-binary :all: -r requirements.txt
+      - run: python fetch.py
+      - run: python tests/hostile.py
+      - run: python tests/new.py
+      - run: python build.py
+      - run: python check.py
+      - run: python tools/check_lines.py
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with: { path: out, include-hidden-files: true }
+  publish:
+    # Only this job may publish, and it runs none of our code
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - id: publish
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

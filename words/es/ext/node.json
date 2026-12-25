@@ -1,0 +1,50 @@
+{
+ "title": "Complemento para Wings en Pterodactyl: Node",
+ "description": "Un programa junto a Wings en Pterodactyl v2: busca, trae y copia archivos de los servidores en el nodo para otras extensiones. Wings se queda como está.",
+ "line": "Un programa junto a Wings para buscar, importar y hacer copias",
+ "problem": [
+  "Wings arranca los servidores y maneja sus archivos, pero hay trabajos que no puede hacer: buscar en el texto de todos los archivos, sumar carpetas, traer un servidor por SFTP desde otro hosting. Una extensión que solo está en el panel tampoco puede hacerlos.",
+  "Node es un pequeño programa que funciona junto a Wings y hace ese trabajo para otras extensiones. Como administrador conectas una máquina con un comando y ves en una página si su programa responde y qué versión tiene. Cada cosa que puede hacer tiene un interruptor."
+ ],
+ "qa": [
+  [
+   "¿Necesito esta extensión?",
+   "Solo si otra extensión la pide, como Files para buscar en el texto o Importer para SFTP. Por sí sola tiene una página para administradores."
+  ],
+  [
+   "¿Qué puede hacer el programa en el nodo?",
+   "Busca en archivos, suma carpetas, trae archivos y hace copias cifradas con restic. También pone nombres con certificado delante de los puertos con Caddy, responde a la lista de servidores de Minecraft mientras un servidor está apagado y busca archivos dañinos."
+  ],
+  [
+   "¿Cambia o reemplaza Wings?",
+   "No. Funciona junto a Wings, y Wings se queda como está. Wings en Docker también vale."
+  ],
+  [
+   "¿Es seguro ejecutarlo en mi máquina?",
+   "El programa no es root y solo llega a la carpeta de los servidores y a dos propias. Hace solo lo que firmó tu panel. El instalador sí se ejecuta como root, así que quien controla el panel controla lo que hace."
+  ],
+  [
+   "¿Qué necesita la máquina?",
+   "Linux con systemd en x86_64 o arm64, y el panel tiene que llegar a ella por el puerto 8446. Las copias y Git necesitan Linux 6.2 o posterior."
+  ]
+ ],
+ "limits": [
+  "Por sí sola no da a la gente nada que usar. Lo que ven viene de otras extensiones.",
+  "Las reglas para archivos dañinos encuentran cosas conocidas y trucos habituales. Que no encuentren nada no significa que esté limpio.",
+  "Los archivos que cambian mientras se copia un servidor en marcha pueden no encajar entre sí, igual que en las copias de Wings.",
+  "Las actualizaciones todavía no están firmadas. Quien controla el panel controla lo que hace el instalador en la máquina.",
+  "Una página con contraseña detrás de un nombre no tiene límite de intentos fallidos. Pon una contraseña larga.",
+  "Nadie puede reponer la contraseña perdida de una copia."
+ ],
+ "short": "Un pequeño programa junto a Wings que busca, trae y copia archivos para otras extensiones.",
+ "features": {
+  "Add parts and update": [
+   "Añade partes y actualiza",
+   "La página muestra el comando para la máquina. Las copias y los nombres con certificado se añaden con un interruptor."
+  ],
+  "Disconnect a machine": [
+   "Desconecta una máquina",
+   "La pregunta nombra las extensiones que dejan de funcionar en este nodo y muestra el comando que quita el programa."
+  ]
+ }
+}

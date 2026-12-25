@@ -1,0 +1,30 @@
+{
+ "title": "Serveur Palworld sur Pterodactyl v2 : réglages, parties, joueurs",
+ "description": "Outils pour un serveur Palworld sur Pterodactyl v2 : PalWorldSettings.ini en formulaire, activer et copier des sauvegardes, wipes planifiés, exclure et bannir.",
+ "line": "PalWorldSettings.ini en formulaire, des sauvegardes récupérables",
+ "problem": [
+  "Palworld garde ses réglages dans une seule très longue ligne de `PalWorldSettings.ini`. Une parenthèse oubliée, et le serveur démarre avec les valeurs par défaut.",
+  "Config montre cette ligne en formulaire avec des noms clairs. Saves s'occupe des mondes, et Players des joueurs."
+ ],
+ "helps": {
+  "config": "`PalWorldSettings.ini` en formulaire : des groupes, des noms clairs, la valeur habituelle, et le fichier tel qu'il était avant chaque enregistrement.",
+  "saves": "Voir, copier, activer, télécharger et envoyer des sauvegardes. Wiper toute la sauvegarde ou seulement les joueurs, à la main ou selon un plan.",
+  "players": "Qui est en ligne, avec nom et identifiant. Message, exclusion, bannissement et débannissement par la console."
+ },
+ "qa": [
+  [
+   "Comment changer les réglages de Palworld sur Pterodactyl ?",
+   "Installez Config et ouvrez-la sur le serveur. Vous voyez chaque changement avant d'enregistrer, et un clic montre ce que ferait un retour en arrière."
+  ],
+  [
+   "Puis-je transférer ma sauvegarde Palworld sur le serveur ?",
+   "Oui. Saves accepte un `.zip` ou un `.tar.gz` et le vérifie avant de le décompresser."
+  ]
+ ],
+ "limits": [
+  "Un jeu peut ne lire son fichier de réglages qu'au démarrage, ou l'écrire à l'arrêt. La page indique quand un redémarrage est nécessaire.",
+  "L'emplacement des sauvegardes de Palworld vient de guides d'hébergeurs.",
+  "Saves a été testé sur un vrai panel et un vrai nœud, avec des fichiers inventés aux emplacements documentés, pas avec un vrai serveur de ce jeu. Vérifiez votre liste de sauvegardes avant le premier wipe.",
+  "Players a été construit d'après des documentations et testé avec des serveurs simulés de ce jeu, pas avec un vrai. Quand une réponse ne ressemble pas à ce qui est documenté, la page affiche les lignes telles qu'elles sont arrivées."
+ ]
+}

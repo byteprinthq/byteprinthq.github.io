@@ -1,0 +1,38 @@
+{
+ "title": "ARK-Server mit Pterodactyl v2: Mods, Raten, Wipes, Cluster",
+ "description": "Werkzeuge für ARK: Survival Evolved und Ascended auf Pterodactyl v2: Mod-Reihenfolge, Raten, Events, Wipe wilder Dinos, Cluster, Spieler und geplante Neustarts.",
+ "line": "Mods, Raten, Wipes und Cluster an einem Ort",
+ "problem": [
+  "ARK schreibt seine Einstellungsdateien beim Stoppen selbst. Wer `GameUserSettings.ini` bearbeitet, während der Server läuft, findet danach die alten Werte wieder. Mods haben eine Reihenfolge, auf die es ankommt, und ein Cluster funktioniert nur, wenn jeder Server dasselbe sagt.",
+  "Tools for ARK schreibt im richtigen Moment: Es warnt die Spieler, speichert, stoppt, ändert nur die Zeilen, die du geändert hast, und startet wieder."
+ ],
+ "helps": {
+  "arktools": "Karte, Mods in Ladereihenfolge, Raten mit Vorlagen, Events, die von selbst enden, ein Wipe der wilden Kreaturen oder der Welt mit einem Weg zurück, und Cluster. Für Survival Evolved und Survival Ascended.",
+  "players": "Wer online ist, mit Name und ID. Nachricht senden, kicken, bannen, entbannen und Whitelist, mit Notizen und Verlauf für jede Person.",
+  "config": "Die Einstellungen aus `GameUserSettings.ini` und `Game.ini` von Survival Evolved, eine nach der anderen."
+ },
+ "qa": [
+  [
+   "Warum verschwinden meine Änderungen in GameUserSettings.ini?",
+   "Das Spiel schreibt diese Datei beim Stoppen und überschreibt, was währenddessen geändert wurde. Tools for ARK schreibt deshalb nur, wenn der Server aus ist, und übernimmt das Stoppen und Starten für dich."
+  ],
+  [
+   "Kann ich die Raten nur für ein Wochenende erhöhen?",
+   "Ja. Ein Event dauert 3 Stunden bis eine Woche. Am Ende kommen die alten Werte von selbst zurück, mit Warnungen und einem Neustart."
+  ],
+  [
+   "Kann ich nur die wilden Dinos entfernen?",
+   "Ja, das ist einer der Wipes. Du kannst auch eine Karte oder alles wipen, nachdem du gesehen hast, welche Dateien gehen und welche bleiben."
+  ],
+  [
+   "Wie baue ich einen ARK-Cluster auf Pterodactyl?",
+   "Verbinde die Server auf der Cluster-Seite: eine ID, ein gemeinsamer Ordner und was mitreisen darf. Ein Administrator muss beiden Servern einen Mount auf derselben Node geben, und jeder Server sagt, was noch fehlt."
+  ]
+ ],
+ "limits": [
+  "Transfers zwischen den Servern eines Clusters wurden nicht mit einem echten Spiel ausprobiert.",
+  "Die Whitelist von Ascended folgt dem Wiki und wurde nicht mit einem echten Server ausprobiert.",
+  "Mods werden über ihre Nummer oder Workshop-Adresse hinzugefügt. Eine Suche gibt es nicht.",
+  "Players ist nach Dokumenten gebaut und mit nachgestellten Servern dieses Spiels ausprobiert, nicht mit einem echten. Sieht eine Antwort anders aus als dokumentiert, zeigt die Seite die Zeilen so, wie sie kamen."
+ ]
+}

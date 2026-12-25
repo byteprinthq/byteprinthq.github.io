@@ -1,0 +1,61 @@
+{
+ "title": "Pterodactyl Reverse Proxy mit https: Web Domains",
+ "description": "Reverse Proxy für Pterodactyl v2. Gib einer Karte, einem Shop oder einer Website auf dem Gameserver eine eigene Domain mit https. Ein DNS-Eintrag, das Zertifikat folgt.",
+ "line": "Eigene Domain mit https für Karte, Shop oder Website",
+ "problem": [
+  "Die Webkarte deines Servers läuft, aber ihre Adresse ist eine Zahl mit einem Port, und der Browser warnt, dass sie nicht sicher ist. Um das zu ändern, muss jemand auf der Maschine von Hand einen Reverse Proxy und Zertifikate einrichten.",
+  "Mit Web Domains gibst du eine Domain ein, wählst den Port und kopierst den DNS-Eintrag, den die Seite zeigt. Sie beobachtet den Eintrag und sagt in klaren Worten, was noch nicht stimmt. Sobald er richtig ist, wird die Domain eingeschaltet, mit Zertifikat, Weiterleitung auf https und Websockets."
+ ],
+ "qa": [
+  [
+   "Was brauche ich dafür?",
+   "Pterodactyl v2, byp und die Erweiterung Node mit ihrem Programm auf jeder Node, eingerichtet für Domains mit Caddy. Die Ports 80 und 443 der Maschine müssen frei und aus dem Internet erreichbar sein."
+  ],
+  [
+   "Welchen DNS-Eintrag muss ich setzen?",
+   "Die Seite zeigt ihn, mit einem Knopf zum Kopieren für jeden Teil. Manchmal braucht es zusätzlich einen TXT-Eintrag, der zeigt, dass die Domain dir gehört, und die Seite sagt, warum."
+  ],
+  [
+   "Funktioniert es mit Cloudflare?",
+   "„Nur DNS“ ist der einfache Weg. Hinter dem Proxy von Cloudflare braucht es einen TXT-Eintrag, und wie sich eine Domain dort verhält, wurde nicht mit dem echten Cloudflare ausprobiert."
+  ],
+  [
+   "Kann ich die Seite mit einem Passwort schützen?",
+   "Ja, für die ganze Seite. Nimm ein langes, denn die Zahl der Versuche ist nicht begrenzt. Karten-Plugins und Bots können eine Seite mit Passwortabfrage nicht öffnen."
+  ],
+  [
+   "Kann der Betreiber des Panels begrenzen, wer Domains hinzufügt?",
+   "Ja: welche Eggs und Nodes, wie viele Domains pro Server, welche Domains gesperrt sind und wie viele neue Zertifikate angefordert werden dürfen. Voreingestellt darf ein Server 3 Domains haben."
+  ]
+ ],
+ "limits": [
+  "Getestet wurde es mit Zertifikaten von Caddys eigener Stelle und von Pebble, einem Testserver, der wie Let's Encrypt spricht, nicht mit Let's Encrypt selbst. Probiere eine echte Domain aus, bevor du es den Leuten sagst.",
+  "Domains führen nur zu Ports des Servers.",
+  "Ein Zertifikat, das nicht innerhalb von 20 Minuten kommt, wird aufgegeben. Die nächsten Versuche folgen nach 1, 6 und 24 Stunden, danach nur noch, wenn jemand es anfordert.",
+  "Zertifikate werden öffentlich aufgelistet, die Namen der Domains kann also jeder finden.",
+  "Das Zertifikat einer entfernten Domain bleibt auf der Node, bis es 14 Tage abgelaufen ist. Ausgeliefert wird damit nichts mehr."
+ ],
+ "short": "Eine Karte, ein Shop oder eine Website eines Servers bekommt eine eigene https-Adresse. Man zeigt mit der Domain auf die Node, das Zertifikat kommt von selbst.",
+ "features": {
+  "Add a domain": [
+   "Eine Domain hinzufügen",
+   "Gib die Domain ein und wähle den Port, zu dem sie führt."
+  ],
+  "Set one record": [
+   "Einen Eintrag setzen",
+   "Die Seite zeigt den DNS-Eintrag, den du setzen musst, mit einem Knopf zum Kopieren für jeden Teil. Ist er richtig, schaltet sich die Domain von selbst ein."
+  ],
+  "Change how it behaves": [
+   "Ändern, wie sie sich verhält",
+   "Ein anderer Port, ein Passwort für die ganze Seite oder eigene Antwort-Header."
+  ],
+  "See all domains": [
+   "Alle Domains sehen",
+   "Alle Domains mit ihrem Zustand, dazu der Zustand jeder Node."
+  ],
+  "Decide who may use it": [
+   "Entscheiden, wer es benutzen darf",
+   "Welche Eggs und Nodes, wie viele Domains pro Server und wie viele neue Zertifikate."
+  ]
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "title": "7 Days to Die Server mit Pterodactyl v2: Spielstände, Spieler",
+ "description": "Werkzeuge für einen 7-Days-to-Die-Server auf Pterodactyl v2: Spielstände kopieren, wechseln und wipen, auch nach Plan, dazu Spieler mit Kick, Ban auf Zeit und Verlauf.",
+ "line": "Spielstände und Spieler eines 7-Days-to-Die-Servers",
+ "problem": [
+  "Bei 7 Days to Die gehört ein Spielstand zu einer Welt und einem Namen, und beides muss stimmen, damit ein Wipe den richtigen Ordner trifft.",
+  "Saves findet sie, zeigt, welcher gerade benutzt wird, und legt den alten zur Seite, statt ihn zu löschen. Um die Leute kümmert sich Players."
+ ],
+ "helps": {
+  "saves": "Jeder Spielstand als Welt und Name, mit Größe und Datum. Wechseln, kopieren, herunterladen und wipen, von Hand oder an einem Tag deiner Wahl.",
+  "players": "Wer online ist, mit Name, ID und Ping. Nachricht senden, kicken, auf Zeit bannen, entbannen."
+ },
+ "qa": [
+  [
+   "Kann der Server jeden Monat von selbst gewipt werden?",
+   "Ja. Ein Plan kann wöchentlich, alle zwei Wochen oder monatlich laufen, zum Beispiel am ersten Donnerstag, mit Warnungen, wo sich dem Spiel etwas sagen lässt."
+  ],
+  [
+   "Kann ich einen gewipten Spielstand zurückholen?",
+   "Ja. Er wartet auf der Seite und kommt mit einem Klick zurück."
+  ]
+ ],
+ "limits": [
+  "Saves wurde auf einem echten Panel und einer echten Node mit erfundenen Dateien an den dokumentierten Stellen ausprobiert, nicht mit einem echten Server dieses Spiels. Sieh dir vor dem ersten Wipe die Liste deiner Spielstände an.",
+  "Players ist nach Dokumenten gebaut und mit nachgestellten Servern dieses Spiels ausprobiert, nicht mit einem echten. Sieht eine Antwort anders aus als dokumentiert, zeigt die Seite die Zeilen so, wie sie kamen."
+ ]
+}

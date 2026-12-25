@@ -1,0 +1,39 @@
+{
+ "title": "Chat bot for Pterodactyl servers: Zrzur Bot",
+ "description": "Chat bot for Pterodactyl v2. Start, stop and watch your game servers from Zrzur, with commands, buttons, live status cards and a message when one crashes.",
+ "line": "Control game servers from chat, with alerts and live cards",
+ "problem": [
+  "The server crashes while you are out, and you hear of it when the players write to you. Then you sign in to the panel on your phone, look for the right server and press start, only to see whether it runs.",
+  "Zrzur Bot brings the panel into your Zrzur chat server. People connect their panel account, see their servers and start, stop or restart them with buttons. Cards in a channel show the state, and messages tell when a server went down, a backup failed or a disk is nearly full."
+ ],
+ "qa": [
+  [
+   "What can I do from the chat?",
+   "See your servers and their load, start, stop and restart them, read the console or send a command, make a backup and run a schedule. For Minecraft Java servers you also see who is playing."
+  ],
+  [
+   "Can everybody in the chat control my servers?",
+   "No. Somebody can do in the chat at most what they can do in the panel, and that is looked up at every single use. You can also limit each command to roles and channels."
+  ],
+  [
+   "Does it tell me when a server crashes?",
+   "Yes, in the channels you choose, also when it is up again, when its node does not answer or when a backup failed. A server that Wings starts again within a minute may not be reported."
+  ],
+  [
+   "Do I need a public address for my panel?",
+   "No. The panel opens the connection to Zrzur itself. You make the bot in the developer portal, paste its token and add it to your chat server."
+  ],
+  [
+   "Does it work with my own Zrzur?",
+   "Yes. Switch on \"I run my own Zrzur\" and give the address of its API. An address inside your own network has to be allowed once on the machine of the panel."
+  ]
+ ],
+ "limits": [
+  "Whoever takes over somebody's chat account can do what that person may do through the bot. Limit actions, channels and roles to what you need.",
+  "A card in a channel shows state, load and players to everybody who can read that channel, whatever their rights in the panel.",
+  "There is one bot and one chat server for each panel.",
+  "The list of players works for Minecraft Java servers the panel can reach on their main address.",
+  "Buttons under a private message work for 15 minutes. After that, use the command again.",
+  "After start, stop or restart the message follows the server for about ten seconds. For slower servers press Refresh."
+ ]
+}

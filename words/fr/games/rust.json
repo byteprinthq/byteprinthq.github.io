@@ -1,0 +1,33 @@
+{
+ "title": "Serveur Rust sur Pterodactyl v2 : wipes, plugins, joueurs",
+ "description": "Outils pour un serveur Rust sur Pterodactyl v2 : wipes planifiés de la carte et des blueprints, plugins Oxide et Carbon, server.cfg en formulaire, bans et admins.",
+ "line": "Wiper à l'heure, garder les plugins en état, savoir qui est là",
+ "problem": [
+  "Avec un serveur Rust, presque tout le travail revient chaque mois : le wipe, les plugins qui ne se chargent plus après la mise à jour, et les joueurs à exclure ou à bannir. Sur Pterodactyl, vous faites tout cela avec des fichiers et des commandes de console.",
+  "Ces extensions en font des pages. Vous voyez ce qui va se passer avant que cela arrive, et un wipe peut être annulé."
+ ],
+ "helps": {
+  "rusttools": "Wipes planifiés ou immédiats, avec avertissements dans le jeu, carte suivante et retour en arrière. Plugins Oxide et Carbon, groupes de permissions et réglages du jeu.",
+  "players": "Qui est en ligne, avec nom, identifiant et ping. Message, exclusion, bannissement temporaire, débannissement et nomination d'admins, avec notes et historique pour chaque joueur.",
+  "config": "Les réglages de `server.cfg` en formulaire avec des noms clairs, et le fichier tel qu'il était avant chaque enregistrement.",
+  "market": "Cherchez des plugins sur uMod et installez-les. Tools for Rust sait le faire aussi, une seule des deux vous suffit donc."
+ },
+ "qa": [
+  [
+   "Comment planifier un wipe mensuel pour un serveur Rust sur Pterodactyl ?",
+   "Installez Tools for Rust, ouvrez sa page sur le serveur et créez un plan. Choisissez le wipe forcé ou votre propre rythme, cochez les fichiers qui partent, choisissez la carte suivante et les messages. La page montre les prochaines dates avant que vous enregistriez."
+  ],
+  [
+   "Quelle est la différence entre un wipe de la carte et un wipe des blueprints ?",
+   "Un wipe de la carte retire le monde et ce que les joueurs ont construit. Un wipe des blueprints retire aussi ce qu'ils ont appris à fabriquer. Dans Tools for Rust, vous cochez vous-même chaque type de fichier."
+  ],
+  [
+   "Faut-il connaître les commandes de la console ?",
+   "Non. L'exclusion, le bannissement, les groupes de permissions, la sauvegarde et les messages sont des boutons. La console reste là pour tout le reste."
+  ]
+ ],
+ "limits": [
+  "Tools for Rust et Players ont été testés avec des serveurs qui font seulement semblant d'être le jeu, pas avec un serveur Rust complet.",
+  "La liste des joueurs en ligne n'est pas lue en permanence. Tools for Rust la demande quand vous ouvrez la page et quand vous cliquez sur le bouton."
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "title": "Papierkorb für Pterodactyl: gelöschte Dateien zurückholen",
+ "description": "Papierkorb für Pterodactyl v2. Im Panel gelöschte Dateien warten voreingestellt 14 Tage und kommen an ihren alten Platz zurück. Mit Rückgängig im Dateimanager.",
+ "line": "Papierkorb für den Dateimanager, mit Rückgängig und Zurückholen",
+ "problem": [
+  "Ein falscher Haken im Dateimanager, und der Ordner eines Plugins ist weg oder gleich die ganze Welt. Das Panel hat keinen Weg zurück, also suchst du ein Backup und verlierst alles, was seitdem passiert ist.",
+  "Mit Trash legt ein Löschen im Panel die Dateien stattdessen zur Seite. Zehn Sekunden lang gibt es einen Knopf zum Rückgängigmachen, danach listet eine Seite auf dem Server auf, was gelöscht wurde, von wem und wann es endgültig verschwindet. Hole eines oder vieles dorthin zurück, wo es war."
+ ],
+ "qa": [
+  [
+   "Wie lange bleiben gelöschte Dateien erhalten?",
+   "Voreingestellt 14 Tage. Der Betreiber des Panels kann die Tage ändern und auch, wie viel der Festplatte der Papierkorb nehmen darf, voreingestellt 25 %."
+  ],
+  [
+   "Fängt es auch Dateien ab, die über SFTP gelöscht wurden?",
+   "Nein. Nur was über das Panel gelöscht wird, landet im Papierkorb. Über SFTP, durch das Spiel oder ein Plugin oder bei einer Neuinstallation ist eine Datei weg wie bisher."
+  ],
+  [
+   "Was ist, wenn es schon eine Datei mit demselben Namen gibt?",
+   "Du wirst gefragt. Ersetze sie, dann kommt das, was jetzt dort steht, in den Papierkorb, oder behalte beide."
+  ],
+  [
+   "Dauert es lange, eine große Welt in den Papierkorb zu legen?",
+   "Nein. Aus dem Löschen wird ein Umbenennen auf dem Server, und das kopiert nichts. Eine Welt mit 20 GB ist so schnell im Papierkorb wie eine Textdatei."
+  ],
+  [
+   "Ist der Papierkorb in meinen Backups enthalten?",
+   "Am Anfang nicht. Der Ordner `.trash` wird aus Backups ausgelassen, und der Betreiber des Panels kann das ändern."
+  ]
+ ],
+ "limits": [
+  "Abgefangen wird nur, was über das Panel gelöscht wird, nicht über SFTP, durch das Spiel oder ein Plugin oder bei einer Neuinstallation.",
+  "Was ein Upload oder der Editor überschreibt, wird nicht aufgehoben.",
+  "Der Papierkorb liegt auf der Festplatte des Servers und zählt dazu. Löschen macht keinen Platz frei, bis der Papierkorb geleert oder aufgeräumt wird.",
+  "Wer ein Backup mit „zuerst alle Dateien löschen“ wiederherstellt, löscht auch den Papierkorb.",
+  "Die eigene Rückfrage des Panels vor dem Löschen sagt weiterhin, dass sich Dateien nicht wiederherstellen lassen.",
+  "Ist die Node weg, lässt sich nichts löschen oder zurückholen, und nichts geht verloren."
+ ],
+ "short": "Gelöschte Dateien warten in einem Papierkorb und lassen sich zurückholen.",
+ "features": {
+  "Undo a delete at once": [
+   "Ein Löschen sofort rückgängig machen",
+   "Nach dem Löschen im Dateimanager hast du zehn Sekunden für „Rückgängig“. Der Knopf über den Dateien zählt, was im Papierkorb liegt."
+  ],
+  "Delete for good": [
+   "Endgültig löschen",
+   "Wer den Papierkorb überspringen darf, bekommt im Menü einer Datei „Endgültig löschen“. Es fragt vorher."
+  ],
+  "See what was deleted": [
+   "Sehen, was gelöscht wurde",
+   "Name, alter Ordner, Größe, wer, wann und wann es endgültig verschwindet. Der Balken zeigt, was der Papierkorb von der Festplatte nimmt."
+  ],
+  "Find something": [
+   "Etwas finden",
+   "Such nach Name oder Ordner und ändere die Reihenfolge."
+  ],
+  "Look into a text file": [
+   "In eine Textdatei hineinsehen",
+   "Lies eine kleine Textdatei, bevor du entscheidest, ob du sie zurückholst."
+  ],
+  "Act on many at once": [
+   "Mit vielen auf einmal arbeiten",
+   "Hake mehrere Dinge an, dann hole sie zurück oder lösche sie endgültig."
+  ],
+  "Bring back when the name is taken": [
+   "Zurückholen, wenn der Name vergeben ist",
+   "Du wirst gefragt: ersetzen, was jetzt dort steht und dann in den Papierkorb kommt, oder beide behalten."
+  ],
+  "Delete one thing for good": [
+   "Eine Sache endgültig löschen",
+   "Jede Zeile hat dafür einen eigenen Knopf. Er fragt vorher."
+  ],
+  "Empty the trash": [
+   "Den Papierkorb leeren",
+   "Die Rückfrage sagt, wie viel geht. Es lässt sich nicht rückgängig machen."
+  ],
+  "Set the limits": [
+   "Die Grenzen festlegen",
+   "Der Betreiber des Panels legt unter Admin, Extensions die Tage, den Anteil an der Festplatte und Namen fest, die nie aufgehoben werden."
+  ]
+ }
+}

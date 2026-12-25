@@ -1,0 +1,74 @@
+{
+ "short": "Changez le logiciel et la version d'un serveur Minecraft en quelques clics, et revenez en arrière si cela se passe mal.",
+ "title": "Changer la version de Minecraft sur Pterodactyl : Versions",
+ "description": "Changeur de version Minecraft pour Pterodactyl v2. Passez de Paper à Purpur, Folia, Fabric, Vanilla, Velocity et d'autres, avec sauvegarde avant et retour en arrière.",
+ "line": "Changer le logiciel et la version Minecraft, avec retour en arrière",
+ "problem": [
+  "Une nouvelle version de Minecraft est sortie. À la main, vous cherchez le bon jar, l'envoyez, changez le démarrage et l'image Java, et espérez que le monde survive. Si le serveur ne démarre pas, vous essayez de vous rappeler ce qui était là avant.",
+  "Versions lit ce qui tourne dans le fichier du serveur lui-même et vous laisse choisir le logiciel, la version et le build. Un résumé dit quel Java il faut et ce que deviennent les mondes, les plugins et les mods. Le nouveau fichier est téléchargé et vérifié pendant que le serveur tourne encore, et l'ancien est gardé."
+ ],
+ "qa": [
+  [
+   "Quels logiciels de serveur puis-je choisir ?",
+   "Paper, Purpur, Folia, Vanilla, Fabric, Mohist, Velocity et Waterfall. Quilt, NeoForge et Forge passent par un egg avec leur installateur, si le propriétaire du panel a autorisé le passage à cet egg."
+  ],
+  [
+   "Puis-je revenir à l'ancienne version ?",
+   "Oui. Les anciens fichiers, la commande de démarrage, l'image et les variables sont gardés jusqu'au prochain changement. Un seul retour en arrière est gardé, pas plus."
+  ],
+  [
+   "La version de Java change-t-elle aussi ?",
+   "Oui, s'il le faut. Quand l'image n'a pas le Java nécessaire, le serveur reçoit une autre image de son egg."
+  ],
+  [
+   "Que se passe-t-il si le changement échoue ?",
+   "Si une étape échoue, tout est remis en place tout seul. Un serveur qui ne s'arrête pas en trois minutes n'est pas tué, et rien n'est touché."
+  ],
+  [
+   "L'EULA de Minecraft est-elle acceptée à ma place ?",
+   "Non. Si un serveur ne l'a pas acceptée, Versions ne le démarre pas. Vous le démarrez dans la console, là où le panel le demande."
+  ]
+ ],
+ "limits": [
+  "Les mondes ne reviennent pas à une version plus ancienne avec le logiciel, sauf quand le monde est passé à une autre organisation des fichiers et que l'ancienne a été gardée. Pour les autres, restaurez la sauvegarde.",
+  "Bedrock et Geyser ne sont pas inclus.",
+  "Quilt, NeoForge et Forge ont besoin d'un egg avec leur installateur. C'est le script de cet egg qui décide de ce que deviennent les autres fichiers.",
+  "Les anciens fichiers sont dans le dossier `.versions` du serveur et comptent dans son espace disque.",
+  "La page ne peut pas distinguer Paper de Purpur quand le fichier est plus ancien que Minecraft 1.18. Elle dit Paper.",
+  "Si les téléchargements distants sont désactivés sur un nœud, seul Fabric peut y être récupéré."
+ ],
+ "features": {
+  "See what runs and choose other software": [
+   "Voir ce qui tourne et choisir un autre logiciel",
+   "La page lit ce qui tourne dans le fichier du serveur. Choisissez le logiciel, puis la version et le build, et lisez ce qu'il apporte de nouveau."
+  ],
+  "Read the summary first": [
+   "Lire d'abord le résumé",
+   "Avant tout changement, vous voyez le Java nécessaire, ce que deviennent les mondes et les add-ons, et vous pouvez demander une sauvegarde d'abord."
+  ],
+  "Watch the change": [
+   "Suivre le changement",
+   "Chaque étape est affichée. Vous pouvez fermer la page, le changement continue tout seul."
+  ],
+  "See how it ended": [
+   "Voir comment cela s'est terminé",
+   "Quand c'est fini, la page dit ce qui est en place et propose le retour en arrière."
+  ],
+  "Go back": [
+   "Revenir en arrière",
+   "Les anciens fichiers sont gardés jusqu'au prochain changement. Un résumé dit ce que le retour implique pour les mondes et les fichiers de config."
+  ],
+  "Read the history": [
+   "Lire l'historique",
+   "Chaque changement est listé avec son résultat, qui l'a fait et quand."
+  ],
+  "Settings for the owner": [
+   "Réglages pour le propriétaire",
+   "Le propriétaire du panel choisit les logiciels proposés et la façon dont les listes sont tenues."
+  ],
+  "Lists for one egg": [
+   "Des listes pour un egg",
+   "Sur la page de chaque egg, le propriétaire peut lui donner sa propre liste de logiciels et nommer les eggs vers lesquels d'autres serveurs peuvent passer."
+  ]
+ }
+}

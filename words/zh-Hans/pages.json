@@ -1,0 +1,18 @@
+{
+ "start": {
+  "title": "Byteprint：Pterodactyl v2 翼龙面板扩展和主题",
+  "description": "Pterodactyl v2 的 {count} 个免费扩展和一套主题：Minecraft 插件、Rust 清档、备份、告警、玩家管理。一行命令安装，随时可以退回。",
+  "h1": "游戏面板 Pterodactyl v2 的扩展",
+  "lead": "{count} 个扩展帮你省事：插件和模组、清档、存档、玩家、备份、告警。每个都用一行命令安装，也用一行命令撤销。",
+  "windows_h": "你开的是哪个游戏？", "windows_all": "所有游戏",
+  "list_h": "你想做什么？", "list_all": "在一个页面查看全部 {count} 个扩展",
+  "back_h": "出了问题，就退回去", "back_p": ["面板自己也能安装扩展，但不会检查结果。扩展把面板弄崩了，它照样显示已安装。", "byp 会检查。它先保存还原点，再安装，然后看面板还有没有响应。没有的话，一切都会恢复原样。"],
+  "roost_h": "每台服务器都是一个自己的世界", "roost_p": "Roost 是我们给整个面板做的主题。它为每个游戏画出一个世界，就是你在本站看到的那些，每种颜色都可以改。", "roost_link": "看看 Roost",
+  "young_h": "开始之前先了解", "young": ["这个项目还很新：第一个公开版本在 2026 年 12 月发布。请先在面板的副本上试，或者先用 `byp backup` 保存一份。", "需要 Linux 上的 2.0 或更新版本的面板，直接安装或用 Docker 都可以。", "这里的每个页面都会说明扩展做不到什么，以及我们没有试过什么。"],
+  "guides_h": "教程", "new_h": "最近更新", "new_all": "查看所有更新"
+ },
+ "extensions": { "title": "Pterodactyl v2 翼龙面板的全部扩展", "description": "Byteprint 为 Pterodactyl v2 做的全部 {count} 个扩展，按你想做的事分类：管理游戏、排查错误、保护文件、管理用户。", "h1": "全部扩展", "lead": "{count} 个扩展，按你想做的事分类。服务器上只会显示适合它那个游戏的扩展。" },
+ "games": { "title": "Pterodactyl v2 游戏服务器：各游戏的工具", "description": "Pterodactyl v2 上哪个扩展适合哪个游戏：Minecraft、Rust、ARK、FiveM、Satisfactory、Palworld、Valheim 等。", "h1": "适合你游戏的工具", "lead": "每个页面都会说明哪些扩展对这个游戏的服务器有用，以及我们没有试过什么。" },
+ "guides": { "title": "Pterodactyl v2 扩展教程", "description": "怎么在 Pterodactyl v2 上安装扩展、头十分钟做什么、怎么自己做扩展，以及怎么从 v1 面板搬过来。", "h1": "教程", "lead": "内容简短，按你需要的顺序排列。" },
+ "new": { "title": "Byteprint 扩展最近更新", "description": "Pterodactyl v2 的每个 Byteprint 扩展的最新版本，以及改了什么。", "h1": "最近更新", "lead": "每个扩展的最新版本和改动。用 `byp update` 就能更新到你的面板。" }
+}

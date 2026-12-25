@@ -1,0 +1,14 @@
+{
+ "title": "Rust server manager for Pterodactyl: wipes and plugins",
+ "description": "Plan Rust wipes in Pterodactyl v2, also on the day of the forced wipe. Oxide and Carbon plugins, permission groups, settings, players, and a way back.",
+ "line": "Rust wipe schedule, plugins, settings and players on one page",
+ "problem": ["A Rust server wants a wipe every month at least, at the right hour, with the right files, a new map and a word to the players before. By hand that is a list of steps in the evening, and one wrong file takes the blueprints of everybody.", "Tools for Rust plans the wipe, warns the players in the game, moves the old files aside, sets the next map and starts the server again. The same page looks after plugins, permission groups, the settings of the game and the people."],
+ "qa": [
+  ["Can it wipe on the day of the forced wipe?", "Yes. A plan can follow the forced wipe: the first Thursday of the month at 19:00 in London, summer time counted. Or it runs every week, every two weeks or every month, in any time zone."],
+  ["What is kept when I wipe only the map?", "You decide. The page lists the files it really found, says what each one is, and you tick them. Files it does not know stay unless you tick them by name. The folder `cfg` always stays."],
+  ["Can I undo a wipe?", "Yes. The old files move into the folder `.rusttools` on the server and come back with their seed and size. At first the last two worlds are kept, for 30 days at most."],
+  ["Does it work with Oxide and Carbon?", "Yes, with both. You see whether a plugin really loaded, search and install from uMod, update, remove, and change its settings in a form."],
+  ["What happens if the server does not stop?", "If it is not off within 10 minutes, no file is moved and it is not killed, because that can damage a world. The history says so."]
+ ],
+ "limits": ["Whole wipes were tried on a real panel and node, but with a server that only pretends to be the game.", "Which files belong to which wipe is written down nowhere officially. Where the guides we compared differ, nothing is ticked for you and the page says why.", "There is no button for an airdrop: we could not confirm that the command works from the console.", "Banning somebody needs the running server. Lifting a ban also works while it is off.", "If the panel was away for more than an hour at the time of a plan, that wipe is left out, not done late."]
+}

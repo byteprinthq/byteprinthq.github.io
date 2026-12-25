@@ -1,0 +1,138 @@
+{
+ "title": "Support-Tickets in Pterodactyl: ein Helpdesk fürs Hosting",
+ "description": "Support-Tickets für Pterodactyl v2. Leute bitten im Panel um Hilfe, und dein Team antwortet dort, mit Posteingang, fertigen Antworten und Hilfeartikeln.",
+ "line": "Ticketsystem und Helpdesk direkt im Game-Panel",
+ "problem": [
+  "Jemand schreibt, dass sein Server kaputt ist, aber nicht, welcher. Du fragst nach der Konsole, bekommst einen Screenshot, fragst noch einmal, und der Nächste schreibt woanders. Niemand im Team weiß, wer schon geantwortet hat.",
+  "Support holt die Anfragen ins Panel. Man wählt das Thema und den Server und kann seinen Zustand und die letzten Zeilen der Konsole anhängen. Dein Team antwortet in einem Posteingang mit Notizen, Tags und fertigen Antworten. Während jemand schreibt, werden passende Hilfeartikel angeboten."
+ ],
+ "qa": [
+  [
+   "Kann mein Team antworten, ohne Administrator zu sein?",
+   "Ja. Du wählst Leute aus und gibst ihnen Rechte zum Lesen, Antworten, Zuweisen oder Verwalten von Anfragen."
+  ],
+  [
+   "Kann das Team den Server einer Person sehen?",
+   "Nur, wenn die Person Zugriff gibt, für eine Zeit, die sie wählt. Das Team kann sich dann Zustand, Konsole und Dateien ansehen und nichts ändern. Die Person kann das jederzeit beenden."
+  ],
+  [
+   "Bekommen die Leute eine E-Mail, wenn wir antworten?",
+   "Ja, mit dem Text der Antwort, außer sie haben sie schon gelesen. Jeder kann seine eigenen E-Mails abschalten."
+  ],
+  [
+   "Können Leute Dateien und Screenshots schicken?",
+   "Ja: Bilder, Text und Logs, zip und gz sowie PDF. Voreingestellt sind das 8 MB pro Datei und 5 Dateien pro Nachricht. Programme werden abgelehnt, auch eine `.jar`."
+  ],
+  [
+   "Werden Passwörter in der Konsole entfernt?",
+   "Bekannte Formen und die Passwörter, die das Panel kennt, werden herausgenommen, bevor Angaben verschickt werden. Alles kann es nicht erkennen, deshalb sieht die Person vorher alles und kann Teile weglassen."
+  ]
+ ],
+ "limits": [
+  "Dateien werden nicht auf Viren geprüft.",
+  "Wer auf eine E-Mail antwortet, erreicht niemanden. In der Mail steht das.",
+  "Beim Herausnehmen privater Angaben aus einer Konsole oder Datei kann nicht alles erkannt werden, also sieh dir vor dem Senden die Vorschau an.",
+  "Neue Antworten werden alle paar Sekunden abgefragt, nicht sofort zugestellt. Sie können ein paar Sekunden später kommen.",
+  "Hilfeartikel werden an gemeinsamen Wörtern mit dem Geschriebenen gefunden, nicht am Sinn.",
+  "Entfernst du die Erweiterung, werden alle Anfragen und Dateien gelöscht. Beim Ausschalten bleiben sie."
+ ],
+ "short": "Leute bitten im Panel um Hilfe, und dein Team antwortet dort, ohne ein zweites Programm.",
+ "features": {
+  "Ask for help": [
+   "Um Hilfe bitten",
+   "Eine Karte enthält alles: das Thema, den Server, was passiert ist und Dateien. Während du schreibst, werden passende Hilfeartikel angeboten."
+  ],
+  "Add facts about the server": [
+   "Angaben zum Server hinzufügen",
+   "Zustand, Grenzen, Software und die letzten Zeilen der Konsole können mit der Anfrage mitgehen. Du siehst vorher alles und kannst Teile weglassen."
+  ],
+  "See your requests": [
+   "Deine Anfragen sehen",
+   "Die Liste sagt bei jeder Anfrage, wer an der Reihe ist, und markiert neue Antworten. Darunter stehen Hilfeartikel."
+  ],
+  "Ask from a server": [
+   "Von einem Server aus fragen",
+   "Ein Server hat eine eigene Seite Support mit den Anfragen zu ihm."
+  ],
+  "Read a help article": [
+   "Einen Hilfeartikel lesen",
+   "Ein Artikel öffnet sich in einer Karte. „Das hat geholfen“ sagt, dass keine Anfrage nötig ist."
+  ],
+  "Let the team look at the server": [
+   "Das Team den Server ansehen lassen",
+   "Du wählst, wie lange. Das Team kann Zustand, Konsole und Dateien lesen und nichts ändern."
+  ],
+  "Invite others to a request": [
+   "Andere zu einer Anfrage einladen",
+   "Leute mit Zugriff auf den Server können in einer Anfrage mitlesen und mitschreiben, sobald du sie einlädst."
+  ],
+  "Say how the help was": [
+   "Sagen, wie die Hilfe war",
+   "Eine gelöste Anfrage lässt sich wieder öffnen. Du kannst sagen, ob die Hilfe gut war."
+  ],
+  "Work in the inbox": [
+   "Im Posteingang arbeiten",
+   "Liste, Gespräch und Angaben stehen nebeneinander. Die dringendste Anfrage ist oben. Notizen des Teams stehen im selben Gespräch, und die Person sieht sie nie."
+  ],
+  "Look at the server": [
+   "Den Server ansehen",
+   "Solange der Zugriff gilt, liest das Team Zustand, Konsole und Dateien direkt in der Anfrage."
+  ],
+  "Use ready answers": [
+   "Fertige Antworten benutzen",
+   "Tippe `/` ins Antwortfeld und wähle eine aus."
+  ],
+  "Keep your ready answers": [
+   "Deine fertigen Antworten pflegen",
+   "Mitglieder mit dem Recht „Verwalten“ fügen sie hinzu, ändern und entfernen sie."
+  ],
+  "Do several at once": [
+   "Mehrere auf einmal erledigen",
+   "Wähle Anfragen aus und weise sie zusammen zu, beantworte, markiere, verschiebe oder löse sie."
+  ],
+  "Put a request off": [
+   "Eine Anfrage aufschieben",
+   "Sie verlässt die offene Liste bis zu der Zeit, die du wählst. Eine Nachricht der Person holt sie zurück."
+  ],
+  "Merge double requests": [
+   "Doppelte Anfragen zusammenlegen",
+   "Alle Nachrichten wandern in die andere Anfrage."
+  ],
+  "See the numbers": [
+   "Die Zahlen sehen",
+   "Neue und gelöste Anfragen, die übliche Zeit bis zur ersten Antwort, Bewertungen, Themen und die Stunden, in denen gefragt wird."
+  ],
+  "Use the keyboard": [
+   "Die Tastatur benutzen",
+   "Drücke `?`, um die Tastenkürzel zu sehen."
+  ],
+  "Begin with a set": [
+   "Mit einem Paket anfangen",
+   "Der Betreiber sieht, was ein Paket hinzufügen würde, bevor ein Klick es hinzufügt. Nichts Vorhandenes wird geändert."
+  ],
+  "Set up subjects": [
+   "Themen einrichten",
+   "Aus den Themen wählen die Leute aus. Ordne sie, schalte sie aus oder ändere sie."
+  ],
+  "Decide what happens with a subject": [
+   "Entscheiden, was mit einem Thema passiert",
+   "Eigene Fragen, wer davon erfährt, reihum verteilen, Priorität, Zeitziel und eine automatische erste Antwort."
+  ],
+  "Write help articles": [
+   "Hilfeartikel schreiben",
+   "Jeder Artikel hat einen Text, andere Wörter, die Leute dafür benutzen, ein Thema und eine Sprache."
+  ],
+  "Choose your team": [
+   "Dein Team auswählen",
+   "Gib Leuten Rechte zum Lesen, Antworten, Zuweisen oder Verwalten, ohne sie zu Administratoren zu machen."
+  ],
+  "Change the settings": [
+   "Die Einstellungen ändern",
+   "E-Mails, Bewertungen, Zeiten, Dateien, Zugriff auf Server und Grenzen."
+  ],
+  "Answer privacy requests": [
+   "Datenschutzanfragen beantworten",
+   "Finde ein Konto, um herunterzuladen oder zu löschen, was darüber gespeichert ist."
+  ]
+ }
+}

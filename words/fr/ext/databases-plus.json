@@ -1,0 +1,70 @@
+{
+ "short": "Travailler avec les bases de données d'un serveur dans le panel : regarder les tables, modifier des lignes, lancer du SQL, importer, exporter et copier.",
+ "title": "Gérer des bases de données MySQL et MariaDB dans Pterodactyl",
+ "description": "Gestion de bases de données pour Pterodactyl v2 : parcourir des tables MySQL et MariaDB, modifier des lignes, lancer du SQL, importer, exporter et copier dans le panel.",
+ "line": "Parcourir les tables, lancer du SQL, importer et exporter",
+ "problem": [
+  "Un plugin garde ses données dans une base, et vous devez corriger une valeur pour un joueur. Le panel vous donne une adresse et un mot de passe, mais aucun moyen de regarder dedans. Vous installez donc un autre programme pour une seule ligne.",
+  "Databases montre les tables dans le panel. Vous cherchez une ligne, la modifiez, voyez l'ancienne et la nouvelle valeur côte à côte et pouvez annuler pendant 15 secondes. Vous pouvez aussi lancer votre propre SQL, importer et exporter des fichiers, copier une base dans une autre du même serveur ou la vider."
+ ],
+ "qa": [
+  [
+   "Puis-je importer un fichier SQL dans ma base de données ?",
+   "Oui, `.sql` et `.sql.gz`, jusqu'à 512 Mio au départ. Avant de commencer, la page dit quelles tables le fichier remplace, supprime ou complète."
+  ],
+  [
+   "Ai-je encore besoin de phpMyAdmin ?",
+   "Pas pour ce que fait cette page. Si vous avez votre propre phpMyAdmin, vous pouvez ajouter un bouton qui l'ouvre en un clic, sans qu'aucun mot de passe passe par le navigateur."
+  ],
+  [
+   "Qu'est-ce qui me protège d'une mauvaise requête ?",
+   "Les requêtes qui modifient ou suppriment quelque chose disent ce qu'elles vont toucher et attendent votre oui. Après la modification d'une ligne, vous pouvez annuler pendant 15 secondes, là où cela peut être garanti."
+  ],
+  [
+   "Quels formats puis-je exporter ?",
+   "`.sql` ou `.csv`, toute la base ou des tables choisies, compressé si vous voulez. Les vues, les déclencheurs, les procédures et les fonctions sont inclus."
+  ],
+  [
+   "Mes assistants peuvent-ils voir la base sans la modifier ?",
+   "Oui. Les sous-utilisateurs ont six droits à part, et voir est séparé de modifier. Chacun a aussi besoin du droit du panel de lister les bases de données."
+  ]
+ ],
+ "limits": [
+  "L'extension fonctionne avec MySQL et MariaDB. Les fichiers de PostgreSQL et de SQLite ne sont pas lus.",
+  "Le panel doit pouvoir joindre l'hôte de la base de données, et la base doit accepter les connexions depuis l'adresse du panel.",
+  "Les tables sans clé primaire peuvent être lues, mais pas modifiées ligne par ligne.",
+  "Un import qui s'arrête à mi-chemin laisse en place ce qui précède la ligne qu'il indique.",
+  "Pendant un export, le jeu peut continuer d'écrire, les tables peuvent donc différer de ces quelques instants.",
+  "Les valeurs de plus de 1 Mio peuvent être exportées, mais pas modifiées dans la page."
+ ],
+ "features": {
+  "Open the tools": [
+   "Ouvrir les outils",
+   "La page des bases de données d'un serveur reçoit un bouton qui mène ici."
+  ],
+  "Find and change rows": [
+   "Trouver et modifier des lignes",
+   "Cherchez dans une colonne ou dans toutes. Un clic ouvre une ligne pour la modifier ou la supprimer."
+  ],
+  "See how a table is built": [
+   "Voir comment une table est construite",
+   ""
+  ],
+  "Run your own SQL": [
+   "Lancer votre propre SQL",
+   "Une requête qui supprime quelque chose dit ce qu'elle touche et attend votre oui."
+  ],
+  "Export and import": [
+   "Exporter et importer",
+   "Un export est prêt à télécharger dès qu'il est fini. Avant un import, la page dit quelles tables le fichier remplace."
+  ],
+  "Copy or empty a database": [
+   "Copier ou vider une base de données",
+   "Pour vider une base, il faut taper son nom."
+  ],
+  "Switch parts off for the panel": [
+   "Désactiver certaines parties pour le panel",
+   ""
+  ]
+ }
+}

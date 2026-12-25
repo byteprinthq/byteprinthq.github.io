@@ -1,0 +1,36 @@
+{
+ "title": "FiveM server on Pterodactyl v2: resources, permissions",
+ "description": "Tools for FiveM and RedM servers on Pterodactyl v2: start and install resources, permissions in plain words, players, server builds, server.cfg as a form.",
+ "line": "Resources, permissions and people without editing server.cfg",
+ "problem": [
+  "A FiveM server lives in `server.cfg`: which resources start, in which order, who may do what. One wrong line, and a resource is missing without a word.",
+  "Tools for FiveM reads the folders and the log, names what is missing or fails to start, and writes only between two marks in your file. The rest stays yours."
+ ],
+ "helps": {
+  "cfxtools": "All resources with version and what they need, installing from an address or a zip, permissions in words, players, server builds with one step back. For FiveM and RedM.",
+  "players": "Who is on with id and ping, with notes and history. Message and kick through the resource `rconlog`.",
+  "config": "The most used settings of `server.cfg` as a form with plain names."
+ },
+ "qa": [
+  [
+   "How do I install a resource on a FiveM server in Pterodactyl?",
+   "Give Tools for FiveM the GitHub or archive address, or upload a zip. You see what is inside before anything changes, and an update or a removal keeps a safety copy."
+  ],
+  [
+   "Does it replace txAdmin?",
+   "No. Warnings, whitelists and planned restarts are the job of txAdmin."
+  ],
+  [
+   "Does it know ESX, QBCore and Ox?",
+   "It can fetch their parts from their own repositories when you press, with the licence shown. Money, jobs and characters belong to your framework and are not touched."
+  ],
+  [
+   "Why does a new resource not start?",
+   "The page shows which one failed, with the line of the log. It also names resources that are missing or there twice."
+  ]
+ ],
+ "limits": [
+  "Kick, message and ban need a small resource that you install with one press. Its bans are its own file, not those of txAdmin.",
+  "People who may not use the console change files only: the running server learns of it at its next start."
+ ]
+}

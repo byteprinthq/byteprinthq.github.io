@@ -1,0 +1,82 @@
+{
+ "title": "Pterodactyl Theme mit 30 Designs und einem Editor: Roost",
+ "description": "Theme für Pterodactyl v2 im Spiele-Look. 30 Designs, eine Landschaft für jeden Server, dunkel und hell, und ein Studio, in dem du jeden Teil des Panels änderst.",
+ "line": "Spiele-Theme für das ganze Panel, mit Studio zum Ändern",
+ "problem": [
+  "Dein Panel sieht aus wie jedes andere. Du willst deine Farben, dein Logo und eine Serverliste, die zu deinen Spielen passt. Aber das heißt: Dateien bearbeiten, das Panel neu bauen und hinterher merken, was nicht mehr passt.",
+  "Roost gibt jedem Server eine Landschaft, die zu seinem Spiel passt, und setzt die Seiten in Kacheln. In Loupe, seinem Studio, siehst du dein echtes Panel, klickst auf irgendeinen Teil und änderst Text, Farben, Form oder Platz. Bis du speicherst, sieht niemand sonst eine Änderung am Design."
+ ],
+ "qa": [
+  [
+   "Wie ändere ich die Farben von Pterodactyl?",
+   "Öffne Loupe unter Admin, Byteprint. Es gibt acht Paletten, einen Mischer mit drei Reglern und jede Farbe einzeln. Es sagt dir, wenn Text schwer lesbar wird."
+  ],
+  [
+   "Muss ich bei null anfangen?",
+   "Nein. Es gibt 30 fertige Designs, für Blöcke, Fabriken, Shooter, Rennen, Bots, Websites und mehr. Klicke auf eines, um es an deinem echten Panel auszuprobieren. Deine Texte, Bilder und Links bleiben."
+  ],
+  [
+   "Funktioniert das Theme mit anderen Erweiterungen?",
+   "Ja. Sie behalten alle ihre Plätze, und was sie mit den Teilen und Farben des Panels bauen, übernimmt den Look. Erweiterungen mit kräftigen eigenen Farben behalten diese."
+  ],
+  [
+   "Kann ich zu einem früheren Design zurück?",
+   "Ja. Du kannst bis zu 30 Designs unter einem Namen aufheben und zu jedem der letzten 15 gespeicherten Stände zurück. `byp undo roost` bringt den Look von vor Roost zurück."
+  ],
+  [
+   "Gibt es einen hellen Look und einen fürs Handy?",
+   "Beides. Jede Palette ist für dunkel und hell gemacht, und auf dem Handy gibt es unten eine Leiste und ein vollständiges Menü."
+  ]
+ ],
+ "limits": [
+  "Es ist neu. Ausprobiert wurde es in Chrome auf dem Panel 2.0.0 mit Testservern, noch nicht auf vielen echten Panels, nicht in Safari und nicht auf einem echten Handy.",
+  "Die Übersetzungen wurden nicht von Muttersprachlern gelesen.",
+  "Alles wird in Loupe geändert. Die Seite Themes des Panels hat für Roost kein Einstellungsformular.",
+  "Bilder, Icons und Schriften gehen ans Panel, sobald du sie auswählst. Alles andere wartet auf Speichern.",
+  "Es zeigt nicht, wie viele Spieler online sind, weil Pterodactyl das nicht weiß.",
+  "Die Linie der letzten Minuten beginnt, wenn du die Seite öffnest. Das Panel führt selbst keinen Verlauf."
+ ],
+ "short": "Jeder Server ist eine eigene Welt. Ein Spiele-Look für das ganze Panel, und jede Farbe hast du selbst in der Hand.",
+ "features": {
+  "A server is a place": [
+   "Ein Server ist ein Ort",
+   "Die Landschaft passt zum Spiel, die Zahlen sind Kacheln, und Starten, Stoppen und Neustarten sind immer in derselben Ecke."
+  ],
+  "Loupe: try a whole design": [
+   "Loupe: ein ganzes Design ausprobieren",
+   "Klicke auf eines der 30 Designs, und es liegt sofort auf deinem echten Panel. Bis du speicherst, sieht es niemand sonst."
+  ],
+  "Press any part and change it": [
+   "Auf einen Teil klicken und ihn ändern",
+   "Text, Icon, Farben, Rand, Form und Platz eines Knopfs, einer Überschrift oder einer Kachel, auch bei einer Erweiterung."
+  ],
+  "Colours": [
+   "Farben",
+   "Acht Paletten, ein Mischer und jede Farbe einzeln."
+  ],
+  "Worlds": [
+   "Welten",
+   "23 Landschaften. Roost findet die passende für ein Spiel von selbst, oder du legst eine Regel fest, und ihre Farben kannst du ändern."
+  ],
+  "Letters": [
+   "Schrift",
+   ""
+  ],
+  "Add what is missing": [
+   "Hinzufügen, was fehlt",
+   ""
+  ],
+  "Arrange the page": [
+   "Die Seite anordnen",
+   "Halte einen Block fest und setz ihn, wohin du willst, oder zieh an seiner Ecke."
+  ],
+  "The light look": [
+   "Der helle Look",
+   ""
+  ],
+  "Signing in": [
+   "Anmelden",
+   ""
+  ]
+ }
+}

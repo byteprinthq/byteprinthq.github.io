@@ -1,0 +1,7 @@
+{
+ "base": "https://byteprinthq.github.io/",
+ "org": "byteprinthq",
+ "install": "curl -fsSL https://github.com/byteprinthq/byteprint/releases/latest/download/install.sh | sh",
+ "list": "https://raw.githubusercontent.com/byteprinthq/list/main/list.json",
+ "zrzur": "https://zrzur.com/"
+}

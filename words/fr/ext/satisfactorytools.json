@@ -1,0 +1,82 @@
+{
+ "short": "Revendiquez le serveur, voyez comment il va, gardez ses sauvegardes en sécurité et changez ses réglages, par l'API du jeu.",
+ "title": "Gérer un serveur Satisfactory sur Pterodactyl : sauvegardes",
+ "description": "Gérez un serveur dédié Satisfactory depuis Pterodactyl v2 : le revendiquer, charger et envoyer des sauvegardes, changer les réglages, redémarrer, garder des copies.",
+ "line": "Sauvegardes, réglages et état du serveur Satisfactory",
+ "problem": [
+  "Pour s'occuper d'un serveur dédié Satisfactory, on lance le jeu et on ouvre son gestionnaire de serveurs. Quand quelqu'un y supprime la mauvaise sauvegarde, ou charge une ancienne par-dessus une longue soirée, on voudrait une copie, et souvent il n'y en a pas.",
+  "Tools for Satisfactory amène ce travail dans le panel : revendiquer le serveur, charger et envoyer des sauvegardes, changer les réglages, redémarrer. Avant un chargement ou une nouvelle partie, le monde en cours est sauvegardé. Avant qu'une sauvegarde soit supprimée ou remplacée, le panel en récupère une copie qui se remet en un clic."
+ ],
+ "qa": [
+  [
+   "Puis-je revendiquer un serveur Satisfactory sans lancer le jeu ?",
+   "Oui. La page montre le certificat du serveur et le compare à la ligne de la console. Vous l'approuvez une fois, puis donnez au serveur un nom et des mots de passe, ou vous vous connectez."
+  ],
+  [
+   "Puis-je envoyer ma propre sauvegarde ?",
+   "Oui. Les envois passent par le panel, c'est donc sa limite d'envoi PHP qui compte, 100 Mo sur l'image officielle."
+  ],
+  [
+   "Puis-je récupérer une sauvegarde supprimée ?",
+   "Oui, en un clic, tant que le panel garde la copie. Au départ, il garde jusqu'à 40 copies par serveur, 2000 Mo en tout, pendant 30 jours."
+  ],
+  [
+   "Les réglages avancés du jeu désactivent-ils les succès ?",
+   "Oui, définitivement, car le monde passe en mode créatif. Le panel le dit avant le premier, demande de cocher une case et sauvegarde d'abord le monde."
+  ],
+  [
+   "Le mot de passe administrateur est-il protégé ?",
+   "Il est enregistré chiffré avec la clé du panel, jamais envoyé à un navigateur et jamais écrit dans le journal d'activité. Les requêtes sont liées au certificat que vous avez approuvé."
+  ]
+ ],
+ "limits": [
+  "L'extension n'a pas été testée avec un vrai serveur de jeu. Tout a tourné sur un vrai panel et un vrai nœud avec un serveur simulé qui répond comme le décrit le document de l'API du jeu.",
+  "Il n'y a ni liste des joueurs, ni exclusion, ni bannissement. L'API du jeu n'en a pas, seulement un nombre.",
+  "Les mods sont seulement listés. Installez-les par SFTP avec le gestionnaire de mods du jeu.",
+  "Le mot de passe administrateur se change dans le jeu, pas ici.",
+  "Le port du jeu doit être joignable en TCP depuis le panel.",
+  "Ce n'est pas un outil officiel. Il n'a rien à voir avec Coffee Stain Studios."
+ ],
+ "features": {
+  "Connect the panel to the game": [
+   "Relier le panel au jeu",
+   "La page montre le certificat du serveur et dit si la console nomme le même. Vous l'approuvez une fois, puis revendiquez le serveur ou vous connectez."
+  ],
+  "See how the game is doing": [
+   "Voir comment va le jeu",
+   "La partie en cours, les joueurs, le palier, la phase du projet, les ticks par seconde et le temps joué. Ce qui mérite un regard est nommé."
+  ],
+  "Look after saves": [
+   "S'occuper des sauvegardes",
+   "Sauvegardez le monde en cours, chargez, téléchargez ou supprimez une sauvegarde, et choisissez la partie chargée au démarrage. Le panel garde une copie de ce qui est supprimé ou remplacé."
+  ],
+  "Start a new game": [
+   "Commencer une nouvelle partie",
+   "Donnez-lui un nom et une zone de départ. On vous dit qui sera déconnecté."
+  ],
+  "Load another save": [
+   "Charger une autre sauvegarde",
+   "Le monde en cours est d'abord sauvegardé."
+  ],
+  "Delete a whole game": [
+   "Supprimer une partie entière",
+   "Le panel garde d'abord une copie de chaque sauvegarde."
+  ],
+  "Change settings": [
+   "Changer les réglages",
+   "Les réglages que le serveur annonce, et les règles avancées du monde, chacune avec une phrase."
+  ],
+  "Think before creative mode": [
+   "Réfléchir avant le mode créatif",
+   "La première règle avancée désactive définitivement les succès. Vous devez le confirmer."
+  ],
+  "Run the server": [
+   "Faire tourner le serveur",
+   "Sauvegardez et redémarrez, envoyez des commandes de console, voyez les mods, renommez le serveur et définissez le mot de passe des joueurs."
+  ],
+  "Settings for the administrator": [
+   "Réglages pour l'administrateur",
+   "Dites quels eggs comptent comme ce jeu et combien de copies de sécurité sont gardées, combien de place elles ont et pour combien de temps."
+  ]
+ }
+}

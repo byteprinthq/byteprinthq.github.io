@@ -1,0 +1,66 @@
+{
+ "title": "Spielstände in Pterodactyl verwalten: Welten und Wipes",
+ "description": "Spielstände in Pterodactyl v2 verwalten: Welten von Valheim, Palworld, Terraria und mehr wechseln, kopieren, hochladen und wipen, auch nach Plan, mit Weg zurück.",
+ "line": "Spielstände wechseln, kopieren, hochladen und wipen",
+ "problem": [
+  "Jedes Spiel legt seine Spielstände in einen anderen Ordner, unter Namen, die niemand erraten kann. Um deine eigene Welt auf den Server zu bringen, stoppst du ihn, suchst die richtige Stelle, lädst die Dateien hoch und hoffst, dass nichts Wichtiges überschrieben wurde.",
+  "Saves zeigt jeden Spielstand als Karte, mit seiner Größe und welcher gerade benutzt wird. Dort kannst du sie wechseln, kopieren, umbenennen, hochladen oder wipen. Unter einem laufenden Server wird nichts bewegt: Es fragt zuerst, speichert dann, stoppt, macht die Arbeit und startet den Server wieder."
+ ],
+ "qa": [
+  [
+   "Welche Spiele werden unterstützt?",
+   "Palworld, Valheim, Terraria, tModLoader, 7 Days to Die, Satisfactory, Factorio, Enshrouded, V Rising, Conan Exiles, Don't Starve Together, DayZ, Unturned und Mindustry. Der Besitzer eines Servers kann ein weiteres Spiel beschreiben."
+  ],
+  [
+   "Wie lade ich meine eigene Welt hoch?",
+   "Als Spielstanddatei, `.zip` oder `.tar.gz`. Sie wird vor dem Entpacken geprüft, und nichts wird überschrieben. Voreingestellt darf ein Archiv bis zu 2048 MB haben, und die Upload-Grenze der Node zählt auch."
+  ],
+  [
+   "Kann ich einen Wipe rückgängig machen?",
+   "Ja. Du siehst jede Datei, die bewegt wird, bevor du klickst. Die Dateien kommen in eine Sicherheitskopie und mit einem Klick zurück, voreingestellt 14 Tage lang."
+  ],
+  [
+   "Kann es den Server nach Zeitplan wipen?",
+   "Ja, jede Woche, alle zwei Wochen oder jeden Monat, zum Beispiel am ersten Donnerstag. Der Queue Worker und der Scheduler des Panels müssen laufen."
+  ],
+  [
+   "Funktioniert es für Minecraft, Rust oder ARK?",
+   "Nein. Minecraft bleibt bei der Erweiterung Worlds. Rust, ARK und Project Zomboid haben eigene Werkzeuge, und die Seite verlinkt sie, wenn sie installiert sind."
+  ]
+ ],
+ "limits": [
+  "Mit einem echten Spielserver wurde es nicht ausprobiert, nur mit einem nachgestellten auf einem echten Panel und einer echten Node, mit erfundenen Dateien an den dokumentierten Stellen.",
+  "Sieh dir vor dem ersten Wipe die Liste deiner Spielstände an. Steht deiner nicht darin, wipe nicht und beschreibe das Spiel selbst.",
+  "Für Unturned gibt es keinen Wipe, weil nicht dokumentiert ist, in welchen Ordnern die Karte liegt.",
+  "Die Sicherheitskopien liegen im Ordner `.saves` des Servers. Sie brauchen seinen Platz, und über SFTP kommt man an sie heran.",
+  "Ein geplanter Wipe, den das Panel um mehr als eine Stunde verpasst hat, fällt aus und wird nicht verspätet gemacht.",
+  "Ein Ordner mit mehr als 50.000 Einträgen wird nicht aufgelistet."
+ ],
+ "short": "Spielstände und Welten von Gameservern ansehen, kopieren, wechseln, herunterladen, hochladen und wipen, von Hand oder nach Plan, mit einem Weg zurück.",
+ "features": {
+  "Copy, rename, download": [
+   "Kopieren, umbenennen, herunterladen",
+   "Jeder Spielstand ist eine Karte mit seinen Knöpfen. Eine Kopie bekommt einen eigenen Namen und ersetzt nie einen anderen Spielstand. Lange Arbeiten zeigen, wie weit sie sind. Bis etwas bewegt wird, kannst du abbrechen; der Server startet von selbst wieder."
+  ],
+  "Bring a save of your own": [
+   "Einen eigenen Spielstand mitbringen",
+   "Lade eine Spielstanddatei, `.zip` oder `.tar.gz` hoch. Sie wird vor dem Entpacken geprüft, und nichts wird überschrieben."
+  ],
+  "Wipe, and see before what goes": [
+   "Wipen und vorher sehen, was geht",
+   "Du siehst jede Datei, die weggelegt wird, und was bleibt. Nichts wird gelöscht: Es kommt in eine Sicherheitskopie."
+  ],
+  "Delete with a way back": [
+   "Löschen mit einem Weg zurück",
+   "Was entfernt wurde, wartet auf der Seite, mit Name und Datum. Ein Klick holt es zurück."
+  ],
+  "Wipe by plan": [
+   "Nach Plan wipen",
+   "Jede Woche, alle zwei Wochen oder jeden Monat, zum Beispiel am ersten Donnerstag um sieben Uhr abends."
+  ],
+  "Say which game it is": [
+   "Sagen, welches Spiel es ist",
+   "Das Spiel wird am Startbefehl erkannt. Klappt das nicht, wähle es aus oder beschreibe ein eigenes Spiel."
+  ]
+ }
+}

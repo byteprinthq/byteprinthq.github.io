@@ -1,0 +1,86 @@
+{
+ "short": "Les gens se connectent au panel avec un compte qu'ils ont déjà : Zrzur, Google, GitHub ou votre propre fournisseur OpenID Connect ou OAuth 2.",
+ "title": "SSO Pterodactyl : connexion avec Google, GitHub ou OIDC",
+ "description": "Connexion sociale et SSO pour Pterodactyl v2. Connectez-vous avec Zrzur, Google, GitHub ou votre fournisseur OpenID Connect ou OAuth 2, avec des règles pour chacun.",
+ "line": "Se connecter avec Zrzur, Google, GitHub ou votre fournisseur",
+ "problem": [
+  "Vos utilisateurs ont déjà un compte quelque part, chez Google, GitHub ou dans votre propre Keycloak. Pour le panel, il leur faut un mot de passe de plus, et ils l'oublient. Ils vous écrivent alors, et vous le réinitialisez à la main.",
+  "Sign-in met un bouton par fournisseur sur la page de connexion. Vous ajoutez un fournisseur en quatre étapes, avec l'adresse de redirection à copier, et une vérification dit ce qui ne va pas. Vous décidez qui peut l'utiliser et si les nouveaux venus reçoivent un compte. Le formulaire avec mot de passe reste toujours."
+ ],
+ "qa": [
+  [
+   "Quels fournisseurs puis-je utiliser ?",
+   "Zrzur, Google, GitHub, tout fournisseur OpenID Connect qui signe avec une clé, et les services qui ne parlent qu'OAuth 2. Vous pouvez en ajouter plusieurs du même type."
+  ],
+  [
+   "De nouvelles personnes peuvent-elles obtenir un compte toutes seules ?",
+   "Seulement si vous l'activez pour ce fournisseur. Au départ, seules les personnes qui ont un compte ici peuvent utiliser le bouton, après l'avoir lié. Les nouveaux comptes ne sont jamais administrateurs."
+  ],
+  [
+   "Quelqu'un peut-il prendre un compte avec la même adresse e-mail ?",
+   "Une adresse seule ne suffit jamais. Avant la première liaison, la personne entre un code envoyé à cette adresse et le mot de passe du compte. Les administrateurs ne se lient qu'à la main."
+  ],
+  [
+   "La double authentification est-elle toujours demandée ?",
+   "Oui. L'étape de double authentification du panel vient aussi après le fournisseur."
+  ],
+  [
+   "Puis-je utiliser un fournisseur dans mon propre réseau ?",
+   "Oui, si vous autorisez son adresse exacte dans l'environnement du panel avec `SIGNIN_PRIVATE_ORIGINS`. Sans cette ligne, seules les adresses https publiques fonctionnent."
+  ]
+ ],
+ "limits": [
+  "Google, GitHub, Authentik, Keycloak et Paymenter n'ont pas encore été testés avec un vrai compte. L'extension a été testée avec un fournisseur simulé et avec un Zrzur 27.0.0 sur un ordinateur à nous.",
+  "Retirer quelqu'un chez le fournisseur ne supprime pas son compte ici, et les sessions ouvertes continuent.",
+  "Le panel ne peut pas verrouiller de comptes, cette extension non plus.",
+  "L'adresse d'un fournisseur ne peut pas changer tant que des personnes y sont liées.",
+  "Le panel a besoin d'une adresse https, et `APP_URL` doit être exactement l'adresse que les gens ouvrent.",
+  "Les fournisseurs OpenID Connect qui signent avec le secret client (HS256) sont refusés."
+ ],
+ "features": {
+  "Add a provider": [
+   "Ajouter un fournisseur",
+   "Cinq types, Zrzur en premier."
+  ],
+  "Copy the redirect address and enter the keys": [
+   "Copier l'adresse de redirection et entrer les clés",
+   "De courtes instructions sont au-dessus des champs."
+  ],
+  "Use your own provider": [
+   "Utiliser votre propre fournisseur",
+   "OpenID Connect demande son adresse et peut porter votre propre image."
+  ],
+  "Change a provider later": [
+   "Modifier un fournisseur plus tard",
+   "Le secret client n'est plus jamais affiché."
+  ],
+  "Say who may use it": [
+   "Dire qui peut l'utiliser",
+   ""
+  ],
+  "See who is linked": [
+   "Voir qui est lié",
+   "Déliez quelqu'un, ou permettez à une personne qui s'est déliée de revenir."
+  ],
+  "Delete a provider": [
+   "Supprimer un fournisseur",
+   ""
+  ],
+  "Sign in with one press": [
+   "Se connecter en un clic",
+   "Un fournisseur qui est la voie principale est en premier, et le formulaire avec mot de passe est à un clic."
+  ],
+  "Use the password all the same": [
+   "Utiliser quand même le mot de passe",
+   ""
+  ],
+  "Link your own accounts": [
+   "Lier vos propres comptes",
+   "La page du compte montre chaque moyen de se connecter et quand il a servi pour la dernière fois."
+  ],
+  "Unlink with your password": [
+   "Délier avec votre mot de passe",
+   ""
+  ]
+ }
+}

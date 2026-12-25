@@ -1,0 +1,74 @@
+{
+ "short": "Utilisez le même serveur pour un autre jeu, et revenez à celui d'avant.",
+ "title": "Changer l'egg d'un serveur Pterodactyl pour un autre jeu",
+ "description": "Changer d'egg sur Pterodactyl v2 : le même serveur pour un autre jeu, puis retour au précédent. Les anciens fichiers peuvent rester, et un changement raté est annulé.",
+ "line": "Changer l'egg d'un serveur et garder les fichiers de l'ancien jeu",
+ "problem": [
+  "Vos amis veulent jouer à un autre jeu pendant deux semaines. Il vous faut un deuxième serveur, ou quelqu'un doit changer l'egg, vider les fichiers et réinstaller. Quand vous voulez retrouver l'ancien monde, il a souvent disparu.",
+  "Switch Game montre les jeux proposés par le propriétaire et dit si ce serveur a assez de mémoire, d'espace disque et de ports pour chacun. Les anciens fichiers peuvent attendre dans leur propre dossier, vous pouvez donc revenir sans nouvelle installation. Si une étape échoue, tout revient en arrière."
+ ],
+ "qa": [
+  [
+   "Que deviennent mes anciens fichiers quand je change ?",
+   "Vous choisissez. Ils attendent dans leur propre dossier, ils sont supprimés après une sauvegarde, ou ils sont supprimés tout de suite. Rien n'est supprimé avant que le nouveau jeu soit en place."
+  ],
+  [
+   "Puis-je revenir au jeu d'avant ?",
+   "Oui, si vous l'avez gardé. Le retour ne demande pas d'installation. Avant tout déplacement, les fichiers gardés sont comparés à une liste, et on vous dit s'il en manque, s'il y en a de nouveaux ou de modifiés."
+  ],
+  [
+   "Quels jeux les gens peuvent-ils choisir ?",
+   "Seulement ceux que propose le propriétaire du panel. Chaque egg du panel peut en faire partie, et personne ne peut changer tant qu'aucun n'est affiché."
+  ],
+  [
+   "Et si le nouveau jeu a besoin de plus de ports ?",
+   "Il reçoit les ports supplémentaires parmi les ports libres du nœud, et ils sont rendus ensuite. Les gens peuvent aussi demander un port de plus ou en rendre un."
+  ],
+  [
+   "Combien de fois un serveur peut-il changer de jeu ?",
+   "Cinq fois en 24 heures au départ, avec jusqu'à trois jeux gardés. Le propriétaire peut changer ces deux nombres."
+  ]
+ ],
+ "limits": [
+  "Le dossier des jeux gardés n'est pas un coffre-fort. Une personne qui peut utiliser SFTP ou envoyer des fichiers sur le serveur peut toujours y accéder.",
+  "Les jeux gardés comptent dans l'espace disque du serveur.",
+  "La mémoire, le disque et le processeur d'un serveur ne changent jamais. Un serveur qui a moins que ce qu'il faut à un jeu ne peut pas passer à ce jeu.",
+  "Un installateur ne peut pas être arrêté de l'extérieur. Si vous annulez, les fichiers reviennent une fois qu'il a fini.",
+  "Restaurer une sauvegarde avec « supprimer tous les fichiers » supprime aussi les jeux gardés.",
+  "Les boutons de démarrage et d'arrêt de la console et le SFTP ne peuvent pas être bloqués pendant un changement. Un serveur démarré de cette façon est arrêté de nouveau."
+ ],
+ "features": {
+  "See which games fit": [
+   "Voir quels jeux conviennent",
+   "Chaque carte dit si le serveur a assez de mémoire, d'espace disque et de ports pour le jeu."
+  ],
+  "Read before anything happens": [
+   "Lire avant que quoi que ce soit arrive",
+   "Choisissez ce que deviennent les anciens fichiers, et voyez quels ports sont ajoutés."
+  ],
+  "Watch the change": [
+   "Suivre le changement",
+   "Étape par étape. Vous pouvez fermer la page, il continue tout seul."
+  ],
+  "Come back to a game": [
+   "Revenir à un jeu",
+   "Les jeux que vous avez gardés attendent sous « Vos jeux ». Le retour ne demande pas d'installation."
+  ],
+  "Look after the ports": [
+   "S'occuper des ports",
+   "Voyez les ports du serveur, notez à quoi sert chacun et demandez-en un de plus."
+  ],
+  "Choose the games on offer": [
+   "Choisir les jeux proposés",
+   "Choisissez les eggs autorisés et ce qu'il faut à chaque jeu."
+  ],
+  "Set up a game": [
+   "Préparer un jeu",
+   "Une image, une phrase, un groupe, la mémoire et le disque au minimum, et les ports dont le jeu a besoin."
+  ],
+  "See every change": [
+   "Voir tous les changements",
+   "Tous les changements sur tous les serveurs."
+  ]
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "title": "Pterodactyl Logs lesen: Absturzberichte einfach erklärt",
+ "description": "Log-Ansicht für Pterodactyl v2: alle Logs und Absturzberichte eines Servers auf einer Seite, was schiefging in klaren Worten, und Links zum Teilen ohne Passwörter.",
+ "line": "Server-Logs und Absturzberichte erklärt und bereit zum Teilen",
+ "problem": [
+  "Der Server ist aus, und der Grund steht irgendwo in einem Log mit Tausenden Zeilen, vielleicht in einer gepackten Datei von gestern. Und wenn du jemanden um Hilfe bittest, fügst du das Log irgendwo ein, samt Adressen und Passwörtern.",
+  "Logs findet alle Logs und Absturzberichte eines Servers und listet sie nach Tagen auf. 75 Regeln kennen die üblichen Probleme und sagen, was zu tun ist, mit der Zeile, die es beweist. Teilst du ein Log, werden Adressen und bekannte Arten von Geheimnissen vorher herausgenommen, und du siehst, was andere sehen werden."
+ ],
+ "qa": [
+  [
+   "Warum startet mein Server nicht?",
+   "Die Seite sucht im neuesten Log nach üblichen Problemen, etwa einem belegten Port, zu wenig Arbeitsspeicher, dem falschen Java oder einem fehlenden Plugin. Passt keine Regel, sagt sie das und zeigt die letzten Fehler, statt zu raten."
+  ],
+  [
+   "Kann ich ein Log mit jemandem teilen, der kein Konto hat?",
+   "Ja, mit einem Link, der endet, wann du willst, oder als Datei. Vorher kannst du noch weitere Wörter herausnehmen und den Link später zurückziehen."
+  ],
+  [
+   "Kann es große Logs und .gz-Dateien öffnen?",
+   "Ja. Große Dateien werden vom Ende her in Teilen gelesen, und `.gz`-Dateien öffnen sich wie die anderen. Voreingestellt werden Dateien bis 1024 MB geöffnet, und der Betreiber kann das ändern."
+  ],
+  [
+   "Werden meine Logs an einen anderen Dienst geschickt?",
+   "Nicht, solange mclo.gs aus ist, und am Anfang ist es aus. Schaltet der Betreiber es ein, kann man es für ein Log wählen, nach einer Rückfrage, die das sagt."
+  ],
+  [
+   "Kann ich eigene Regeln hinzufügen?",
+   "Ja. Der Betreiber des Panels schreibt sie als Liste in JSON, mit einem Muster, einem Titel und dem, was zu tun ist. Jede Regel wird vor dem Speichern an ihren eigenen Testzeilen geprüft."
+  ]
+ ],
+ "limits": [
+  "Beim Säubern sind die üblichen Formen von Geheimnissen bekannt. Eines in einer Form, die niemand kennt, bleibt drin, und Spielernamen bleiben auch. Sieh dir die Vorschau genau an.",
+  "Die Regeln stammen aus öffentlichen Quellen und bekannten Meldungen und wurden nicht mit jeder Version jedes Spiels ausprobiert.",
+  "In großen Dateien wird nur in den ersten 512 KB und den letzten 2 MB nach bekannten Problemen gesucht.",
+  "Ein geteiltes Log enthält höchstens die letzten 2 MB.",
+  "Für das Ende eines großen Logs muss die Node es ganz an das Panel schicken, deshalb kommen neue Zeilen bei Dateien über 32 MB nur alle 15 Sekunden oder seltener."
+ ],
+ "short": "Finde heraus, warum ein Server nicht läuft: alle Logs an einem Ort, bekannte Probleme in klaren Worten und Links für Helfer ohne private Angaben.",
+ "features": {
+  "See why the server does not run": [
+   "Sehen, warum der Server nicht läuft",
+   "Die Seite sieht sich das neueste Log an und sagt, was nicht stimmt, was zu tun ist und welche Zeile es beweist. Ist ein Server wegen so eines Problems aus, steht das auch auf seiner Konsolenseite."
+  ],
+  "Read every log": [
+   "Jedes Log lesen",
+   "Alle Logs und Absturzberichte stehen nach Tagen in einer Liste. Zeilen sind nach Stufe gefärbt, wiederholte Zeilen werden zu einer mit Anzahl, und Traces sind eingeklappt. Ein Absturzbericht öffnet sich genauso, mit seiner eigenen Antwort darüber."
+  ],
+  "Keep only the problems": [
+   "Nur die Probleme behalten",
+   "„Nur Probleme“ lässt die Warnungen und Fehler übrig."
+  ],
+  "Search": [
+   "Suchen",
+   "Die Suche markiert jeden Treffer, und die Pfeile springen von einem zum nächsten. In einer großen Datei kannst du die ganze Datei durchsuchen, auch den Teil, der nicht geladen ist."
+  ],
+  "Copy a part": [
+   "Einen Teil kopieren",
+   "Klicke auf eine Zeile, dann mit Umschalt auf eine andere, und kopiere, was dazwischen steht."
+  ],
+  "Share a log": [
+   "Ein Log teilen",
+   "Du siehst den Text so, wie andere ihn sehen werden. Adressen und E-Mail-Adressen sind schon herausgenommen. Du kannst weitere Wörter herausnehmen und wählen, wie lange der Link funktioniert. Wer den Link hat, braucht kein Konto und sieht die bekannten Probleme über dem Log."
+  ],
+  "Take a link back": [
+   "Einen Link zurücknehmen",
+   "Die Liste der Links zeigt, wer jeden erstellt hat und wann er endet."
+  ],
+  "Set it up for the panel": [
+   "Für das Panel einrichten",
+   "Der Betreiber kann Orte für Logs hinzufügen, die größte Dateigröße festlegen, eigene Regeln schreiben und Links ausschalten."
+  ]
+ }
+}

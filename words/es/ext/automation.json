@@ -1,0 +1,62 @@
+{
+ "title": "Automatizar Pterodactyl: reinicios, copias y caídas",
+ "description": "Reglas automáticas para Pterodactyl v2: reinicia cada noche con avisos, arranca tras una caída, haz copias y ejecuta comandos sin escribir una línea de cron.",
+ "line": "Reinicios programados, copias y reglas para caídas sin cron",
+ "problem": [
+  "Un reinicio nocturno necesita una línea de cron, y antes habría que avisar a los jugadores. Arrancar tras una caída, o parar cuando nadie juega, ni siquiera depende del reloj. Así que alguien se queda ahí y lo hace a mano.",
+  "En Automation una regla es una frase: cuándo pasa, una condición si quieres, y luego un paso tras otro. La montas eligiendo, o tomas una ya preparada. Una prueba enseña qué pasaría ahora sin hacerlo, y un historial dice qué salió mal."
+ ],
+ "qa": [
+  [
+   "¿Cómo reinicio mi servidor cada noche con un aviso?",
+   "Toma la regla que ya está preparada. Primero va el aviso: una regla a las 04:00 que avisa durante diez minutos reinicia a las 04:10, y la frase de la regla lo dice."
+  ],
+  [
+   "¿Puede arrancar el servidor de nuevo tras una caída?",
+   "Sí. Una regla preparada lo hace y te avisa, como mucho tres veces por hora. Una caída se deduce en dos o tres minutos, y a menudo el propio nodo arranca el servidor antes."
+  ],
+  [
+   "¿Qué puede poner en marcha una regla?",
+   "Una hora, un arranque, una parada o una caída, un uso alto de procesador, memoria o disco, un texto en la consola, que no haya nadie en línea, o una copia de seguridad que terminó o falló. También puedes ejecutarla a mano."
+  ],
+  [
+   "¿Puedo pasar aquí mis programaciones del panel?",
+   "Sí, como reglas. Las programaciones se quedan como están, y la página del panel funciona como antes."
+  ],
+  [
+   "¿Puede un ayudante usar una regla para hacer más de lo que tiene permitido?",
+   "No. Una regla solo puede hacer lo que tiene permitido en este servidor la persona que la guardó o la activó por última vez. Eso se vuelve a comprobar antes de cada paso."
+  ]
+ ],
+ "limits": [
+  "Se probaron ejecuciones completas en un panel y un nodo reales, pero con un servidor que solo finge ser el juego.",
+  "Saber que no hay nadie en línea solo funciona con servidores de Minecraft Java.",
+  "De la consola se leen las últimas 100 líneas tres veces por minuto. Cuando se escribe más que eso, algunas líneas no se ven, y la página lo dice.",
+  "Si el panel estuvo ausente más de 10 minutos, una hora programada se salta y no se recupera.",
+  "Los archivos viejos se borran para siempre, salvo que la extensión Trash esté ahí para guardarlos.",
+  "Una regla tiene hasta 15 pasos, y de entrada un servidor puede tener 20 reglas."
+ ],
+ "short": "Cuando pase esto, haz aquello: reglas para un servidor que se montan eligiendo.",
+ "features": {
+  "Take a ready rule": [
+   "Toma una regla preparada",
+   "Un servidor sin reglas ofrece algunas ya hechas. Usa una tal cual o cámbiala antes. El editor muestra la regla como una frase, encima de las opciones que la forman."
+  ],
+  "Make your own rule": [
+   "Crea tu propia regla",
+   "Elige cuándo pasa, una condición si quieres, y luego los pasos."
+  ],
+  "Try it before it counts": [
+   "Pruébala antes de que cuente",
+   "«Probar» enseña qué pasaría ahora, sin hacerlo. «Ejecutar ahora» lo hace, después de una pregunta."
+  ],
+  "See what happened": [
+   "Mira qué ha pasado",
+   "Cada regla lleva un historial: cuándo, por qué y cuánto tardó."
+  ],
+  "Set the limits for the panel": [
+   "Pon los límites del panel",
+   ""
+  ]
+ }
+}

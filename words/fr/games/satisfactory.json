@@ -1,0 +1,38 @@
+{
+ "title": "Serveur Satisfactory sur Pterodactyl v2 : parties, réglages",
+ "description": "Outils pour un serveur Satisfactory sur Pterodactyl v2 : le revendiquer, définir les mots de passe, voir les ticks par seconde, charger et garder les sauvegardes.",
+ "line": "Revendiquer le serveur, surveiller l'usine, garder les parties",
+ "problem": [
+  "Un nouveau serveur Satisfactory doit être revendiqué depuis le jeu, et ses sauvegardes sont difficiles à atteindre de l'extérieur. Quand il ralentit, personne ne le voit avant que les convoyeurs s'arrêtent.",
+  "Tools for Satisfactory parle au serveur par l'API du jeu. Vous le revendiquez depuis le panel, vous voyez comment il va, et chaque étape risquée sauvegarde d'abord le monde."
+ ],
+ "helps": {
+  "satisfactorytools": "Revendiquer le serveur, voir les joueurs, le palier et les ticks par seconde, sauvegarder, charger, envoyer et télécharger des sauvegardes, changer les réglages, et redémarrer après une sauvegarde.",
+  "saves": "Copier, renommer, télécharger, envoyer et wiper les fichiers de sauvegarde sur le disque, avec retour en arrière.",
+  "config": "`Game.ini` et `Engine.ini` en formulaire avec des noms clairs."
+ },
+ "qa": [
+  [
+   "Comment revendiquer un serveur Satisfactory sur Pterodactyl ?",
+   "Ouvrez Tools for Satisfactory sur le serveur, comparez le certificat avec la ligne de la console, puis donnez au serveur un nom et un mot de passe administrateur."
+  ],
+  [
+   "Puis-je envoyer ma propre sauvegarde ?",
+   "Oui. Sa taille est limitée par la limite d'envoi du panel, 100 Mo sur son image officielle."
+  ],
+  [
+   "Puis-je exclure un joueur ?",
+   "Non. L'API du jeu sait seulement combien de personnes jouent, pas qui."
+  ],
+  [
+   "Que se passe-t-il avant qu'une sauvegarde soit chargée ou supprimée ?",
+   "Avant un chargement ou une nouvelle partie, le monde en cours est sauvegardé. Avant qu'une sauvegarde soit supprimée ou remplacée, le panel en récupère une copie, qui se remet en place en un clic."
+  ]
+ ],
+ "limits": [
+  "Les mods sont seulement listés. Installez-les par SFTP avec le gestionnaire de mods du jeu.",
+  "Le mot de passe administrateur se change dans le jeu, pas ici.",
+  "Le jeu n'a pas de fonction de redémarrage. Redémarrer, c'est sauvegarder, puis utiliser le redémarrage du panel.",
+  "Saves a été testé sur un vrai panel et un vrai nœud, avec des fichiers inventés aux emplacements documentés, pas avec un vrai serveur de ce jeu. Vérifiez votre liste de sauvegardes avant le premier wipe."
+ ]
+}

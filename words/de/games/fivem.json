@@ -1,0 +1,36 @@
+{
+ "title": "FiveM-Server mit Pterodactyl v2: Ressourcen, Rechte",
+ "description": "Werkzeuge für FiveM- und RedM-Server auf Pterodactyl v2: Ressourcen starten und installieren, Rechte in normalen Worten, Spieler, Server-Builds, server.cfg als Formular.",
+ "line": "Ressourcen, Rechte und Leute, ohne server.cfg zu bearbeiten",
+ "problem": [
+  "Ein FiveM-Server lebt in `server.cfg`: welche Ressourcen starten, in welcher Reihenfolge, wer was darf. Eine falsche Zeile, und eine Ressource fehlt ohne ein Wort.",
+  "Tools for FiveM liest die Ordner und das Log, nennt, was fehlt oder nicht startet, und schreibt nur zwischen zwei Markierungen in deine Datei. Der Rest bleibt deiner."
+ ],
+ "helps": {
+  "cfxtools": "Alle Ressourcen mit Version und dem, was sie brauchen, Installieren von einer Adresse oder aus einer Zip, Rechte in Worten, Spieler, Server-Builds mit einem Schritt zurück. Für FiveM und RedM.",
+  "players": "Wer online ist, mit ID und Ping, dazu Notizen und Verlauf. Nachricht und Kick über die Ressource `rconlog`.",
+  "config": "Die meistgenutzten Einstellungen aus `server.cfg` als Formular mit verständlichen Namen."
+ },
+ "qa": [
+  [
+   "Wie installiere ich eine Ressource auf einem FiveM-Server in Pterodactyl?",
+   "Gib Tools for FiveM die Adresse von GitHub oder einem Archiv, oder lade eine Zip hoch. Du siehst, was drin ist, bevor sich etwas ändert, und bei einem Update oder beim Entfernen bleibt eine Sicherheitskopie."
+  ],
+  [
+   "Ersetzt es txAdmin?",
+   "Nein. Verwarnungen, Whitelists und geplante Neustarts sind die Aufgabe von txAdmin."
+  ],
+  [
+   "Kennt es ESX, QBCore und Ox?",
+   "Es kann auf Knopfdruck ihre Teile aus ihren eigenen Repositorys holen und zeigt die Lizenz dazu. Geld, Jobs und Charaktere gehören zu deinem Framework und werden nicht angefasst."
+  ],
+  [
+   "Warum startet eine neue Ressource nicht?",
+   "Die Seite zeigt, welche fehlgeschlagen ist, mit der Zeile aus dem Log. Sie nennt auch Ressourcen, die fehlen oder doppelt da sind."
+  ]
+ ],
+ "limits": [
+  "Kick, Nachricht und Ban brauchen eine kleine Ressource, die du mit einem Klick installierst. Ihre Bans stehen in einer eigenen Datei, es sind nicht die von txAdmin.",
+  "Wer kein Recht auf die Konsole hat, ändert nur Dateien: Der laufende Server erfährt davon erst beim nächsten Start."
+ ]
+}

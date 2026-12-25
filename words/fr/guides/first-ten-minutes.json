@@ -1,0 +1,107 @@
+{
+ "name": "Les dix premières minutes",
+ "title": "Pterodactyl v2 : dix premières minutes avec les extensions",
+ "description": "Par quoi commencer sur un panel Pterodactyl v2 tout neuf : le sauvegarder, installer le kit de départ, faire le tour, régler l'essentiel et essayer le retour en arrière.",
+ "line": "Sauvegarder le panel, installer un kit, faire le tour, revenir en arrière",
+ "blocks": [
+  [
+   "h",
+   "Sauvegardez d'abord le panel"
+  ],
+  [
+   "p",
+   "Un seul fichier contient la base de données, les clés, toutes les extensions et tout ce que les gens ont envoyé. Les fichiers des serveurs de jeu n'y sont pas."
+  ],
+  [
+   "line",
+   "byp backup /root"
+  ],
+  [
+   "p",
+   "Ce fichier contient des secrets. Copiez-le sur une autre machine où vous seul pouvez le lire."
+  ],
+  [
+   "h",
+   "Installez le kit de départ"
+  ],
+  [
+   "line",
+   "byp kit starter"
+  ],
+  [
+   "p",
+   "Il apporte le thème Roost et ce dont chaque serveur a besoin : Files, Trash, Logs, Console Tools et Alerts. Pour les serveurs Minecraft, il y en a un deuxième, `byp kit minecraft`."
+  ],
+  [
+   "h",
+   "Faites le tour"
+  ],
+  [
+   "steps",
+   [
+    "Rechargez le panel. Si vous voyez encore l'ancienne apparence, cliquez sur « Stop preview » sous Admin, Themes.",
+    "Ouvrez un serveur. Les nouvelles entrées sont dans son menu.",
+    "Ouvrez Admin, Byteprint. La page montre si tout fonctionne et ce qui a changé en dernier.",
+    "Ouvrez Admin, Extensions. C'est là que se trouvent les réglages des extensions qui en ont."
+   ]
+  ],
+  [
+   "h",
+   "Réglez la seule chose qui vous avertit des problèmes"
+  ],
+  [
+   "p",
+   "Ouvrez Alerts sur un serveur et choisissez où vont les messages : sur Zrzur, par e-mail ou à une adresse web à vous. Il y a des ensembles tout prêts, vous ne partez donc pas d'une page vide. Pour en savoir plus : [Alerts](/extensions/alerts)."
+  ],
+  [
+   "h",
+   "Ajoutez ce qu'il faut à vos jeux"
+  ],
+  [
+   "p",
+   "Les [pages de chaque jeu](/games) disent quelle extension aide pour quel jeu. Un serveur n'affiche que ce qui convient à son jeu."
+  ],
+  [
+   "h",
+   "Essayez une fois le retour en arrière"
+  ],
+  [
+   "p",
+   "Faites-le maintenant, tant que rien n'en dépend. Vous saurez vous en servir le jour où il le faudra."
+  ],
+  [
+   "line",
+   "byp history"
+  ],
+  [
+   "line",
+   "byp undo"
+  ],
+  [
+   "p",
+   "`byp undo` annule le dernier changement. Relancez `byp kit starter` et tout est de nouveau là."
+  ],
+  [
+   "h",
+   "Laissez-le chercher les problèmes"
+  ],
+  [
+   "line",
+   "byp doctor"
+  ],
+  [
+   "p",
+   "Il nomme le problème et la commande qui le corrige. Dans Docker, il vous dit aussi quand un dossier n'est pas sur un volume monté et serait perdu à la prochaine mise à jour du panel."
+  ]
+ ],
+ "qa": [
+  [
+   "Puis-je utiliser les extensions sans le thème Roost ?",
+   "Oui. Elles suivent l'apparence de votre panel. `byp theme classic` revient à l'apparence d'origine du panel."
+  ],
+  [
+   "Dois-je redémarrer mes serveurs de jeu ?",
+   "Pas pour installer des extensions. Certaines demandent un redémarrage quand vous changez quelque chose que le jeu ne lit qu'au démarrage, et elles le disent."
+  ]
+ ]
+}

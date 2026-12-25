@@ -1,0 +1,38 @@
+{
+ "title": "Satisfactory-Server mit Pterodactyl v2: Spielstände",
+ "description": "Werkzeuge für einen Satisfactory-Server auf Pterodactyl v2: übernehmen, Passwörter setzen, Ticks pro Sekunde sehen, Spielstände laden und sichern, Einstellungen ändern.",
+ "line": "Server übernehmen, Fabrik im Blick, jeden Spielstand behalten",
+ "problem": [
+  "Ein neuer Satisfactory-Server muss aus dem Spiel heraus übernommen werden, und an seine Spielstände kommt man von außen schlecht heran. Wird er langsam, merkt es niemand, bis die Förderbänder stehen.",
+  "Tools for Satisfactory spricht über die eigene API des Spiels mit dem Server. Du übernimmst ihn im Panel, siehst, wie es ihm geht, und jeder riskante Schritt speichert vorher die Welt."
+ ],
+ "helps": {
+  "satisfactorytools": "Den Server übernehmen, Spieler, Stufe und Ticks pro Sekunde sehen, Spielstände speichern, laden, hochladen und herunterladen, Einstellungen ändern und nach dem Speichern neu starten.",
+  "saves": "Die Spielstanddateien auf der Festplatte kopieren, umbenennen, herunterladen, hochladen und wipen, mit einem Weg zurück.",
+  "config": "`Game.ini` und `Engine.ini` als Formular mit verständlichen Namen."
+ },
+ "qa": [
+  [
+   "Wie übernehme ich einen Satisfactory-Server auf Pterodactyl?",
+   "Öffne Tools for Satisfactory auf dem Server, vergleiche das Zertifikat mit der Zeile in der Konsole und gib dem Server einen Namen und ein Admin-Passwort."
+  ],
+  [
+   "Kann ich meinen eigenen Spielstand hochladen?",
+   "Ja. Es gilt die Upload-Grenze des Panels, beim offiziellen Image 100 MB."
+  ],
+  [
+   "Kann ich einen Spieler kicken?",
+   "Nein. Die API des Spiels weiß nur, wie viele spielen, nicht wer."
+  ],
+  [
+   "Was passiert, bevor ein Spielstand geladen oder gelöscht wird?",
+   "Vor dem Laden oder einem neuen Spiel wird die laufende Welt gespeichert. Bevor ein Spielstand gelöscht oder ersetzt wird, holt das Panel eine Kopie, die mit einem Klick zurückgeht."
+  ]
+ ],
+ "limits": [
+  "Mods werden nur aufgelistet. Installiere sie mit dem Mod-Manager des Spiels über SFTP.",
+  "Das Admin-Passwort wird im Spiel geändert, nicht hier.",
+  "Das Spiel hat keine Funktion zum Neustarten. Neu starten heißt hier: speichern, dann der Neustart des Panels.",
+  "Saves wurde auf einem echten Panel und einer echten Node mit erfundenen Dateien an den dokumentierten Stellen ausprobiert, nicht mit einem echten Server dieses Spiels. Sieh dir vor dem ersten Wipe die Liste deiner Spielstände an."
+ ]
+}

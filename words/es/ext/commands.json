@@ -1,0 +1,69 @@
+{
+ "title": "Consola mejor para Pterodactyl con botones de comandos",
+ "description": "Una consola mejor para Pterodactyl v2: tus propios botones de comandos, sugerencias al escribir, búsqueda en la salida y una pequeña consola en cada página.",
+ "line": "Botones de comandos, sugerencias y búsqueda para la consola",
+ "problem": [
+  "Escribes los mismos comandos largos cada día y cada vez buscas cómo se escriben. Un error pasa de largo antes de que puedas leerlo, y para enviar una palabra desde el gestor de archivos tienes que salir de la página.",
+  "Console Tools pone tus propios botones debajo de la consola, y un botón puede preguntar por el jugador o el número antes de enviar. La línea sugiere comandos del juego, se puede buscar en la salida, y en cada página del servidor se abre una pequeña consola."
+ ],
+ "qa": [
+  [
+   "¿Cómo hago un botón para un comando?",
+   "Dale un nombre, un comando, un icono y un color. Escribe una palabra entre llaves, como `{player}`, y el botón pregunta por ella. Te ofrece los jugadores que están en línea."
+  ],
+  [
+   "¿Puede un botón enviar varios comandos?",
+   "Sí, hasta 20 seguidos, con pausas de hasta una hora. Los envía el panel, así que puedes cerrar la página, y lo que aún espera se puede cancelar."
+  ],
+  [
+   "¿Qué juegos tienen comandos preparados?",
+   "Minecraft Java, Rust, Counter-Strike 2 y otros juegos de Source, Palworld, ARK, Terraria con TShock, y FiveM o RedM. Para Minecraft Bedrock están la allowlist y los permisos."
+  ],
+  [
+   "¿Puedo poner los mismos botones en todos los servidores?",
+   "Sí. El dueño del panel los añade a un egg, y cada servidor de ese egg los tiene. Otros son para todos en un servidor, o solo para ti."
+  ],
+  [
+   "¿Pregunta antes de un comando peligroso?",
+   "Los botones que envían `stop`, `ban`, `op` o un wipe siempre preguntan antes. No se conocen los comandos de todos los plugins, así que puedes activar la pregunta en otros. Lo que escribes tú en la línea se envía enseguida."
+  ]
+ ],
+ "limits": [
+  "Las sugerencias y los comandos preparados salen de documentación pública y no se probaron con un servidor real de cada juego.",
+  "Los servidores de Minecraft Bedrock no tienen sugerencias.",
+  "De las líneas anteriores a abrir la página se ven como mucho las últimas 100, y sin hora.",
+  "Hay como mucho 200 botones por sitio, y en un servidor pueden esperar 5 series de comandos.",
+  "No pongas contraseñas en un botón. Todo el que ve el botón puede leer sus comandos."
+ ],
+ "short": "Una consola que da gusto usar: botones propios para comandos, sugerencias al escribir, búsqueda, colores y una pequeña consola en cada página.",
+ "features": {
+  "Press a button to send a command": [
+   "Pulsa un botón para enviar un comando",
+   "Los botones están debajo de la consola, en grupos, con sus propios iconos y colores. Un botón que puede echar a jugadores pregunta antes y enseña lo que va a enviar. Los comandos con pausas muestran lo que aún espera, y puedes cancelar el resto."
+  ],
+  "Make your own buttons": [
+   "Crea tus propios botones",
+   "La página «Comandos rápidos» muestra lo que es para todos en el servidor, solo para ti y del dueño del panel. Una palabra entre llaves se convierte en una pregunta. Eliges su tipo, el nombre del botón, su icono y su color. O toma comandos preparados para tu juego."
+  ],
+  "Type with help": [
+   "Escribe con ayuda",
+   "La línea sugiere comandos del juego y dice qué hacen. Lo que enviaste antes se guarda en tu navegador."
+  ],
+  "Find and read in the output": [
+   "Busca y lee en la salida",
+   "La búsqueda marca los resultados y salta entre ellos. Ajusta el tamaño de la letra, colorea tus propias palabras y oculta las líneas que no necesitas."
+  ],
+  "Keep the console at hand on other pages": [
+   "Ten la consola a mano en otras páginas",
+   "La pequeña consola se abre desde la esquina de cada página de un servidor."
+  ],
+  "Give buttons to every server of an egg": [
+   "Da botones a todos los servidores de un egg",
+   "Un administrador los añade en Admin, Eggs, pestaña «Comandos rápidos»."
+  ],
+  "Set it up for the panel": [
+   "Configúralo para el panel",
+   ""
+  ]
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "title": "Minecraft-MOTD bei ausgeschaltetem Server in Pterodactyl",
+ "description": "Minecraft-MOTD für Pterodactyl v2: Schreib, was Spieler in der Serverliste lesen, während dein Server aus ist, startet oder gesperrt ist. Ein Beitritt kann ihn starten.",
+ "line": "Eine Minecraft-MOTD, auch wenn der Server aus ist oder startet",
+ "problem": [
+  "Ist dein Minecraft-Server aus, sagt die Liste im Spiel nur, dass keine Verbindung möglich ist. Die Spieler wissen nicht, ob er in zehn Minuten wiederkommt oder nie, also fragen sie herum oder löschen ihn aus ihrer Liste.",
+  "Server List gibt dem Server eine zweite Adresse, die auch antwortet, während er aus ist, startet, installiert wird oder gesperrt ist. Du schreibst für jeden Zustand einen Text und siehst ihn so, wie das Spiel ihn zeigt. Wenn du es erlaubst, startet jemand den Server, indem er beitreten will, und er kann stoppen, wenn niemand online ist."
+ ],
+ "qa": [
+  [
+   "Brauchen meine Spieler eine neue Adresse?",
+   "Ja. Die alte funktioniert weiter, zeigt aber nichts, während der Server aus ist. Mit einer eigenen Domain sieht niemand einen Port, und die Seite zeigt den SRV-Eintrag, den du setzen musst."
+  ],
+  [
+   "Können Spieler den Server durch Beitreten starten?",
+   "Ja, wenn du es einschaltest: Leute von der Whitelist, oder jeder, wenn du und der Betreiber des Panels es erlauben. Voreingestellt liegen mindestens 10 Minuten zwischen zwei solchen Starts, und es sind höchstens 12 am Tag pro Server."
+  ],
+  [
+   "Kann der Server stoppen, wenn niemand spielt?",
+   "Ja, nach so vielen Minuten, wie du willst, voreingestellt mindestens 10. Er stoppt nicht, während ein Backup, ein Zeitplan oder eine andere unserer Erweiterungen an ihm arbeitet. Ein Server, der seine Spielerzahl nicht nennt, wird nie gestoppt."
+  ],
+  [
+   "Kann ich zeigen, wann der Server zurückkommt?",
+   "Ja. Der Wert `{next_start}` nimmt die Zeit aus den Zeitplänen des Servers, aus einer Regel der Erweiterung Automation oder aus dem Ende, das du für die Arbeiten eingetragen hast."
+  ],
+  [
+   "Was muss ich installieren?",
+   "Die Erweiterung Node, 1.1 oder neuer, mit ihrem Programm auf jeder Node, und dort einen freien Port für jeden Server, der das nutzt. Öffne diese Ports in der Firewall."
+  ]
+ ],
+ "limits": [
+  "Ausprobiert wurde es mit einem nachgestellten Spielserver und einem kleinen eigenen Client, nicht mit dem echten Spiel.",
+  "Die Bedrock Edition wird nicht unterstützt.",
+  "Namen sind nicht bewiesen, bevor der Server läuft. Wer einen Namen von deiner Whitelist kennt, kann den Server damit starten, kommt aber nicht hinein.",
+  "Für den Server scheinen alle über die neue Adresse von der Node zu kommen, ein Ban nach IP-Adresse träfe also alle. Die echte Adresse lässt sich nur an Server weitergeben, bei denen das PROXY-Protokoll eingeschaltet ist.",
+  "Ist das Panel nicht erreichbar, kann niemand den Server durch Beitreten starten."
+ ],
+ "short": "Was Leute in ihrer Minecraft-Serverliste lesen, während dein Server aus ist, startet, für Arbeiten gestoppt ist, installiert wird oder gesperrt ist. Ein Beitritt kann ihn wecken.",
+ "features": {
+  "Switch it on and give out the address": [
+   "Einschalten und die Adresse weitergeben",
+   "Ein Schalter gibt dem Server eine zweite Adresse. Die Seite zeigt sie und sagt, was auf der alten noch funktioniert."
+  ],
+  "See each state as the game shows it": [
+   "Jeden Zustand sehen, wie das Spiel ihn zeigt",
+   "Wähle einen Zustand, etwa Startet, und sieh den Eintrag in der Liste und die Nachricht beim Beitreten."
+  ],
+  "Start from a ready text": [
+   "Mit einem fertigen Text anfangen",
+   "Fertige Texte gibt es in sieben Sprachen. Bis du speicherst, zählt nichts."
+  ],
+  "Write your own": [
+   "Eigene Texte schreiben",
+   "Markiere Wörter und gib ihnen eine Farbe oder einen Stil. Füge den Namen, den nächsten Start oder den Grund der Arbeiten ein."
+  ],
+  "Icon, numbers and hover": [
+   "Icon, Zahlen und Text beim Darüberfahren",
+   "Wähle ein Bild, die gezeigten Zahlen und Zeilen, die beim Darüberfahren erscheinen."
+  ],
+  "Stopped for work": [
+   "Für Arbeiten gestoppt",
+   "Gib einen Grund und eine Zeit an, und die Leute lesen es, während der Server aus ist."
+  ],
+  "Start by joining": [
+   "Durch Beitreten starten",
+   "Sag, wer den Server starten darf, indem er beizutreten versucht."
+  ],
+  "Stop answering": [
+   "Nicht mehr antworten",
+   "Die Seite fragt, bevor die zweite Adresse aufhört zu funktionieren."
+  ],
+  "Settings for the owner": [
+   "Einstellungen für den Betreiber",
+   "Der Betreiber des Panels sagt, was die Leute ändern dürfen."
+  ]
+ }
+}

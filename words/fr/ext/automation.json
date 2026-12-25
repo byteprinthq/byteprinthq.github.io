@@ -1,0 +1,62 @@
+{
+ "short": "Quand ceci arrive, faire cela : des règles pour un serveur, composées en choisissant.",
+ "title": "Automatiser Pterodactyl : redémarrage, sauvegarde, crash",
+ "description": "Règles d'automatisation pour Pterodactyl v2 : redémarrer chaque nuit avec avertissement, relancer après un crash, sauvegarder, envoyer des commandes, sans ligne cron.",
+ "line": "Redémarrages planifiés, sauvegardes et règles de crash sans cron",
+ "problem": [
+  "Un redémarrage chaque nuit demande une ligne cron, et il faudrait prévenir les joueurs avant. Un démarrage après un crash, ou un arrêt quand personne ne joue, ne dépend même pas de l'heure. Alors quelqu'un reste là et le fait à la main.",
+  "Dans Automation, une règle est une phrase : quand ceci arrive, seulement si vous le voulez, puis une étape après l'autre. Vous la composez en choisissant, ou vous en prenez une toute prête. Un test montre ce qui se passerait maintenant sans le faire, et un historique dit ce qui n'a pas marché."
+ ],
+ "qa": [
+  [
+   "Comment redémarrer mon serveur chaque nuit avec un avertissement ?",
+   "Prenez la règle toute prête. L'avertissement vient d'abord : une règle à 04:00 qui prévient pendant dix minutes redémarre à 04:10, et la phrase de la règle le dit."
+  ],
+  [
+   "Peut-elle relancer le serveur après un crash ?",
+   "Oui. Une règle toute prête le fait et vous prévient, au plus trois fois par heure. Un crash est déduit en deux à trois minutes, et souvent le nœud lui-même relance le serveur avant."
+  ],
+  [
+   "Qu'est-ce qui peut déclencher une règle ?",
+   "Une heure, un démarrage, un arrêt ou un crash, une forte charge de processeur, de mémoire ou de disque, un texte dans la console, personne en ligne, ou une sauvegarde terminée ou échouée. Vous pouvez aussi la lancer à la main."
+  ],
+  [
+   "Puis-je reprendre mes tâches planifiées du panel ?",
+   "Oui, sous forme de règles. Les tâches planifiées elles-mêmes restent comme elles sont, et la page du panel fonctionne comme avant."
+  ],
+  [
+   "Un assistant peut-il se servir d'une règle pour faire plus que ses droits ?",
+   "Non. Une règle ne peut faire que ce que peut faire sur ce serveur la dernière personne qui l'a enregistrée ou activée. C'est vérifié de nouveau avant chaque étape."
+  ]
+ ],
+ "limits": [
+  "Des exécutions complètes ont été testées sur un vrai panel et un vrai nœud, mais avec un serveur qui fait seulement semblant d'être le jeu.",
+  "Savoir que personne n'est en ligne n'est possible que pour les serveurs Minecraft Java.",
+  "La console est lue par ses 100 dernières lignes, trois fois par minute. S'il s'en écrit plus, certaines lignes ne sont pas vues, et la page le dit.",
+  "Si le panel a été absent plus de 10 minutes, une heure prévue est sautée et n'est pas rattrapée.",
+  "Les vieux fichiers sont supprimés définitivement, sauf si l'extension Trash est là pour les garder.",
+  "Une règle a jusqu'à 15 étapes, et au départ un serveur peut avoir 20 règles."
+ ],
+ "features": {
+  "Take a ready rule": [
+   "Prendre une règle toute prête",
+   "Un serveur sans règle en propose des toutes prêtes. Utilisez-en une telle quelle, ou modifiez-la d'abord. L'éditeur montre la règle en une phrase, au-dessus des choix qui la composent."
+  ],
+  "Make your own rule": [
+   "Créer votre propre règle",
+   "Choisissez quand elle se déclenche, une condition si vous voulez, puis les étapes."
+  ],
+  "Try it before it counts": [
+   "L'essayer avant de s'en servir",
+   "« Tester » montre ce qui se passerait maintenant, sans le faire. « Lancer » le fait, après une question."
+  ],
+  "See what happened": [
+   "Voir ce qui s'est passé",
+   "Chaque règle garde un historique : quand, pourquoi, et combien de temps cela a pris."
+  ],
+  "Set the limits for the panel": [
+   "Fixer les limites pour le panel",
+   ""
+  ]
+ }
+}

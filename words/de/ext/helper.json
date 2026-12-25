@@ -1,0 +1,58 @@
+{
+ "title": "KI-Helfer für Pterodactyl: Warum startet mein Server nicht?",
+ "description": "KI-Helfer für Pterodactyl v2: Frag, warum dein Gameserver nicht startet. Er liest Konsole und Dateien, die du erlaubst, und repariert nur, wenn du den Knopf drückst.",
+ "line": "Fragen, warum der Server nicht startet, und mit Klick reparieren",
+ "problem": [
+  "Ein Server startet nicht, und die Konsole ist voller roter Zeilen. Wer ihn gemietet hat, weiß nicht, welche Zeile zählt, kopiert also Stücke in eine Suchmaschine oder schreibt dem Betreiber des Panels und wartet.",
+  "Helper ist eine Seite auf dem Server, auf der man in eigenen Worten fragt. Er sieht sich Konsole, Starteinstellungen und Textdateien an, soweit diese Person sie sehen darf, und nennt, was er gelesen hat. Lässt sich etwas reparieren, zeigt er, was sich ändern würde. Bis zum Klick passiert nichts."
+ ],
+ "qa": [
+  [
+   "Welche KI-Dienste kann ich benutzen?",
+   "Anthropic mit deinem eigenen Schlüssel, jeden Dienst und jedes Programm, das das Chat-Format von OpenAI spricht, oder Ollama auf einer eigenen Maschine. Am Anfang ist kein Dienst eingetragen, und einen Schlüssel von uns gibt es nicht."
+  ],
+  [
+   "Kann er meinen Server von selbst ändern?",
+   "Nein. Er kann geänderte Zeilen in einer Datei, einen Befehl, einen Start oder einen Neustart vorschlagen. Klicken muss ein Mensch, mit seinen eigenen Rechten, und eine Änderung an einer Datei lässt sich rückgängig machen."
+  ],
+  [
+   "Was wird an den KI-Dienst geschickt?",
+   "Die Frage und das Gespräch, der Zustand des Servers und was der Helfer sich angesehen hat. Passwörter, Tokens, Schlüssel, IP-Adressen und E-Mail-Adressen werden vorher verdeckt, aber ein Geheimnis in einer Form, die niemand kennt, wird mitgeschickt. Solange der Helfer aus ist, wird nichts geschickt."
+  ],
+  [
+   "Kann ich begrenzen, wie viel gefragt wird?",
+   "Ja. Voreingestellt sind es 30 Fragen am Tag pro Person, 60 pro Server und 300 für das Panel, dazu 3.000 im Monat. Was eine Frage kostet, steht im Konto bei deinem Dienst, also setze auch dort eine Grenze."
+  ],
+  [
+   "Kann ihn ein Text in einem Log austricksen?",
+   "Kein Modell ist davor sicher, dass man ihm etwas einredet. Deshalb kann er nur einen Vorschlag ausfüllen, und die Rechte werden beim Klick noch einmal geprüft. Lies einen Vorschlag, bevor du klickst."
+  ]
+ ],
+ "limits": [
+  "Ausprobiert wurde er nur mit einem nachgestellten Dienst. Es wurde kein echter Schlüssel benutzt, und weder Anthropic noch ein OpenAI-Dienst noch Ollama hat ihm bisher geantwortet.",
+  "Er wurde mit einem nachgestellten Spielserver ausprobiert, nicht mit einem echten Minecraft-Server.",
+  "Eine falsche Antwort, die richtig aussieht, ist möglich. Ein kleines Modell auf deiner eigenen Maschine liegt öfter falsch.",
+  "Die Namen von Spielern werden an den Dienst geschickt.",
+  "Er kann keine Dateien löschen, keine neuen anlegen, nicht neu installieren und Datenbanken und Backups nicht anfassen.",
+  "Nur Textdateien bis 512 KB lassen sich ändern. Von größeren Logs liest er das Ende."
+ ],
+ "short": "Frag, warum dein Server nicht startet, und bekomme eine passende Antwort. Reparaturen siehst du zuerst, und sie passieren nur, wenn du klickst.",
+ "features": {
+  "Ask what is wrong": [
+   "Fragen, was los ist",
+   "Frag in eigenen Worten oder klicke auf eine fertige Frage. Du bestimmst, was er sich ansehen darf, und die Seite sagt, wohin deine Frage geht."
+  ],
+  "Read what it found": [
+   "Lesen, was er gefunden hat",
+   "Er sagt, was er sich angesehen hat, was nicht stimmt und was zu tun ist. Das Bild oben zeigt so eine Antwort."
+  ],
+  "Press, or undo": [
+   "Klicken oder rückgängig machen",
+   "Eine Änderung zeigt die Zeile vorher und nachher. Sie passiert nur, wenn du klickst, und eine Änderung an einer Datei lässt sich rückgängig machen."
+  ],
+  "Connect a service, as the owner of the panel": [
+   "Als Betreiber des Panels einen Dienst verbinden",
+   "Anthropic, ein Dienst mit dem OpenAI-Format oder Ollama auf einer eigenen Maschine. Leg fest, was er sehen und tun darf."
+  ]
+ }
+}

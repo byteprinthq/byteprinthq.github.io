@@ -1,0 +1,70 @@
+{
+ "short": "Trouve tôt les fichiers malveillants sur les serveurs de jeu, dit à quel point c'est sûr et quoi faire.",
+ "title": "Scanner de malwares pour serveurs de jeu Pterodactyl : Scanner",
+ "description": "Scanner de malwares pour Pterodactyl v2. Trouve mineurs de crypto, web shells et plugins malveillants, dit à quel point c'est sûr et met des fichiers de côté.",
+ "line": "Trouver tôt plugins malveillants, mineurs de crypto et web shells",
+ "problem": [
+  "Un plugin venu de quelque part sur internet peut apporter un mineur de crypto ou un programme qui vole des identifiants. Souvent, on ne le remarque que quand la machine ralentit ou que des comptes ont disparu, et on cherche alors dans des milliers de fichiers.",
+  "Scanner regarde quelques minutes après un changement de fichiers, la nuit et quand vous cliquez sur le bouton. Pour chaque trouvaille, l'extension dit ce que c'est, si c'est sûr, probable ou seulement un indice, et quoi faire. Vous pouvez mettre le fichier de côté et le remettre plus tard."
+ ],
+ "qa": [
+  [
+   "Que cherche-t-elle ?",
+   "Les fichiers présents sur des listes de fichiers malveillants avérés, les marques de familles connues, les mineurs de crypto, les programmes qui volent des identifiants, les web shells, les plugins qui cachent une adresse ou une commande, et les commandes de démarrage suspectes."
+  ],
+  [
+   "Supprime-t-elle des fichiers toute seule ?",
+   "Non. Rien n'est jamais supprimé ni déplacé tout seul. Si vous le voulez, une trouvaille sûre peut arrêter le serveur, et c'est désactivé au départ."
+  ],
+  [
+   "Mes fichiers sont-ils envoyés quelque part ?",
+   "Non, jamais. Si vous activez la question à Modrinth, votre panel n'envoie que la somme de contrôle des plugins et mods où quelque chose a été trouvé."
+  ],
+  [
+   "Et si un fichier inoffensif est signalé ?",
+   "Marquez-le comme inoffensif, et il n'est plus signalé tant que le fichier reste le même. Une trouvaille sûre ne peut être marquée que par un administrateur."
+  ],
+  [
+   "Que faut-il pour l'utiliser ?",
+   "Pterodactyl v2, byp et l'extension Node avec son programme sur chaque nœud. Le queue worker et le planificateur (cron) du panel doivent tourner. Si ClamAV est installé sur un nœud, ses trouvailles sont affichées aussi."
+  ]
+ ],
+ "limits": [
+  "Ne rien trouver ne prouve pas qu'un serveur est propre. Quelqu'un qui écrit quelque chose de nouveau et le cache bien n'est pas trouvé.",
+  "L'extension a été testée avec le texte de test EICAR, des signes inventés et des archives factices, pas avec de vrais fichiers malveillants.",
+  "Elle ne sait pas quelles versions de plugins ont des failles de sécurité connues.",
+  "Les mondes, les images, les sons et les journaux ne sont pas lus de près, et les archives sont ouvertes sur deux niveaux.",
+  "Les deux listes de sommes de contrôle fournies sont petites. Pour en avoir plus, ajoutez votre propre liste.",
+  "L'indice sur une forte charge sans joueurs a besoin d'un serveur Minecraft qui répond à la liste des serveurs."
+ ],
+ "features": {
+  "Check now": [
+   "Vérifier maintenant",
+   "Une vérification lit ce qui est nouveau et montre où elle en est. En dessous se trouvent des conseils simples pour les serveurs Minecraft."
+  ],
+  "See why": [
+   "Voir pourquoi",
+   "Les détails montrent dans quel fichier, à l'intérieur, se trouve la chose et ce qui a été vu exactement."
+  ],
+  "Put a file aside": [
+   "Mettre un fichier de côté",
+   "Le fichier quitte le serveur et attend dans un dossier fermé sur le nœud."
+  ],
+  "Bring it back or delete it": [
+   "Le remettre ou le supprimer",
+   "Les fichiers mis de côté sont dans leur propre liste."
+  ],
+  "Say that it is harmless": [
+   "Dire qu'il est inoffensif",
+   "La trouvaille n'est plus signalée tant que le fichier reste le même."
+  ],
+  "Watch over all servers": [
+   "Surveiller tous les serveurs",
+   "Tous les serveurs, les trouvailles les plus graves en premier, et un bouton pour tous les vérifier."
+  ],
+  "Choose the rules": [
+   "Choisir les règles",
+   "Chaque règle activée ou désactivée."
+  ]
+ }
+}

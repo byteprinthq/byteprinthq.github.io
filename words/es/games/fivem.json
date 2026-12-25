@@ -1,0 +1,36 @@
+{
+ "title": "Servidor de FiveM en Pterodactyl v2: recursos y permisos",
+ "description": "Herramientas para servidores FiveM y RedM en Pterodactyl v2: inicia e instala recursos, permisos con palabras sencillas, jugadores, builds y server.cfg como formulario.",
+ "line": "Recursos, permisos y gente sin editar server.cfg",
+ "problem": [
+  "Un servidor de FiveM vive en `server.cfg`: qué recursos arrancan, en qué orden, quién puede hacer qué. Una línea mal, y falta un recurso sin que nada lo diga.",
+  "Tools for FiveM lee las carpetas y el log, nombra lo que falta o no arranca, y escribe solo entre dos marcas de tu archivo. El resto sigue siendo tuyo."
+ ],
+ "helps": {
+  "cfxtools": "Todos los recursos con su versión y lo que necesitan, instalar desde una dirección o un zip, permisos con palabras, jugadores, y builds del servidor con un paso atrás. Para FiveM y RedM.",
+  "players": "Quién está, con id y ping, con notas e historial. Mensaje y expulsar mediante el recurso `rconlog`.",
+  "config": "Los ajustes más usados de `server.cfg` como formulario con nombres sencillos."
+ },
+ "qa": [
+  [
+   "¿Cómo instalo un recurso en un servidor FiveM en Pterodactyl?",
+   "Da a Tools for FiveM la dirección de GitHub o de un archivo comprimido, o sube un zip. Ves qué hay dentro antes de que cambie nada, y al actualizar o quitar se guarda una copia de seguridad."
+  ],
+  [
+   "¿Reemplaza a txAdmin?",
+   "No. Las advertencias, las whitelists y los reinicios programados son tarea de txAdmin."
+  ],
+  [
+   "¿Conoce ESX, QBCore y Ox?",
+   "Puede traer sus partes desde sus propios repositorios cuando pulsas, con la licencia a la vista. El dinero, los trabajos y los personajes son de tu framework y no se tocan."
+  ],
+  [
+   "¿Por qué no arranca un recurso nuevo?",
+   "La página muestra cuál falló, con la línea del log. También nombra los recursos que faltan o que están dos veces."
+  ]
+ ],
+ "limits": [
+  "Expulsar, enviar mensajes y banear necesitan un pequeño recurso que instalas con un clic. Sus bans están en su propio archivo, no en los de txAdmin.",
+  "Quien no tiene el permiso de consola solo cambia archivos: el servidor en marcha se entera en su próximo arranque."
+ ]
+}

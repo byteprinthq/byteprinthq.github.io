@@ -1,0 +1,38 @@
+{
+ "title": "Serveur ARK sur Pterodactyl v2 : mods, taux, wipes, clusters",
+ "description": "Outils pour ARK: Survival Evolved et Ascended sur Pterodactyl v2 : ordre des mods, taux, événements, wipe des dinos sauvages, clusters, joueurs, redémarrages planifiés.",
+ "line": "Mods, taux, wipes et clusters au même endroit",
+ "problem": [
+  "ARK écrit lui-même ses fichiers de réglages quand il s'arrête. Si vous modifiez `GameUserSettings.ini` pendant que le serveur tourne, vous retrouvez ensuite les anciennes valeurs. Les mods ont un ordre qui compte, et un cluster ne marche que si tous les serveurs disent la même chose.",
+  "Tools for ARK écrit au bon moment : il prévient les joueurs, sauvegarde, arrête le serveur, ne change que les lignes que vous avez modifiées, puis redémarre."
+ ],
+ "helps": {
+  "arktools": "Carte, mods dans l'ordre de chargement, taux avec préréglages, événements qui se terminent tout seuls, wipe des créatures sauvages ou du monde avec retour en arrière, et clusters. Pour Survival Evolved et Survival Ascended.",
+  "players": "Qui est en ligne, avec nom et identifiant. Message, exclusion, bannissement, débannissement et liste blanche, avec notes et historique pour chaque joueur.",
+  "config": "Les réglages de `GameUserSettings.ini` et `Game.ini` de Survival Evolved, un par un."
+ },
+ "qa": [
+  [
+   "Pourquoi mes changements dans GameUserSettings.ini disparaissent-ils ?",
+   "Le jeu écrit ce fichier quand il s'arrête et écrase ce qui a été changé pendant qu'il tournait. Tools for ARK n'écrit donc que serveur éteint, et se charge de l'arrêter et de le redémarrer pour vous."
+  ],
+  [
+   "Puis-je augmenter les taux seulement pour un week-end ?",
+   "Oui. Un événement dure de 3 heures à une semaine. À la fin, les anciennes valeurs reviennent toutes seules, avec des avertissements et un redémarrage."
+  ],
+  [
+   "Puis-je retirer seulement les dinos sauvages ?",
+   "Oui, c'est l'un des wipes proposés. Vous pouvez aussi wiper une carte ou tout, après avoir vu quels fichiers partent et lesquels restent."
+  ],
+  [
+   "Comment créer un cluster ARK sur Pterodactyl ?",
+   "Reliez les serveurs sur la page des clusters : un identifiant, un dossier partagé, et ce qui peut voyager. Un administrateur doit donner aux deux serveurs un montage sur le même nœud, et chaque serveur dit ce qui manque encore."
+  ]
+ ],
+ "limits": [
+  "Les transferts entre serveurs d'un cluster n'ont pas été testés avec un vrai jeu.",
+  "La liste blanche d'Ascended suit le wiki et n'a pas été testée avec un vrai serveur.",
+  "Les mods s'ajoutent par numéro ou par adresse du Workshop. Il n'y a pas de recherche.",
+  "Players a été construit d'après des documentations et testé avec des serveurs simulés de ce jeu, pas avec un vrai. Quand une réponse ne ressemble pas à ce qui est documenté, la page affiche les lignes telles qu'elles sont arrivées."
+ ]
+}

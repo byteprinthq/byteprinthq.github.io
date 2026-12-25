@@ -1,0 +1,27 @@
+{
+ "title": "Servidor de Don't Starve Together en Pterodactyl v2: partidas",
+ "description": "Herramientas para un servidor de Don't Starve Together en Pterodactyl v2: wipe de la superficie, las cuevas o ambas con vuelta atrás, copias, kick y ban.",
+ "line": "Superficie y cuevas, con wipe por separado o juntas",
+ "problem": [
+  "Un mundo de Don't Starve Together tiene dos mitades, la superficie y las cuevas. A veces solo una de ellas debería empezar de nuevo.",
+  "Saves conoce las dos y las aparta en vez de borrarlas. Players se ocupa de la gente."
+ ],
+ "helps": {
+  "saves": "Mira y copia la partida, y haz wipe de todo, solo de la superficie o solo de las cuevas, a mano o por plan.",
+  "players": "Quién está, con nombre e id. Mensaje, expulsar, banear por un tiempo, y las listas de administradores, whitelist y bans."
+ },
+ "qa": [
+  [
+   "¿Puedo reiniciar solo las cuevas?",
+   "Sí. Eliges entre todo, la superficie y las cuevas, y ves qué archivos se mueven antes de pulsar."
+  ],
+  [
+   "¿Puedo levantar un ban con el servidor en marcha?",
+   "No. En este juego, levantar bans y cambiar las listas se hace con el servidor apagado."
+  ]
+ ],
+ "limits": [
+  "Saves se probó en un panel y un nodo reales con archivos inventados en los sitios documentados, no con un servidor real de este juego. Mira tu lista de partidas antes del primer wipe.",
+  "Players se hizo a partir de documentos y se probó contra servidores simulados de este juego, no contra uno real. Cuando una respuesta no es como está documentada, la página muestra las líneas tal como llegaron."
+ ]
+}

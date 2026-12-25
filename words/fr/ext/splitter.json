@@ -1,0 +1,66 @@
+{
+ "short": "Les gens font de plus petits serveurs à partir d'un seul et partagent entre eux sa mémoire, son processeur et son disque, jamais plus que ce qu'il a reçu.",
+ "title": "Diviser un serveur Pterodactyl : mémoire, CPU et disque",
+ "description": "Division de serveur pour Pterodactyl v2. Les gens font de plus petits serveurs à partir d'un seul et partagent mémoire, processeur et disque, jamais plus que le total.",
+ "line": "Diviser un serveur de jeu en plusieurs et partager ses ressources",
+ "problem": [
+  "Quelqu'un a un serveur de 8 Go et voudrait à côté un lobby et un serveur de test. Aujourd'hui, il doit vous le demander, et vous créez chaque serveur à la main en calculant les nombres pour que la somme soit encore juste.",
+  "Splitter ajoute au serveur une page où son propriétaire crée les plus petits sans vous demander. La mémoire, le processeur et le disque se déplacent avec des curseurs, et ce que personne ne prend reste au serveur principal. Vous fixez quels serveurs peuvent être divisés, en combien de parts et ce qui peut y tourner."
+ ],
+ "qa": [
+  [
+   "Peut-on obtenir plus de ressources que ce qu'on a payé ?",
+   "Non. Ensemble, les serveurs n'ont jamais plus que ce que le tout a reçu. Quand un nœud cesse de répondre au milieu d'un changement, ils ont trop peu pendant un moment, jamais trop."
+  ],
+  [
+   "Que deviennent les fichiers quand je divise un serveur ?",
+   "Rien ne bouge. Une nouvelle part commence vide et le serveur principal garde ses fichiers."
+  ],
+  [
+   "Est-ce que ça marche avec WHMCS ou Paymenter ?",
+   "Ces programmes ne connaissent que le serveur principal, et ce qu'ils y font vaut pour le tout : suspendre, redimensionner ou supprimer compte aussi pour les parts. Cela a été testé avec les requêtes qu'envoie un tel programme, pas avec un vrai WHMCS ou Paymenter."
+  ],
+  [
+   "Une part peut-elle faire tourner un autre jeu ?",
+   "Si vous l'autorisez. Au départ, une part utilise le même egg que son serveur principal. Vous pouvez ouvrir certains eggs ou tous."
+  ],
+  [
+   "Que se passe-t-il quand une part est supprimée ?",
+   "Ce qu'elle avait revient au serveur principal. Ses fichiers ne sont supprimés qu'après la saisie de son nom, et le panel propose d'abord une sauvegarde."
+  ]
+ ],
+ "limits": [
+  "L'extension a été testée sur l'API du panel avec les requêtes d'un programme de facturation, pas avec un vrai WHMCS ou Paymenter.",
+  "Une part ne peut pas être divisée à son tour.",
+  "Un programme n'apprend combien de mémoire il a qu'à son démarrage. La page dit quel serveur doit redémarrer.",
+  "Tant qu'un nœud est absent, aucun disque ne peut être réduit, car personne ne peut dire à quel point il est plein.",
+  "Un serveur en cours d'installation, de restauration ou de déplacement ne peut pas être modifié sur cette page avant que ce soit fini.",
+  "La base de données doit être MySQL ou MariaDB."
+ ],
+ "features": {
+  "See what there is to share": [
+   "Voir ce qu'il y a à partager",
+   "Un serveur qui n'est pas divisé montre ce qu'il a, et un bouton pour commencer."
+  ],
+  "Add a server": [
+   "Ajouter un serveur",
+   "Donnez-lui un nom et sa part de mémoire, de processeur et de disque. Il commence vide."
+  ],
+  "Delete a part": [
+   "Supprimer une part",
+   "Ce qu'avait la part revient au serveur principal. La fenêtre propose d'abord une sauvegarde et demande le nom."
+  ],
+  "Look at a part": [
+   "Regarder une part",
+   "Une part montre ce qu'elle a reçu et ramène au serveur principal."
+  ],
+  "Watch over all split servers": [
+   "Surveiller tous les serveurs divisés",
+   "Tous les serveurs divisés au même endroit, avec un contrôle de chaque somme."
+  ],
+  "Set the rules": [
+   "Fixer les règles",
+   "Quels serveurs peuvent être divisés, en combien de parts, quelle taille minimale peut avoir une part et ce qui peut y tourner."
+  ]
+ }
+}

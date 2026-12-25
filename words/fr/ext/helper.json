@@ -1,0 +1,58 @@
+{
+ "short": "Demandez pourquoi votre serveur ne démarre pas et recevez une réponse qui lui correspond. Les réparations sont montrées d'abord et ne se font que quand vous cliquez.",
+ "title": "Assistant IA Pterodactyl : pourquoi mon serveur ne démarre pas",
+ "description": "Assistant IA pour Pterodactyl v2 : demandez pourquoi votre serveur ne démarre pas. Il lit la console et les fichiers autorisés, et ne répare que si vous cliquez.",
+ "line": "Demandez pourquoi le serveur ne démarre pas, réparez en un clic",
+ "problem": [
+  "Un serveur ne démarre pas et la console est pleine de lignes rouges. La personne qui le loue ne sait pas quelle ligne compte, alors elle copie des morceaux dans un moteur de recherche ou écrit au propriétaire du panel et attend.",
+  "Helper est une page sur le serveur où elle pose la question avec ses propres mots. L'assistant regarde la console, les réglages de démarrage et les fichiers texte, dans la limite de ce que cette personne peut voir, et nomme ce qu'il a lu. Si quelque chose peut être réparé, il montre ce qui changerait. Rien ne se passe avant qu'elle clique."
+ ],
+ "qa": [
+  [
+   "Quels services d'IA puis-je utiliser ?",
+   "Anthropic avec votre propre clé, tout service ou programme qui parle le format de chat d'OpenAI, ou Ollama sur une machine à vous. Aucun service n'est réglé au départ et nous ne fournissons pas de clé."
+  ],
+  [
+   "Peut-il modifier mon serveur tout seul ?",
+   "Non. Il peut proposer des lignes modifiées dans un fichier, une commande, un démarrage ou un redémarrage. Une personne doit cliquer, avec ses propres droits, et la modification d'un fichier peut être annulée."
+  ],
+  [
+   "Qu'est-ce qui est envoyé au service d'IA ?",
+   "La question et la conversation, l'état du serveur et ce que l'assistant a regardé. Les mots de passe, les jetons, les clés, les adresses IP et les adresses e-mail sont d'abord masqués, mais un secret d'une forme que personne ne connaît est envoyé. Tant que l'assistant est désactivé, rien n'est envoyé."
+  ],
+  [
+   "Puis-je limiter le nombre de questions ?",
+   "Oui. Au départ, c'est 30 questions par jour et par personne, 60 par serveur et 300 pour le panel, et 3 000 par mois. Le coût d'une question se lit dans votre compte chez le service, fixez donc une limite là aussi."
+  ],
+  [
+   "Un texte dans un journal peut-il le tromper ?",
+   "Aucun modèle n'est à l'abri de se laisser convaincre. C'est pourquoi il ne peut que remplir une proposition, et les droits sont vérifiés de nouveau quand quelqu'un clique. Lisez une proposition avant de cliquer."
+  ]
+ ],
+ "limits": [
+  "L'extension n'a été testée qu'avec un service simulé. Aucune vraie clé n'a été utilisée, et ni Anthropic, ni un service OpenAI, ni Ollama ne lui ont encore répondu.",
+  "Elle a été testée avec un serveur de jeu simulé, pas avec un vrai serveur Minecraft.",
+  "Une réponse fausse qui a l'air juste est possible. Un petit modèle sur votre propre machine se trompe plus souvent.",
+  "Les noms des joueurs sont envoyés au service.",
+  "L'assistant ne peut pas supprimer de fichiers, en créer, réinstaller, ni toucher aux bases de données et aux sauvegardes.",
+  "Seuls les fichiers texte jusqu'à 512 Ko peuvent être modifiés. Des journaux plus gros, il lit la fin."
+ ],
+ "features": {
+  "Ask what is wrong": [
+   "Demander ce qui ne va pas",
+   "Demandez avec vos propres mots ou cliquez sur une question toute prête. Vous choisissez ce qu'il peut regarder, et la page dit où va votre question."
+  ],
+  "Read what it found": [
+   "Lire ce qu'il a trouvé",
+   "Il dit ce qu'il a regardé, ce qui ne va pas et ce qu'il faut faire. L'image du haut montre une telle réponse."
+  ],
+  "Press, or undo": [
+   "Cliquer, ou annuler",
+   "Un changement montre la ligne avant et après. Il ne se fait que quand vous cliquez, et la modification d'un fichier peut être annulée."
+  ],
+  "Connect a service, as the owner of the panel": [
+   "Relier un service, en tant que propriétaire du panel",
+   "Anthropic, un service au format OpenAI, ou Ollama sur une machine à vous. Décidez de ce qu'il peut voir et faire."
+  ]
+ }
+}

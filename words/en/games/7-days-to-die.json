@@ -1,0 +1,27 @@
+{
+ "title": "7 Days to Die server on Pterodactyl v2: saves, players",
+ "description": "Tools for a 7 Days to Die server on Pterodactyl v2: see, copy, switch and wipe saves by hand or by plan, and players with kick, timed ban and history.",
+ "line": "Saves and players of a 7 Days to Die server",
+ "problem": [
+  "In 7 Days to Die a save belongs to a world and a name, and both have to be right for a wipe to hit the right folder.",
+  "Saves finds them, shows which one is in use, and moves the old one aside instead of deleting it. Players looks after the people."
+ ],
+ "helps": {
+  "saves": "Every save as world and name, with size and date. Switch, copy, download, and wipe by hand or on a day of your choice.",
+  "players": "Who is on with name, id and ping. Message, kick, ban for a time, unban."
+ },
+ "qa": [
+  [
+   "Can the server be wiped every month by itself?",
+   "Yes. A plan can run weekly, every two weeks or monthly, for example on the first Thursday, with warnings where the game can be told something."
+  ],
+  [
+   "Can I bring a wiped save back?",
+   "Yes. It waits on the page and comes back with one press."
+  ]
+ ],
+ "limits": [
+  "Saves was tried on a real panel and node with made-up files in the documented places, not with a real server of this game. Look at your list of saves before the first wipe.",
+  "Players was built from documents and tried against pretended servers of this game, not against a real one. When an answer looks different from what is documented, the page shows the lines as they came."
+ ]
+}

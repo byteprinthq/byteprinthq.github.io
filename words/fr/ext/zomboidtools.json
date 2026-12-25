@@ -1,0 +1,78 @@
+{
+ "short": "Mods du Workshop bien accordés, règles sandbox en formulaire, joueurs, réinitialisations du monde avec retour en arrière et redémarrages pour les serveurs Project Zomboid.",
+ "title": "Gérer un serveur Project Zomboid sur Pterodactyl",
+ "description": "Gestion de serveur Project Zomboid pour Pterodactyl v2 : mods du Workshop dans le bon ordre, règles sandbox en formulaire, joueurs, réinitialisations et redémarrages.",
+ "line": "Mods du Workshop, réglages sandbox, joueurs et redémarrages",
+ "problem": [
+  "Un mod pour Project Zomboid doit figurer dans `WorkshopItems`, dans `Mods` et parfois dans `Map`, à chaque fois dans le bon ordre. Un nom oublié ou une carte trop bas, et vous cherchez l'erreur dans de longues lignes.",
+  "Tools for Project Zomboid garde les trois listes accordées. Collez des liens du Workshop ou une collection, et la page nomme ce qui ne va pas et corrige l'ordre en un clic. La même page contient les règles sandbox en formulaire, les joueurs, les réinitialisations du monde et les redémarrages avec avertissements."
+ ],
+ "qa": [
+  [
+   "Comment ajouter des mods du Workshop à mon serveur ?",
+   "Collez des liens, des numéros ou une collection entière. Les éléments, les mods et les cartes restent accordés, et retirer un élément retire aussi ses mods et ses cartes."
+  ],
+  [
+   "Puis-je changer les réglages sandbox sans modifier le fichier ?",
+   "Oui. `SandboxVars.lua` devient un formulaire avec les explications du jeu, et il y a quatre préréglages avec aperçu. Seules les valeurs que vous changez sont réécrites."
+  ],
+  [
+   "Le serveur peut-il redémarrer quand un mod est mis à jour ?",
+   "Oui, une fois par mise à jour, si vous l'activez. Les joueurs peuvent être prévenus dans le jeu avant un redémarrage."
+  ],
+  [
+   "Puis-je annuler une réinitialisation du monde ?",
+   "Oui. Rien n'est supprimé. Les fichiers vont dans le dossier `.zomboidtools` sur le serveur et peuvent être remis en place."
+  ],
+  [
+   "Puis-je gérer les bannissements et la liste blanche ?",
+   "Oui. Vous voyez qui est en ligne, les comptes et leurs niveaux d'accès, et pouvez exclure, bannir et lever des bannissements. Cela se fait avec les commandes du jeu, et la réponse du serveur est affichée."
+  ]
+ ],
+ "limits": [
+  "L'extension n'a pas été testée avec un vrai serveur Project Zomboid. Elle a été construite d'après des descriptions publiques et testée avec un serveur simulé sur un vrai panel et un vrai nœud.",
+  "Il n'y a pas de soft reset, car le jeu n'en a pas de fiable pour les serveurs dédiés.",
+  "Le butin ne peut pas être renouvelé en gardant les constructions. Réinitialiser les « Zones explorées » retire ce que les joueurs ont construit.",
+  "Ajouter un joueur envoie le mot de passe sous forme de commande de console, le serveur peut donc l'afficher dans sa console.",
+  "Les copies de sécurité dans `.zomboidtools` comptent dans l'espace disque du serveur.",
+  "Ce n'est pas un outil officiel. Il n'a rien à voir avec The Indie Stone ni avec Valve."
+ ],
+ "features": {
+  "See how things stand": [
+   "Voir où en sont les choses",
+   "S'il tourne, qui est en ligne, quel jour on est dans le jeu, combien de mods sont activés et ce qui demande votre attention."
+  ],
+  "Keep mods in step": [
+   "Garder les mods accordés",
+   "Collez des liens du Workshop, des numéros ou une collection. Les éléments, les mods et les cartes restent accordés, et les problèmes sont nommés."
+  ],
+  "Repair the order with one press": [
+   "Corriger l'ordre en un clic",
+   "Le changement est montré avant d'être écrit, et le dernier changement peut être annulé."
+  ],
+  "Change the sandbox rules in a form": [
+   "Changer les règles sandbox dans un formulaire",
+   "Avec les explications et les choix du jeu, pris dans votre fichier."
+  ],
+  "Use a preset, with a preview": [
+   "Utiliser un préréglage, avec aperçu",
+   "Chaque valeur qui change est listée. Seules ces valeurs sont réécrites."
+  ],
+  "Look after players": [
+   "S'occuper des joueurs",
+   "Qui est en ligne, comptes et liste blanche, niveaux d'accès, exclure, bannir et lever des bannissements."
+  ],
+  "Reset parts of the world": [
+   "Réinitialiser des parties du monde",
+   "Choisissez ce qui repart de zéro. Ce qui part est gardé en copie de sécurité et peut être remis."
+  ],
+  "Read before you reset": [
+   "Lire avant de réinitialiser",
+   "Le serveur doit être éteint. La fenêtre dit ce qui est déplacé."
+  ],
+  "Warn, then restart": [
+   "Prévenir, puis redémarrer",
+   "Dites quelque chose à tout le monde, redémarrez avec des avertissements, ou laissez le serveur redémarrer tout seul après la mise à jour d'un mod."
+  ]
+ }
+}

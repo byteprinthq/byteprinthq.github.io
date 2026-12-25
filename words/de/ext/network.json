@@ -1,0 +1,114 @@
+{
+ "title": "Minecraft-Netzwerk in Pterodactyl: Velocity und BungeeCord",
+ "description": "Minecraft-Server hinter Velocity, BungeeCord oder Waterfall in Pterodactyl v2 verbinden. Weiterleitung und Secret werden eingetragen, jede Zeile siehst du vorher.",
+ "line": "Netzwerke mit Velocity, BungeeCord und Waterfall ohne Dateien",
+ "problem": [
+  "Um Server hinter einen Proxy zu stellen, bearbeitest du auf beiden Seiten Dateien: Adressen, Weiterleitung, das gemeinsame Secret und `online-mode`. Eine falsche Zeile, und niemand kommt hinein, oder ein Fremder tritt am Proxy vorbei unter dem Namen eines Operators bei.",
+  "Network zeichnet den Proxy und die Server dahinter. Du wählst einen Server, und die Seite trägt auf beiden Seiten die Zeilen ein und zeigt jede, bevor sie schreibt. Sie prüft, ob ein Server ohne den Proxy erreichbar ist, sagt, was noch neu starten muss, und nimmt die letzte Änderung zurück."
+ ],
+ "qa": [
+  [
+   "Welche Proxys und Server funktionieren?",
+   "Velocity, BungeeCord und Waterfall als Proxy. Dahinter kennt es die Einstellungsdateien von Paper und Spigot und von Fabric mit FabricProxy-Lite. Bei Paper 26 steht der Schalter für BungeeCord in `config/paper-global.yml`, und Network setzt ihn dort."
+  ],
+  [
+   "Ist online-mode=false gefährlich?",
+   "Ja, wenn jemand den Server ohne den Proxy erreicht: Er kann dann unter jedem Namen beitreten. Hinter Velocity verlangen Paper ab 1.13 und Fabric mit FabricProxy-Lite das gemeinsame Secret. Für andere ist der Ausweg ein privater Port, und Network kann den Server dorthin verlegen."
+  ],
+  [
+   "Dürfen die Server auf verschiedenen Nodes liegen?",
+   "Ja. Zwischen Nodes werden die öffentliche Adresse und der Port des Servers benutzt. Um die Firewall dazwischen musst du dich selbst kümmern."
+  ],
+  [
+   "Fliegen Spieler raus, wenn ich etwas ändere?",
+   "Nicht bei Änderungen allein an einem Velocity-Proxy, denn der kann seine Einstellungen im laufenden Betrieb lesen. Sonst nennt die Seite, was neu starten muss, und macht es nacheinander, den Proxy zuletzt."
+  ],
+  [
+   "Kann ich das ganze Netzwerk auf einmal starten oder stoppen?",
+   "Ja, mit einem Klick für alle. Der Proxy startet zuletzt und stoppt zuerst, damit niemand auf einem Server landet, der noch nicht läuft."
+  ],
+  [
+   "Was, wenn das Secret der Weiterleitung in falsche Hände kam?",
+   "Ein Klick erzeugt ein neues Secret und schreibt es in den Proxy und jeden Server dahinter. Es gilt nach einem Neustart, und die Seite bietet ihn an."
+  ],
+  [
+   "Kann ich eine Änderung rückgängig machen?",
+   "Ein Klick nimmt die letzte Änderung zurück. Was dafür nötig ist, liegt höchstens 30 Tage verschlüsselt in der Datenbank des Panels."
+  ]
+ ],
+ "limits": [
+  "Bei der modernen Weiterleitung von Velocity liegt das Secret auf jedem Server dahinter. Wer die Dateien eines Servers lesen darf, kann es benutzen. Füge also nur Server hinzu, deren Leuten du vertraust.",
+  "Minecraft vor 1.13 kann das Secret von Velocity nicht prüfen und wird dort nicht hinzugefügt.",
+  "FabricProxy-Lite lässt ohne Proxy niemanden hinein. Entferne die Mod, bevor du so einen Server wieder allein benutzt.",
+  "Ein Umzug auf einen privaten Port lässt sich nur rückgängig machen, solange der alte Port frei ist.",
+  "Einstellungen von Plugins und von einem Load Balancer bleiben unberührt.",
+  "Dateien mit YAML-Ankern oder anderen seltenen Formen werden nicht geändert, und die Seite sagt das."
+ ],
+ "short": "Verbinde deine Minecraft-Server hinter einem Velocity- oder BungeeCord-Proxy, ohne eine Datei von Hand zu bearbeiten. Entfernst du es, während es eingeschaltet ist, bleibt nichts davon zurück.",
+ "features": {
+  "Start on a proxy": [
+   "Auf einem Proxy anfangen",
+   "Ein Proxy ohne Server dahinter bietet an, einen hinzuzufügen."
+  ],
+  "Add servers": [
+   "Server hinzufügen",
+   "Hake deine Minecraft-Server an und gib jedem einen Namen, den man eintippen kann."
+  ],
+  "See every changed line first": [
+   "Jede geänderte Zeile vorher sehen",
+   "Nichts wird geschrieben, bevor du es gesehen hast. Geheimnisse stehen als Punkte da."
+  ],
+  "See the network": [
+   "Das Netzwerk sehen",
+   "Die Zeichnung zeigt den Proxy, die Server, ihre Reihenfolge und ob sie laufen."
+  ],
+  "Restart what needs it": [
+   "Neu starten, was es braucht",
+   "Die Seite nennt, was noch mit alten Einstellungen läuft, und fragt, bevor sie neu startet."
+  ],
+  "Watch the restart": [
+   "Dem Neustart zusehen",
+   "Die Server starten nacheinander neu, der Proxy zuletzt."
+  ],
+  "Work on one server": [
+   "An einem Server arbeiten",
+   "Jeder Server hat ein Menü."
+  ],
+  "Change the order": [
+   "Die Reihenfolge ändern",
+   "Zieh einen Server oder nimm die Pfeiltasten. Sieh dir dann die Änderungen an und speichere sie."
+  ],
+  "Name and direct addresses": [
+   "Name und direkte Adressen",
+   "Ändere den Namen im Netzwerk und füge Adressen hinzu, die direkt zu einem Server führen."
+  ],
+  "Take a server out": [
+   "Einen Server herausnehmen",
+   "Der Server und seine Welt bleiben. Du kannst wieder direkt auf ihn beitreten lassen."
+  ],
+  "Fix a problem": [
+   "Ein Problem beheben",
+   "Prüfungen sagen in klaren Worten, was nicht stimmt, und bieten eine Reparatur an, wo eine möglich ist."
+  ],
+  "Set up the server list": [
+   "Die Serverliste einrichten",
+   "Schreib den Text, wähle ein Icon und die Spielerzahl. Die letzte Änderung lässt sich rückgängig machen."
+  ],
+  "On a server behind the proxy": [
+   "Auf einem Server hinter dem Proxy",
+   "Dieselbe Seite sagt, in welchem Netzwerk der Server ist."
+  ],
+  "Before there is a proxy": [
+   "Bevor es einen Proxy gibt",
+   "Ein Server, für den es keinen Proxy gibt, sagt, was gebraucht wird."
+  ],
+  "Settings for the owner": [
+   "Einstellungen für den Betreiber",
+   "Der Betreiber des Panels sagt, wie der Proxy die Server erreicht."
+  ],
+  "The kind of an egg": [
+   "Die Art eines Eggs",
+   "Auf der Seite jedes Eggs kann der Betreiber sagen, ob dessen Server Proxys sind oder hinter einen gehören."
+  ]
+ }
+}

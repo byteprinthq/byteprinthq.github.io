@@ -1,0 +1,14 @@
+{
+ "arktools": "isle:3", "rusttools": "wastes", "zomboidtools": "deadtown", "satisfactorytools": "works:2", "cfxtools": "city", "terraria": "cavern",
+ "network": "blocks", "worlds": "blocks:4", "versions": "blocks:3", "market": "blocks:2", "motd": "blocks:5", "players": "meadow", "alerts": "signal",
+ "apps": "harbour", "automation": "works", "commands": "signal:2", "config": "tinker", "eggs": "meadow:2", "files": "fjord:2", "fleet": "harbour:2",
+ "helper": "meadow:3", "importer": "route", "insights": "orbit", "languages": "isle:5", "library": "keep", "logs": "outpost", "news": "avenue",
+ "node": "orbit:2", "pages": "farm", "plans": "circuit", "proxy": "avenue:2", "roost": "fjord", "saves": "keep:2", "scanner": "outpost:2",
+ "seasons": "fjord:3", "shop": "avenue:3", "signin": "city:2", "signup": "meadow:4", "splitter": "isle:8", "staff": "keep:3", "starter": "farm:2",
+ "subdomains": "route:2", "support": "signal:3", "trash": "reef", "zrzurbot": "orbit:3", "backups-plus": "harbour:3", "databases-plus": "harbour:4",
+ "game-minecraft": "blocks:7", "game-minecraft-bedrock": "blocks:9", "game-rust": "wastes:4", "game-ark": "isle:3", "game-fivem": "city:4", "game-satisfactory": "works:5",
+ "game-project-zomboid": "deadtown:2", "game-palworld": "meadow:6", "game-valheim": "fjord:5", "game-terraria": "cavern:2", "game-7-days-to-die": "deadtown:5",
+ "game-dont-starve-together": "haunt", "game-conan-exiles": "wastes:8",
+ "game-dayz": "deadtown:8",
+ "start": "skyland:2", "extensions": "harbour:6", "games": "jungle", "guides": "route:4", "new": "avenue:5", "lost": "haunt:3"
+}

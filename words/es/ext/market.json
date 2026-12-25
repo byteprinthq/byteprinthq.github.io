@@ -1,0 +1,73 @@
+{
+ "title": "Instalar plugins y mods de Minecraft en Pterodactyl: Market",
+ "description": "Instalador de plugins y mods para Pterodactyl v2. Busca en Modrinth, Hangar, SpigotMC, uMod y CurseForge, instala modpacks, actualiza y deshaz un cambio.",
+ "line": "Instala plugins, mods y modpacks desde el panel",
+ "problem": [
+  "Añadir un plugin a mano significa encontrar la versión correcta, descargar un jar, subirlo y esperar que encaje. Con un modpack se te va una tarde.",
+  "Market pone en el servidor una página donde buscas en varias fuentes a la vez. Primero lee el software y la versión del servidor y muestra lo que encaja. Antes de que se escriba nada ves qué archivos vienen, qué más necesitan y qué se reemplazaría."
+ ],
+ "qa": [
+  [
+   "¿De dónde salen los plugins y mods?",
+   "De Modrinth, Hangar y SpigotMC, de uMod para Rust y de Thunderstore para Valheim. CurseForge aparece cuando el dueño del panel pone una clave propia."
+  ],
+  [
+   "¿Puedo deshacer una actualización que rompió mi servidor?",
+   "Sí. Los archivos viejos esperan en la carpeta `.market` del servidor, y cada cambio se puede deshacer durante 14 días, también un modpack entero. El dueño puede cambiar el número de días."
+  ],
+  [
+   "¿Instala modpacks?",
+   "Sí, paquetes `.mrpack` de Modrinth. Primero se lee el paquete, y no cambia nada hasta que decides sobre una copia de seguridad y sobre los mods que ya están. Los paquetes de CurseForge no se instalan."
+  ],
+  [
+   "¿Ve los plugins que subí yo?",
+   "Sí. Lista todos los archivos de las carpetas y reconoce por su suma de verificación los que conocen Modrinth o Hangar. Puedes actualizarlos, desactivarlos o quitarlos."
+  ],
+  [
+   "¿Puede el dueño del panel limitar lo que se instala?",
+   "Sí: qué fuentes están abiertas, cuántos archivos puede tener un servidor, qué tamaño puede tener un archivo y qué proyectos están bloqueados."
+  ]
+ ],
+ "limits": [
+  "No cambia el software del servidor. Cuando un modpack necesita otro, lo dice.",
+  "SpigotMC no da sumas de verificación y solo versiones aproximadas. Los proyectos de pago son solo enlaces.",
+  "CurseForge se hizo a partir de su documentación y se probó con respuestas simuladas, no con una clave real.",
+  "Los ajustes que escribió el propio plugin se quedan como están cuando deshaces un cambio.",
+  "Los paquetes de Thunderstore que traen algo más que plugins hay que instalarlos a mano."
+ ],
+ "short": "Encuentra, instala, actualiza y quita plugins, mods, modpacks, paquetes de datos y paquetes de recursos de un servidor.",
+ "features": {
+  "Find add-ons for this server": [
+   "Encuentra complementos para este servidor",
+   "La página conoce el software y la versión del servidor y muestra lo que encaja."
+  ],
+  "Choose sources and kinds": [
+   "Elige fuentes y tipos",
+   "Puedes acotar la lista por tipo, fuente y orden."
+  ],
+  "Search": [
+   "Busca",
+   "Busca en todas las fuentes activadas a la vez."
+  ],
+  "Read about a project": [
+   "Lee sobre un proyecto",
+   "Un proyecto se abre con su descripción y sus versiones antes de que lo instales."
+  ],
+  "See the plan before installing": [
+   "Mira el plan antes de instalar",
+   "Ves qué archivos vienen, de dónde y qué necesitan, antes de que se escriba nada."
+  ],
+  "See what is installed": [
+   "Mira qué está instalado",
+   "Aparecen los archivos que ya están en el servidor. Puedes actualizarlos, desactivarlos o quitarlos."
+  ],
+  "Take a change back": [
+   "Deshaz un cambio",
+   "Cada cambio se guarda unos días y se puede deshacer."
+  ],
+  "Settings for the owner": [
+   "Ajustes para el dueño",
+   "El dueño del panel elige las fuentes y pone los límites."
+  ]
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "title": "Minecraft Bedrock server on Pterodactyl v2: players, settings",
+ "description": "Tools for a Minecraft Bedrock server on Pterodactyl v2: who is online, allowlist and operators, and server.properties as a form with a way back.",
+ "line": "Players and settings of a Bedrock server without the console",
+ "problem": [
+  "Most tools for Minecraft think of the Java edition. A Bedrock server has other files and other commands, and is often left with a console.",
+  "Two of our extensions know Bedrock: one for the people, one for the settings."
+ ],
+ "helps": {
+  "players": "Who is on now, with the allowlist and the operators. It asks the server the way a game client does.",
+  "config": "`server.properties` of Bedrock as a form with plain names, and the file as it was before each save."
+ },
+ "qa": [
+  [
+   "Can I install Bedrock add-ons from the panel?",
+   "No. Market searches plugins, mods and packs for the Java edition. Add-ons for Bedrock have to be uploaded by hand."
+  ],
+  [
+   "Can people on Bedrock join my Java server with this?",
+   "No, that is not part of these extensions."
+  ]
+ ],
+ "limits": [
+  "Bedrock has no list of bans, so the Players page offers none.",
+  "Health, things and statistics of a person are only there for the Java edition.",
+  "The world manager Worlds and the version changer Versions are made for the Java edition.",
+  "A game may read its settings file only when it starts, or write it when it stops. The page says when a restart is needed."
+ ]
+}

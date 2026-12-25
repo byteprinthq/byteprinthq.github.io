@@ -1,0 +1,39 @@
+{
+ "title": "Project Zomboid server manager for Pterodactyl",
+ "description": "Project Zomboid server manager for Pterodactyl v2: Workshop mods in the right order, sandbox rules as a form, players, world resets and planned restarts.",
+ "line": "Workshop mods, sandbox settings, players and restarts",
+ "problem": [
+  "A mod for Project Zomboid has to stand in `WorkshopItems`, in `Mods` and sometimes in `Map`, each in the right order. One missing name or one map too low, and you search through long lines for the mistake.",
+  "Tools for Project Zomboid keeps the three lists together. Paste Workshop links or a collection, and the page names what is wrong and repairs the order with one press. The same page has the sandbox rules as a form, the players, resets of the world and restarts with warnings."
+ ],
+ "qa": [
+  [
+   "How do I add Workshop mods to my server?",
+   "Paste links, numbers or a whole collection. Items, mods and maps are kept together, and removing an item takes its mods and maps with it."
+  ],
+  [
+   "Can I change the sandbox settings without editing the file?",
+   "Yes. `SandboxVars.lua` becomes a form with the game's own explanations, and there are four presets with a preview. Only the values you change are rewritten."
+  ],
+  [
+   "Can the server restart when a mod is updated?",
+   "Yes, once for each update, if you switch it on. Players can be warned in the game before a restart."
+  ],
+  [
+   "Can I undo a world reset?",
+   "Yes. Nothing is deleted. The files move into the folder `.zomboidtools` on the server and can be put back."
+  ],
+  [
+   "Can I manage bans and the whitelist?",
+   "Yes. You see who is on, the accounts and their access levels, and can kick, ban and lift bans. It is done with the game's own commands, and the answer of the server is shown."
+  ]
+ ],
+ "limits": [
+  "It was not tried with a real Project Zomboid server. It was built from public descriptions and tried against a pretended server on a real panel and node.",
+  "There is no soft reset, because the game has no dependable one for dedicated servers.",
+  "Loot cannot be renewed while buildings are kept. Resetting \"explored areas\" removes what players built.",
+  "Adding a player sends the password as a console command, so the server may print it in its console.",
+  "Safety copies in `.zomboidtools` count towards the server's disk space.",
+  "This is not an official tool. It has nothing to do with The Indie Stone or Valve."
+ ]
+}

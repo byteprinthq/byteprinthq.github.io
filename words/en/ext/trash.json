@@ -1,0 +1,39 @@
+{
+ "title": "Recycle bin for Pterodactyl: restore deleted files",
+ "description": "Recycle bin for Pterodactyl v2. Files deleted in the panel wait in a trash, 14 days at first, and come back to their old place. With Undo in the file manager.",
+ "line": "Recycle bin for the file manager, with undo and restore",
+ "problem": [
+  "One wrong tick in the file manager and the folder of a plugin is gone, or the whole world. The panel has no way back, so you look for a backup and lose everything that happened since it was made.",
+  "With Trash a delete in the panel moves the files aside instead. For ten seconds there is an Undo button, and after that a page on the server lists what was deleted, by whom and when it goes for good. Bring back one thing or many, to where they were."
+ ],
+ "qa": [
+  [
+   "How long are deleted files kept?",
+   "14 days at first. The owner of the panel can change the days and how much of the disk the trash may take, which is 25 % at first."
+  ],
+  [
+   "Does it catch files deleted over SFTP?",
+   "No. Only what is deleted through the panel lands in the trash. Over SFTP, by the game or a plugin, or by a reinstall, a file is gone as before."
+  ],
+  [
+   "What if there is already a file with the same name?",
+   "You are asked. Replace it, and what stands there now goes into the trash, or keep both."
+  ],
+  [
+   "Does moving a large world to the trash take long?",
+   "No. Deleting becomes a rename inside the server, and a rename copies nothing. A world of 20 GB is in the trash as fast as a text file."
+  ],
+  [
+   "Is the trash part of my backups?",
+   "Not at first. The folder `.trash` is left out of backups, and the owner of the panel can change that."
+  ]
+ ],
+ "limits": [
+  "Only what is deleted through the panel is caught, not what goes over SFTP, by the game or a plugin, or by a reinstall.",
+  "What an upload or the editor overwrites is not kept.",
+  "The trash lies on the server's disk and counts towards it. Deleting frees no space until the trash is emptied or cleaned.",
+  "Restoring a backup with \"delete all files first\" also deletes the trash.",
+  "The panel's own question before a delete still says that files cannot be recovered.",
+  "When the node is away nothing can be deleted or brought back, and nothing gets lost."
+ ]
+}

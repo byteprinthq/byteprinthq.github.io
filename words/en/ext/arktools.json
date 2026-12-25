@@ -1,0 +1,39 @@
+{
+ "title": "ARK server manager for Pterodactyl: mods, rates, wipes",
+ "description": "ARK server manager for Pterodactyl v2: map, mods, rates, weekend events, players, wipes and clusters for ARK: Survival Evolved and Survival Ascended.",
+ "line": "ARK maps, mods, rates, wipes and clusters on one page",
+ "problem": [
+  "You want double rates for the weekend. So you stop the ARK server, edit `GameUserSettings.ini` and `Game.ini`, start it again and do it all backwards on Sunday. If you edit while the game runs, it overwrites your change when it stops.",
+  "Tools for ARK shows every rate that changes, warns the players, saves, stops the server, writes the files and starts again. An event brings the old values back by itself at the end. Map, mods, players, wipes and clusters are looked after on the same page."
+ ],
+ "qa": [
+  [
+   "Does it work with ARK: Survival Ascended?",
+   "It is made for Survival Evolved and Survival Ascended. Both were only tried against a pretended server, not with the real game."
+  ],
+  [
+   "How do I run a weekend event with higher rates?",
+   "Pick a preset or type your values and choose a time from 3 hours to a week. At the end the old values come back with warnings and a restart. A value somebody changed in the meantime stays."
+  ],
+  [
+   "Can I undo an ARK wipe?",
+   "Yes. Wiped files are moved aside and can come back. At first the last three wipes are kept, for 30 days, and they count towards the disk."
+  ],
+  [
+   "How do I add mods?",
+   "By their number or their Steam Workshop address. You can put them in loading order, remove them and write a note for each. There is no mod search on this page."
+  ],
+  [
+   "Can I link several ARK servers to a cluster?",
+   "Yes. They get one ID and one shared folder, and each server says what is still missing. An administrator has to give the servers a mount of the panel on the same node."
+  ]
+ ],
+ "limits": [
+  "It was not tried with a real game server. Everything ran against a pretended one on a real panel and a real node.",
+  "Transfers between servers of a cluster were not tried with a real game.",
+  "Rates and transfer rules are written only while the server is off. If it does not stop within 10 minutes, nothing is changed.",
+  "Only bans made from this page are listed, because the game keeps its own list.",
+  "The day in the game is not shown: no documented command tells it.",
+  "The map of a mod needs its exact name, and a wrong one keeps the game from starting."
+ ]
+}

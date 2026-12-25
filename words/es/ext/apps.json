@@ -1,0 +1,62 @@
+{
+ "title": "Alojar bots y apps de Node.js o Python en Pterodactyl",
+ "description": "Bots, webs y programas de Node.js o Python en Pterodactyl v2: despliega desde Git, edita los ajustes de .env, gestiona paquetes y mira por qué se paró un programa.",
+ "line": "Despliegue con Git, ajustes .env y paquetes para bots y webs",
+ "problem": [
+  "Tener un bot o una web en un panel hecho para juegos significa subir archivos a mano, editar `.env` como texto y adivinar cómo se instala un paquete. Cuando el programa se para, el motivo está escondido en algún lugar de la consola.",
+  "Apps pone el código, los ajustes, los paquetes y el archivo de inicio en una sola página. Trae tu repositorio por https y enseña qué archivos se añadirían, cambiarían o quitarían antes de escribir nada. Los fallos conocidos, como un módulo que falta o un token equivocado, se explican con palabras sencillas."
+ ],
+ "qa": [
+  [
+   "¿Cómo despliego desde Git en Pterodactyl?",
+   "Escribe la dirección https y la rama de tu repositorio, público o privado. Ves qué va a cambiar antes de que se escriba nada, y los siguientes despliegues pueden ir por webhook o por hora."
+  ],
+  [
+   "¿Un despliegue sobrescribe los archivos que cambié en el servidor?",
+   "No, se quedan salvo que los marques. Lo que se reemplaza o se quita se guarda antes en `.appsx`, en el servidor, para las últimas cinco veces. Un repositorio nunca toca `.env` ni `node_modules`."
+  ],
+  [
+   "¿Qué gestores de paquetes funcionan?",
+   "npm, pnpm, yarn, bun, pip y composer. Puedes añadir, quitar, actualizar y volver a instalar."
+  ],
+  [
+   "¿Se para el servidor mientras se instalan los paquetes?",
+   "Sí. El panel cambia la línea de inicio del servidor por el comando de instalación durante una ejecución y luego la devuelve a su sitio. Para eso hace falta una imagen que ejecute la línea de inicio con un shell, como hacen las imágenes habituales de Pterodactyl."
+  ],
+  [
+   "¿Puedo empezar con un servidor vacío?",
+   "Sí. Hay plantillas para un bot de Zrzur en JavaScript o Python, para Express, para Flask y para una web estática. Se escriben los archivos, se instalan los paquetes y se inicia el programa."
+  ]
+ ],
+ "limits": [
+  "GitHub, GitLab y Gitea no se probaron directamente, solo `git http-backend`, que habla el mismo protocolo.",
+  "Las dos plantillas de bot solo se probaron con un token equivocado, no con un bot real.",
+  "Un repositorio puede tener hasta 40 MB de descarga, 60 MB de archivos y 8000 archivos.",
+  "Los enlaces y submódulos se dejan fuera, y los archivos de Git LFS llegan como sus archivos puntero.",
+  "Los reinicios se cuentan una vez por minuto, así que los bucles de caídas muy rápidos se cuentan de forma aproximada.",
+  "Los subusuarios que pueden cambiar archivos o paquetes pueden ejecutar código en el servidor, igual que con el gestor de archivos del panel."
+ ],
+ "short": "Para bots, webs y programas: código desde Git, ajustes, paquetes, archivo de inicio y por qué se paró.",
+ "features": {
+  "Connect your code from Git": [
+   "Conecta tu código desde Git",
+   "La dirección y la rama de tu repositorio, y si los commits nuevos se despliegan solos."
+  ],
+  "See what will change before it happens": [
+   "Mira qué va a cambiar antes de que pase",
+   "Se listan los archivos nuevos, cambiados y quitados. Los que editaste en el servidor se quedan salvo que los marques."
+  ],
+  "Fill in the values of your program": [
+   "Rellena los valores de tu programa",
+   "Aparecen los valores que lee, con los que aún están vacíos."
+  ],
+  "Manage packages": [
+   "Gestiona los paquetes",
+   "Mira los paquetes de tu programa, añade otros o quítalos."
+  ],
+  "Choose how it starts": [
+   "Elige cómo se inicia",
+   "El lenguaje, el archivo de inicio y el comando."
+  ]
+ }
+}

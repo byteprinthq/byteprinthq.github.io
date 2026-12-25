@@ -1,0 +1,37 @@
+{
+ "title": "Servidor de Project Zomboid en Pterodactyl v2: mods y sandbox",
+ "description": "Herramientas para un servidor de Project Zomboid en Pterodactyl v2: mods de Workshop en orden, reglas del sandbox, jugadores, reinicio del mundo y al actualizar mods.",
+ "line": "Mods de Workshop de acuerdo, reglas del sandbox en un formulario",
+ "problem": [
+  "Tres líneas de los ajustes de un servidor de Project Zomboid tienen que coincidir: `WorkshopItems`, `Mods` y `Map`. Falta un nombre, y el mod se descarga pero no hace nada.",
+  "Tools for Project Zomboid acepta enlaces de Workshop o una colección entera, mantiene las tres líneas de acuerdo y dice con palabras sencillas qué está mal."
+ ],
+ "helps": {
+  "zomboidtools": "Mods y colecciones de Workshop, reglas del sandbox con explicaciones, jugadores y niveles de acceso, reinicios del mundo con vuelta atrás, y un reinicio automático cuando se actualizó un mod.",
+  "players": "Quién está, con mensaje, expulsar, banear, whitelist y administradores, y notas e historial de cada persona.",
+  "config": "El archivo de ajustes del servidor (`Zomboid/Server/*.ini`) como formulario con nombres sencillos."
+ },
+ "qa": [
+  [
+   "¿Cómo añado mods de Workshop a un servidor de Project Zomboid en Pterodactyl?",
+   "Pega los enlaces, los números o una colección en la página de mods. Rellena juntos `WorkshopItems`, `Mods` y `Map` y muestra el cambio antes de escribirlo."
+  ],
+  [
+   "¿Por qué no funciona un mod aunque se descargó?",
+   "La página lee lo que descargó el servidor y dice qué pasa: un mod que no está activado, que está antes de otro que necesita, o un mapa que está demasiado abajo. Un clic repara el orden y los repetidos."
+  ],
+  [
+   "¿Puedo renovar el loot sin perder las construcciones?",
+   "No. El juego no tiene una forma fiable de hacerlo. Reiniciar las zonas exploradas quita también lo que construyeron los jugadores, y la página lo dice."
+  ],
+  [
+   "¿Se reinicia el servidor cuando se actualizó un mod?",
+   "Puede hacerlo, si lo activas: con avisos, una vez por actualización."
+  ]
+ ],
+ "limits": [
+  "Los nombres y las explicaciones de los ajustes del sandbox están en el idioma en que los escribió el servidor, normalmente inglés.",
+  "Al añadir un jugador la contraseña se envía como comando de consola, así que el servidor puede escribirla en su consola.",
+  "Players se hizo a partir de documentos y se probó contra servidores simulados de este juego, no contra uno real. Cuando una respuesta no es como está documentada, la página muestra las líneas tal como llegaron."
+ ]
+}

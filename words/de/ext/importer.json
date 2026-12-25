@@ -1,0 +1,70 @@
+{
+ "title": "Gameserver von einem anderen Host zu Pterodactyl umziehen",
+ "description": "Server-Import für Pterodactyl v2: Zieh einen Gameserver von einem anderen Panel oder Host um, per SFTP, FTP, Archiv oder Git. Am Ende werden beide Seiten verglichen.",
+ "line": "Einen Server per SFTP, FTP, Archiv oder Git importieren",
+ "problem": [
+  "Ein Umzug zu einem anderen Host heißt meistens: den ganzen Server auf den eigenen Computer laden und wieder hochladen. Bei einer großen Welt dauert das Stunden, und bricht die Leitung zwischendurch ab, weißt du nicht, welche Dateien fehlen.",
+  "Importer holt die Dateien direkt vom alten Host auf den neuen Server, nicht über deinen Computer. Du hakst an, was mitkommt, und darfst die Seite währenddessen schließen. Danach vergleicht es Anzahl und Größe und zeigt Zeilen in den Einstellungen, in denen noch der alte Host steht."
+ ],
+ "qa": [
+  [
+   "Kann ich einen Server aus einem anderen Pterodactyl- oder Pelican-Panel umziehen?",
+   "Ja. Mit der Adresse und deinem Client-API-Schlüssel listet es deine Server dort auf und trägt die SFTP-Daten ein. Für die Dateien brauchst du trotzdem das Passwort deines Kontos dort. Auf der anderen Seite wird nichts geändert."
+  ],
+  [
+   "Was passiert, wenn der Import abbricht?",
+   "Du kannst später weitermachen, und was schon angekommen ist, wird nicht noch einmal geholt. Manche FTP-Server sagen nicht, wann eine Datei geändert wurde; dann wird alles neu geholt."
+  ],
+  [
+   "Ziehen meine Datenbanken auch um?",
+   "Nein. Sie werden nur aufgelistet, und die Seite erklärt, was zu tun ist."
+  ],
+  [
+   "Überschreibt es Dateien, die hier schon liegen?",
+   "Das entscheidest du: ersetzen, behalten oder die neuere gewinnen lassen. Auf Wunsch wird vorher ein Backup gemacht und der Server geleert."
+  ],
+  [
+   "Wird das Passwort meines alten Hosts gespeichert?",
+   "Es wird verschlüsselt gespeichert, solange ein Import es braucht. Nach einem Import, der abgebrochen oder unvollständig ist, bleibt es voreingestellt bis zu 24 Stunden, damit du weitermachen kannst, und du kannst es sofort vergessen lassen."
+  ]
+ ],
+ "limits": [
+  "Datenbanken werden nur aufgelistet, nicht umgezogen.",
+  "SFTP, FTP und Git brauchen die Erweiterung Node mit ihrem Programm auf der Maschine. Ohne sie geht nur ein Archiv von einer Adresse.",
+  "Der Server muss aus sein, während Dateien geholt werden, und er wird danach nicht wieder gestartet.",
+  "Die Prüfung am Ende vergleicht Anzahl und Größe, nicht den Inhalt. Archive und Git lassen sich nicht mit dem vergleichen, was hier liegt.",
+  "Alte Adressen werden in höchstens 40 Dateien gesucht, jede bis 512 KiB. Den Rest musst du selbst durchsehen.",
+  "Links und Dateien, die das Egg versteckt, werden ausgelassen."
+ ],
+ "short": "Hole einen Server von einem anderen Anbieter hierher: aus einem anderen Panel, per SFTP, FTP, Archiv oder Git, mit einer Prüfung am Ende.",
+ "features": {
+  "Say where the files are now": [
+   "Sagen, wo die Dateien jetzt liegen",
+   "Ein anderes Pterodactyl- oder Pelican-Panel, SFTP, FTP, ein Archiv von einer Adresse oder Git. Für ein anderes Panel gibst du seine Adresse und deinen API-Schlüssel dort an."
+  ],
+  "Check that it is the right machine": [
+   "Prüfen, ob es die richtige Maschine ist",
+   "Beim ersten Mal wird der Schlüssel der Maschine gezeigt, und du bestätigst ihn."
+  ],
+  "Pick what to bring": [
+   "Auswählen, was mitkommt",
+   "Hake Ordner und Dateien an, oder gar nichts, dann kommt alles."
+  ],
+  "Say what happens here": [
+   "Sagen, was hier passiert",
+   "Der Ordner, ob der Server vorher geleert wird, was gewinnt, wenn eine Datei schon da ist, und ein Backup davor."
+  ],
+  "Look once more, or only compare": [
+   "Noch einmal nachsehen oder nur vergleichen",
+   ""
+  ],
+  "Watch it go": [
+   "Zusehen, wie es läuft",
+   "Du kannst die Seite schließen. Der Import läuft weiter."
+  ],
+  "See what is left to do": [
+   "Sehen, was noch zu tun ist",
+   "Das Ergebnis sagt, was angekommen ist. Für Zeilen vom alten Host, die nicht mehr passen, wird der neue Wert vorgeschlagen, und die Datenbanken stehen in einer Liste."
+  ]
+ }
+}

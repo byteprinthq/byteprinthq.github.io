@@ -1,0 +1,138 @@
+{
+ "title": "Tickets de soporte dentro de Pterodactyl para tu hosting",
+ "description": "Tickets de soporte para Pterodactyl v2. La gente pide ayuda dentro del panel y tu equipo responde ahí, con bandeja, respuestas listas y artículos de ayuda.",
+ "line": "Sistema de tickets y soporte dentro de tu panel de juegos",
+ "problem": [
+  "Alguien escribe que su servidor no va, pero no cuál. Pides la consola, recibes una captura, preguntas otra vez, y el siguiente escribe en otro sitio. Nadie en el equipo sabe quién ha respondido ya.",
+  "Support pone las solicitudes en el panel. La persona elige el tema y el servidor y puede añadir su estado y las últimas líneas de la consola. Tu equipo responde en una sola bandeja con notas, etiquetas y respuestas listas. Mientras alguien escribe, se le ofrecen artículos de ayuda que encajan."
+ ],
+ "qa": [
+  [
+   "¿Puede responder mi equipo sin ser administradores?",
+   "Sí. Eliges personas y les das permisos para leer, responder, asignar o gestionar solicitudes."
+  ],
+  [
+   "¿Puede el equipo ver el servidor de una persona?",
+   "Solo cuando la persona da acceso, por el tiempo que ella elija. Entonces el equipo puede mirar el estado, la consola y los archivos, y no cambiar nada. La persona puede terminarlo cuando quiera."
+  ],
+  [
+   "¿Recibe la gente un correo cuando respondemos?",
+   "Sí, con el texto de la respuesta, salvo que ya la haya leído. Cada uno puede desactivar sus propios correos."
+  ],
+  [
+   "¿Puede la gente enviar archivos y capturas?",
+   "Sí: imágenes, texto y logs, zip y gz, y PDF. De entrada son 8 MB por archivo y 5 archivos por mensaje. Los programas se rechazan, también un `.jar`."
+  ],
+  [
+   "¿Se quitan las contraseñas de la consola?",
+   "Las formas conocidas y las contraseñas que conoce el panel se quitan antes de enviar los datos. No puede reconocerlo todo, así que la persona lo ve todo antes y puede dejar partes fuera."
+  ]
+ ],
+ "limits": [
+  "Los archivos no se revisan en busca de virus.",
+  "Quien responde a un correo no llega a nadie. El propio correo lo dice.",
+  "Al quitar lo privado de una consola o un archivo no se puede reconocer todo, así que mira la vista previa antes de enviar.",
+  "Las respuestas nuevas se consultan cada pocos segundos, no llegan empujadas. Pueden tardar unos segundos.",
+  "Los artículos de ayuda se encuentran por las palabras que comparten con lo escrito, no por su significado.",
+  "Quitar la extensión borra todas las solicitudes y los archivos. Desactivarla los conserva."
+ ],
+ "short": "La gente pide ayuda dentro del panel y tu equipo responde ahí, sin un segundo programa.",
+ "features": {
+  "Ask for help": [
+   "Pide ayuda",
+   "Una tarjeta lo tiene todo: el tema, el servidor, qué pasó y los archivos. Mientras escribes se ofrecen artículos de ayuda que encajan."
+  ],
+  "Add facts about the server": [
+   "Añade datos del servidor",
+   "El estado, los límites, el software y las últimas líneas de la consola pueden ir con la solicitud. Lo ves todo antes y puedes dejar partes fuera."
+  ],
+  "See your requests": [
+   "Mira tus solicitudes",
+   "La lista dice en cada solicitud a quién le toca y marca las respuestas nuevas. Los artículos de ayuda están debajo."
+  ],
+  "Ask from a server": [
+   "Pregunta desde un servidor",
+   "Un servidor tiene su propia página de soporte con las solicitudes sobre él."
+  ],
+  "Read a help article": [
+   "Lee un artículo de ayuda",
+   "Un artículo se abre en una tarjeta. «Eso lo resolvió» dice que no hace falta una solicitud."
+  ],
+  "Let the team look at the server": [
+   "Deja que el equipo mire el servidor",
+   "Tú eliges durante cuánto tiempo. El equipo puede leer el estado, la consola y los archivos, y no puede cambiar nada."
+  ],
+  "Invite others to a request": [
+   "Invita a otros a una solicitud",
+   "Quien tiene acceso al servidor puede leer y escribir en una solicitud en cuanto lo invitas."
+  ],
+  "Say how the help was": [
+   "Di qué tal fue la ayuda",
+   "Una solicitud resuelta se puede volver a abrir. Puedes decir si la ayuda fue buena."
+  ],
+  "Work in the inbox": [
+   "Trabaja en la bandeja",
+   "La lista, la conversación y los datos están uno al lado del otro. La solicitud más urgente está arriba. Las notas del equipo están en la misma conversación y la persona no las ve nunca."
+  ],
+  "Look at the server": [
+   "Mira el servidor",
+   "Mientras hay acceso, el equipo lee el estado, la consola y los archivos desde la propia solicitud."
+  ],
+  "Use ready answers": [
+   "Usa respuestas listas",
+   "Escribe `/` en el campo de respuesta y elige una."
+  ],
+  "Keep your ready answers": [
+   "Cuida tus respuestas listas",
+   "Los miembros con el permiso «Gestionar» las añaden, cambian y quitan."
+  ],
+  "Do several at once": [
+   "Haz varias a la vez",
+   "Selecciona solicitudes y asígnalas, respóndelas, etiquétalas, aplázalas o resuélvelas juntas."
+  ],
+  "Put a request off": [
+   "Aplaza una solicitud",
+   "Sale de la lista abierta hasta el momento que elijas. Un mensaje de la persona la trae de vuelta."
+  ],
+  "Merge double requests": [
+   "Junta solicitudes repetidas",
+   "Todos los mensajes pasan a la otra solicitud."
+  ],
+  "See the numbers": [
+   "Mira los números",
+   "Solicitudes nuevas y resueltas, el tiempo habitual hasta la primera respuesta, valoraciones, temas y las horas en que la gente pregunta."
+  ],
+  "Use the keyboard": [
+   "Usa el teclado",
+   "Pulsa `?` para ver los atajos."
+  ],
+  "Begin with a set": [
+   "Empieza con un conjunto",
+   "El dueño ve lo que añadiría un conjunto antes de que un clic lo añada. No se cambia nada de lo que ya existe."
+  ],
+  "Set up subjects": [
+   "Prepara los temas",
+   "Los temas son lo que la gente elige. Ordénalos, desactívalos o cámbialos."
+  ],
+  "Decide what happens with a subject": [
+   "Decide qué pasa con un tema",
+   "Preguntas propias, quién se entera, turnos, prioridad, tiempo objetivo y una primera respuesta automática."
+  ],
+  "Write help articles": [
+   "Escribe artículos de ayuda",
+   "Cada artículo tiene un texto, otras palabras que la gente puede usar para buscarlo, un tema y un idioma."
+  ],
+  "Choose your team": [
+   "Elige tu equipo",
+   "Da permisos para leer, responder, asignar o gestionar sin hacer administrador a nadie."
+  ],
+  "Change the settings": [
+   "Cambia los ajustes",
+   "Correos, valoraciones, horarios, archivos, acceso a servidores y límites."
+  ],
+  "Answer privacy requests": [
+   "Responde a peticiones de privacidad",
+   "Encuentra una cuenta para descargar o borrar lo que hay guardado sobre ella."
+  ]
+ }
+}

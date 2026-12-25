@@ -1,0 +1,28 @@
+{
+ "title": "DayZ server on Pterodactyl v2: wipes, players, bans",
+ "description": "Tools for a DayZ server on Pterodactyl v2: wipe or copy the storage of a mission with a way back, players over BattlEye with kick and timed bans.",
+ "line": "Wipe a mission, and act on players over BattlEye",
+ "problem": [
+  "DayZ keeps what happened in the world in the folder `storage_1` of the mission. Deleting it is a wipe, and there is no way back.",
+  "Saves moves it aside instead, by hand or by plan. Players talks to BattlEye."
+ ],
+ "helps": {
+  "saves": "The storage of each mission: copy, download, upload, and wipe with a way back.",
+  "players": "Who is on with name, id and ping. Message, kick, ban for a time and unban, and the list of bans."
+ },
+ "qa": [
+  [
+   "Can a wipe be planned?",
+   "Yes: weekly, every two weeks or monthly. A server that is not off in time is never forced."
+  ],
+  [
+   "Does it install Workshop mods?",
+   "No. Mods for DayZ are not part of these extensions."
+  ]
+ ],
+ "limits": [
+  "BattlEye is not encrypted. Keep the panel and the node on networks you trust.",
+  "Saves was tried on a real panel and node with made-up files in the documented places, not with a real server of this game. Look at your list of saves before the first wipe.",
+  "Players was built from documents and tried against pretended servers of this game, not against a real one. When an answer looks different from what is documented, the page shows the lines as they came."
+ ]
+}

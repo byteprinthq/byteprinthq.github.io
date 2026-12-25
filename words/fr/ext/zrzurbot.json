@@ -1,0 +1,94 @@
+{
+ "short": "Gérez vos serveurs de jeu depuis votre serveur de chat Zrzur : commandes, boutons, cartes en direct et messages quand quelque chose ne va pas.",
+ "title": "Bot de chat pour serveurs Pterodactyl : Zrzur Bot",
+ "description": "Bot de chat pour Pterodactyl v2. Démarrez, arrêtez et surveillez vos serveurs de jeu depuis Zrzur : commandes, boutons, cartes d'état en direct et message en cas de crash.",
+ "line": "Piloter ses serveurs depuis le chat, alertes et cartes en direct",
+ "problem": [
+  "Le serveur plante pendant que vous êtes dehors, et vous l'apprenez quand les joueurs vous écrivent. Vous vous connectez alors au panel sur votre téléphone, cherchez le bon serveur et le démarrez, juste pour voir s'il tourne.",
+  "Zrzur Bot amène le panel dans votre serveur de chat Zrzur. Les gens relient leur compte du panel, voient leurs serveurs et les démarrent, arrêtent ou redémarrent avec des boutons. Des cartes dans un salon montrent l'état, et des messages disent quand un serveur est tombé, quand une sauvegarde a échoué ou quand un disque est presque plein."
+ ],
+ "qa": [
+  [
+   "Que puis-je faire depuis le chat ?",
+   "Voir vos serveurs et leur charge, les démarrer, les arrêter et les redémarrer, lire la console ou envoyer une commande, faire une sauvegarde et lancer une tâche planifiée. Pour les serveurs Minecraft Java, vous voyez aussi qui joue."
+  ],
+  [
+   "Tout le monde dans le chat peut-il piloter mes serveurs ?",
+   "Non. Une personne peut faire dans le chat au plus ce qu'elle peut faire dans le panel, et c'est vérifié à chaque utilisation. Vous pouvez aussi limiter chaque commande à des rôles et à des salons."
+  ],
+  [
+   "Suis-je prévenu quand un serveur plante ?",
+   "Oui, dans les salons que vous choisissez, et aussi quand il est revenu, quand son nœud ne répond pas ou quand une sauvegarde a échoué. Un serveur que Wings relance en moins d'une minute peut ne pas être signalé."
+  ],
+  [
+   "Mon panel a-t-il besoin d'une adresse publique ?",
+   "Non. C'est le panel qui ouvre la connexion vers Zrzur. Vous créez le bot dans le portail des développeurs, collez son jeton et l'ajoutez à votre serveur de chat."
+  ],
+  [
+   "Est-ce que ça marche avec mon propre Zrzur ?",
+   "Oui. Activez « J'héberge mon propre Zrzur » et donnez l'adresse de son API. Une adresse dans votre propre réseau doit être autorisée une fois sur la machine du panel."
+  ]
+ ],
+ "limits": [
+  "Une personne qui prend le contrôle du compte de chat de quelqu'un peut faire ce que cette personne peut faire avec le bot. Limitez les actions, les salons et les rôles à ce qu'il vous faut.",
+  "Une carte dans un salon montre l'état, la charge et les joueurs à tous ceux qui peuvent lire ce salon, quels que soient leurs droits dans le panel.",
+  "Il y a un bot et un serveur de chat par panel.",
+  "La liste des joueurs fonctionne pour les serveurs Minecraft Java que le panel peut joindre à leur adresse principale.",
+  "Les boutons sous un message privé fonctionnent 15 minutes. Après, utilisez de nouveau la commande.",
+  "Après un démarrage, un arrêt ou un redémarrage, le message suit le serveur pendant une dizaine de secondes. Pour les serveurs plus lents, cliquez sur « Actualiser »."
+ ],
+ "features": {
+  "Make the bot": [
+   "Créer le bot",
+   "Collez le jeton du portail des développeurs. Il n'est plus jamais affiché."
+  ],
+  "Add it to your chat server": [
+   "L'ajouter à votre serveur de chat",
+   "Ouvrez ou copiez le lien d'invitation, puis choisissez le serveur."
+  ],
+  "Connect your own account": [
+   "Relier votre propre compte",
+   "Après /link dans le chat, le panel montre quel compte Zrzur fait la demande et veut le nombre affiché dans le chat."
+  ],
+  "Choose your notices": [
+   "Choisir vos avis",
+   "Un compte relié choisit ce qui arrive par Zrzur et par e-mail."
+  ],
+  "Allow commands and set limits": [
+   "Autoriser des commandes et fixer des limites",
+   "Chaque commande peut être limitée à des rôles et à des salons."
+  ],
+  "Let the bot tell what happens": [
+   "Laisser le bot dire ce qui se passe",
+   "Commencez avec un ensemble tout prêt ou créez une règle."
+  ],
+  "Choose the events of a rule": [
+   "Choisir les événements d'une règle",
+   ""
+  ],
+  "Say where and how": [
+   "Dire où et comment",
+   "Salon, mention, heures calmes, vos propres mots et un aperçu."
+  ],
+  "Keep live cards in channels": [
+   "Garder des cartes en direct dans des salons",
+   ""
+  ],
+  "Add a card": [
+   "Ajouter une carte",
+   ""
+  ],
+  "Change how the bot looks": [
+   "Changer l'apparence du bot",
+   ""
+  ],
+  "See the log": [
+   "Voir le journal",
+   "Les commandes du chat et les messages, avec la raison quand l'un d'eux a échoué."
+  ],
+  "Set messages for your own server": [
+   "Régler les messages de votre propre serveur",
+   "Les propriétaires peuvent le faire quand l'administrateur l'autorise."
+  ]
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "title": "Serveur FiveM sur Pterodactyl v2 : ressources, permissions",
+ "description": "Outils pour serveurs FiveM et RedM sur Pterodactyl v2 : lancer et installer des ressources, permissions en mots simples, joueurs, builds, server.cfg en formulaire.",
+ "line": "Ressources, permissions et joueurs sans modifier server.cfg",
+ "problem": [
+  "Un serveur FiveM vit dans `server.cfg` : quelles ressources démarrent, dans quel ordre, qui a le droit de faire quoi. Une ligne fausse, et une ressource manque sans un mot.",
+  "Tools for FiveM lit les dossiers et le journal, nomme ce qui manque ou ne démarre pas, et n'écrit qu'entre deux repères dans votre fichier. Le reste vous appartient."
+ ],
+ "helps": {
+  "cfxtools": "Toutes les ressources avec leur version et ce dont elles ont besoin, installation depuis une adresse ou un zip, permissions en mots, joueurs, builds du serveur avec un retour d'un cran. Pour FiveM et RedM.",
+  "players": "Qui est en ligne, avec identifiant et ping, notes et historique. Message et exclusion grâce à la ressource `rconlog`.",
+  "config": "Les réglages les plus utilisés de `server.cfg` en formulaire avec des noms clairs."
+ },
+ "qa": [
+  [
+   "Comment installer une ressource sur un serveur FiveM dans Pterodactyl ?",
+   "Donnez à Tools for FiveM l'adresse GitHub ou celle de l'archive, ou envoyez un zip. Vous voyez ce qu'il contient avant tout changement, et une mise à jour ou un retrait garde une copie de sécurité."
+  ],
+  [
+   "Est-ce que ça remplace txAdmin ?",
+   "Non. Les avertissements, les listes blanches et les redémarrages planifiés restent le travail de txAdmin."
+  ],
+  [
+   "Est-ce que ça connaît ESX, QBCore et Ox ?",
+   "L'extension peut récupérer leurs éléments dans leurs propres dépôts quand vous cliquez, en affichant la licence. L'argent, les métiers et les personnages appartiennent à votre framework et ne sont pas touchés."
+  ],
+  [
+   "Pourquoi une nouvelle ressource ne démarre-t-elle pas ?",
+   "La page montre laquelle a échoué, avec la ligne du journal. Elle nomme aussi les ressources qui manquent ou qui sont là en double."
+  ]
+ ],
+ "limits": [
+  "L'exclusion, les messages et le bannissement ont besoin d'une petite ressource que vous installez en un clic. Ses bannissements sont dans son propre fichier, pas dans celui de txAdmin.",
+  "Les personnes sans le droit d'utiliser la console ne modifient que des fichiers : le serveur en marche ne l'apprend qu'à son prochain démarrage."
+ ]
+}

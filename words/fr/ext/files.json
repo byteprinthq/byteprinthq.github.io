@@ -1,0 +1,97 @@
+{
+ "short": "Cherchez dans tous les fichiers d'un serveur, voyez ce qui prend la place, récupérez des fichiers depuis une adresse et retrouvez des versions précédentes.",
+ "title": "Chercher dans les fichiers d'un serveur Pterodactyl : Files",
+ "description": "Recherche de fichiers pour Pterodactyl v2 : du texte dans tous les fichiers, ce qui remplit le disque, téléchargement depuis une URL et retour aux versions précédentes.",
+ "line": "Chercher, voir l'espace disque, retrouver d'anciennes versions",
+ "problem": [
+  "Vous savez que le mot se trouve dans un fichier de réglages, mais pas dans lequel. Le gestionnaire de fichiers montre un dossier à la fois et au plus 250 entrées. Et quand vous enregistrez un mauvais changement, le texte d'avant est perdu.",
+  "Files ajoute une page qui cherche les noms et le texte dans tout le serveur et ouvre le résultat à la bonne ligne. L'extension garde la version précédente des fichiers texte que vous enregistrez dans le panel, vous pouvez donc la remettre. Elle montre aussi quels dossiers sont les plus gros et charge des fichiers depuis un lien https."
+ ],
+ "qa": [
+  [
+   "Puis-je chercher dans le texte de tous les fichiers de mon serveur ?",
+   "Oui, avec l'extension Node et son programme sur la machine. Vous pouvez limiter la recherche à un dossier ou à certains types de fichiers, et utiliser des mots entiers ou des expressions régulières. Sans Node, seuls les noms sont cherchés, et c'est plus lent."
+  ],
+  [
+   "Comment retrouver une ancienne version d'un fichier de config ?",
+   "Quand un fichier texte est enregistré dans le panel, celui d'avant est gardé. Vous comparez les deux ligne par ligne et remettez l'ancien. Au départ, 20 versions d'un fichier sont gardées pendant 30 jours."
+  ],
+  [
+   "Comment voir ce qui prend l'espace disque d'un serveur ?",
+   "La page liste chaque dossier avec tout ce qu'il contient, le plus gros en premier, et les 50 plus gros fichiers sous n'importe quel dossier. Il faut pour cela l'extension Node."
+  ],
+  [
+   "Puis-je télécharger un fichier depuis une URL directement sur le serveur ?",
+   "Oui. Collez un lien https, regardez le nom et la taille, et choisissez le dossier. C'est le nœud qui charge le fichier, pas votre ordinateur. L'hôte doit indiquer la taille du fichier."
+  ],
+  [
+   "Est-ce que je suis averti des erreurs dans le YAML ou le JSON ?",
+   "Oui. JSON, YAML et `.properties` sont vérifiés pendant la saisie et avant l'enregistrement, avec la ligne de l'erreur. Vous pouvez enregistrer quand même."
+  ]
+ ],
+ "limits": [
+  "Les versions ne sont créées que quand un fichier est enregistré par le panel. Les changements par SFTP, par le jeu ou par un plugin ne sont pas vus.",
+  "Chercher dans le texte et calculer la taille des dossiers demandent l'extension Node avec son programme sur la machine.",
+  "Un mot de passe que vous retirez d'un fichier reste dans ses versions précédentes jusqu'à la fin de leur durée ou jusqu'à ce que vous les supprimiez.",
+  "Les mots de passe dans les résultats et les comparaisons sont masqués d'après le nom de leur clé. Un mot de passe dans une phrase ou sous un nom anodin n'est pas reconnu.",
+  "Les fichiers venant d'adresses de réseaux privés sont refusés."
+ ],
+ "features": {
+  "Find things in the file manager": [
+   "Trouver des choses dans le gestionnaire de fichiers",
+   "Le champ au-dessus de la liste parcourt tout ce que contient le dossier, même ce que le panel n'affiche pas. La dernière ligne cherche les mêmes mots dans tous les fichiers."
+  ],
+  "Keep folders and files close": [
+   "Garder dossiers et fichiers sous la main",
+   "Marquez un dossier comme favori. Les derniers fichiers ouverts sont listés à côté des favoris."
+  ],
+  "Look at pictures and packed logs": [
+   "Regarder des images et des journaux compressés",
+   "Voyez une image sans la télécharger. Un journal compressé en `.gz` est décompressé et affiché à partir de la fin."
+  ],
+  "Do more with one file": [
+   "Faire plus avec un fichier",
+   "Le menu d'un fichier reçoit les versions précédentes et la copie du chemin. Un dossier peut y être mis en favori."
+  ],
+  "Start from a template": [
+   "Partir d'un modèle",
+   "Choisissez un modèle, regardez son texte, donnez un nom au fichier. Le propriétaire du panel écrit les modèles."
+  ],
+  "Rename several files at once": [
+   "Renommer plusieurs fichiers à la fois",
+   "Chercher et remplacer, ajouter du texte avant ou après, changer la casse ou ajouter des numéros. Les nouveaux noms sont montrés avant tout changement."
+  ],
+  "Search all files": [
+   "Chercher dans tous les fichiers",
+   "Les noms, le texte ou les deux, dans un dossier ou partout, seulement certains types de fichiers. Les résultats sont groupés par fichier avec les lignes autour ; un clic ouvre le fichier à cette ligne. Chercher dans le texte demande l'extension Node."
+  ],
+  "See mistakes before saving": [
+   "Voir les erreurs avant d'enregistrer",
+   "JSON, YAML et `.properties` sont vérifiés pendant la saisie. Une question est posée avant d'enregistrer un fichier cassé, et vous pouvez l'enregistrer quand même."
+  ],
+  "Get an earlier version back": [
+   "Retrouver une version précédente",
+   "Chaque fichier texte enregistré dans le panel garde celui d'avant. La liste montre les fichiers qui ont des versions."
+  ],
+  "Compare two versions": [
+   "Comparer deux versions",
+   "Choisissez une version et comparez-la ligne par ligne au fichier actuel. Remettez-la ou supprimez-la."
+  ],
+  "Delete the versions": [
+   "Supprimer les versions",
+   "Supprimez toutes les versions précédentes quand elles ne doivent plus être lisibles. Les fichiers eux-mêmes restent."
+  ],
+  "See what takes the space": [
+   "Voir ce qui prend la place",
+   "Chaque dossier avec tout ce qu'il contient, le plus gros en premier, et les plus gros fichiers en dessous. Demande l'extension Node."
+  ],
+  "Fetch a file from an address": [
+   "Récupérer un fichier depuis une adresse",
+   "Collez un lien https et regardez d'abord : nom, taille et hôte. Choisissez ensuite le dossier. Le nœud charge le fichier."
+  ],
+  "Set the limits": [
+   "Fixer les limites",
+   "Le propriétaire du panel fixe les limites et désactive des parties sous Admin, Extensions."
+  ]
+ }
+}

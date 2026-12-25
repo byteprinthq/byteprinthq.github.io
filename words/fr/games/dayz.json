@@ -1,0 +1,28 @@
+{
+ "title": "Serveur DayZ sur Pterodactyl v2 : wipes, joueurs, bans",
+ "description": "Outils pour un serveur DayZ sur Pterodactyl v2 : wiper ou copier le stockage d'une mission avec retour en arrière, exclure et bannir des joueurs par BattlEye.",
+ "line": "Wiper une mission, et agir sur les joueurs par BattlEye",
+ "problem": [
+  "DayZ garde ce qui s'est passé dans le monde dans le dossier `storage_1` de la mission. Le supprimer, c'est un wipe, et on ne revient pas en arrière.",
+  "Saves le met plutôt de côté, à la main ou selon un plan. Players parle à BattlEye."
+ ],
+ "helps": {
+  "saves": "Le stockage de chaque mission : copier, télécharger, envoyer, et wiper avec retour en arrière.",
+  "players": "Qui est en ligne, avec nom, identifiant et ping. Message, exclusion, bannissement temporaire et débannissement, et la liste des bannis."
+ },
+ "qa": [
+  [
+   "Peut-on planifier un wipe ?",
+   "Oui : chaque semaine, toutes les deux semaines ou chaque mois. Un serveur qui ne s'arrête pas à temps n'est jamais forcé."
+  ],
+  [
+   "Est-ce que ça installe des mods du Workshop ?",
+   "Non. Les mods DayZ ne font pas partie de ces extensions."
+  ]
+ ],
+ "limits": [
+  "BattlEye n'est pas chiffré. Gardez le panel et le nœud sur des réseaux de confiance.",
+  "Saves a été testé sur un vrai panel et un vrai nœud, avec des fichiers inventés aux emplacements documentés, pas avec un vrai serveur de ce jeu. Vérifiez votre liste de sauvegardes avant le premier wipe.",
+  "Players a été construit d'après des documentations et testé avec des serveurs simulés de ce jeu, pas avec un vrai. Quand une réponse ne ressemble pas à ce qui est documenté, la page affiche les lignes telles qu'elles sont arrivées."
+ ]
+}

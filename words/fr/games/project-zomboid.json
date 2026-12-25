@@ -1,0 +1,37 @@
+{
+ "title": "Serveur Project Zomboid sur Pterodactyl v2 : mods, sandbox",
+ "description": "Outils pour un serveur Project Zomboid sur Pterodactyl v2 : mods du Workshop dans le bon ordre, règles sandbox en formulaire, joueurs, redémarrage après mise à jour.",
+ "line": "Mods du Workshop bien accordés, règles sandbox en formulaire",
+ "problem": [
+  "Trois lignes des réglages d'un serveur Project Zomboid doivent s'accorder : `WorkshopItems`, `Mods` et `Map`. Un nom oublié, et le mod est téléchargé mais ne fait rien.",
+  "Tools for Project Zomboid accepte des liens du Workshop ou une collection entière, garde les trois lignes accordées et dit en mots simples ce qui ne va pas."
+ ],
+ "helps": {
+  "zomboidtools": "Mods et collections du Workshop, règles sandbox avec explications, joueurs et niveaux d'accès, réinitialisations avec retour en arrière, et redémarrage automatique quand un mod a été mis à jour.",
+  "players": "Qui est en ligne, avec message, exclusion, bannissement, liste blanche et admins, et des notes et un historique pour chaque joueur.",
+  "config": "Le fichier de réglages du serveur (`Zomboid/Server/*.ini`) en formulaire avec des noms clairs."
+ },
+ "qa": [
+  [
+   "Comment ajouter des mods du Workshop à un serveur Project Zomboid sur Pterodactyl ?",
+   "Collez les liens, les numéros ou une collection dans la page des mods. Elle remplit `WorkshopItems`, `Mods` et `Map` ensemble et montre le changement avant de l'écrire."
+  ],
+  [
+   "Pourquoi un mod ne marche-t-il pas alors qu'il a été téléchargé ?",
+   "La page lit ce que le serveur a téléchargé et dit pourquoi : un mod qui n'est pas activé, un mod placé avant un autre dont il a besoin, ou une carte placée trop bas. Un clic corrige l'ordre et les doublons."
+  ],
+  [
+   "Puis-je renouveler le butin sans perdre les constructions ?",
+   "Non. Le jeu n'a pas de moyen fiable de le faire. Réinitialiser les zones explorées retire aussi ce que les joueurs ont construit, et la page le dit."
+  ],
+  [
+   "Le serveur redémarre-t-il quand un mod a été mis à jour ?",
+   "Il le peut, si vous l'activez : avec des avertissements, une fois par mise à jour."
+  ]
+ ],
+ "limits": [
+  "Les noms et les explications des réglages sandbox sont dans la langue où le serveur les a écrits, en général l'anglais.",
+  "Ajouter un joueur envoie le mot de passe sous forme de commande de console, le serveur peut donc l'afficher dans sa console.",
+  "Players a été construit d'après des documentations et testé avec des serveurs simulés de ce jeu, pas avec un vrai. Quand une réponse ne ressemble pas à ce qui est documenté, la page affiche les lignes telles qu'elles sont arrivées."
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "short": "Voir, copier, activer, télécharger, envoyer et wiper les sauvegardes et les mondes de serveurs de jeu, à la main ou selon un plan, avec retour en arrière.",
+ "title": "Gérer les parties et mondes sur Pterodactyl, avec wipes : Saves",
+ "description": "Gestion des sauvegardes de jeu pour Pterodactyl v2 : activer, copier, envoyer, télécharger et wiper les mondes de Valheim, Palworld, Terraria et d'autres jeux.",
+ "line": "Activer, copier, envoyer et wiper les parties des serveurs de jeu",
+ "problem": [
+  "Chaque jeu garde ses sauvegardes dans un autre dossier, sous des noms que personne ne peut deviner. Pour amener votre propre monde sur le serveur, vous l'arrêtez, cherchez le bon endroit, envoyez les fichiers et espérez que rien d'important n'a été écrasé.",
+  "Saves montre chaque sauvegarde sous forme de carte, avec sa taille et celle qui est utilisée. C'est là que vous activez, copiez, renommez, envoyez ou wipez. Rien n'est déplacé sous un serveur en marche : l'extension demande d'abord, puis sauvegarde, arrête, fait le travail et redémarre le serveur."
+ ],
+ "qa": [
+  [
+   "Quels jeux sont pris en charge ?",
+   "Palworld, Valheim, Terraria, tModLoader, 7 Days to Die, Satisfactory, Factorio, Enshrouded, V Rising, Conan Exiles, Don't Starve Together, DayZ, Unturned et Mindustry. Le propriétaire d'un serveur peut décrire un autre jeu."
+  ],
+  [
+   "Comment envoyer mon propre monde ?",
+   "Sous forme de fichier de sauvegarde, de `.zip` ou de `.tar.gz`. Il est vérifié avant d'être décompressé, et rien n'est écrasé. Au départ, une archive peut faire jusqu'à 2048 Mo, et la limite d'envoi du nœud compte aussi."
+  ],
+  [
+   "Puis-je annuler un wipe ?",
+   "Oui. Vous voyez chaque fichier qui sera déplacé avant de cliquer. Les fichiers vont dans une copie de sécurité et reviennent en un clic, pendant 14 jours au départ."
+  ],
+  [
+   "Le serveur peut-il être wipé selon un calendrier ?",
+   "Oui, chaque semaine, toutes les deux semaines ou chaque mois, par exemple le premier jeudi. Le queue worker et le planificateur du panel doivent tourner."
+  ],
+  [
+   "Est-ce que ça marche pour Minecraft, Rust ou ARK ?",
+   "Non. Minecraft reste avec l'extension Worlds. Rust, ARK et Project Zomboid ont leurs propres outils, et la page y renvoie quand ils sont installés."
+  ]
+ ],
+ "limits": [
+  "L'extension n'a pas été testée avec un vrai serveur de jeu, seulement avec un serveur simulé sur un vrai panel et un vrai nœud, avec des fichiers inventés aux emplacements documentés.",
+  "Regardez votre liste de sauvegardes avant le premier wipe. Si la vôtre n'y est pas, ne wipez pas, et décrivez le jeu vous-même.",
+  "Il n'y a pas de wipe pour Unturned, car il n'est pas documenté quels dossiers contiennent la carte.",
+  "Les copies de sécurité sont dans le dossier `.saves` du serveur. Elles prennent sur son espace, et on peut y accéder par SFTP.",
+  "Un wipe planifié que le panel a manqué de plus d'une heure est sauté, pas fait en retard.",
+  "Un dossier de plus de 50 000 entrées n'est pas listé."
+ ],
+ "features": {
+  "Copy, rename, download": [
+   "Copier, renommer, télécharger",
+   "Chaque sauvegarde est une carte avec ses boutons. Une copie reçoit son propre nom et ne remplace jamais une autre sauvegarde. Un long travail montre où il en est. Il peut être annulé tant que rien n'est déplacé ; le serveur redémarre tout seul."
+  ],
+  "Bring a save of your own": [
+   "Amener votre propre sauvegarde",
+   "Envoyez un fichier de sauvegarde, un `.zip` ou un `.tar.gz`. Il est vérifié avant d'être décompressé, et rien n'est écrasé."
+  ],
+  "Wipe, and see before what goes": [
+   "Wiper, et voir avant ce qui part",
+   "Vous voyez chaque fichier qui sera déplacé et ce qui reste. Rien n'est supprimé : tout va dans une copie de sécurité."
+  ],
+  "Delete with a way back": [
+   "Supprimer avec retour en arrière",
+   "Ce qui a été retiré attend sur la page, par nom et par date. Un clic le ramène."
+  ],
+  "Wipe by plan": [
+   "Wiper selon un plan",
+   "Chaque semaine, toutes les deux semaines ou chaque mois, par exemple le premier jeudi à sept heures du soir."
+  ],
+  "Say which game it is": [
+   "Dire de quel jeu il s'agit",
+   "Le jeu est reconnu à la commande de démarrage. Quand il ne l'est pas, choisissez-le, ou décrivez votre propre jeu."
+  ]
+ }
+}

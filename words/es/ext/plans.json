@@ -1,0 +1,81 @@
+{
+ "title": "Permisos de extensiones por egg y juego en Pterodactyl: Plans",
+ "description": "Decide en Pterodactyl v2 qué eggs y servidores reciben cada extensión y cuánto de ella. Un plan para muchas extensiones, excepciones y vuelta atrás.",
+ "line": "Elige qué juegos y servidores reciben cada extensión",
+ "problem": [
+  "Instalas una extensión para Minecraft, y su entrada de menú puede aparecer en servidores para los que nunca fue pensada. Un servidor pequeño puede usarla tanto como uno grande, y tú preferirías dar a cada uno su parte.",
+  "Plans te deja decirlo por extensión: para estos eggs es automática, abierta o cerrada, y reciben esta cantidad. Un plan pequeño puede crear una dirección, uno grande diez. Puedes elegir los eggs una vez para varias extensiones y poner una excepción para un solo servidor."
+ ],
+ "qa": [
+  [
+   "¿Qué pasa con las extensiones si todavía no he hecho un plan?",
+   "Cada extensión está abierta donde encaja con el juego, con sus límites habituales. Una extensión que no dice para qué juegos sirve está abierta en todas partes hasta que la cierres."
+  ],
+  [
+   "¿Qué ve una persona cuando una extensión está cerrada?",
+   "Las extensiones hechas para funcionar con Plans ocultan su entrada de menú. Una extensión de otro creador conserva su entrada, pero al abrirla se rechaza con un 403, también para los administradores."
+  ],
+  [
+   "¿Tengo que hacer un plan a mano para cada juego?",
+   "No. Plans puede sugerir un plan para cada juego que encuentra en tu panel, y ves qué se guardaría antes de que se guarde nada."
+  ],
+  [
+   "¿Por qué un servidor no recibe una extensión?",
+   "Busca el servidor. Para cada extensión la página dice si está abierta y da el motivo con palabras."
+  ],
+  [
+   "¿Puedo pasar mis planes a otro panel?",
+   "Sí. Descarga todo en un archivo y léelo en el otro panel. Los eggs se emparejan por su id o su nombre."
+  ]
+ ],
+ "limits": [
+  "Plans solo quita. Una persona sin permiso para una página no lo recibe porque un plan esté abierto.",
+  "Un egg que nadie conoce queda como «No reconocido». Allí solo están abiertas las extensiones hechas para todos los juegos, hasta que digas qué es.",
+  "Lo que ya existe, como una copia de seguridad o una dirección, se queda cuando se cierra una extensión. Solo se rechaza lo nuevo.",
+  "Las páginas de la cuenta y las tareas programadas las tiene que comprobar cada extensión. Las hechas para Plans lo hacen.",
+  "Solo se puede deshacer el último cambio."
+ ],
+ "short": "Decide para cada extensión qué juegos la reciben y cuánto de ella. Si lo quitas, cada extensión funciona como antes.",
+ "features": {
+  "Make the plans of an extension": [
+   "Haz los planes de una extensión",
+   "Abre una extensión y da a un plan un nombre, sus eggs y cuánto reciben. Cada plan es automático, abierto o cerrado."
+  ],
+  "Choose eggs by search and by game": [
+   "Elige eggs por búsqueda y por juego",
+   "Busca eggs o juegos, y toma todos los eggs de un juego con una marca. Un egg que ya está en otro plan lo dice."
+  ],
+  "Make an exception for one server": [
+   "Haz una excepción para un servidor",
+   "Un servidor nombrado aquí sigue solo lo que pongas para él, no el plan de su egg."
+  ],
+  "Take a change back": [
+   "Deshaz un cambio",
+   "Después de guardar, el último cambio se puede deshacer con un clic."
+  ],
+  "One plan for several extensions": [
+   "Un plan para varias extensiones",
+   "Elige los eggs una vez, marca las extensiones y guarda. Las extensiones que no están hechas para esos juegos lo dicen."
+  ],
+  "Let Plans suggest": [
+   "Deja que Plans sugiera",
+   "Un plan para cada juego que hay en tu panel. Ves qué se guardaría antes de que se guarde nada."
+  ],
+  "See what an egg gets": [
+   "Mira qué recibe un egg",
+   "Cada egg con el juego reconocido, que puedes corregir, y lo que recibe de cada extensión."
+  ],
+  "Look up a server": [
+   "Busca un servidor",
+   "Para un servidor, cada extensión dice si está abierta y por qué, con palabras."
+  ],
+  "Correct the game on the egg itself": [
+   "Corrige el juego en el propio egg",
+   "La página de un egg tiene la misma opción, por si un egg se reconoce mal."
+  ],
+  "Move your plans to another panel": [
+   "Pasa tus planes a otro panel",
+   "Descarga todo en un archivo y léelo en otro panel. Los eggs se emparejan por su id o su nombre."
+  ]
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "title": "Servidor de Palworld en Pterodactyl v2: ajustes y partidas",
+ "description": "Herramientas para un servidor de Palworld en Pterodactyl v2: PalWorldSettings.ini como formulario, cambia y copia partidas, wipes por plan, jugadores, kick y ban.",
+ "line": "PalWorldSettings.ini como formulario, partidas con vuelta atrás",
+ "problem": [
+  "Palworld guarda sus ajustes en una línea larguísima de `PalWorldSettings.ini`. Falta un paréntesis, y el servidor arranca con los valores predeterminados.",
+  "Config muestra esa línea como un formulario con nombres sencillos. Saves se ocupa de los mundos, y Players de la gente."
+ ],
+ "helps": {
+  "config": "`PalWorldSettings.ini` como formulario: grupos, nombres sencillos, el valor habitual, y el archivo como estaba antes de cada guardado.",
+  "saves": "Mira, copia, cambia, descarga y sube partidas. Haz wipe de la partida entera o solo de los jugadores, a mano o por plan.",
+  "players": "Quién está en línea, con nombre e id. Mensaje, expulsar, banear y levantar bans a través de la consola."
+ },
+ "qa": [
+  [
+   "¿Cómo cambio los ajustes de Palworld en Pterodactyl?",
+   "Instala Config y ábrelo en el servidor. Ves cada cambio antes de guardar, y un clic muestra qué haría volver atrás."
+  ],
+  [
+   "¿Puedo llevar mi partida de Palworld al servidor?",
+   "Sí. Saves acepta un `.zip` o `.tar.gz` y lo comprueba antes de descomprimirlo."
+  ]
+ ],
+ "limits": [
+  "Un juego puede leer su archivo de ajustes solo al arrancar, o escribirlo al pararse. La página dice cuándo hace falta un reinicio.",
+  "Dónde guarda Palworld sus partidas se tomó de guías de proveedores de hosting.",
+  "Saves se probó en un panel y un nodo reales con archivos inventados en los sitios documentados, no con un servidor real de este juego. Mira tu lista de partidas antes del primer wipe.",
+  "Players se hizo a partir de documentos y se probó contra servidores simulados de este juego, no contra uno real. Cuando una respuesta no es como está documentada, la página muestra las líneas tal como llegaron."
+ ]
+}

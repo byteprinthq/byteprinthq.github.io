@@ -1,0 +1,39 @@
+{
+ "title": "Save game manager for Pterodactyl: worlds and wipes",
+ "description": "Save manager for Pterodactyl v2: switch, copy, upload, download and wipe worlds of Valheim, Palworld, Terraria and more, by hand or by plan, with a way back.",
+ "line": "Switch, copy, upload and wipe the saves of game servers",
+ "problem": [
+  "Every game keeps its saves in another folder, under names nobody can guess. To bring your own world to the server you stop it, search the right place, upload the files and hope that nothing important was overwritten.",
+  "Saves shows every save as a card, with its size and which one is in use. You switch, copy, rename, upload or wipe there. Nothing is moved under a running server: it asks first, then saves, stops, does the work and starts the server again."
+ ],
+ "qa": [
+  [
+   "Which games are supported?",
+   "Palworld, Valheim, Terraria, tModLoader, 7 Days to Die, Satisfactory, Factorio, Enshrouded, V Rising, Conan Exiles, Don't Starve Together, DayZ, Unturned and Mindustry. The owner of a server can describe another game."
+  ],
+  [
+   "How do I upload my own world?",
+   "As a save file, a `.zip` or a `.tar.gz`. It is checked before it is unpacked, and nothing is overwritten. At first an archive may have up to 2048 MB, and the upload limit of the node counts as well."
+  ],
+  [
+   "Can I undo a wipe?",
+   "Yes. You see each file that will be moved before you press. The files go into a safety copy and come back with one press, at first for 14 days."
+  ],
+  [
+   "Can it wipe the server on a schedule?",
+   "Yes, every week, every two weeks or every month, for example on the first Thursday. The queue worker and the scheduler of the panel have to run."
+  ],
+  [
+   "Does it work for Minecraft, Rust or ARK?",
+   "No. Minecraft stays with the extension Worlds. Rust, ARK and Project Zomboid have their own tools, and the page links to them when they are installed."
+  ]
+ ],
+ "limits": [
+  "It was not tried with a real game server, only with a pretended one on a real panel and node, with made-up files in the documented places.",
+  "Look at your list of saves before the first wipe. If your save is not in it, do not wipe, and describe the game yourself.",
+  "There is no wipe for Unturned, because it is not documented which folders hold the map.",
+  "The safety copies lie in the folder `.saves` of the server. They take its space, and SFTP reaches them.",
+  "A planned wipe that the panel missed by more than an hour is left out, not done late.",
+  "A folder with more than 50,000 entries is not listed."
+ ]
+}

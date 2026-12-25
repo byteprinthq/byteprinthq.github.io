@@ -1,0 +1,70 @@
+{
+ "title": "Detectar malware en servidores de juegos Pterodactyl: Scanner",
+ "description": "Escáner de malware para Pterodactyl v2. Encuentra mineros, web shells y plugins dañinos en servidores de juegos, dice con qué certeza y te deja apartar archivos.",
+ "line": "Encuentra pronto plugins dañinos, mineros y web shells",
+ "problem": [
+  "Un plugin de cualquier sitio de internet puede traer un minero de criptomonedas o un programa que roba inicios de sesión. Muchas veces lo notas solo cuando la máquina va lenta o ya faltan cuentas, y entonces buscas entre miles de archivos.",
+  "Scanner mira unos minutos después de que cambien archivos, por la noche y cuando pulsas el botón. De cada hallazgo dice qué es, si es seguro, probable o solo una pista, y qué hacer. Puedes apartar el archivo y recuperarlo más tarde."
+ ],
+ "qa": [
+  [
+   "¿Qué busca?",
+   "Archivos que están en listas de archivos dañinos comprobados, marcas de familias conocidas, mineros, programas que roban inicios de sesión, web shells, plugins que esconden una dirección o un comando, y comandos de inicio sospechosos."
+  ],
+  [
+   "¿Borra archivos por su cuenta?",
+   "No. Nunca se borra ni se mueve nada solo. Si quieres, un hallazgo seguro puede parar el servidor, y eso está apagado al principio."
+  ],
+  [
+   "¿Se envían mis archivos a algún sitio?",
+   "No, nunca. Si activas la consulta a Modrinth, tu panel envía solo la suma de verificación de los plugins y mods con un hallazgo."
+  ],
+  [
+   "¿Y si señala un archivo inofensivo?",
+   "Márcalo como inofensivo, y no se vuelve a señalar mientras el archivo siga igual. Un hallazgo seguro solo lo puede marcar un administrador."
+  ],
+  [
+   "¿Qué necesito para usarlo?",
+   "Pterodactyl v2, byp y la extensión Node con su programa en cada nodo. El proceso de colas (queue worker) y el programador de tareas (cron) del panel tienen que estar funcionando. Si ClamAV está instalado en un nodo, también se muestran sus hallazgos."
+  ]
+ ],
+ "limits": [
+  "No encontrar nada no demuestra que un servidor esté limpio. A quien escribe algo nuevo y lo esconde bien no se le encuentra.",
+  "Se probó con el texto de prueba EICAR, señales inventadas y archivos de mentira, no con archivos dañinos reales.",
+  "No sabe qué versiones de plugins tienen fallos de seguridad conocidos.",
+  "Los mundos, las imágenes, los sonidos y los logs no se leen a fondo, y los archivos comprimidos se abren hasta dos niveles.",
+  "Las dos listas de sumas de verificación que trae son pequeñas. Para más, añade una lista tuya.",
+  "La pista de mucho trabajo sin jugadores necesita un servidor de Minecraft que responda a la lista de servidores."
+ ],
+ "short": "Encuentra pronto archivos dañinos en servidores de juegos, dice con qué certeza y qué hacer.",
+ "features": {
+  "Check now": [
+   "Comprueba ahora",
+   "Una comprobación lee lo nuevo y muestra por dónde va. Debajo hay consejos sencillos para servidores de Minecraft."
+  ],
+  "See why": [
+   "Mira por qué",
+   "Los detalles muestran en qué archivo de dentro está el hallazgo y qué se vio exactamente."
+  ],
+  "Put a file aside": [
+   "Aparta un archivo",
+   "El archivo sale del servidor y espera en una carpeta cerrada del nodo."
+  ],
+  "Bring it back or delete it": [
+   "Recupéralo o bórralo",
+   "Los archivos apartados están en su propia lista."
+  ],
+  "Say that it is harmless": [
+   "Di que es inofensivo",
+   "El hallazgo no se vuelve a señalar mientras el archivo siga igual."
+  ],
+  "Watch over all servers": [
+   "Vigila todos los servidores",
+   "Todos los servidores con los hallazgos más graves primero, y un botón para comprobarlos todos."
+  ],
+  "Choose the rules": [
+   "Elige las reglas",
+   "Cada regla, encendida o apagada."
+  ]
+ }
+}

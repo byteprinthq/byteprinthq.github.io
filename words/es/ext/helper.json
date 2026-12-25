@@ -1,0 +1,58 @@
+{
+ "title": "IA para Pterodactyl: ¿por qué no arranca mi servidor?",
+ "description": "Ayudante con IA para Pterodactyl v2: pregunta por qué no arranca tu servidor. Lee la consola y los archivos que permites, y repara solo cuando pulsas el botón.",
+ "line": "Pregunta por qué no arranca tu servidor y repáralo con un clic",
+ "problem": [
+  "Un servidor no arranca y la consola está llena de líneas rojas. Quien lo alquila no sabe qué línea importa, así que copia trozos en un buscador o escribe al dueño del panel y espera.",
+  "Helper es una página en el servidor donde esa persona pregunta con sus propias palabras. Mira la consola, los ajustes de arranque y los archivos de texto, hasta donde esa persona puede verlos, y dice qué ha leído. Si algo se puede reparar, enseña qué cambiaría. No pasa nada hasta que ella pulsa."
+ ],
+ "qa": [
+  [
+   "¿Qué servicios de IA puedo usar?",
+   "Anthropic con tu propia clave, cualquier servicio o programa que hable el formato de chat de OpenAI, u Ollama en una máquina tuya. Al principio no hay ningún servicio puesto, y no hay ninguna clave nuestra."
+  ],
+  [
+   "¿Puede cambiar mi servidor por su cuenta?",
+   "No. Puede proponer líneas cambiadas en un archivo, un comando, un arranque o un reinicio. Tiene que pulsar una persona, con sus propios permisos, y un cambio en un archivo se puede deshacer."
+  ],
+  [
+   "¿Qué se envía al servicio de IA?",
+   "La pregunta y la conversación, el estado del servidor y lo que el ayudante miró. Antes se tapan contraseñas, tokens, claves, direcciones IP y direcciones de correo, pero un secreto con una forma que nadie conoce sí se envía. Mientras el ayudante está apagado, no se envía nada."
+  ],
+  [
+   "¿Puedo limitar cuánto pregunta la gente?",
+   "Sí. De entrada son 30 preguntas al día por persona, 60 por servidor y 300 para el panel, y 3000 al mes. Lo que cuesta una pregunta aparece en la cuenta de tu servicio, así que pon un límite allí también."
+  ],
+  [
+   "¿Puede engañarlo un texto en un log?",
+   "Ningún modelo está a salvo de que lo convenzan de algo. Por eso solo puede rellenar una propuesta, y los permisos se comprueban otra vez cuando alguien pulsa. Lee una propuesta antes de pulsar."
+  ]
+ ],
+ "limits": [
+  "Solo se probó contra un servicio simulado. No se usó ninguna clave real, y todavía no le han respondido ni Anthropic, ni un servicio de OpenAI, ni Ollama.",
+  "Se probó con un servidor de juego simulado, no con un servidor de Minecraft real.",
+  "Puede dar una respuesta equivocada que parezca correcta. Un modelo pequeño en tu propia máquina se equivoca más a menudo.",
+  "Los nombres de los jugadores se envían al servicio.",
+  "No puede borrar archivos, crear otros, reinstalar ni tocar bases de datos o copias de seguridad.",
+  "Solo se pueden cambiar archivos de texto de hasta 512 KB. De los logs más grandes lee el final."
+ ],
+ "short": "Pregunta por qué no arranca tu servidor y recibe una respuesta que encaja con él. Los arreglos se muestran antes y solo se hacen cuando pulsas.",
+ "features": {
+  "Ask what is wrong": [
+   "Pregunta qué falla",
+   "Pregunta con tus palabras o pulsa una pregunta preparada. Eliges qué puede mirar, y la página dice adónde va tu pregunta."
+  ],
+  "Read what it found": [
+   "Lee lo que encontró",
+   "Dice qué miró, qué está mal y qué hacer. La imagen de arriba muestra una respuesta así."
+  ],
+  "Press, or undo": [
+   "Pulsa, o deshaz",
+   "Un cambio muestra la línea antes y después. Solo se hace cuando pulsas, y un cambio en un archivo se puede deshacer."
+  ],
+  "Connect a service, as the owner of the panel": [
+   "Conecta un servicio, como dueño del panel",
+   "Anthropic, un servicio con el formato de OpenAI, u Ollama en una máquina tuya. Decide qué puede ver y hacer."
+  ]
+ }
+}

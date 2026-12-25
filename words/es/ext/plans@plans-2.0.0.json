@@ -1,0 +1,74 @@
+{
+ "title": "Permisos y menú de extensiones de Pterodactyl por egg: Plans",
+ "description": "Decide en una tabla qué eggs de Pterodactyl v2 reciben qué extensión, cómo aparece en el menú, quién la ve y cuánto puede usar un servidor.",
+ "line": "Qué extensiones recibe cada juego y cómo se ve el menú",
+ "problem": [
+  "Instalas una extensión para Minecraft, y su entrada puede aparecer en servidores para los que nunca se pensó. El menú se alarga, y un servidor pequeño puede usar tanto de todo como uno grande.",
+  "Plans muestra una tabla: tus juegos y eggs en filas, las extensiones en columnas. Un clic deja una casilla en automático, abierta o cerrada. También eliges nombre, icono, orden y lugar en el menú, y quién ve una entrada, con el menú al lado mientras trabajas. Los límites y los servidores sueltos pueden tener sus propias reglas."
+ ],
+ "qa": [
+  [
+   "¿Qué pasa antes de que elija algo?",
+   "Cada extensión está abierta donde encaja con el juego, con sus límites habituales. Una extensión que no dice para qué juegos es está abierta en todas partes hasta que la cierras."
+  ],
+  [
+   "¿Una extensión oculta está cerrada?",
+   "No. Ocultar solo la quita del menú y de la búsqueda, y quien tenga la dirección sigue entrando. Para rechazar, elige cerrada: entonces sus páginas responden con un 403, también a los administradores."
+  ],
+  [
+   "¿Puedo renombrar u ordenar las entradas del menú?",
+   "Sí, para todos los servidores, un juego, un egg o un solo servidor. Tu tema tiene que admitirlo, y la página te avisa cuando no lo hace."
+  ],
+  [
+   "¿Se conservan mis planes de la versión 1?",
+   "Sí. Los planes, límites y excepciones de la 1.0.0 siguen como estaban, y los archivos exportados se pueden leer todavía."
+  ],
+  [
+   "¿Puedo llevarlo todo a otro panel?",
+   "Sí. Descárgalo en un archivo y léelo en el otro panel. Los eggs se emparejan por su id o su nombre."
+  ]
+ ],
+ "limits": [
+  "Plans solo quita. Una persona sin permiso para una página no lo recibe porque una extensión esté abierta.",
+  "Nombre, icono, orden, lugar y ocultar necesitan un tema que los lea. Abierto y cerrado valen siempre.",
+  "Un egg que nadie conoce queda como «No reconocido». Allí solo están abiertas las extensiones hechas para todos los juegos, hasta que digas qué es.",
+  "Lo que ya existe, como una copia de seguridad o una dirección, se queda cuando se cierra una extensión. Solo se rechaza lo nuevo.",
+  "Las páginas de la cuenta y las tareas programadas las tiene que comprobar cada extensión. Las hechas para Plans lo hacen.",
+  "Los iconos son los que tiene el panel. No puedes añadir imágenes propias."
+ ],
+ "short": "Decide para cada extensión qué juegos la reciben y cuánto de ella. Si lo quitas, cada extensión funciona como antes.",
+ "features": {
+  "Choose in the table": [
+   "Elige en la tabla",
+   "Un clic cambia una casilla, y un borde de color marca lo que elegiste. Nada cuenta antes de guardar."
+  ],
+  "Say how each appears": [
+   "Di cómo aparece cada una",
+   "Arrastra las líneas o muévelas con las flechas del teclado. Al lado está el menú tal como lo verá la gente."
+  ],
+  "Name, icon, place, and who sees it": [
+   "Nombre, icono, lugar y quién la ve",
+   "Todos los del servidor, el propietario y los administradores, o solo los administradores. La página dice de dónde viene cada valor."
+  ],
+  "Suggest for all eggs": [
+   "Sugerencias para todos los eggs",
+   "Un egg nuevo recibe por sí solo lo que está hecho para su juego. Plans reconoce el juego, y puedes corregirlo en el lugar del egg o en su propia página. Las sugerencias son sobre el resto: lo que está abierto donde no tiene sentido y lo que casi nunca hace falta. Tomas lo que te guste."
+  ],
+  "Look up a server, and give it something of its own": [
+   "Busca un servidor y dale algo propio",
+   "Qué recibe el servidor y por qué, con palabras. Lo que pongas aquí vale solo para este servidor."
+  ],
+  "Set how much an egg gets": [
+   "Fija cuánto recibe un egg",
+   "En «Planes y límites»: un plan tiene un nombre, sus eggs y sus límites."
+  ],
+  "Two administrators at once": [
+   "Dos administradores a la vez",
+   "Los cambios en cosas distintas se juntan. Si los dos cambiaron lo mismo, se te pregunta."
+  ],
+  "Move everything to another panel": [
+   "Lleva todo a otro panel",
+   "Todo en un archivo. Los eggs se emparejan por su id o su nombre."
+  ]
+ }
+}

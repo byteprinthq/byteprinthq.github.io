@@ -14,13 +14,14 @@ def check(lang):
     bad = []; titles = {}
     for kind in ('ui.json', 'pages.json', 'ext', 'games', 'guides'):
         for name in ([kind] if kind.endswith('.json') else [f'{kind}/{f}' for f in sorted(os.listdir(os.path.join(W, 'en', kind)))]):
-            if name.startswith('ext/') and name[4:-5] not in build.EXT: continue
+            base = re.sub(r'(@.*)?\.json$', '', name.split('/')[-1]); live = '/' not in name or build.chosen(os.path.join(W, lang, kind), base) == name.split('/')[-1] and (kind != 'ext' or base in build.EXT)  # else it waits for a release
             en = json.load(open(os.path.join(W, 'en', name), encoding='utf8')); p = os.path.join(W, lang, name)
             if not os.path.exists(p): bad.append(f'{name}: missing'); continue
             try: tr = json.load(open(p, encoding='utf8'))
             except ValueError as e: bad.append(f'{name}: not JSON, {e}'); continue
-            if name.startswith('ext/') and lang != 'en':
-                e = build.EXT[name[4:-5]]; en = {**en, 'short': e['short'], 'features': {f['head']: [f['head'], f['text']] for f in e['features']}}
+            if kind == 'ext' and lang != 'en' and not live: en.pop('features', None); tr = {k: v for k, v in tr.items() if k not in ('short', 'features')}
+            elif kind == 'ext' and lang != 'en':
+                e = build.EXT[base]; en = {**en, 'short': e['short'], 'features': {f['head']: [f['head'], f['text']] for f in e['features']}}
             a, b = dict(flat(en)), dict(flat(tr))
             for k in a.keys() - b.keys(): bad.append(f'{name}: missing {k}')
             for k in b.keys() - a.keys(): bad.append(f'{name}: not in English {k}')
@@ -36,7 +37,7 @@ def check(lang):
             for k, most in (('title', SHORT.get(lang, (68, 0))[0]), ('description', SHORT.get(lang, (0, 172))[1])):
                 for s, t in b.items():
                     if s.endswith('/' + k) and len(t) > most: bad.append(f'{name}: {k} has {len(t)} characters, at most {most}')
-                    if s.endswith('/' + k) and name != 'ui.json':
+                    if s.endswith('/' + k) and name != 'ui.json' and live:
                         if t in titles: bad.append(f'{name}: same {k} as {titles[t]}')
                         titles[t] = name
     return bad

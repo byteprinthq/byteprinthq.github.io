@@ -24,6 +24,15 @@ The same keys and the same number of entries, and two more:
 
 Between backticks stands code: never translated, never changed. Names stay: Byteprint, Roost, Zrzur, Pterodactyl, byp, the names of extensions (Market, Tools for Rust), of games and programs.
 
+## Words that wait for a release
+
+Words may be written before their extension or its new version is public. Nothing of them shows until then, and the nightly build changes over by itself:
+
+- `ext/<id>.json` of an extension that is not on the public list is not used.
+- `ext/plans@plans-2.0.0.json` takes the place of `ext/plans.json` as soon as Plans 2.0.0 or newer is on the list. The same works for a page of a game:
+  `games/terraria@terraria-1.0.0.json`. Afterwards the old file can be deleted and the new one renamed.
+- `python tools/preview.py <id>=<folder of the extension>` builds the site as it will be then, into `.preview/out/`.
+
 ## How we write
 
 Plain, short sentences, as one says it to a friend who runs a server. Say what happens, not how great it is. No "powerful, seamless, effortless, ultimate, unlock, boost, robust, simply".

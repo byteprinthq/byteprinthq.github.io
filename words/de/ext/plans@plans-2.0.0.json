@@ -1,0 +1,74 @@
+{
+ "title": "Pterodactyl-Erweiterungen und Menü je Egg regeln: Plans",
+ "description": "Lege in einer Tabelle fest, welche Eggs in Pterodactyl v2 welche Erweiterung bekommen, wie sie im Menü steht, wer sie sieht und wie viel ein Server nutzt.",
+ "line": "Welche Erweiterungen jedes Spiel hat und wie das Menü aussieht",
+ "problem": [
+  "Du installierst eine Erweiterung für Minecraft, und ihr Menüeintrag kann auf Servern auftauchen, für die sie nie gedacht war. Das Menü wird lang, und ein kleiner Server darf von allem so viel benutzen wie ein großer.",
+  "Plans zeigt eine Tabelle: Spiele und Eggs untereinander, die Erweiterungen nebeneinander. Ein Klick macht ein Feld automatisch, offen oder geschlossen. Du bestimmst auch Name, Symbol, Reihenfolge und Platz im Menü und wer einen Eintrag sieht. Das Menü steht dabei neben deiner Arbeit. Limits und einzelne Server können eigene Regeln haben."
+ ],
+ "qa": [
+  [
+   "Was gilt, bevor ich etwas ausgewählt habe?",
+   "Jede Erweiterung ist dort offen, wo sie zum Spiel passt, mit ihren üblichen Limits. Eine Erweiterung, die nicht sagt, zu welchen Spielen sie passt, ist überall offen, bis du sie schließt."
+  ],
+  [
+   "Ist eine versteckte Erweiterung geschlossen?",
+   "Nein. Verstecken nimmt sie nur aus Menü und Suche, und wer die Adresse hat, kommt weiter hinein. Zum Ablehnen wählst du geschlossen: Dann antworten ihre Seiten mit 403, auch für Administratoren."
+  ],
+  [
+   "Kann ich Menüeinträge umbenennen oder umsortieren?",
+   "Ja, für alle Server, ein Spiel, ein Egg oder einen einzelnen Server. Dein Theme muss das unterstützen, und die Seite sagt dir, wenn es das nicht tut."
+  ],
+  [
+   "Bleiben meine Pläne aus Version 1?",
+   "Ja. Pläne, Limits und Ausnahmen aus 1.0.0 bleiben, wie sie waren, und exportierte Dateien lassen sich weiter einlesen."
+  ],
+  [
+   "Kann ich alles auf ein anderes Panel mitnehmen?",
+   "Ja. Lade es als eine Datei herunter und lies sie auf dem anderen Panel ein. Eggs werden über ID oder Namen zugeordnet."
+  ]
+ ],
+ "limits": [
+  "Plans nimmt nur weg. Wer kein Recht für eine Seite hat, bekommt es nicht, weil eine Erweiterung offen ist.",
+  "Name, Symbol, Reihenfolge, Platz und Verstecken brauchen ein Theme, das sie liest. Offen und geschlossen gelten immer.",
+  "Ein Egg, das niemand kennt, ist „Nicht erkannt“. Dort sind nur Erweiterungen für alle Spiele offen, bis du sagst, was es ist.",
+  "Was es schon gibt, etwa ein Backup oder eine Adresse, bleibt, wenn eine Erweiterung geschlossen wird. Nur Neues wird abgelehnt.",
+  "Kontoseiten und geplante Aufgaben muss jede Erweiterung selbst prüfen. Die für Plans gemachten tun das.",
+  "Symbole sind die, die das Panel hat. Eigene Bilder gehen nicht."
+ ],
+ "short": "Entscheide für jede Erweiterung, welche Spiele sie bekommen und wie viel davon. Entfernst du es, funktioniert jede Erweiterung wieder wie vorher.",
+ "features": {
+  "Choose in the table": [
+   "In der Tabelle auswählen",
+   "Ein Klick ändert ein Feld, ein farbiger Rand markiert deine Wahl. Vor dem Speichern gilt nichts."
+  ],
+  "Say how each appears": [
+   "Festlegen, wie jede erscheint",
+   "Zieh die Zeilen oder bewege sie mit den Pfeiltasten. Daneben steht das Menü, wie es die Leute sehen werden."
+  ],
+  "Name, icon, place, and who sees it": [
+   "Name, Symbol, Platz und wer sie sieht",
+   "Alle auf dem Server, der Besitzer und Administratoren oder nur Administratoren. Die Seite sagt, woher jeder Wert kommt."
+  ],
+  "Suggest for all eggs": [
+   "Vorschläge für alle Eggs",
+   "Ein neues Egg bekommt von selbst, was für sein Spiel gemacht ist. Plans erkennt das Spiel, und du kannst es beim Egg oder auf dessen eigener Seite korrigieren. Die Vorschläge betreffen den Rest: was offen ist, wo es keinen Sinn hat, und was selten gebraucht wird. Du nimmst, was dir gefällt."
+  ],
+  "Look up a server, and give it something of its own": [
+   "Einen Server nachschlagen und ihm etwas Eigenes geben",
+   "Was der Server bekommt und warum, in Worten. Was du hier einstellst, gilt nur für diesen Server."
+  ],
+  "Set how much an egg gets": [
+   "Festlegen, wie viel ein Egg bekommt",
+   "Unter „Pläne und Grenzen“: Ein Plan hat einen Namen, seine Eggs und seine Limits."
+  ],
+  "Two administrators at once": [
+   "Zwei Administratoren gleichzeitig",
+   "Änderungen an verschiedenen Dingen werden zusammengeführt. Haben beide dasselbe geändert, wirst du gefragt."
+  ],
+  "Move everything to another panel": [
+   "Alles auf ein anderes Panel mitnehmen",
+   "Alles in einer Datei. Eggs werden über ID oder Namen zugeordnet."
+  ]
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "title": "Serveur Terraria sur Pterodactyl v2 : mondes, réglages, TShock",
+ "description": "Outils pour Terraria sur Pterodactyl v2 : mondes avec copies de sécurité, réglages en formulaires, exclusions, mods et versions. Avec TShock et tModLoader.",
+ "line": "Mondes, réglages, joueurs et mods dans le panel",
+ "problem": [
+  "Changer le monde d'un serveur Terraria, c'est modifier `serverconfig.txt` en espérant que le chemin est bon.",
+  "Terraria réunit les joueurs, les mondes, les réglages, les mods et les versions du serveur sur une page, pour le serveur de base, TShock et tModLoader. Saves, Config et Players en font une partie pour de nombreux jeux."
+ ],
+ "helps": {
+  "terraria": "Tout le serveur sur une page : réglages en formulaires, exclusions et bannissements, mondes avec copies de sécurité, mods et plugins, versions, événements et redémarrages prévus.",
+  "saves": "Les mondes de Terraria et de tModLoader : activer, copier, renommer, télécharger, envoyer, wiper, avec retour en arrière.",
+  "config": "`serverconfig.txt` en formulaire avec des noms clairs.",
+  "players": "Avec TShock : joueurs en ligne, message et exclusion. Bannissement et débannissement quand son API REST est activée."
+ },
+ "qa": [
+  [
+   "Est-ce que ça marche sans TShock ?",
+   "Oui. Avec Terraria, le serveur de base et tModLoader ont les réglages, les mondes, les versions, l'exclusion et le bannissement. Les comptes, les groupes et les événements demandent TShock."
+  ],
+  [
+   "Puis-je envoyer mon propre monde ?",
+   "Oui, sous forme de fichier de monde, de `.zip` ou de `.tar.gz`."
+  ]
+ ],
+ "limits": [
+  "Les boss ne peuvent pas être appelés depuis la console, et le serveur doit parler anglais.",
+  "Les mods tModLoader s'envoient en fichiers `.tmod`, car le serveur n'a pas de programme Steam.",
+  "Saves a été testé sur un vrai panel et un vrai nœud, avec des fichiers inventés aux emplacements documentés, pas avec un vrai serveur de ce jeu. Vérifiez votre liste de sauvegardes avant le premier wipe.",
+  "Players a été construit d'après des documentations et testé avec des serveurs simulés de ce jeu, pas avec un vrai. Quand une réponse ne ressemble pas à ce qui est documenté, la page affiche les lignes telles qu'elles sont arrivées."
+ ]
+}

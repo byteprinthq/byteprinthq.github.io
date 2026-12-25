@@ -1,0 +1,31 @@
+{
+ "title": "Terraria-Server mit Pterodactyl v2: Welten, TShock",
+ "description": "Werkzeuge für Terraria auf Pterodactyl v2: Welten mit Sicherheitskopien, Einstellungen als Formular, Kick und Ban, Mods, Versionen, TShock und tModLoader.",
+ "line": "Welten, Einstellungen, Spieler und Mods im Panel",
+ "problem": [
+  "Die Welt eines Terraria-Servers wechseln heißt: `serverconfig.txt` bearbeiten und hoffen, dass der Pfad stimmt.",
+  "Terraria bringt Spieler, Welten, Einstellungen, Mods und Versionen des Servers auf eine Seite, für den einfachen Server, TShock und tModLoader. Saves, Config und Players können einen Teil davon für viele Spiele."
+ ],
+ "helps": {
+  "terraria": "Der ganze Server auf einer Seite: Einstellungen als Formular, Kick und Ban, Welten mit Sicherheitskopien, Mods und Plugins, Versionen, Events und geplante Neustarts.",
+  "saves": "Die Welten von Terraria und tModLoader: wechseln, kopieren, umbenennen, herunterladen, hochladen, wipen, mit einem Weg zurück.",
+  "config": "`serverconfig.txt` als Formular mit verständlichen Namen.",
+  "players": "Mit TShock: wer online ist, Nachricht und Kick. Bannen und Entbannen, wenn dessen REST-Schnittstelle eingeschaltet ist."
+ },
+ "qa": [
+  [
+   "Funktioniert es ohne TShock?",
+   "Ja. Mit Terraria haben auch der einfache Server und tModLoader Einstellungen, Welten, Versionen, Kick und Ban. Konten, Gruppen und Events brauchen TShock."
+  ],
+  [
+   "Kann ich meine eigene Welt hochladen?",
+   "Ja, als Weltdatei, `.zip` oder `.tar.gz`."
+  ]
+ ],
+ "limits": [
+  "Bosse lassen sich nicht aus der Konsole rufen, und der Server muss Englisch sprechen.",
+  "Mods für tModLoader werden als `.tmod`-Dateien hochgeladen, weil der Server kein Steam-Programm hat.",
+  "Saves wurde auf einem echten Panel und einer echten Node mit erfundenen Dateien an den dokumentierten Stellen ausprobiert, nicht mit einem echten Server dieses Spiels. Sieh dir vor dem ersten Wipe die Liste deiner Spielstände an.",
+  "Players ist nach Dokumenten gebaut und mit nachgestellten Servern dieses Spiels ausprobiert, nicht mit einem echten. Sieht eine Antwort anders aus als dokumentiert, zeigt die Seite die Zeilen so, wie sie kamen."
+ ]
+}

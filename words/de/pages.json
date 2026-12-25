@@ -1,7 +1,7 @@
 {
  "start": {
   "title": "Byteprint: Erweiterungen und ein Theme für Pterodactyl v2",
-  "description": "{count} kostenlose Erweiterungen und ein Theme für das Game-Panel Pterodactyl v2: Minecraft-Plugins, Rust-Wipes, Backups, Meldungen. Mit einer Zeile installiert.",
+  "description": "{others} kostenlose Erweiterungen und ein Theme für das Game-Panel Pterodactyl v2: Minecraft-Plugins, Rust-Wipes, Backups, Meldungen. Mit einer Zeile installiert.",
   "h1": "Erweiterungen für das Game-Panel Pterodactyl v2",
   "lead": "{count} Erweiterungen, die dir Arbeit abnehmen: Plugins und Mods, Wipes, Spielstände, Spieler, Backups, Meldungen. Jede installierst du mit einer Zeile, und eine Zeile nimmt sie wieder zurück.",
   "windows_h": "Welches Spiel läuft bei dir?", "windows_all": "Alle Spiele",

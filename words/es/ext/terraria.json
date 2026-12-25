@@ -1,0 +1,78 @@
+{
+ "title": "Herramientas de Terraria para Pterodactyl: TShock y tModLoader",
+ "description": "Lleva un servidor de Terraria en Pterodactyl v2: ajustes como formulario, kick y ban, mundos con copias, mods y versiones. También con TShock y tModLoader.",
+ "line": "Mundos, jugadores, mods y ajustes de Terraria en una página",
+ "problem": [
+  "Un servidor de Terraria se lleva con un archivo de ajustes, una consola y una carpeta de mundos. Una ruta equivocada o un mundo cargado en una versión más antigua, y te enteras cuando ya nadie puede entrar.",
+  "Terraria lo pone en una página: quién está, qué mundo corre, qué va mal. Los ajustes son formularios, un clic basta para expulsar o banear, y antes de reemplazar o reparar un mundo se guarda una copia. Conoce el servidor normal, TShock y tModLoader, y en cada uno muestra solo lo que puede hacer."
+ ],
+ "qa": [
+  [
+   "¿Funciona sin TShock?",
+   "Sí. En el servidor normal y en tModLoader tienes ajustes, mundos, versiones, kick y ban. Las cuentas, los grupos, los eventos y la lista de quién puede entrar necesitan TShock."
+  ],
+  [
+   "¿Puedo subir mi propio mundo?",
+   "Sí. Un mundo se revisa antes de aceptarlo. Si lo guardó un Terraria más nuevo que el del servidor, se rechaza."
+  ],
+  [
+   "¿Cómo añado mods de tModLoader?",
+   "Súbelos como archivos `.tmod`. El servidor no tiene un programa de Steam, así que los mods del Workshop no se pueden traer solos. La página dice dónde encontrar los archivos."
+  ],
+  [
+   "¿Puedo cambiar la versión de Terraria?",
+   "Sí. Primero se copia el mundo, y la versión anterior se puede recuperar. Una versión más antigua puede no cargar un mundo guardado por una más nueva."
+  ],
+  [
+   "¿Puede el servidor reiniciarse solo cada día?",
+   "Sí, de forma programada, con avisos en el juego 30, 15, 10, 5 y 1 minutos antes."
+  ]
+ ],
+ "limits": [
+  "Los jefes no se pueden invocar desde la consola. Con TShock tiene que hacerlo alguien dentro del juego.",
+  "El servidor tiene que hablar inglés. En otro idioma el panel se queda en «Starting» y la página no puede leer el juego.",
+  "Para cuentas y contraseñas nuevas, y para quitar, reparar o recuperar un mundo, el servidor tiene que estar parado.",
+  "En el servidor normal y en tModLoader un ban incluye siempre la dirección del jugador.",
+  "La hora, la dificultad y los jefes vencidos son los del último guardado.",
+  "Las copias en `.terraria` cuentan en el espacio en disco del servidor, y no hay imagen del mapa."
+ ],
+ "short": "Todo lo que necesita un servidor de Terraria en un solo lugar: ajustes como formularios, jugadores y bans, mundos con vuelta atrás, mods y plugins, versiones y eventos. Para el servidor normal, TShock y tModLoader.",
+ "features": {
+  "See how things stand": [
+   "Mira cómo está todo",
+   "Si está en marcha, quién está, qué mundo, y con palabras sencillas qué necesita atención."
+  ],
+  "Change settings without opening a file": [
+   "Cambia ajustes sin abrir un archivo",
+   "Cada valor tiene una explicación. Solo se reescribe lo que cambias, y el último cambio se puede deshacer."
+  ],
+  "Look after players": [
+   "Cuida de los jugadores",
+   "Quién está, bans, cuentas y grupos, y un mensaje para todos."
+  ],
+  "Ban for a time, with a reason": [
+   "Banea por un tiempo, con motivo",
+   "La ventana dice qué se banea. Con TShock eliges cuánto tiempo y si también se banea la dirección."
+  ],
+  "Keep worlds safe": [
+   "Guarda bien los mundos",
+   "Elige, copia, descarga y sube mundos. Lo que se quitó o reemplazó se puede recuperar."
+  ],
+  "Make a new world": [
+   "Crea un mundo nuevo",
+   "Tamaño, dificultad, tipo de mal y semilla. El juego lo crea en el próximo arranque."
+  ],
+  "See mods and plugins": [
+   "Mira mods y plugins",
+   "Actívalos, desactívalos, súbelos y quítalos."
+  ],
+  "Change the version, with a way back": [
+   "Cambia la versión, con vuelta atrás",
+   "Primero se copia el mundo, y la versión anterior se puede recuperar."
+  ],
+  "Events and planned restarts": [
+   "Eventos y reinicios programados",
+   "Hora, clima, ejércitos y limpieza con un clic, y un reinicio con avisos en el juego."
+  ]
+ }
+}

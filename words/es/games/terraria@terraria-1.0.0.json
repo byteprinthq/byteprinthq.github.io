@@ -1,0 +1,31 @@
+{
+ "title": "Servidor de Terraria en Pterodactyl v2: mundos, ajustes, TShock",
+ "description": "Herramientas para Terraria en Pterodactyl v2: mundos con copias, ajustes como formularios, kick y ban, mods y versiones. Con TShock y tModLoader.",
+ "line": "Mundos, ajustes, jugadores y mods en el panel",
+ "problem": [
+  "Cambiar el mundo de un servidor de Terraria significa editar `serverconfig.txt` y esperar que la ruta sea correcta.",
+  "Terraria reúne jugadores, mundos, ajustes, mods y versiones del servidor en una página, para el servidor normal, TShock y tModLoader. Saves, Config y Players hacen una parte para muchos juegos."
+ ],
+ "helps": {
+  "terraria": "Todo el servidor en una página: ajustes como formularios, kick y ban, mundos con copias, mods y plugins, versiones, eventos y reinicios programados.",
+  "saves": "Los mundos de Terraria y tModLoader: cambiar, copiar, renombrar, descargar, subir y hacer wipe, con vuelta atrás.",
+  "config": "`serverconfig.txt` como formulario con nombres sencillos.",
+  "players": "Con TShock: quién está, mensaje y expulsar. Banear y levantar bans cuando su REST está activado."
+ },
+ "qa": [
+  [
+   "¿Funciona sin TShock?",
+   "Sí. Con Terraria, el servidor normal y tModLoader tienen ajustes, mundos, versiones, kick y ban. Las cuentas, los grupos y los eventos necesitan TShock."
+  ],
+  [
+   "¿Puedo subir mi propio mundo?",
+   "Sí, como archivo de mundo, `.zip` o `.tar.gz`."
+  ]
+ ],
+ "limits": [
+  "Los jefes no se pueden invocar desde la consola, y el servidor tiene que hablar inglés.",
+  "Los mods de tModLoader se suben como archivos `.tmod`, porque el servidor no tiene un programa de Steam.",
+  "Saves se probó en un panel y un nodo reales con archivos inventados en los sitios documentados, no con un servidor real de este juego. Mira tu lista de partidas antes del primer wipe.",
+  "Players se hizo a partir de documentos y se probó contra servidores simulados de este juego, no contra uno real. Cuando una respuesta no es como está documentada, la página muestra las líneas tal como llegaron."
+ ]
+}

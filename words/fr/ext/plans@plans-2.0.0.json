@@ -1,0 +1,74 @@
+{
+ "title": "Droits et menu des extensions Pterodactyl par egg : Plans",
+ "description": "Décidez dans un tableau quels eggs de Pterodactyl v2 ont quelle extension, sa place dans le menu, qui la voit et combien un serveur peut en utiliser.",
+ "line": "Quelles extensions pour chaque jeu, et à quoi ressemble le menu",
+ "problem": [
+  "Vous installez une extension pour Minecraft, et son entrée de menu peut apparaître sur des serveurs pour lesquels elle n'est pas faite. Le menu s'allonge, et un petit serveur peut utiliser autant de tout qu'un grand.",
+  "Plans montre un tableau : vos jeux et eggs en lignes, les extensions en colonnes. Un clic rend une case automatique, ouverte ou fermée. Vous choisissez aussi le nom, l'icône, l'ordre et la place dans le menu, et qui voit une entrée, avec le menu affiché à côté. Les limites et certains serveurs peuvent avoir leurs propres règles."
+ ],
+ "qa": [
+  [
+   "Que se passe-t-il avant que je choisisse quoi que ce soit ?",
+   "Chaque extension est ouverte là où elle convient au jeu, avec ses limites habituelles. Une extension qui ne dit pas à quels jeux elle convient est ouverte partout jusqu'à ce que vous la fermiez."
+  ],
+  [
+   "Une extension masquée est-elle fermée ?",
+   "Non. Masquer la retire seulement du menu et de la recherche, et qui a l'adresse y entre toujours. Pour refuser, choisissez fermé : ses pages répondent alors par un 403, même pour les administrateurs."
+  ],
+  [
+   "Puis-je renommer ou réordonner les entrées du menu ?",
+   "Oui, pour tous les serveurs, un jeu, un egg ou un seul serveur. Votre thème doit le prendre en charge, et la page vous dit quand ce n'est pas le cas."
+  ],
+  [
+   "Mes plans de la version 1 restent-ils ?",
+   "Oui. Les plans, limites et exceptions de la 1.0.0 restent tels quels, et les fichiers exportés peuvent toujours être lus."
+  ],
+  [
+   "Puis-je tout emporter sur un autre panel ?",
+   "Oui. Téléchargez tout en un fichier et lisez-le sur l'autre panel. Les eggs sont reconnus par leur identifiant ou leur nom."
+  ]
+ ],
+ "limits": [
+  "Plans ne fait que retirer. Une personne sans droit pour une page ne l'obtient pas parce qu'une extension est ouverte.",
+  "Le nom, l'icône, l'ordre, la place et le masquage demandent un thème qui les lit. Ouvert et fermé comptent toujours.",
+  "Un egg que personne ne connaît est « Non reconnu ». Seules les extensions faites pour tous les jeux y sont ouvertes, jusqu'à ce que vous disiez ce que c'est.",
+  "Ce qui existe déjà, comme une sauvegarde ou une adresse, reste quand une extension est fermée. Seul le nouveau est refusé.",
+  "Les pages de compte et les tâches planifiées sont à vérifier par chaque extension. Celles faites pour Plans le font.",
+  "Les icônes sont celles du panel. Vous ne pouvez pas ajouter vos propres images."
+ ],
+ "short": "Décidez pour chaque extension quels jeux y ont droit et dans quelle mesure. Si vous la retirez, chaque extension fonctionne comme avant.",
+ "features": {
+  "Choose in the table": [
+   "Choisir dans le tableau",
+   "Un clic change une case, une bordure de couleur marque votre choix. Rien ne compte avant l'enregistrement."
+  ],
+  "Say how each appears": [
+   "Dire comment chacune apparaît",
+   "Glissez les lignes ou déplacez-les avec les flèches du clavier. À côté se trouve le menu tel que les gens le verront."
+  ],
+  "Name, icon, place, and who sees it": [
+   "Nom, icône, place, et qui la voit",
+   "Tout le monde sur le serveur, le propriétaire et les administrateurs, ou seulement les administrateurs. La page dit d'où vient chaque valeur."
+  ],
+  "Suggest for all eggs": [
+   "Des suggestions pour tous les eggs",
+   "Un nouvel egg reçoit de lui-même ce qui est fait pour son jeu. Plans reconnaît le jeu, et vous pouvez le corriger à l'endroit de l'egg ou sur sa propre page. Les suggestions portent sur le reste : ce qui est ouvert là où cela n'a pas de sens, et ce qui sert rarement. Vous prenez ce qui vous plaît."
+  ],
+  "Look up a server, and give it something of its own": [
+   "Chercher un serveur et lui donner ses propres règles",
+   "Ce que le serveur reçoit et pourquoi, en mots. Ce que vous réglez ici ne vaut que pour ce serveur."
+  ],
+  "Set how much an egg gets": [
+   "Fixer combien un egg reçoit",
+   "Sous « Offres et limites », un plan a un nom, ses eggs et ses limites."
+  ],
+  "Two administrators at once": [
+   "Deux administrateurs à la fois",
+   "Les changements sur des choses différentes sont réunis. Si les deux ont changé la même chose, la question vous est posée."
+  ],
+  "Move everything to another panel": [
+   "Tout emporter sur un autre panel",
+   "Tout en un fichier. Les eggs sont reconnus par leur identifiant ou leur nom."
+  ]
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "title": "Terraria server on Pterodactyl v2: worlds, settings, TShock",
+ "description": "Tools for a Terraria server on Pterodactyl v2: worlds with safety copies, settings as forms, kick and ban, mods and versions. With TShock and tModLoader.",
+ "line": "Worlds, settings, players and mods in the panel",
+ "problem": [
+  "Switching the world of a Terraria server means editing `serverconfig.txt` and hoping the path is right.",
+  "Terraria puts players, worlds, settings, mods and versions of the server on one page, for the plain server, TShock and tModLoader. Saves, Config and Players do part of it for many games."
+ ],
+ "helps": {
+  "terraria": "The whole server on one page: settings as forms, kick and ban, worlds with safety copies, mods and plugins, versions, events and planned restarts.",
+  "saves": "The worlds of Terraria and tModLoader: switch, copy, rename, download, upload, wipe, with a way back.",
+  "config": "`serverconfig.txt` as a form with plain names.",
+  "players": "With TShock: who is on, message and kick. Ban and unban when its REST is switched on."
+ },
+ "qa": [
+  [
+   "Does it work without TShock?",
+   "Yes. With Terraria the plain server and tModLoader have settings, worlds, versions, kick and ban. Accounts, groups and events need TShock."
+  ],
+  [
+   "Can I upload my own world?",
+   "Yes, as a world file, `.zip` or `.tar.gz`."
+  ]
+ ],
+ "limits": [
+  "Bosses cannot be called from the console, and the server has to speak English.",
+  "Mods for tModLoader are uploaded as `.tmod` files, because the server has no Steam program.",
+  "Saves was tried on a real panel and node with made-up files in the documented places, not with a real server of this game. Look at your list of saves before the first wipe.",
+  "Players was built from documents and tried against pretended servers of this game, not against a real one. When an answer looks different from what is documented, the page shows the lines as they came."
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "title": "Pterodactyl 泰拉瑞亚服务器：世界和 TShock",
+ "description": "Pterodactyl v2 的泰拉瑞亚（Terraria）工具：带备份的世界、表单设置、踢出和封禁、模组和版本。支持 TShock 和 tModLoader。",
+ "line": "在面板里管理世界、设置、玩家和模组",
+ "problem": [
+  "给 Terraria 服务器换世界，就得编辑 `serverconfig.txt`，然后祈祷路径没写错。",
+  "Terraria 把服务器的玩家、世界、设置、模组和版本放在一个页面，适用于原版服务器、TShock 和 tModLoader。Saves、Config 和 Players 则为许多游戏提供其中一部分功能。"
+ ],
+ "helps": {
+  "terraria": "一个页面管理整台服务器：表单设置、踢出和封禁、带备份的世界、模组和插件、版本、事件和计划重启。",
+  "saves": "Terraria 和 tModLoader 的世界：切换、复制、改名、下载、上传、清档，而且能恢复。",
+  "config": "用表单修改 `serverconfig.txt`，名称易懂。",
+  "players": "装了 TShock：查看谁在线、发消息和踢出。打开它的 REST 后，还能封禁和解除封禁。"
+ },
+ "qa": [
+  [
+   "没有 TShock 能用吗？",
+   "能。装了 Terraria，原版服务器和 tModLoader 也有设置、世界、版本、踢出和封禁。账户、用户组和事件需要 TShock。"
+  ],
+  [
+   "能上传自己的世界吗？",
+   "能，可以是世界文件、`.zip` 或 `.tar.gz`。"
+  ]
+ ],
+ "limits": [
+  "不能从控制台召唤 Boss，而且服务器必须使用英文。",
+  "tModLoader 的模组要以 `.tmod` 文件上传，因为服务器上没有 Steam 程序。",
+  "Saves 在真实的面板和节点上试过，存档是编造的，放在文档写明的位置，没有用这个游戏的真实服务器试过。第一次清档之前，请先看一下你的存档列表。",
+  "Players 是根据文档做的，只在这个游戏的模拟服务器上试过，没有用真实的服务器试过。如果回应和文档写的不一样，页面会原样显示收到的内容。"
+ ]
+}

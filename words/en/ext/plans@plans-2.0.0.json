@@ -1,0 +1,53 @@
+{
+ "title": "Pterodactyl extension permissions and menu per egg: Plans",
+ "description": "Decide in one table which eggs in Pterodactyl v2 get which extension, how it stands in the menu, who sees it and how much of it a server may use.",
+ "line": "Which extensions each game gets, and how the menu looks",
+ "problem": [
+  "You install an extension for Minecraft, and its menu entry can turn up on servers it was never meant for. The menu grows long, and a small server may use as much of everything as a large one.",
+  "Plans shows one table: your games and eggs down, the extensions across. A press makes a cell automatic, open or closed. You also choose name, icon, order and place in the menu, and who sees an entry, with the menu shown beside your work. Limits and single servers can have rules of their own."
+ ],
+ "qa": [
+  [
+   "What happens before I choose anything?",
+   "Every extension is open where it fits the game, with its usual limits. An extension that does not say which games it fits is open everywhere until you close it."
+  ],
+  [
+   "Is a hidden extension closed?",
+   "No. Hidden only takes it out of the menu and the search, and whoever has the address still gets in. To refuse, choose closed: then its pages answer with a 403, for administrators too."
+  ],
+  [
+   "Can I rename or reorder the menu entries?",
+   "Yes, for all servers, a game, an egg or one server. Your theme has to support it, and the page tells you when it does not."
+  ],
+  [
+   "Do my plans from version 1 stay?",
+   "Yes. Plans, limits and exceptions of 1.0.0 stay as they were, and exported files can still be read."
+  ],
+  [
+   "Can I move everything to another panel?",
+   "Yes. Download it as one file and read it on the other panel. Eggs are matched by their id or name."
+  ]
+ ],
+ "limits": [
+  "Plans only takes away. A person without the right for a page does not get it because an extension is open.",
+  "Name, icon, order, place and hiding need a theme that reads them. Open and closed always count.",
+  "An egg nobody knows is \"Not recognised\". Only extensions made for every game are open there, until you say what it is.",
+  "What already exists, such as a backup or an address, stays when an extension is closed. Only new things are refused.",
+  "Account pages and scheduled jobs are for each extension itself to check. Those made for Plans do.",
+  "Icons are those the panel has. You cannot add pictures of your own."
+ ],
+ "features": {
+  "Name, icon, place, and who sees it": [
+   "Name, icon, place, and who sees it",
+   "Everybody on the server, the owner and administrators, or only administrators. The page says where each value comes from."
+  ],
+  "Look up a server, and give it something of its own": [
+   "Look up a server, and give it something of its own",
+   "What the server gets and why, in words. What you set here counts for this server only."
+  ],
+  "Move everything to another panel": [
+   "Move everything to another panel",
+   "Everything in one file. Eggs are matched by their id or name."
+  ]
+ }
+}

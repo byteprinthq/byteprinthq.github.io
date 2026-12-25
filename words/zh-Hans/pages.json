@@ -1,7 +1,7 @@
 {
  "start": {
   "title": "Byteprint：Pterodactyl v2 翼龙面板扩展和主题",
-  "description": "Pterodactyl v2 的 {count} 个免费扩展和一套主题：Minecraft 插件、Rust 清档、备份、告警、玩家管理。一行命令安装，随时可以退回。",
+  "description": "Pterodactyl v2 的 {others} 个免费扩展和一套主题：Minecraft 插件、Rust 清档、备份、告警、玩家管理。一行命令安装，随时可以退回。",
   "h1": "游戏面板 Pterodactyl v2 的扩展",
   "lead": "{count} 个扩展帮你省事：插件和模组、清档、存档、玩家、备份、告警。每个都用一行命令安装，也用一行命令撤销。",
   "windows_h": "你开的是哪个游戏？", "windows_all": "所有游戏",

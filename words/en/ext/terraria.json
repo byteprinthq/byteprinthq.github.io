@@ -1,0 +1,39 @@
+{
+ "title": "TShock and tModLoader server tools for Pterodactyl: Terraria",
+ "description": "Run a Terraria server in Pterodactyl v2: settings as forms, kick and ban, worlds with safety copies, mods, versions. Plain server, TShock and tModLoader.",
+ "line": "Terraria worlds, players, mods and settings on one page",
+ "problem": [
+  "A Terraria server is run with a settings file, a console and a folder of worlds. Pick the wrong path or load a world into an older version, and you find out only when nobody can join.",
+  "Terraria puts it on one page: who is on, which world, what is wrong. Settings are forms, players are kicked or banned with a press, and before a world is replaced or repaired, a copy is kept. It knows the plain server, TShock and tModLoader, and each shows only what it can do."
+ ],
+ "qa": [
+  [
+   "Does it work without TShock?",
+   "Yes. On the plain server and tModLoader you get settings, worlds, versions, kick and ban. Accounts, groups, events and the list of who may join need TShock."
+  ],
+  [
+   "Can I upload my own world?",
+   "Yes. A world is looked at before it is let in. One that was saved by a newer Terraria than the server runs is refused."
+  ],
+  [
+   "How do I add tModLoader mods?",
+   "Upload them as `.tmod` files. The server has no Steam program, so mods from the Workshop cannot be fetched by themselves. The page says where to find the files."
+  ],
+  [
+   "Can I change the Terraria version?",
+   "Yes. The world is copied first, and the version before can be put back. An older version may not load a world that a newer one saved."
+  ],
+  [
+   "Can the server restart by itself every day?",
+   "Yes, by plan, with warnings in the game 30, 15, 10, 5 and 1 minutes before."
+  ]
+ ],
+ "limits": [
+  "Bosses cannot be called from the console. With TShock somebody in the game has to do it.",
+  "The server has to speak English. In another language the panel stays on \"Starting\" and the page cannot read the game.",
+  "New accounts and passwords, and removing, repairing or putting back a world, need the server to be off.",
+  "On the plain server and tModLoader a ban always takes the address of the player too.",
+  "Time, difficulty and what was beaten are as of the last save.",
+  "Copies in `.terraria` count towards the disk space of the server, and there is no picture of the map."
+ ]
+}

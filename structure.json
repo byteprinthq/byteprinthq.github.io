@@ -33,7 +33,7 @@
   "project-zomboid": ["Project Zomboid", ["zomboidtools", "players", "config"]],
   "palworld": ["Palworld", ["config", "saves", "players"]],
   "valheim": ["Valheim", ["market", "saves", "config", "players"]],
-  "terraria": ["Terraria", ["config", "saves", "players"]],
+  "terraria": ["Terraria", ["terraria", "config", "saves", "players"]],
   "7-days-to-die": ["7 Days to Die", ["saves", "players"]],
   "dont-starve-together": ["Don't Starve Together", ["saves", "players"]],
   "conan-exiles": ["Conan Exiles", ["saves", "players"]],

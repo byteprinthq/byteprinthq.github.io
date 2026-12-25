@@ -1,7 +1,7 @@
 {
  "start": {
   "title": "Byteprint : extensions et thème pour Pterodactyl v2",
-  "description": "{count} extensions gratuites et un thème pour Pterodactyl v2 : plugins Minecraft, wipes Rust, sauvegardes, alertes, joueurs. Une ligne pour installer, une pour revenir.",
+  "description": "{others} extensions gratuites et un thème pour Pterodactyl v2 : plugins Minecraft, wipes Rust, sauvegardes, alertes, joueurs. Une ligne pour installer, une pour revenir.",
   "h1": "Des extensions pour le panel de jeu Pterodactyl v2",
   "lead": "{count} extensions qui vous déchargent du travail : plugins et mods, wipes, parties, joueurs, sauvegardes, alertes. Chacune s'installe en une ligne, et une ligne suffit pour revenir en arrière.",
   "windows_h": "Quel jeu hébergez-vous ?",

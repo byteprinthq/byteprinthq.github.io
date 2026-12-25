@@ -1,0 +1,78 @@
+{
+ "title": "Outils pour serveur Terraria sur Pterodactyl : TShock, mods",
+ "description": "Gérez un serveur Terraria dans Pterodactyl v2 : réglages en formulaires, exclusions, mondes avec copies de sécurité, mods, versions. TShock et tModLoader aussi.",
+ "line": "Mondes, joueurs, mods et réglages Terraria sur une page",
+ "problem": [
+  "Un serveur Terraria se gère avec un fichier de réglages, une console et un dossier de mondes. Un mauvais chemin ou un monde chargé dans une version plus ancienne, et vous le découvrez quand plus personne ne peut entrer.",
+  "Terraria réunit tout sur une page : qui est en ligne, quel monde tourne, ce qui ne va pas. Les réglages sont des formulaires, un clic suffit pour exclure ou bannir, et une copie est gardée avant de remplacer ou de réparer un monde. L'extension connaît le serveur de base, TShock et tModLoader, et ne montre que ce que chacun sait faire."
+ ],
+ "qa": [
+  [
+   "Est-ce que ça marche sans TShock ?",
+   "Oui. Avec le serveur de base et tModLoader, vous avez les réglages, les mondes, les versions, l'exclusion et le bannissement. Les comptes, les groupes, les événements et la liste des personnes admises demandent TShock."
+  ],
+  [
+   "Puis-je envoyer mon propre monde ?",
+   "Oui. Un monde est examiné avant d'être accepté. S'il a été enregistré par un Terraria plus récent que celui du serveur, il est refusé."
+  ],
+  [
+   "Comment ajouter des mods tModLoader ?",
+   "Envoyez-les sous forme de fichiers `.tmod`. Le serveur n'a pas de programme Steam, les mods du Workshop ne peuvent donc pas être récupérés tout seuls. La page dit où trouver les fichiers."
+  ],
+  [
+   "Puis-je changer la version de Terraria ?",
+   "Oui. Le monde est d'abord copié, et la version précédente peut être remise. Une version plus ancienne peut refuser un monde enregistré par une plus récente."
+  ],
+  [
+   "Le serveur peut-il redémarrer seul chaque jour ?",
+   "Oui, selon un programme, avec des avertissements dans le jeu 30, 15, 10, 5 et 1 minutes avant."
+  ]
+ ],
+ "limits": [
+  "Les boss ne peuvent pas être appelés depuis la console. Avec TShock, quelqu'un doit le faire dans le jeu.",
+  "Le serveur doit parler anglais. Dans une autre langue, le panel reste sur « Starting » et la page ne peut pas lire le jeu.",
+  "Pour créer des comptes ou des mots de passe, et pour retirer, réparer ou remettre un monde, le serveur doit être arrêté.",
+  "Avec le serveur de base et tModLoader, un bannissement touche toujours aussi l'adresse.",
+  "L'heure, la difficulté et les boss vaincus datent du dernier enregistrement.",
+  "Les copies dans `.terraria` comptent dans l'espace disque du serveur, et il n'y a pas d'image de la carte."
+ ],
+ "short": "Tout ce qu'il faut à un serveur Terraria au même endroit : réglages en formulaires, joueurs et bannissements, mondes avec retour en arrière, mods et plugins, versions et événements. Pour le serveur de base, TShock et tModLoader.",
+ "features": {
+  "See how things stand": [
+   "Voir où en sont les choses",
+   "S'il tourne, qui est en ligne, quel monde, et en mots simples ce qui demande votre attention."
+  ],
+  "Change settings without opening a file": [
+   "Changer les réglages sans ouvrir de fichier",
+   "Chaque valeur a une explication. Seul ce que vous changez est réécrit, et le dernier changement peut être annulé."
+  ],
+  "Look after players": [
+   "S'occuper des joueurs",
+   "Les joueurs en ligne, les bannissements, les comptes et les groupes, et un message à tous."
+  ],
+  "Ban for a time, with a reason": [
+   "Bannir pour un temps, avec un motif",
+   "La fenêtre dit ce qui est banni. Avec TShock, vous choisissez la durée et si l'adresse est bannie aussi."
+  ],
+  "Keep worlds safe": [
+   "Garder les mondes en sécurité",
+   "Choisissez, copiez, téléchargez et envoyez des mondes. Ce qui a été retiré ou remplacé peut être remis."
+  ],
+  "Make a new world": [
+   "Créer un nouveau monde",
+   "Taille, difficulté, type de mal et graine. Le jeu le crée au prochain démarrage."
+  ],
+  "See mods and plugins": [
+   "Voir les mods et les plugins",
+   "Activez-les, désactivez-les, envoyez-les ou retirez-les."
+  ],
+  "Change the version, with a way back": [
+   "Changer de version, avec retour en arrière",
+   "Le monde est d'abord copié, et la version précédente peut être remise."
+  ],
+  "Events and planned restarts": [
+   "Événements et redémarrages prévus",
+   "Heure, météo, armées et nettoyage en un clic, et un redémarrage avec des avertissements dans le jeu."
+  ]
+ }
+}

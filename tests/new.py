@@ -61,6 +61,9 @@ try:
     put('logs/README.md', old.replace(f'### {heads[0]}\n', '### A heading nobody translated\n', 1).replace('## Limits', '## Borders'))
     put('news/README.md', '# News\n\nWritten anew, without any part the site knows.\n')
     (box / 'words/de/ext/files.json').unlink()                                # translated into six languages only
+    for d in (box / 'words').iterdir():                                       # words that wait: for an extension, for a version, and for one that is there
+        if not (d / 'ext/market.json').exists(): continue
+        for f, line in (('ghost', 'GHOST LINE'), ('market@market-999.0.0', 'TOO EARLY'), ('market@market-0.0.1', 'IN TIME'), ('market@ghost-0.0.1', 'OTHER GHOST')): (d / f'ext/{f}.json').write_text(json.dumps({**json.loads((d / 'ext/market.json').read_text(encoding='utf8')), 'line': line}), encoding='utf8')
     code, out = run('build.py'); say('the build goes through', code == 0, out[-600:])
     for part in ('harbour: no words yet', 'empty: no words yet', 'odd: LEFT OUT', 'A heading nobody translated', 'news: the README changed', 'de/files: no words yet'): say(f'it names: {part}', part in out, out[-1500:])
     langs = [''] + [l[1] for l in json.loads((box / 'structure.json').read_text(encoding='utf8'))['languages'] if l[1]]; ui = {l[1]: json.loads((box / 'words' / l[0] / 'ui.json').read_text(encoding='utf8')) for l in json.loads((box / 'structure.json').read_text(encoding='utf8'))['languages']}
@@ -73,6 +76,9 @@ try:
         if d: say(f'{d}: a note says that the text is English', ui[d]['plain_note'] in h and en in h and ui[d]['part_note'] in n and ui[d]['plain_note'] not in n)
         say(f'{d or "en"}: it stands in the list of extensions', 'extensions/harbour/' in page(f'{at}extensions') and 'extensions/harbour/' in page(f'{at}new'))
         say(f'{d or "en"}: the one that is not right has no page', not page(f'{at}extensions/odd'))
+    everything = ''.join(p.read_text(encoding='utf8') for f in ('*.html', '*.md', '*.txt', '*.xml') for p in (box / 'out').rglob(f))
+    say('words without a public extension do not show', 'GHOST' not in everything and 'extensions/ghost' not in everything); say('words for a later version do not show', 'TOO EARLY' not in everything)
+    say('words for the version that is out take over in every language', all('IN TIME' in page((f'{d}/' if d else '') + 'extensions/market') for d in langs))
     say('de: a missing translation shows the English words', ui['de']['plain_note'] in page('de/extensions/files'))
     for tool in ('check.py', 'tools/check_lines.py'): code, out = run(tool); say(f'{tool} goes through', code == 0, out[-900:])
 finally: shutil.rmtree(box, ignore_errors=True)

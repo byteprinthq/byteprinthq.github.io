@@ -11,7 +11,7 @@ Made by [Zrzur](https://zrzur.com). Plain HTML and CSS, one small script for the
     python check.py         links, titles, languages, headings, pictures, contrast, weight, and that nothing foreign stands on a page
     python tools/check_lines.py   every command on the pages against the help of byp
     python tests/hostile.py       builds from repositories somebody tampered with; has to stop or come out harmless; ends with "81 tried, 0 wrong"
-    python tests/new.py           a new extension without words and a README that changed have to go through
+    python tests/new.py           new extensions without words, changed READMEs and words that wait for a release have to go through
 
 Version, date, features, pictures and changes are read from the repositories, so a page is never older than the release. An extension that is on the public list appears
 by itself. Until its words are written, its page says in every language what its README and the list say, in English and with a note about that. A feature that is new in a README is shown the same way.

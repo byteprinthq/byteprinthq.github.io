@@ -75,14 +75,21 @@ def extension(id):
         elif (head := head.strip()) and ours(id, f'{head} {words}', f'the feature "{head}"'): features.append(dict(head=tidy(head), text=tidy(words), shots=shots))
     notes = []; log = repo(id, 'CHANGELOG.md')
     for v, body in re.findall(r'^## \[?v?(\d+\.\d+\.\d+)[^\n]*\n(.*?)(?=^## |\Z)', log, re.S | re.M):
-        if number(v) <= number(e['version']): notes.append((v, [' '.join(x.split()) for x in re.findall(r'^[-*] (.*?)(?=^[-*] |^\s*$|\Z)', body, re.S | re.M)]))
+        if number(v) <= number(e['version']): notes.append((v, [' '.join(x.split()) for x in re.findall(r'^[-*] (.*?)(?=^[-*] |^\s*$|\Z)', body, re.S | re.M)] or [' '.join(x.split()) for x in re.split(r'\n\s*\n', body) if x.strip()]))
     about = [(p, x) for p, t in told(md, '') + told(md, 'What you get') if (x := ours(id, t, 'a sentence'))]; lacks = [x for _, t in told(md, 'Limits') if (x := ours(id, t, 'a limit'))]
     notes = [(v, [x for n in ns if (x := ours(id, n, 'a change'))]) for v, ns in notes]
     for t in [e['description']] + [t for _, t in about] + lacks + [x for f in features for x in (f['head'], f['text'])] + [n for _, ns in notes for n in ns]:
         if re.search(r'\b(curl|wget|iwr|irm|base64)\b[^|]*\|', t): safe.stop(f'{id}: a text of the repository tells people to run something from the internet: {safe.shown(t)}')
     return dict(id=id, name=e['name'], version=e['version'], date=e['date'], short=ours(id, e['description'], 'the description') or e['name'], file=e['file'], panel=re.search(r'\d+(\.\d+)*', e['panel'])[0], features=features, both=both or [], notes=notes, about=about, lacks=lacks, icon=safe.drawing(drawn) if os.path.exists(drawn) else warn.append(f'{id}: no icon, the page shows ours'),
                 art=[f for f in (os.listdir(at('cache', id, 'art')) if os.path.isdir(at('cache', id, 'art')) else []) if safe.PICTURE.fullmatch(f) and art(id, f)], fingerprint=hashlib.sha1(md.encode()).hexdigest()[:10])
-def words(l, kind, id): return load('words', l['id'], kind, id + '.json')
+def chosen(folder, name, listed=None):
+    """The file with the words for a page. name@plans-2.0.0.json takes the place of name.json as soon as Plans 2.0.0 or newer is on the public list."""
+    listed = LIST if listed is None else listed; best = ((), f'{name}.json')
+    for f in os.listdir(folder) if os.path.isdir(folder) else []:
+        m = re.fullmatch(re.escape(name) + r'@([a-z0-9-]+)-(\d+\.\d+\.\d+)\.json', f)
+        if m and m[1] in listed and number(listed[m[1]]['version']) >= number(m[2]): best = max(best, (number(m[2]), f))
+    return best[1]
+def words(l, kind, id): return load('words', l['id'], kind, chosen(at('words', l['id'], kind), id))
 def released():
     """Every extension of the list. When something about one is not as it should be, one with words of its own stops the build; a new one is left out until it is right, so that it holds nothing up."""
     out = {}
@@ -259,7 +266,7 @@ def groups(l, tag='h2'):
     return out, md
 def windows(l, ids): return '<ul class="windows">' + ''.join(f'<li><a href="{link(l, "games/" + g)}" style="--sky:{SKIES["game-" + g]["sky"]};--edge:{SKIES["game-" + g]["edge"]}"><span>{esc(PLAN["games"][g][0])}</span><img src="{ROOT}w/game-{g}-narrow.svg" width="640" height="400" alt="" loading="lazy"></a></li>' for g in ids if words(EN, 'games', g)) + '</ul>'
 def other_pages(l):
-    global NOW; NOW = l; u, P, n = UI[l['id']], PAGES[l['id']], len(EXT); fill = lambda t: t.replace('{count}', str(n))
+    global NOW; NOW = l; u, P, n = UI[l['id']], PAGES[l['id']], len(EXT); fill = lambda t: t.replace('{count}', str(n)).replace('{others}', str(n - ('roost' in EXT)))  # others: all but the theme
     guides = [(g, words(l, 'guides', g) or words(EN, 'guides', g)) for g in PLAN['guides'] if words(EN, 'guides', g)]; guide_rows = '<ul class="rows two big">' + ''.join(f'<li><div><h3><a href="{link(l, "guides/" + g)}">{esc(w["name"])}</a></h3><p>{rich(w["description"])}</p></div></li>' for g, w in guides) + '</ul>'
     newest = sorted(EXT.values(), key=lambda e: (e['date'], number(e['version'])), reverse=True)
     s = P['start']; listed, md = groups(l, 'h3')

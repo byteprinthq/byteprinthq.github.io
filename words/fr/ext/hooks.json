@@ -1,0 +1,82 @@
+{
+ "short": "Des messages signés vers votre propre adresse pour tout ce qui se passe sur le panel, et une adresse honnête qui dit si tout va bien.",
+ "title": "Webhooks pour Pterodactyl : messages signés avec Hooks",
+ "description": "Webhooks pour Pterodactyl v2 : des messages signés vers votre boutique, bot ou supervision, avec nouvelles tentatives, historique et adresse de santé.",
+ "line": "Des webhooks qui disent à vos programmes ce qui se passe",
+ "problem": [
+  "Votre boutique, votre bot ou votre outil de supervision doit savoir quand un serveur est installé ou qu'une sauvegarde est finie. Sans message du panel, il faut redemander sans cesse, ou quelqu'un doit aller voir.",
+  "Hooks envoie un message signé à votre adresse pour chaque événement choisi. Si votre programme ne répond pas, l'envoi est retenté pendant un jour, et l'historique montre ce qui est arrivé. Une seconde adresse dit si le panel va bien."
+ ],
+ "qa": [
+  [
+   "Que reçoit mon programme ?",
+   "Un message en JSON pour chaque événement choisi, avec qui l'a fait, le serveur concerné et les détails. Il y a 161 événements, chacun avec une phrase claire et un exemple."
+  ],
+  [
+   "Comment savoir que le message vient bien de mon panel ?",
+   "Chaque message est signé en HMAC SHA-256 sur le temps et le contenu. Des récepteurs complets en PHP, Node, Python et Go sont prêts à copier."
+  ],
+  [
+   "Que se passe-t-il si mon programme est arrêté ?",
+   "Le message est renvoyé pendant 24 heures avec des pauses qui s'allongent. Une adresse sans aucun succès depuis trois jours et au moins dix échecs est désactivée, et la personne qui l'a enregistrée reçoit un e-mail."
+  ],
+  [
+   "Signale-t-il le crash d'un serveur ?",
+   "Non. Hooks transmet ce que le panel enregistre, et le panel n'enregistre pas les crashs. L'extension Alerts est faite pour cela."
+  ],
+  [
+   "Les propriétaires de serveurs peuvent-ils avoir leurs adresses ?",
+   "Oui, si l'administrateur l'autorise, ce qui est désactivé au départ. Une telle adresse n'entend parler que de leur propre serveur."
+  ]
+ ],
+ "limits": [
+  "Tous les récepteurs des tests étaient les nôtres. Aucun récepteur extérieur ni aucun vrai salon Zrzur n'a reçu de message.",
+  "L'e-mail annonçant une adresse désactivée n'a jamais été transporté par un vrai service de courrier.",
+  "Un crash, l'arrivée d'un joueur et un serveur qui s'arrête tout seul ne sont pas des événements, car le panel ne les enregistre pas.",
+  "Certains échecs, comme une sauvegarde ou une installation ratée, ont seulement été signalés au panel à la manière d'une machine, sans être provoqués sur l'une d'elles.",
+  "Un message arrive au moins une fois, pas exactement une fois : votre programme doit retenir les identifiants.",
+  "Seul https sur le port 443 est permis tant que l'administrateur n'en ouvre pas d'autres."
+ ],
+ "features": {
+  "Add an address": [
+   "Ajouter une adresse",
+   "Un nom, l'adresse et les événements voulus. Pour tout le panel, vous pouvez choisir certains serveurs. Les adresses IP sont laissées de côté sauf si vous les activez."
+  ],
+  "Read what each event says": [
+   "Lire ce que dit chaque événement",
+   "Cherchez avec des mots simples. Ouvrez un événement et voyez le message que recevra votre programme, tel que notre test l'a reçu."
+  ],
+  "See whether it arrives": [
+   "Voir si cela arrive",
+   "Chaque message avec sa réponse et le temps pris. Le filtre ne montre que ce qui n'est pas arrivé."
+  ],
+  "Open one message": [
+   "Ouvrir un message",
+   "Ce qui a été envoyé, ce qui est revenu en texte brut, et un bouton pour le renvoyer avec le même identifiant."
+  ],
+  "Send a trial": [
+   "Envoyer un essai",
+   "Il passe par la même file que les autres, et vous voyez la réponse aussitôt."
+  ],
+  "Change the key without a gap": [
+   "Changer la clé sans coupure",
+   "Pendant sept jours, la nouvelle et l'ancienne clé signent côte à côte. Arrêtez l'ancienne quand votre programme connaît la nouvelle."
+  ],
+  "Copy the check for your program": [
+   "Copier la vérification pour votre programme",
+   "PHP, Node, Python ou Go : un récepteur complet, avec le sens de chaque en-tête."
+  ],
+  "Ask whether everything is well": [
+   "Demander si tout va bien",
+   "Désactivé au départ. Décidez si tout le monde reçoit un mot ou si seul le détenteur de la clé reçoit une réponse. Dessous figure ce que cette adresse ne voit pas."
+  ],
+  "See what owners send": [
+   "Voir ce qu'envoient les propriétaires",
+   "Pour les administrateurs : où mènent les adresses des propriétaires, jamais l'adresse entière, et un moyen d'en retirer une."
+  ],
+  "Let owners have their own": [
+   "Laisser aux propriétaires les leurs",
+   ""
+  ]
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "short": "Todo lo que necesita un servidor de Factorio en un solo sitio: ajustes en formulario, mapas nuevos con vista previa real, partidas con vuelta atrás, jugadores, mods del portal, versiones y reinicios programados.",
+ "title": "Servidor de Factorio en Pterodactyl: ajustes y mods",
+ "description": "Lleva un servidor de Factorio en Pterodactyl v2: ajustes en formulario, mapas con vista previa real, partidas con vuelta atrás, jugadores y mods.",
+ "line": "Ajustes, mapas, partidas y mods de Factorio en una página",
+ "problem": [
+  "Un servidor de Factorio se configura con archivos, y un error en uno puede impedir que arranque. Un mapa nuevo es una apuesta hasta que lo ves, y un mod que falta impide cargar una partida.",
+  "Factorio reúne el servidor en una página. Los ajustes son un formulario, el juego dibuja una vista previa del mapa nuevo, se hace una copia antes de reemplazar una partida y los mods se instalan con todo lo que necesitan."
+ ],
+ "qa": [
+  [
+   "¿Tengo que editar server-settings.json a mano?",
+   "No. Es un formulario con buscador y una explicación para cada valor. Los ajustes que la página no conoce se quedan como están."
+  ],
+  [
+   "¿Puedo ver un mapa antes de crearlo?",
+   "Sí. El programa de tu servidor dibuja una imagen con tus valores, con el servidor apagado."
+  ],
+  [
+   "¿Puedo instalar mods del portal?",
+   "Sí, con todo lo que necesitan, y solo los que encajan con tu versión. El portal solo da los archivos a cuentas que tienen el juego."
+  ],
+  [
+   "¿Y si un mod nuevo impide arrancar el servidor?",
+   "El resumen muestra lo que dijo el juego, y con una pulsación los mods vuelven a como estaban."
+  ],
+  [
+   "¿Puedo cambiar la versión del juego y volver?",
+   "Sí. Elige la estable, la experimental o una anterior desde la 1.1. Primero se copia la partida, y la versión de antes se puede recuperar."
+  ]
+ ],
+ "limits": [
+  "La descarga de mods y aparecer en la lista pública nunca se probaron con una cuenta real de factorio.com. Una clave válida solo se probó contra un sustituto.",
+  "Nunca hubo un jugador real en la partida. Lo que la página hace con los nombres se probó con un servidor simulado.",
+  "Dibujar una vista previa, crear un mapa y cambiar mods requieren el servidor apagado.",
+  "Los ajustes de un mapa que ya existe no se pueden cambiar aquí.",
+  "El egg para máquinas ARM no se probó.",
+  "No es una herramienta oficial y no tiene nada que ver con Wube Software, los creadores del juego."
+ ],
+ "features": {
+  "See how things stand": [
+   "Mira cómo están las cosas",
+   "Si está en marcha, quién está, qué mapa y qué necesita atención."
+  ],
+  "Change settings without opening a file": [
+   "Cambia ajustes sin abrir un archivo",
+   "Cada valor tiene su explicación. El último cambio se puede deshacer."
+  ],
+  "Look at a map before you make it": [
+   "Mira un mapa antes de crearlo",
+   "Un preajuste del juego o tus propios valores, y la imagen que el propio juego dibuja para ellos."
+  ],
+  "Turn every knob": [
+   "Gira todas las perillas",
+   "La frecuencia, el tamaño y la riqueza de cada recurso, en cada planeta, y cómo crecen los enemigos."
+  ],
+  "Keep saves safe": [
+   "Guarda las partidas a salvo",
+   "Carga, copia, renombra, sube y descarga. Lo que se borra o reemplaza se puede recuperar."
+  ],
+  "Look after players": [
+   "Cuida de los jugadores",
+   "Administradores, expulsiones permanentes y quién puede entrar, también con el servidor apagado."
+  ],
+  "Find and install mods": [
+   "Busca e instala mods",
+   "Con lo que necesitan, y solo lo que encaja con la versión de tu servidor."
+  ],
+  "The mods your save needs": [
+   "Los mods que necesita tu partida",
+   "Una partida recuerda sus mods. La página los compara con el servidor y trae los correctos."
+  ],
+  "Know what comes along": [
+   "Sabe lo que viene con él",
+   "Antes de instalar un mod ves todos los archivos que vienen con él."
+  ],
+  "Change the version, with a way back": [
+   "Cambia la versión, con vuelta atrás",
+   "Primero se copia la partida, y la versión de antes se puede recuperar."
+  ],
+  "Plan restarts": [
+   "Programa reinicios",
+   "Una vez o en los días que elijas, con avisos dentro del juego."
+  ]
+ }
+}

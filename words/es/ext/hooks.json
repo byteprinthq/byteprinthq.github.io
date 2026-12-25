@@ -1,0 +1,82 @@
+{
+ "short": "Mensajes firmados a tu propia dirección sobre todo lo que pasa en el panel, y una dirección honesta que dice si todo va bien.",
+ "title": "Webhooks para Pterodactyl: mensajes firmados con Hooks",
+ "description": "Webhooks para Pterodactyl v2: mensajes firmados a tu tienda, bot o monitor cuando algo pasa, con reintentos, historial y una dirección de estado.",
+ "line": "Webhooks que cuentan a tus programas lo que pasa en el panel",
+ "problem": [
+  "Tu tienda, tu bot o tu programa de monitorización debería saber cuándo se instaló un servidor o terminó una copia. Sin un aviso del panel, tiene que preguntar una y otra vez, o alguien tiene que mirar.",
+  "Hooks envía un mensaje firmado a tu dirección por cada evento que elijas. Si tu programa no responde, se reintenta durante un día, y el historial muestra lo que llegó. Otra dirección dice si el panel está bien."
+ ],
+ "qa": [
+  [
+   "¿Qué recibe mi programa?",
+   "Un mensaje en JSON por cada evento elegido, con quién lo hizo, de qué servidor trata y los detalles. Hay 161 eventos, cada uno con una frase clara y un ejemplo."
+  ],
+  [
+   "¿Cómo sé que el mensaje viene de verdad de mi panel?",
+   "Cada mensaje va firmado con HMAC SHA-256 sobre la hora y el cuerpo. Hay receptores completos en PHP, Node, Python y Go listos para copiar."
+  ],
+  [
+   "¿Qué pasa si mi programa está caído?",
+   "El mensaje se reintenta durante 24 horas con pausas cada vez mayores. Una dirección sin ningún éxito en tres días y al menos diez fallos se desactiva, y quien la guardó recibe un correo."
+  ],
+  [
+   "¿Avisa cuando un servidor se cae?",
+   "No. Hooks transmite lo que el panel registra, y el panel no registra las caídas. Para eso está la extensión Alerts."
+  ],
+  [
+   "¿Pueden los dueños de servidores tener sus direcciones?",
+   "Sí, si el administrador lo permite, y al principio está desactivado. Una dirección así solo se entera de su propio servidor."
+  ]
+ ],
+ "limits": [
+  "Todos los receptores de las pruebas eran nuestros. Ningún receptor externo ni ningún canal real de Zrzur recibió un mensaje.",
+  "El correo sobre una dirección desactivada nunca pasó por un servicio de correo real.",
+  "Una caída, un jugador que entra y un servidor que se detiene solo no son eventos, porque el panel no los registra.",
+  "Algunos fallos, como una copia o una instalación fallida, solo se comunicaron al panel como lo hace una máquina, sin provocarlos en una.",
+  "Un mensaje llega al menos una vez, no exactamente una, así que tu programa debe recordar los identificadores.",
+  "Solo se permite https en el puerto 443 mientras el administrador no abra más."
+ ],
+ "features": {
+  "Add an address": [
+   "Añade una dirección",
+   "Un nombre, la dirección y qué eventos. Para todo el panel puedes elegir algunos servidores. Las direcciones IP quedan fuera salvo que las actives."
+  ],
+  "Read what each event says": [
+   "Lee lo que dice cada evento",
+   "Busca con palabras normales. Abre un evento y mira el mensaje que recibirá tu programa, tal como lo recibió nuestra prueba."
+  ],
+  "See whether it arrives": [
+   "Mira si llega",
+   "Cada mensaje con su respuesta y cuánto tardó. El filtro muestra solo lo que no llegó."
+  ],
+  "Open one message": [
+   "Abre un mensaje",
+   "Lo que se envió, lo que volvió como texto simple y un botón para enviarlo otra vez con el mismo identificador."
+  ],
+  "Send a trial": [
+   "Envía una prueba",
+   "Pasa por la misma cola que los demás y ves la respuesta al momento."
+  ],
+  "Change the key without a gap": [
+   "Cambia la clave sin cortes",
+   "Durante siete días la clave nueva y la antigua firman a la vez. Termina la antigua cuando tu programa conozca la nueva."
+  ],
+  "Copy the check for your program": [
+   "Copia la comprobación para tu programa",
+   "PHP, Node, Python o Go: un receptor completo, con el significado de cada cabecera."
+  ],
+  "Ask whether everything is well": [
+   "Pregunta si todo va bien",
+   "Desactivado al principio. Decide si todos reciben una palabra o solo quien tiene la clave recibe respuesta. Debajo está lo que esta dirección no ve."
+  ],
+  "See what owners send": [
+   "Mira lo que envían los dueños",
+   "Para administradores: a dónde llevan las direcciones de los dueños, nunca la dirección entera, y una forma de quitar una."
+  ],
+  "Let owners have their own": [
+   "Deja que los dueños tengan las suyas",
+   ""
+  ]
+ }
+}

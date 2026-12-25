@@ -1,0 +1,39 @@
+{
+ "title": "Webhooks for Pterodactyl: signed messages with Hooks",
+ "description": "Webhooks for Pterodactyl v2: signed messages to your shop, bot or monitor when something happens, with retries, a history and an honest health address.",
+ "line": "Webhooks that tell your own programs what happens on the panel",
+ "problem": [
+  "Your shop, your bot or your monitoring program should know when a server was installed or a backup finished. Without a message from the panel, it has to keep asking, or somebody has to look.",
+  "Hooks sends a signed message to your address for each event you choose. When your program does not answer, it is tried again for a day, and the history shows what arrived. A second address says whether the panel is well."
+ ],
+ "qa": [
+  [
+   "What does my program receive?",
+   "One message as JSON for every event you chose, with who did it, which server it is about and the details. There are 161 events, each with a plain sentence and an example."
+  ],
+  [
+   "How do I know a message really comes from my panel?",
+   "Every message is signed with HMAC SHA-256 over time and body. Complete receivers in PHP, Node, Python and Go stand ready to copy."
+  ],
+  [
+   "What happens when my program is down?",
+   "The message is tried again with growing pauses for 24 hours. An address without one success for three days and at least ten failures is switched off, and the person who saved it gets an e-mail."
+  ],
+  [
+   "Does it tell me when a server crashes?",
+   "No. Hooks passes on what the panel records, and the panel does not record a crash. For that there is the extension Alerts."
+  ],
+  [
+   "Can owners of servers have their own addresses?",
+   "Yes, when the administrator allows it, which is off at first. Such an address hears only about their own server."
+  ]
+ ],
+ "limits": [
+  "All receivers in the tests were our own. No receiver outside and no real Zrzur channel got a message.",
+  "The e-mail about a switched off address was never carried by a real mail service.",
+  "A crash, a player who joined and a server that stopped by itself are not events, because the panel does not record them.",
+  "Some failures, such as a failed backup or installation, were only reported to the panel the way a machine does it, not made to happen on one.",
+  "A message comes at least once, not exactly once, so your program should remember the ids.",
+  "Only https on port 443 is allowed unless the administrator opens more."
+ ]
+}

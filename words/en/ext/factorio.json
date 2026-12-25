@@ -1,0 +1,39 @@
+{
+ "title": "Factorio server on Pterodactyl: settings, saves, mods",
+ "description": "Run a Factorio server in Pterodactyl v2: settings as a form, new maps with a real preview, saves with a way back, players, mods and planned restarts.",
+ "line": "Factorio settings, maps, saves and mods on one page",
+ "problem": [
+  "A Factorio server is set up through files, and a mistake in one can stop it from starting. A new map is a guess until you see it, and one missing mod keeps a save from loading.",
+  "Factorio puts the server on one page. Settings are a form, the game draws a preview of a new map, a copy is made before a save is replaced, and mods are installed together with everything they need."
+ ],
+ "qa": [
+  [
+   "Do I have to edit server-settings.json myself?",
+   "No. It is a form with a search and an explanation for each value. Settings the page does not know stay as they are."
+  ],
+  [
+   "Can I see a map before I make it?",
+   "Yes. The program of your server draws a picture from your values, while the server is off."
+  ],
+  [
+   "Can I install mods from the mod portal?",
+   "Yes, with everything they need, and only what fits your version. The portal gives files only to accounts that own the game."
+  ],
+  [
+   "What if a new mod stops the server from starting?",
+   "The overview shows what the game said, and one press puts the mods back as they were."
+  ],
+  [
+   "Can I change the game version and go back?",
+   "Yes. Choose stable, experimental or an older version from 1.1 on. The save is copied first, and the version before can be put back."
+  ]
+ ],
+ "limits": [
+  "Downloading mods and standing in the public list were never tried with a real factorio.com account. A valid key was tried only against a stand-in.",
+  "No real player was ever in the game. What the page does with names was tried with a pretended server.",
+  "Drawing a preview, making a map and changing mods need the server to be off.",
+  "Settings of a map that already exists cannot be changed here.",
+  "The egg for ARM machines was not tried.",
+  "This is not an official tool and has nothing to do with Wube Software, the makers of the game."
+ ]
+}

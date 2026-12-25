@@ -1,0 +1,77 @@
+{
+ "short": "Bots für Zrzur bauen und hosten: vom Token bis online in wenigen Schritten, fertige Module mit Formularen und jeder Fehler in klaren Worten.",
+ "title": "Zrzur-Bot auf Pterodactyl hosten: Bot Studio",
+ "description": "Zrzur-Bot auf Pterodactyl v2 bauen und hosten: vom Token bis online in wenigen Schritten, fertige Module als Formulare und Befehle ohne Code.",
+ "line": "Zrzur-Bot bauen und im Panel hosten, meist ohne Code",
+ "problem": [
+  "Du willst einen Bot, der neue Leute begrüßt und Umfragen macht. Dafür muss man aber meist ein Programm schreiben, eine Maschine dafür finden und Fehlertexte lesen, die nur Entwickler verstehen.",
+  "Bot Studio erledigt das in deinem Panel. Eine Karte führt vom Token bis online, fertige Module richtest du in Formularen ein, und du kannst den Bot testen, bevor etwas Zrzur erreicht. Wenn etwas nicht stimmt, steht es dort in klaren Worten."
+ ],
+ "qa": [
+  [
+   "Muss ich Code schreiben?",
+   "Nein. Es gibt elf fertige Module mit Formularen, etwa Begrüßung, Moderation, Umfragen und Erinnerungen, und eigene Befehle ohne Code. Wer gern programmiert, kann das auch."
+  ],
+  [
+   "Was muss ich selbst von Hand tun?",
+   "Du legst den Bot im Entwicklerportal von Zrzur an und fügst sein Token ein. Bot Studio kann den Bot nicht für dich anlegen."
+  ],
+  [
+   "Kann ich den Bot testen, bevor andere ihn sehen?",
+   "Ja. Du kannst schreiben, Befehle nutzen und Knöpfe drücken, und nichts davon erreicht Zrzur. Die Rollen und Grenzen deines echten Servers kennt der Testplatz nicht."
+  ],
+  [
+   "Wer kann das Token lesen?",
+   "Das Panel speichert es bei den Startwerten des Servers, auf der Seite verborgen, aber in der Datenbank nicht verschlüsselt. Wer die Dateien des Servers ändern und ihn starten darf, kann es auch lesen."
+  ],
+  [
+   "Geht das mit meinem eigenen Zrzur?",
+   "Ja. Trage seine Adressen in den Einstellungen der Erweiterung ein. Eine Adresse in deinem eigenen Netz muss dort erst genannt werden."
+  ]
+ ],
+ "limits": [
+  "Tickets, Gewinnspiele, Level und Neuigkeiten aus Feeds wurden nur mit automatischen Tests geprüft, nicht auf einem echten Zrzur.",
+  "Große Zrzur-Server wurden nicht ausprobiert.",
+  "Das Python-Egg ist ein kleiner Bot mit Befehlen und Begrüßung, ohne Module, Nachrichtenbaukasten und Testplatz.",
+  "Die Rolle des Bots muss über den Rollen stehen, die er vergibt, und dem Besitzer eines Zrzur-Servers kann er keine Rolle geben.",
+  "Geänderte Einstellungen gelten ab dem nächsten Start des Bots."
+ ],
+ "features": {
+  "From nothing to online": [
+   "Von null bis online",
+   "Lege im Entwicklerportal von Zrzur einen Bot an, füge sein Token ein und folge den Schritten."
+  ],
+  "Modules with forms": [
+   "Module mit Formularen",
+   "Schalte ein, was der Bot tun soll. Kanäle und Rollen wählst du aus einer Liste, statt Nummern einzutippen."
+  ],
+  "Messages": [
+   "Nachrichten",
+   "Text, Karten, Teile in einem Rahmen, Knöpfe und Menüs. Ein Knopf kann eine Nachricht zeigen, ein Formular öffnen, eine Rolle geben oder einen Link öffnen. Die Vorschau zeigt, was Zrzur zeigen wird."
+  ],
+  "Commands": [
+   "Befehle",
+   "Was der Bot kennt und was Zrzur kennt, nebeneinander. Du siehst den Unterschied, bevor du veröffentlichst."
+  ],
+  "Try it": [
+   "Ausprobieren",
+   "Schreibe, nutze Befehle, drücke Knöpfe und lass jemanden beitreten. Nichts davon erreicht Zrzur, und es geht schon ohne Token."
+  ],
+  "What it may do": [
+   "Was er darf",
+   "Jedes Recht und wozu es gebraucht wird, und was auf welchem Server fehlt."
+  ],
+  "What it remembers": [
+   "Was er sich merkt",
+   "Die Dateien im Ordner `data`, zum Ansehen und Herunterladen."
+  ],
+  "Name and picture": [
+   "Name und Bild",
+   ""
+  ],
+  "For the owner of the panel": [
+   "Für den Besitzer des Panels",
+   ""
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "title": "Host a Zrzur bot on Pterodactyl: Bot Studio",
+ "description": "Build and host a Zrzur bot on Pterodactyl v2: from token to online in a few steps, ready modules with forms, and commands without writing code.",
+ "line": "Make a Zrzur bot and host it on your panel, mostly without code",
+ "problem": [
+  "You want a bot that greets new people and runs polls, but that usually means writing a program, finding a machine for it and reading error texts that only a developer understands.",
+  "Bot Studio does it on your panel. One card leads from the token to online, ready modules are set up in forms, and you can try the bot before anything reaches Zrzur. When something is wrong, it says so in plain words."
+ ],
+ "qa": [
+  [
+   "Do I have to write code?",
+   "No. There are eleven ready modules with forms, such as welcome, moderation, polls and reminders, and commands of your own without code. Whoever likes to write code can, too."
+  ],
+  [
+   "What do I have to do by hand?",
+   "You make the bot in the developer portal of Zrzur and paste its token. Bot Studio cannot make the bot for you."
+  ],
+  [
+   "Can I try the bot before others see it?",
+   "Yes. You can write, use commands and press buttons, and nothing of it reaches Zrzur. It does not know the roles and limits of your real server."
+  ],
+  [
+   "Who can read the token?",
+   "The panel keeps it with the startup values of the server, hidden from the page but not encrypted in its database. Whoever may change the files of the server and start it can read it too."
+  ],
+  [
+   "Does it work with my own Zrzur?",
+   "Yes. Enter its addresses in the settings of the extension. An address inside your own network has to be named there first."
+  ]
+ ],
+ "limits": [
+  "Tickets, giveaways, levels and news from feeds were tried only with automatic tests, not on a real Zrzur.",
+  "Big Zrzur servers were not tried.",
+  "The Python egg is a small bot with commands and a welcome. It has no modules, no message builder and no place to try.",
+  "The role of the bot has to stand above the roles it gives, and it cannot give the owner of a Zrzur server a role.",
+  "Changed settings count from the next start of the bot."
+ ]
+}

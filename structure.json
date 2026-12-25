@@ -1,17 +1,18 @@
 {
  "languages": [["en", "", "English", "en", "ltr"], ["ar", "ar", "العربية", "ar", "rtl"], ["de", "de", "Deutsch", "de", "ltr"], ["fr", "fr", "Français", "fr", "ltr"], ["es", "es", "Español", "es", "ltr"], ["ru", "ru", "Русский", "ru", "ltr"], ["zh-Hans", "zh-hans", "简体中文", "zh-Hans", "ltr"]],
  "groups": {
-  "games": ["rusttools", "arktools", "cfxtools", "satisfactorytools", "zomboidtools", "terraria", "palworld", "players", "saves", "config", "eggs", "library", "templates"],
+  "games": ["rusttools", "arktools", "cfxtools", "satisfactorytools", "zomboidtools", "terraria", "palworld", "factorio", "players", "saves", "config", "eggs", "library", "templates"],
   "minecraft": ["versions", "market", "worlds", "motd", "network"],
-  "trouble": ["helper", "logs", "insights", "alerts", "commands", "automation", "planner", "scanner"],
+  "trouble": ["helper", "logs", "insights", "alerts", "hooks", "commands", "automation", "planner", "scanner"],
   "files": ["files", "trash", "backups-plus", "databases-plus", "importer", "apps"],
-  "people": ["signin", "signup", "staff", "support", "news", "zrzurbot"],
+  "people": ["signin", "signup", "staff", "support", "news", "zrzurbot", "botstudio"],
   "owner": ["roost", "fleet", "plans", "splitter", "subdomains", "proxy", "languages", "seasons", "pages", "node"]
  },
  "related": {
   "market": ["versions", "worlds", "config", "trash"], "rusttools": ["players", "config", "backups-plus", "automation"], "arktools": ["players", "config", "saves", "backups-plus"],
   "cfxtools": ["databases-plus", "players", "config", "logs"], "satisfactorytools": ["saves", "config", "backups-plus", "alerts"], "zomboidtools": ["players", "config", "saves", "logs"],
   "palworld": ["players", "saves", "config", "backups-plus"], "planner": ["automation", "backups-plus", "news", "zrzurbot"], "templates": ["eggs", "library", "importer", "plans"],
+  "factorio": ["config", "saves", "players", "backups-plus"], "hooks": ["alerts", "zrzurbot", "automation", "plans"], "botstudio": ["zrzurbot", "apps", "templates", "alerts"],
   "terraria": ["players", "saves", "config", "backups-plus"], "players": ["commands", "rusttools", "staff", "alerts"], "saves": ["worlds", "backups-plus", "eggs", "config"],
   "config": ["market", "versions", "players", "saves"], "eggs": ["library", "saves", "versions", "plans"], "library": ["eggs", "config", "plans", "importer"],
   "versions": ["market", "worlds", "eggs", "logs"], "worlds": ["saves", "versions", "backups-plus", "market"], "motd": ["network", "alerts", "news", "subdomains"], "network": ["motd", "subdomains", "versions", "market"],
@@ -41,7 +42,7 @@
   "dayz": ["DayZ", ["saves", "players"]]
  },
  "small_games": {
-  "factorio": ["Factorio", ["config", "saves", "players"]],
+  "factorio": ["Factorio", ["factorio", "config", "saves", "players"]],
   "counter-strike-2": ["Counter-Strike 2", ["config", "players"]],
   "garrys-mod": ["Garry's Mod", ["config", "players"]],
   "team-fortress-2": ["Team Fortress 2", ["players"]],

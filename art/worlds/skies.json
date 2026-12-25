@@ -44,6 +44,21 @@
   "edge": "#656c8a",
   "near": "#292d4c"
  },
+ "factorio": {
+  "sky": "#574b55",
+  "edge": "#6b6376",
+  "near": "#242132"
+ },
+ "hooks": {
+  "sky": "#222a44",
+  "edge": "#484d6b",
+  "near": "#161c30"
+ },
+ "botstudio": {
+  "sky": "#1f203c",
+  "edge": "#464666",
+  "near": "#363758"
+ },
  "network": {
   "sky": "#40516d",
   "edge": "#5d6686",

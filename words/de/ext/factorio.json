@@ -1,0 +1,86 @@
+{
+ "short": "Alles, was ein Factorio-Server braucht, an einem Ort: Einstellungen als Formular, neue Karten mit echter Vorschau, Spielstände mit Rückweg, Spieler, Mods aus dem Portal, Versionen und geplante Neustarts.",
+ "title": "Factorio-Server in Pterodactyl: Einstellungen und Mods",
+ "description": "Factorio-Server in Pterodactyl v2: Einstellungen als Formular, neue Karten mit echter Vorschau, Spielstände mit Rückweg, Spieler, Mods und Neustarts.",
+ "line": "Factorio: Einstellungen, Karten, Spielstände und Mods auf einer Seite",
+ "problem": [
+  "Ein Factorio-Server wird über Dateien eingerichtet, und ein Fehler darin kann den Start verhindern. Eine neue Karte bleibt geraten, bis man sie sieht, und ein fehlender Mod lässt einen Spielstand nicht laden.",
+  "Factorio bringt den Server auf eine Seite. Einstellungen sind ein Formular, das Spiel zeichnet eine Vorschau der neuen Karte, vor dem Ersetzen eines Spielstands entsteht eine Kopie, und Mods werden mit allem installiert, was sie brauchen."
+ ],
+ "qa": [
+  [
+   "Muss ich server-settings.json selbst bearbeiten?",
+   "Nein. Es ist ein Formular mit Suche und einer Erklärung zu jedem Wert. Einstellungen, die die Seite nicht kennt, bleiben, wie sie sind."
+  ],
+  [
+   "Kann ich eine Karte sehen, bevor ich sie erstelle?",
+   "Ja. Das Programm deines Servers zeichnet ein Bild aus deinen Werten, während der Server aus ist."
+  ],
+  [
+   "Kann ich Mods aus dem Mod-Portal installieren?",
+   "Ja, mit allem, was sie brauchen, und nur passend zu deiner Version. Das Portal gibt Dateien nur an Konten, denen das Spiel gehört."
+  ],
+  [
+   "Was, wenn ein neuer Mod den Start verhindert?",
+   "Die Übersicht zeigt, was das Spiel gesagt hat, und ein Druck setzt die Mods zurück wie vorher."
+  ],
+  [
+   "Kann ich die Spielversion wechseln und zurückgehen?",
+   "Ja. Wähle stabil, experimentell oder eine ältere ab 1.1. Zuerst wird der Spielstand kopiert, und die vorherige Version lässt sich zurückholen."
+  ]
+ ],
+ "limits": [
+  "Mods herunterladen und in der öffentlichen Liste stehen wurden nie mit einem echten Konto auf factorio.com ausprobiert. Ein gültiger Schlüssel wurde nur gegen einen Ersatz getestet.",
+  "Kein echter Spieler war je im Spiel. Was die Seite mit Namen macht, wurde mit einem nachgestellten Server geprüft.",
+  "Vorschau zeichnen, Karte erstellen und Mods ändern geht nur bei ausgeschaltetem Server.",
+  "Einstellungen einer schon bestehenden Karte lassen sich hier nicht ändern.",
+  "Das Egg für ARM-Maschinen wurde nicht ausprobiert.",
+  "Dies ist kein offizielles Werkzeug und hat nichts mit Wube Software zu tun, den Machern des Spiels."
+ ],
+ "features": {
+  "See how things stand": [
+   "Sehen, wie es steht",
+   "Läuft er, wer ist da, welche Karte, und was Aufmerksamkeit braucht."
+  ],
+  "Change settings without opening a file": [
+   "Einstellungen ändern, ohne eine Datei zu öffnen",
+   "Jeder Wert hat eine Erklärung. Die letzte Änderung lässt sich zurücknehmen."
+  ],
+  "Look at a map before you make it": [
+   "Eine Karte ansehen, bevor du sie erstellst",
+   "Eine Vorlage des Spiels oder deine eigenen Werte, und das Bild, das das Spiel selbst dafür zeichnet."
+  ],
+  "Turn every knob": [
+   "An jedem Regler drehen",
+   "Wie oft, wie groß und wie ergiebig jede Ressource ist, auf jedem Planeten, und wie die Gegner wachsen."
+  ],
+  "Keep saves safe": [
+   "Spielstände sicher aufbewahren",
+   "Laden, kopieren, umbenennen, hochladen und herunterladen. Was gelöscht oder ersetzt wird, lässt sich zurückholen."
+  ],
+  "Look after players": [
+   "Sich um Spieler kümmern",
+   "Administratoren, Sperren und wer beitreten darf, auch bei ausgeschaltetem Server."
+  ],
+  "Find and install mods": [
+   "Mods finden und installieren",
+   "Mit dem, was sie brauchen, und nur passend zur Version deines Servers."
+  ],
+  "The mods your save needs": [
+   "Die Mods, die dein Spielstand braucht",
+   "Ein Spielstand merkt sich seine Mods. Die Seite vergleicht sie mit dem Server und holt die richtigen."
+  ],
+  "Know what comes along": [
+   "Wissen, was mitkommt",
+   "Bevor ein Mod installiert wird, siehst du jede Datei, die mitkommt."
+  ],
+  "Change the version, with a way back": [
+   "Die Version wechseln, mit Rückweg",
+   "Zuerst wird der Spielstand kopiert, und die vorherige Version lässt sich zurückholen."
+  ],
+  "Plan restarts": [
+   "Neustarts planen",
+   "Einmalig oder an gewählten Tagen, mit Warnungen im Spiel."
+  ]
+ }
+}

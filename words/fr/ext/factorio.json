@@ -1,0 +1,86 @@
+{
+ "short": "Tout ce qu'il faut à un serveur Factorio au même endroit : réglages en formulaire, nouvelles cartes avec vrai aperçu, parties avec retour arrière, joueurs, mods du portail, versions et redémarrages planifiés.",
+ "title": "Serveur Factorio sur Pterodactyl : réglages et mods",
+ "description": "Gérez un serveur Factorio dans Pterodactyl v2 : réglages en formulaire, cartes avec vrai aperçu, parties avec retour, joueurs, mods et redémarrages.",
+ "line": "Réglages, cartes, parties et mods de Factorio sur une page",
+ "problem": [
+  "Un serveur Factorio se règle par des fichiers, et une erreur peut l'empêcher de démarrer. Une nouvelle carte reste un pari tant qu'on ne la voit pas, et un mod manquant empêche une partie de se charger.",
+  "Factorio réunit le serveur sur une page. Les réglages sont un formulaire, le jeu dessine un aperçu de la nouvelle carte, une copie est faite avant de remplacer une partie, et les mods s'installent avec tout ce dont ils ont besoin."
+ ],
+ "qa": [
+  [
+   "Dois-je modifier server-settings.json moi-même ?",
+   "Non. C'est un formulaire avec une recherche et une explication pour chaque valeur. Les réglages que la page ne connaît pas restent tels quels."
+  ],
+  [
+   "Puis-je voir une carte avant de la créer ?",
+   "Oui. Le programme de votre serveur dessine une image à partir de vos valeurs, serveur arrêté."
+  ],
+  [
+   "Puis-je installer des mods du portail ?",
+   "Oui, avec tout ce qu'il leur faut, et seulement ceux qui vont avec votre version. Le portail ne donne les fichiers qu'aux comptes qui possèdent le jeu."
+  ],
+  [
+   "Et si un nouveau mod empêche le serveur de démarrer ?",
+   "La vue d'ensemble montre ce que le jeu a dit, et une pression remet les mods comme avant."
+  ],
+  [
+   "Puis-je changer de version du jeu et revenir ?",
+   "Oui. Choisissez la stable, l'expérimentale ou une plus ancienne à partir de la 1.1. La partie est d'abord copiée, et la version précédente peut être remise."
+  ]
+ ],
+ "limits": [
+  "Le téléchargement des mods et la présence dans la liste publique n'ont jamais été essayés avec un vrai compte factorio.com. Une clé valide n'a été essayée que face à un substitut.",
+  "Aucun vrai joueur n'est jamais entré en jeu. Ce que la page fait avec les noms a été essayé avec un serveur simulé.",
+  "Dessiner un aperçu, créer une carte et changer les mods demandent un serveur arrêté.",
+  "Les réglages d'une carte qui existe déjà ne peuvent pas être modifiés ici.",
+  "L'egg pour machines ARM n'a pas été essayé.",
+  "Ce n'est pas un outil officiel et il n'a rien à voir avec Wube Software, les auteurs du jeu."
+ ],
+ "features": {
+  "See how things stand": [
+   "Voir où l'on en est",
+   "Est-il en marche, qui est là, quelle carte, et ce qui demande de l'attention."
+  ],
+  "Change settings without opening a file": [
+   "Changer les réglages sans ouvrir de fichier",
+   "Chaque valeur a une explication. Le dernier changement peut être annulé."
+  ],
+  "Look at a map before you make it": [
+   "Voir une carte avant de la créer",
+   "Un préréglage du jeu ou vos valeurs, et l'image que le jeu dessine lui-même."
+  ],
+  "Turn every knob": [
+   "Tourner tous les boutons",
+   "La fréquence, la taille et la richesse de chaque ressource, sur chaque planète, et la croissance des ennemis."
+  ],
+  "Keep saves safe": [
+   "Mettre les parties en sécurité",
+   "Charger, copier, renommer, envoyer et télécharger. Ce qui est supprimé ou remplacé peut être remis."
+  ],
+  "Look after players": [
+   "Suivre les joueurs",
+   "Administrateurs, bannissements et qui peut entrer, même serveur arrêté."
+  ],
+  "Find and install mods": [
+   "Trouver et installer des mods",
+   "Avec ce qu'il leur faut, et seulement ceux qui vont avec la version de votre serveur."
+  ],
+  "The mods your save needs": [
+   "Les mods que demande votre partie",
+   "Une partie retient ses mods. La page les compare au serveur et apporte les bons."
+  ],
+  "Know what comes along": [
+   "Savoir ce qui vient avec",
+   "Avant l'installation d'un mod, vous voyez chaque fichier qui l'accompagne."
+  ],
+  "Change the version, with a way back": [
+   "Changer de version, avec un retour",
+   "La partie est d'abord copiée, et la version précédente peut être remise."
+  ],
+  "Plan restarts": [
+   "Planifier les redémarrages",
+   "Une fois ou certains jours, avec des avertissements en jeu."
+  ]
+ }
+}

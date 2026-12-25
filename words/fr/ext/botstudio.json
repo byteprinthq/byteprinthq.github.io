@@ -1,0 +1,77 @@
+{
+ "short": "Créez et hébergez des bots pour Zrzur : du jeton à la mise en ligne en quelques étapes, des modules prêts avec formulaires et chaque erreur en mots simples.",
+ "title": "Héberger un bot Zrzur sur Pterodactyl : Bot Studio",
+ "description": "Créez et hébergez un bot Zrzur sur Pterodactyl v2 : du jeton à la mise en ligne en quelques étapes, modules prêts à remplir et commandes sans code.",
+ "line": "Un bot Zrzur créé et hébergé sur votre panel, souvent sans code",
+ "problem": [
+  "Vous voulez un bot qui accueille les nouveaux et lance des sondages. D'habitude il faut pourtant écrire un programme, lui trouver une machine et lire des erreurs que seul un développeur comprend.",
+  "Bot Studio s'en charge sur votre panel. Une carte mène du jeton à la mise en ligne, les modules prêts se règlent dans des formulaires, et vous pouvez essayer le bot avant que quoi que ce soit n'atteigne Zrzur. En cas de problème, il le dit en mots simples."
+ ],
+ "qa": [
+  [
+   "Faut-il écrire du code ?",
+   "Non. Il y a onze modules prêts avec des formulaires, comme l'accueil, la modération, les sondages et les rappels, et des commandes à vous sans code. Qui aime programmer peut aussi le faire."
+  ],
+  [
+   "Que dois-je faire à la main ?",
+   "Vous créez le bot dans le portail des développeurs de Zrzur et collez son jeton. Bot Studio ne peut pas créer le bot à votre place."
+  ],
+  [
+   "Puis-je essayer le bot avant que d'autres le voient ?",
+   "Oui. Vous pouvez écrire, utiliser des commandes et appuyer sur des boutons, et rien n'atteint Zrzur. Cet espace d'essai ignore les rôles et les limites de votre vrai serveur."
+  ],
+  [
+   "Qui peut lire le jeton ?",
+   "Le panel le garde avec les valeurs de démarrage du serveur, caché sur la page mais non chiffré dans sa base de données. Qui peut modifier les fichiers du serveur et le démarrer peut aussi le lire."
+  ],
+  [
+   "Cela marche-t-il avec mon propre Zrzur ?",
+   "Oui. Indiquez ses adresses dans les réglages de l'extension. Une adresse située dans votre réseau doit d'abord y être nommée."
+  ]
+ ],
+ "limits": [
+  "Les tickets, les tirages au sort, les niveaux et les actualités des flux n'ont été essayés qu'avec des tests automatiques, pas sur un vrai Zrzur.",
+  "Les grands serveurs Zrzur n'ont pas été essayés.",
+  "L'egg Python est un petit bot avec des commandes et un accueil, sans modules, sans éditeur de messages ni espace d'essai.",
+  "Le rôle du bot doit être placé au-dessus des rôles qu'il donne, et il ne peut pas donner de rôle au propriétaire d'un serveur Zrzur.",
+  "Les réglages modifiés comptent à partir du prochain démarrage du bot."
+ ],
+ "features": {
+  "From nothing to online": [
+   "De rien à en ligne",
+   "Créez un bot dans le portail des développeurs de Zrzur, collez son jeton et suivez les étapes."
+  ],
+  "Modules with forms": [
+   "Des modules avec formulaires",
+   "Activez ce que le bot doit faire. Les salons et les rôles se choisissent dans une liste, sans taper de numéros."
+  ],
+  "Messages": [
+   "Les messages",
+   "Texte, cartes, éléments dans un cadre, boutons et menus. Un bouton peut afficher un message, ouvrir un formulaire, donner un rôle ou ouvrir un lien. L'aperçu montre ce que Zrzur affichera."
+  ],
+  "Commands": [
+   "Les commandes",
+   "Ce que le bot connaît et ce que Zrzur connaît, côte à côte. Vous voyez la différence avant de publier."
+  ],
+  "Try it": [
+   "L'essayer",
+   "Écrivez, utilisez des commandes, appuyez sur des boutons et faites arriver quelqu'un. Rien n'atteint Zrzur, et cela marche avant même d'avoir un jeton."
+  ],
+  "What it may do": [
+   "Ce qu'il a le droit de faire",
+   "Chaque droit et pourquoi il faut l'accorder, et ce qui manque sur quel serveur."
+  ],
+  "What it remembers": [
+   "Ce qu'il retient",
+   "Les fichiers du dossier `data`, à consulter et à télécharger."
+  ],
+  "Name and picture": [
+   "Nom et image",
+   ""
+  ],
+  "For the owner of the panel": [
+   "Pour le propriétaire du panel",
+   ""
+  ]
+ }
+}

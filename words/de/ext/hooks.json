@@ -1,0 +1,82 @@
+{
+ "short": "Signierte Nachrichten an deine eigene Adresse über alles, was im Panel passiert, und eine ehrliche Adresse, die sagt, ob alles in Ordnung ist.",
+ "title": "Webhooks für Pterodactyl: signierte Meldungen mit Hooks",
+ "description": "Webhooks für Pterodactyl v2: signierte Meldungen an Shop, Bot oder Monitoring, sobald etwas passiert, mit neuen Versuchen, Verlauf und Statusadresse.",
+ "line": "Webhooks, die deinen Programmen sagen, was im Panel passiert",
+ "problem": [
+  "Dein Shop, dein Bot oder dein Monitoring soll wissen, wann ein Server installiert oder ein Backup fertig wurde. Ohne Nachricht vom Panel muss das Programm ständig nachfragen, oder jemand muss selbst nachsehen.",
+  "Hooks schickt für jedes Ereignis, das du wählst, eine signierte Nachricht an deine Adresse. Antwortet dein Programm nicht, wird es einen Tag lang erneut versucht, und der Verlauf zeigt, was ankam. Eine zweite Adresse sagt, ob das Panel gesund ist."
+ ],
+ "qa": [
+  [
+   "Was bekommt mein Programm?",
+   "Für jedes gewählte Ereignis eine Nachricht als JSON: wer es war, welcher Server gemeint ist und die Einzelheiten. Es gibt 161 Ereignisse, jedes mit einem klaren Satz und einem Beispiel."
+  ],
+  [
+   "Woher weiß ich, dass die Nachricht wirklich von meinem Panel kommt?",
+   "Jede Nachricht ist mit HMAC SHA-256 über Zeit und Inhalt signiert. Fertige Empfänger in PHP, Node, Python und Go stehen zum Kopieren bereit."
+  ],
+  [
+   "Was passiert, wenn mein Programm ausgefallen ist?",
+   "Die Nachricht wird 24 Stunden lang mit wachsenden Pausen erneut geschickt. Eine Adresse ohne einen Erfolg seit drei Tagen und mit mindestens zehn Fehlschlägen wird abgeschaltet, und wer sie gespeichert hat, bekommt eine E-Mail."
+  ],
+  [
+   "Meldet es, wenn ein Server abstürzt?",
+   "Nein. Hooks gibt weiter, was das Panel aufzeichnet, und einen Absturz zeichnet es nicht auf. Dafür gibt es die Erweiterung Alerts."
+  ],
+  [
+   "Können Serverbesitzer eigene Adressen haben?",
+   "Ja, wenn der Administrator es erlaubt, anfangs ist das aus. Eine solche Adresse hört nur vom eigenen Server."
+  ]
+ ],
+ "limits": [
+  "Alle Empfänger in den Tests waren unsere eigenen. Kein fremder Empfänger und kein echter Zrzur-Kanal hat eine Nachricht bekommen.",
+  "Die E-Mail über eine abgeschaltete Adresse hat noch nie ein echter Maildienst befördert.",
+  "Absturz, ein beigetretener Spieler und ein von selbst gestoppter Server sind keine Ereignisse, weil das Panel sie nicht aufzeichnet.",
+  "Manche Fehlschläge, etwa ein misslungenes Backup oder eine misslungene Installation, wurden dem Panel nur so gemeldet, wie eine Maschine es tut, und nicht auf einer ausgelöst.",
+  "Eine Nachricht kommt mindestens einmal, nicht genau einmal, also sollte dein Programm sich die IDs merken.",
+  "Erlaubt ist nur https auf Port 443, solange der Administrator nicht mehr öffnet."
+ ],
+ "features": {
+  "Add an address": [
+   "Eine Adresse hinzufügen",
+   "Ein Name, die Adresse und welche Ereignisse. Für das ganze Panel kannst du einzelne Server wählen. IP-Adressen bleiben draußen, außer du schaltest sie ein."
+  ],
+  "Read what each event says": [
+   "Lesen, was jedes Ereignis sagt",
+   "Suche in normalen Worten. Öffne ein Ereignis und sieh die Nachricht, die dein Programm bekommt, so wie unser Test sie empfangen hat."
+  ],
+  "See whether it arrives": [
+   "Sehen, ob es ankommt",
+   "Jede Nachricht mit ihrer Antwort und der Dauer. Der Filter zeigt nur, was nicht angekommen ist."
+  ],
+  "Open one message": [
+   "Eine Nachricht öffnen",
+   "Was gesendet wurde, was als reiner Text zurückkam, und ein Knopf, um sie mit derselben ID erneut zu senden."
+  ],
+  "Send a trial": [
+   "Eine Testnachricht senden",
+   "Sie geht durch dieselbe Warteschlange wie alle anderen, und du siehst die Antwort sofort."
+  ],
+  "Change the key without a gap": [
+   "Den Schlüssel ohne Lücke wechseln",
+   "Sieben Tage lang signieren der neue und der alte Schlüssel nebeneinander. Beende den alten, wenn dein Programm den neuen kennt."
+  ],
+  "Copy the check for your program": [
+   "Die Prüfung für dein Programm kopieren",
+   "PHP, Node, Python oder Go: ein vollständiger Empfänger, mit der Bedeutung jeder Kopfzeile."
+  ],
+  "Ask whether everything is well": [
+   "Fragen, ob alles in Ordnung ist",
+   "Anfangs aus. Entscheide, ob jeder ein Wort bekommt oder nur der Inhaber des Schlüssels eine Antwort. Darunter steht, was diese Adresse nicht sieht."
+  ],
+  "See what owners send": [
+   "Sehen, was Besitzer senden",
+   "Für Administratoren: wohin die Adressen der Besitzer führen, nie die ganze Adresse, und eine Möglichkeit, eine zu entfernen."
+  ],
+  "Let owners have their own": [
+   "Besitzern eigene Adressen geben",
+   ""
+  ]
+ }
+}

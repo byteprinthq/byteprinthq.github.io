@@ -1,0 +1,77 @@
+{
+ "title": "Server templates for Pterodactyl: copy a finished setup",
+ "description": "Save a finished game server in Pterodactyl v2 as a template, with plugins, settings and start, and make new servers from it. Passwords and keys are taken out.",
+ "line": "One finished server, saved as a template for the next ones",
+ "problem": [
+  "The first server took an evening: plugins, settings, start line. The second one means doing it all again, or copying the folder together with its passwords.",
+  "Templates saves the finished server in one card. You choose the files, and values that look like passwords, keys or tokens are taken out. Put the template on another server, with a preview and a way back, or make many new servers from it at one press."
+ ],
+ "qa": [
+  [
+   "Are passwords copied too?",
+   "Values that look like a password, key or token are found by their names and shapes and taken out. A new server is asked for them, draws new ones or leaves them empty. A password in an unusual place under a harmless name is not found, so look at the files before you share."
+  ],
+  [
+   "What happens to the files on the other server?",
+   "You see first which files are new and which are replaced. What is replaced is kept, and one press brings it back."
+  ],
+  [
+   "How many servers can I make at once?",
+   "An administrator makes up to 50 at one press, each with its own owner, node, port and passwords."
+  ],
+  [
+   "Can I take a template to another panel?",
+   "Yes, as one file. It is checked there before you can keep it, and you read first what is in it."
+  ],
+  [
+   "Are worlds and player data in it?",
+   "Only if you take them. Otherwise worlds, player data, logs and databases stay out."
+  ]
+ ],
+ "limits": [
+  "What is inside a database is never in a template, and neither are backups, keys, links or `eula.txt`. Everybody agrees to the terms of a game for themselves.",
+  "Text files over 2 MB are not searched for secrets that were not found elsewhere.",
+  "A template of a newer game version may not start on an older one.",
+  "Only with the extension Node are files checked for harmful programs. Without it nobody looks, and the page says so.",
+  "Tried on real servers: Paper with a plugin, a Node.js bot, a bot with a database and Mumble, and nine new servers at one press. Other games were not tried.",
+  "Not tried: servers of 5 GB, storage at a real S3 provider, panels with several nodes, and the program of the extension Node. One template can hold 1 GB unless an administrator raises it."
+ ],
+ "features": {
+  "See everything before it is made": [
+   "See everything before it is made",
+   "The summary lists what goes in and what stays out."
+  ],
+  "Take it back": [
+   "Take it back",
+   "The page of the server shows which template was put on. One press brings back what was there before."
+  ],
+  "Your templates": [
+   "Your templates",
+   "The templates you made stand together in your account."
+  ],
+  "What is in a template": [
+   "What is in a template",
+   "What it was made of, which ports it needs, and what in it can run."
+  ],
+  "Bring a template from another panel": [
+   "Bring a template from another panel",
+   "The file is checked, and you read what is in it before you keep it."
+  ],
+  "The collection for administrators": [
+   "The collection for administrators",
+   "All templates of the panel, with their owner and size."
+  ],
+  "Make many servers": [
+   "Make many servers",
+   "Give each new server its owner, node, port and values."
+  ],
+  "Watch them being made": [
+   "Watch them being made",
+   "You see how far each of the new servers is."
+  ],
+  "Settings": [
+   "Settings",
+   "Switch making, sharing, exporting or importing off, and set limits for space, number and size."
+  ]
+ }
+}

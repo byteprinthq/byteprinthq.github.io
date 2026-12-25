@@ -150,6 +150,8 @@ def questions(l, qa):
 def limits(l, items, lead=True, at=''): return f'<section class="wrap split" id="limits"><div><h2>{UI[l["id"]]["limits_h"]}</h2>{"<p>" + UI[l["id"]]["limits_p"] + "</p>" if lead else ""}</div><ul class="plain"' + at + '>' + ''.join(f'<li>{rich(x)}</li>' for x in items) + '</ul></section>' if items else ''
 def page(l, path, title, desc, world, top, body, text, data=(), image=None, tall=False, cls='', index=True):
     u = UI[l['id']]; path = path.strip('/'); path = path + '/' if path else ''; mine = (l['dir'] + '/' if l['dir'] else '') + path; full = BASE + mine
+    # A name that begins with a number is torn apart in a text from right to left ("Days to Die 7"): a mark before it keeps it whole
+    if l['way'] == 'rtl': top, body = (re.sub(r'(?<![&;\d])(\d+ [A-Z][a-z]+ to )(?=[^<>]*<)', r'&lrm;\1', part) for part in (top, body))
     others = [o for o in LANGS if has(o, path)]; sky = SKIES[world]; title = title if 'Byteprint' in title or len(title) > 48 else f'{title} | Byteprint'
     where = ''.join(f'<a href="{link(l, p)}"{" aria-current=page" if path.startswith(p) else ""}>{u[k]}</a>' for k, p in (('nav_extensions', 'extensions/'), ('nav_games', 'games/'), ('nav_guides', 'guides/'), ('nav_new', 'new/')))
     langs = ''.join(f'<li><a href="{ROOT}{o["dir"] + "/" if o["dir"] else ""}{path if index else ""}" lang="{o["tag"]}" hreflang="{o["tag"]}" dir="{o["way"]}"{" aria-current=true" if o is l else ""}>{o["name"]}</a></li>' for o in others)
@@ -305,7 +307,7 @@ def guide_page(l, g):
     page(l, 'guides/' + g, w['title'], w['description'], 'guides', f'<div class="wrap hero"><div>{trail}<h1>{esc(w["name"])} <span>{rich(w["line"])}</span></h1></div></div>', f'<div class="wrap guide"><nav aria-label="{esc(w["name"])}">{side}</nav><article>{body}</article></div>{qa}', f'# {w["name"]}\n\n{w["line"]}\n{md}{md_qa(l, w.get("qa", []))}', (crumb, faq), share('page', 'guides') or share('page', 'start'))
 
 def files():
-    for d, s in (('w', 'worlds'), ('f', 'fonts')): shutil.copytree(at('art', s), os.path.join(OUT, d), ignore=shutil.ignore_patterns('skies.json'), dirs_exist_ok=True)
+    for d, s in (('w', 'worlds'), ('f', 'fonts')): shutil.copytree(at('art', s), os.path.join(OUT, d), ignore=shutil.ignore_patterns('skies.json', *(f'{f[:-5]}-*.svg' for f in os.listdir(at('words', 'en', 'ext')) if '@' not in f and f[:-5] not in EXT)), dirs_exist_ok=True)  # nothing of an extension that is not public yet
     os.makedirs(os.path.join(OUT, 'i'), exist_ok=True); [shutil.copy(at('art', f), os.path.join(OUT, 'i', f)) for f in ('mark.svg', 'tab.svg')]
     for id in EXT: shutil.copy(EXT[id]['icon'] or at('art', 'tab.svg'), os.path.join(OUT, 'i', id + '.svg'))
     write('style.css', read('style.css').replace('url(f/', f'url({ROOT}f/')); write('copy.js', read('copy.js')); write('.nojekyll', '')

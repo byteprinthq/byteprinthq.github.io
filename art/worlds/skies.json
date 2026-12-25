@@ -29,6 +29,21 @@
   "edge": "#464462",
   "near": "#18172e"
  },
+ "palworld": {
+  "sky": "#4b5e75",
+  "edge": "#646f8b",
+  "near": "#253442"
+ },
+ "planner": {
+  "sky": "#574b55",
+  "edge": "#6b6376",
+  "near": "#242132"
+ },
+ "templates": {
+  "sky": "#4e5a73",
+  "edge": "#656c8a",
+  "near": "#292d4c"
+ },
  "network": {
   "sky": "#40516d",
   "edge": "#5d6686",

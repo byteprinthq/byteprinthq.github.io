@@ -1,0 +1,85 @@
+{
+ "title": "Calendrier des tâches et de la maintenance pour Pterodactyl",
+ "description": "Voyez tout ce qui tourne tout seul dans Pterodactyl v2 sur un calendrier : tâches planifiées, sauvegardes, wipes. Repérez les conflits et planifiez la maintenance.",
+ "line": "Un calendrier des tâches, et une maintenance planifiée",
+ "short": "Un calendrier de tout ce qui tourne tout seul sur vos serveurs, des tâches planifiées en mots simples et une maintenance planifiée, de l'avertissement à la vérification.",
+ "problem": [
+  "Une sauvegarde à quatre heures, un redémarrage à quatre heures, une mise à jour quelques minutes après : chacun a été prévu sur sa propre page, et personne ne voit qu'ils se croisent. Et une maintenance à la main, c'est prévenir, arrêter, attendre et ne pas oublier de redémarrer.",
+  "Planner met tout sur un calendrier, dans votre fuseau horaire, et vous dit en une phrase quand deux choses se gênent. Le travail prévu avance étape par étape : prévenir, arrêter, sauvegarder, démarrer, vérifier. Si une étape échoue, il s'arrête là et vous demande."
+ ],
+ "qa": [
+  [
+   "Est-ce que ça remplace les tâches planifiées du panel ?",
+   "Non. Planner montre les mêmes tâches en phrases simples. Ce que vous y changez change aussi dans le panel, et inversement."
+  ],
+  [
+   "Faut-il connaître cron ?",
+   "Non. Vous choisissez les jours et les heures, et les cinq prochaines dates s'affichent en dessous pendant que vous choisissez."
+  ],
+  [
+   "Que se passe-t-il si une étape de la maintenance échoue ?",
+   "Le travail attend sur ce serveur. Vous réessayez l'étape, vous la passez ou vous annulez tout. Si le plan avait arrêté le serveur, l'annulation le redémarre."
+  ],
+  [
+   "Puis-je voir le plan dans mon propre agenda ?",
+   "Oui, avec une adresse secrète pour les programmes d'agenda. Vous pouvez la renouveler, et un administrateur peut couper ces adresses."
+  ],
+  [
+   "Puis-je écarter des sauvegardes prévues à la même heure ?",
+   "Les administrateurs le peuvent. Planner montre les heures chargées d'une machine et propose des moments plus calmes. Vous voyez d'abord un aperçu, et un clic annule tout."
+  ]
+ ],
+ "limits": [
+  "Le planificateur et le worker de file du panel doivent tourner. Un travail commence dans la minute, pas à la seconde près.",
+  "Si un travail n'a pas pu commencer dans la demi-heure, il ne commence plus tout seul et vous demande.",
+  "La répartition ne déplace que les tâches qui ont une seule heure par jour.",
+  "Ce qui a tourné avant l'installation de Planner n'est pas dans l'historique.",
+  "Pas essayé : les agendas sur téléphone, les avertissements vus par de vrais joueurs, l'e-mail par un vrai fournisseur, un vrai message de Zrzur Bot et plus d'une vraie machine."
+ ],
+ "features": {
+  "See when two things collide": [
+   "Voir quand deux choses se gênent",
+   "Planner compare les sauvegardes, redémarrages, arrêts, mises à jour, wipes et travaux prévus d'un serveur pour les deux semaines à venir. Prenez le meilleur moment en un clic, ou laissez."
+  ],
+  "Look at the whole month": [
+   "Regarder le mois entier",
+   "En vert et en rouge, ce qui a tourné et si cela a marché. Ce qui vient a ses propres couleurs."
+  ],
+  "Open one entry": [
+   "Ouvrir une entrée",
+   "Ce qu'elle fait, quand elle revient et, une fois passée, chaque étape avec sa durée. D'ici, vous sautez la prochaine fois ou allez à la page où elle se modifie."
+  ],
+  "Read schedules like sentences": [
+   "Lire les tâches comme des phrases",
+   "Ce sont les tâches planifiées du panel. Ce que vous changez ici change là-bas aussi, et inversement."
+  ],
+  "Make a schedule without cron": [
+   "Créer une tâche sans cron",
+   "Choisissez les jours et les heures. Les cinq prochaines dates s'affichent en dessous pendant que vous choisissez."
+  ],
+  "Plan maintenance": [
+   "Planifier une maintenance",
+   "Un plan prêt ou vos propres étapes. Planner sait comment beaucoup de jeux parlent à tout le monde. Pour les autres, vous écrivez la commande."
+  ],
+  "See where it is": [
+   "Voir où ça en est",
+   "Ce qui est fait, ce qui suit et ce que vous pouvez faire. Annuler redémarre le serveur si le plan l'avait arrêté."
+  ],
+  "Look back": [
+   "Regarder en arrière",
+   "Tout ce qui a tourné, avec la raison en cas d'échec."
+  ],
+  "All servers at a glance": [
+   "Tous les serveurs d'un coup d'œil",
+   "Pour les administrateurs : combien de quoi quel jour, pour une machine ou pour toutes."
+  ],
+  "Find the full hours and spread them": [
+   "Trouver les heures chargées et les répartir",
+   "Une sauvegarde de chaque serveur à 04:00, c'est une nuit difficile pour une machine. Planner montre ces heures et déplace les tâches à une seule heure par jour vers des moments plus calmes, d'abord en aperçu. Un clic annule tout."
+  ],
+  "Work on a whole machine": [
+   "Travailler sur une machine entière",
+   "Choisissez des serveurs ou des machines, tous ensemble ou l'un après l'autre, et combien en même temps."
+  ]
+ }
+}

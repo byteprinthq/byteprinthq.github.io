@@ -1,0 +1,39 @@
+{
+ "title": "Servidor de Palworld en Pterodactyl v2: ajustes y mundos",
+ "description": "Herramientas para un servidor de Palworld en Pterodactyl v2: PalWorldSettings.ini como formulario, copias de mundos, kick y ban, y reinicios planificados.",
+ "line": "Ajustes, mundos, jugadores y memoria en el panel",
+ "problem": [
+  "Palworld guarda todos sus ajustes en una línea larguísima de `PalWorldSettings.ini`. Falta un paréntesis y el servidor arranca con los valores por defecto. Los creadores recomiendan 16 GB de memoria, y cuanto más corre el servidor, más ocupa.",
+  "Palworld convierte esa línea en un formulario, copia los mundos antes de reemplazarlos y reinicia el servidor con aviso antes de quedarse sin memoria. Config, Saves y Players hacen una parte de esto para muchos juegos."
+ ],
+ "helps": {
+  "palworld": "Todo el servidor en una página: ajustes con conjuntos listos, jugadores y baneos, mundos, eventos de fin de semana, reinicios planificados, vigilancia de la memoria y actualizaciones que copian primero.",
+  "config": "`PalWorldSettings.ini` como formulario: grupos, nombres sencillos, el valor habitual, y el archivo como estaba antes de cada guardado.",
+  "saves": "Mira, copia, cambia, descarga y sube partidas. Haz wipe de la partida entera o solo de los jugadores, a mano o por plan.",
+  "players": "Quién está en línea, con nombre e id. Mensaje, expulsar, banear y levantar bans a través de la consola."
+ },
+ "qa": [
+  [
+   "¿Cómo cambio los ajustes de Palworld en Pterodactyl?",
+   "Abre Palworld en el servidor y busca el ajuste. Ves lo que había y lo que habrá, y luego reinicias ahora con aviso o guardas el cambio para el próximo inicio."
+  ],
+  [
+   "¿Puedo llevar mi partida de Palworld al servidor?",
+   "Sí, como archivo comprimido, de otro hosting o de una partida con amigos. Se revisa antes de usarla."
+  ],
+  [
+   "¿Por qué mi servidor de Palworld necesita cada vez más memoria?",
+   "El juego ocupa más cuanto más tiempo corre. Palworld lo muestra en un gráfico y puede reiniciar a horas fijas o en un límite, avisando a los jugadores."
+  ],
+  [
+   "¿Funcionan los mods?",
+   "Solo con el programa de Windows. El de Linux no carga ninguno."
+  ]
+ ],
+ "limits": [
+  "El juego no tiene una lista de quién puede entrar, y no hay vuelta a una versión más antigua.",
+  "Palworld se probó con el juego real en Linux, sin nadie jugando. Los jugadores, las expulsiones, los avisos, los mods y la vigilancia de la memoria solo se probaron con un juego simulado.",
+  "Saves se probó en un panel y un nodo reales con archivos inventados en los sitios documentados, no con un servidor real de este juego. Mira tu lista de partidas antes del primer wipe.",
+  "Players se hizo a partir de documentos y se probó contra servidores simulados de este juego, no contra uno real. Cuando una respuesta no es como está documentada, la página muestra las líneas tal como llegaron."
+ ]
+}

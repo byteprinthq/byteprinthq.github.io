@@ -1,0 +1,90 @@
+{
+ "title": "Plantillas de servidores para Pterodactyl: copia uno listo",
+ "description": "Guarda un servidor de juegos listo en Pterodactyl v2 como plantilla, con plugins, ajustes e inicio, y crea otros a partir de ella. Contraseñas y claves quedan fuera.",
+ "line": "Un servidor listo, guardado como plantilla para los demás",
+ "short": "Guarda un servidor de juegos listo como plantilla, con sus ajustes, plugins e inicio, y crea servidores nuevos a partir de ella. Las contraseñas y las claves quedan fuera.",
+ "problem": [
+  "El primer servidor costó una tarde: plugins, ajustes, línea de inicio. El segundo es repetirlo todo, o copiar la carpeta con sus contraseñas dentro.",
+  "Templates guarda el servidor listo en una tarjeta. Eliges los archivos, y los valores que parecen contraseñas, claves o tokens se quitan. Pon la plantilla en otro servidor, con vista previa y vuelta atrás, o crea muchos servidores nuevos con un clic."
+ ],
+ "qa": [
+  [
+   "¿Se copian también las contraseñas?",
+   "Los valores que parecen una contraseña, una clave o un token se reconocen por su nombre y su forma y se quitan. En un servidor nuevo se preguntan, se generan de nuevo o quedan vacíos. Una contraseña en un sitio raro con un nombre inocente no se encuentra, así que mira los archivos antes de compartir."
+  ],
+  [
+   "¿Qué pasa con los archivos del otro servidor?",
+   "Primero ves cuáles son nuevos y cuáles se reemplazan. Lo reemplazado se guarda, y un clic lo devuelve."
+  ],
+  [
+   "¿Cuántos servidores puedo crear a la vez?",
+   "Un administrador crea hasta 50 con un clic, cada uno con su dueño, nodo, puerto y contraseñas."
+  ],
+  [
+   "¿Puedo llevar una plantilla a otro panel?",
+   "Sí, en un solo archivo. Allí se revisa antes de que puedas quedártela, y primero lees lo que contiene."
+  ],
+  [
+   "¿Van dentro los mundos y los datos de los jugadores?",
+   "Solo si los eliges. Si no, los mundos, los datos de jugadores, los registros y las bases de datos quedan fuera."
+  ]
+ ],
+ "limits": [
+  "El contenido de las bases de datos nunca está en una plantilla, tampoco las copias de seguridad, las claves, los enlaces ni `eula.txt`. Cada uno acepta por sí mismo las condiciones de un juego.",
+  "En los archivos de texto de más de 2 MB no se buscan secretos que no se hayan encontrado en otro sitio.",
+  "Una plantilla de una versión más nueva del juego quizá no arranque en una más antigua.",
+  "Solo con la extensión Node se buscan programas dañinos en los archivos. Sin ella no mira nadie, y la página lo dice.",
+  "Probado en servidores reales: Paper con un plugin, un bot de Node.js, un bot con base de datos y Mumble, y nueve servidores nuevos con un clic. Otros juegos no se probaron.",
+  "Sin probar: servidores de 5 GB, almacenamiento en un proveedor S3 real, paneles con varios nodos y el programa de la extensión Node. En una plantilla cabe 1 GB, salvo que un administrador lo suba."
+ ],
+ "features": {
+  "Choose the files": [
+   "Elige los archivos",
+   "Los mundos, los datos de jugadores, los registros y las bases de datos quedan fuera si no los eliges. Las claves, los enlaces y las carpetas de otras extensiones nunca entran."
+  ],
+  "Decide about the secrets": [
+   "Decide sobre los secretos",
+   "Ves el archivo y la línea, no el valor."
+  ],
+  "See everything before it is made": [
+   "Míralo todo antes de crearla",
+   "El resumen dice qué entra y qué queda fuera."
+  ],
+  "Put a template on a server": [
+   "Pon una plantilla en un servidor",
+   "El servidor solo se para cuando todo está listo, y luego vuelve a arrancar."
+  ],
+  "Take it back": [
+   "Vuelve atrás",
+   "La página del servidor muestra qué plantilla se puso. Un clic devuelve lo que había antes."
+  ],
+  "Your templates": [
+   "Tus plantillas",
+   "Las plantillas que creaste están juntas en tu cuenta."
+  ],
+  "What is in a template": [
+   "Qué hay en una plantilla",
+   "De qué se hizo, qué puertos necesita y qué puede ejecutarse en ella."
+  ],
+  "Bring a template from another panel": [
+   "Trae una plantilla de otro panel",
+   "El archivo se revisa, y lees lo que contiene antes de quedártelo."
+  ],
+  "The collection for administrators": [
+   "La colección para administradores",
+   "Todas las plantillas del panel, con su dueño y su tamaño."
+  ],
+  "Make many servers": [
+   "Crea muchos servidores",
+   "Da a cada servidor nuevo su dueño, nodo, puerto y valores."
+  ],
+  "Watch them being made": [
+   "Mira cómo se crean",
+   "Ves por dónde va cada uno de los servidores nuevos."
+  ],
+  "Settings": [
+   "Ajustes",
+   "Apaga la creación, el compartir, la exportación o la importación, y pon límites de espacio, número y tamaño."
+  ]
+ }
+}

@@ -1,5 +1,5 @@
 {
- "arktools": "isle:3", "rusttools": "wastes", "zomboidtools": "deadtown", "satisfactorytools": "works:2", "cfxtools": "city", "terraria": "cavern",
+ "arktools": "isle:3", "rusttools": "wastes", "zomboidtools": "deadtown", "satisfactorytools": "works:2", "cfxtools": "city", "terraria": "cavern", "palworld": "meadow:9", "planner": "works:7", "templates": "tinker:3",
  "network": "blocks", "worlds": "blocks:4", "versions": "blocks:3", "market": "blocks:2", "motd": "blocks:5", "players": "meadow", "alerts": "signal",
  "apps": "harbour", "automation": "works", "commands": "signal:2", "config": "tinker", "eggs": "meadow:2", "files": "fjord:2", "fleet": "harbour:2",
  "helper": "meadow:3", "importer": "route", "insights": "orbit", "languages": "isle:5", "library": "keep", "logs": "outpost", "news": "avenue",

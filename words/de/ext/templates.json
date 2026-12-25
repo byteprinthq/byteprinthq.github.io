@@ -1,0 +1,90 @@
+{
+ "title": "Server-Vorlagen für Pterodactyl: fertigen Server kopieren",
+ "description": "Speichere einen fertigen Spielserver in Pterodactyl v2 als Vorlage, mit Plugins und Einstellungen, und mach neue Server daraus. Passwörter und Schlüssel bleiben draußen.",
+ "line": "Ein fertiger Server als Vorlage für die nächsten",
+ "short": "Speichere einen fertigen Spielserver als Vorlage, mit Einstellungen, Plugins und Start, und mach neue Server daraus. Passwörter und Schlüssel bleiben draußen.",
+ "problem": [
+  "Der erste Server hat einen Abend gekostet: Plugins, Einstellungen, Startzeile. Beim zweiten machst du alles noch einmal, oder du kopierst den Ordner samt seinen Passwörtern.",
+  "Templates speichert den fertigen Server in einer Karte. Du wählst die Dateien, und Werte, die nach Passwort, Schlüssel oder Token aussehen, kommen heraus. Leg die Vorlage auf einen anderen Server, mit Vorschau und Rückweg, oder mach mit einem Klick viele neue Server daraus."
+ ],
+ "qa": [
+  [
+   "Werden Passwörter mitkopiert?",
+   "Werte, die nach Passwort, Schlüssel oder Token aussehen, werden an Namen und Form erkannt und herausgenommen. Beim neuen Server wird danach gefragt, neu gewürfelt oder das Feld bleibt leer. Ein Passwort an einem ungewöhnlichen Ort mit harmlosem Namen wird nicht gefunden. Sieh dir die Dateien an, bevor du teilst."
+  ],
+  [
+   "Was passiert mit den Dateien auf dem anderen Server?",
+   "Du siehst zuerst, welche Dateien neu sind und welche ersetzt werden. Ersetztes wird aufgehoben, und ein Klick bringt es zurück."
+  ],
+  [
+   "Wie viele Server kann ich auf einmal machen?",
+   "Ein Administrator macht bis zu 50 mit einem Klick, jeden mit eigenem Besitzer, Node, Port und Passwörtern."
+  ],
+  [
+   "Kann ich eine Vorlage in ein anderes Panel mitnehmen?",
+   "Ja, als eine Datei. Sie wird dort geprüft, bevor du sie behalten kannst, und du liest zuerst, was darin ist."
+  ],
+  [
+   "Sind Welten und Spielerdaten dabei?",
+   "Nur wenn du sie mitnimmst. Sonst bleiben Welten, Spielerdaten, Logs und Datenbanken draußen."
+  ]
+ ],
+ "limits": [
+  "Der Inhalt von Datenbanken ist nie in einer Vorlage, ebenso wenig Backups, Schlüssel, Links oder `eula.txt`. Den Bedingungen eines Spiels stimmt jeder selbst zu.",
+  "Textdateien über 2 MB werden nicht nach Geheimnissen durchsucht, die nicht schon anderswo gefunden wurden.",
+  "Eine Vorlage einer neueren Spielversion startet auf einer älteren vielleicht nicht.",
+  "Nur mit der Erweiterung Node werden Dateien auf Schadprogramme geprüft. Ohne sie sieht niemand nach, und die Seite sagt das.",
+  "Erprobt auf echten Servern: Paper mit einem Plugin, ein Node.js-Bot, ein Bot mit Datenbank und Mumble, dazu neun neue Server mit einem Klick. Andere Spiele wurden nicht erprobt.",
+  "Nicht erprobt: Server mit 5 GB, Speicher bei einem echten S3-Anbieter, Panels mit mehreren Nodes und das Programm der Erweiterung Node. Eine Vorlage fasst 1 GB, solange ein Administrator das nicht erhöht."
+ ],
+ "features": {
+  "Choose the files": [
+   "Wähle die Dateien",
+   "Welten, Spielerdaten, Logs und Datenbanken bleiben draußen, wenn du sie nicht mitnimmst. Schlüssel, Links und die Ordner anderer Erweiterungen kommen nie hinein."
+  ],
+  "Decide about the secrets": [
+   "Entscheide über die Geheimnisse",
+   "Du siehst Datei und Zeile, nicht den Wert."
+  ],
+  "See everything before it is made": [
+   "Sieh alles, bevor sie entsteht",
+   "Die Übersicht nennt, was hineinkommt und was draußen bleibt."
+  ],
+  "Put a template on a server": [
+   "Leg eine Vorlage auf einen Server",
+   "Der Server stoppt erst, wenn alles bereit ist, und startet danach wieder."
+  ],
+  "Take it back": [
+   "Nimm sie zurück",
+   "Die Seite des Servers zeigt, welche Vorlage aufgelegt wurde. Ein Klick bringt zurück, was vorher da war."
+  ],
+  "Your templates": [
+   "Deine Vorlagen",
+   "Die Vorlagen, die du gemacht hast, stehen zusammen in deinem Konto."
+  ],
+  "What is in a template": [
+   "Was in einer Vorlage ist",
+   "Woraus sie gemacht wurde, welche Ports sie braucht und was darin laufen kann."
+  ],
+  "Bring a template from another panel": [
+   "Hol eine Vorlage aus einem anderen Panel",
+   "Die Datei wird geprüft, und du liest, was darin ist, bevor du sie behältst."
+  ],
+  "The collection for administrators": [
+   "Die Sammlung für Administratoren",
+   "Alle Vorlagen des Panels mit Besitzer und Größe."
+  ],
+  "Make many servers": [
+   "Mach viele Server",
+   "Gib jedem neuen Server Besitzer, Node, Port und Werte."
+  ],
+  "Watch them being made": [
+   "Sieh zu, wie sie entstehen",
+   "Du siehst, wie weit jeder der neuen Server ist."
+  ],
+  "Settings": [
+   "Einstellungen",
+   "Schalte Erstellen, Teilen, Exportieren oder Importieren ab und setze Grenzen für Platz, Anzahl und Größe."
+  ]
+ }
+}

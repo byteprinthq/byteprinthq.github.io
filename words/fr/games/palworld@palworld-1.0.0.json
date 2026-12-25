@@ -1,0 +1,39 @@
+{
+ "title": "Serveur Palworld sur Pterodactyl v2 : réglages, mondes",
+ "description": "Outils pour un serveur Palworld sur Pterodactyl v2 : PalWorldSettings.ini en formulaire, copies des mondes, exclusion et bannissement, redémarrages prévus.",
+ "line": "Réglages, mondes, joueurs et mémoire dans le panel",
+ "problem": [
+  "Palworld garde tous ses réglages sur une très longue ligne de `PalWorldSettings.ini`. Une parenthèse oubliée, et le serveur démarre avec les valeurs par défaut. Les créateurs conseillent 16 Go de mémoire, et plus le serveur tourne, plus il en prend.",
+  "Palworld transforme cette ligne en formulaire, copie les mondes avant de les remplacer et redémarre le serveur en prévenant, avant de manquer de mémoire. Config, Saves et Players en font une partie pour beaucoup de jeux."
+ ],
+ "helps": {
+  "palworld": "Tout le serveur sur une page : réglages avec ensembles prêts, joueurs et bannissements, mondes, événements du week-end, redémarrages prévus, surveillance de la mémoire et mises à jour qui copient d'abord.",
+  "config": "`PalWorldSettings.ini` en formulaire : des groupes, des noms clairs, la valeur habituelle, et le fichier tel qu'il était avant chaque enregistrement.",
+  "saves": "Voir, copier, activer, télécharger et envoyer des sauvegardes. Wiper toute la sauvegarde ou seulement les joueurs, à la main ou selon un plan.",
+  "players": "Qui est en ligne, avec nom et identifiant. Message, exclusion, bannissement et débannissement par la console."
+ },
+ "qa": [
+  [
+   "Comment changer les réglages de Palworld sur Pterodactyl ?",
+   "Ouvrez Palworld sur le serveur et cherchez le réglage. Vous voyez l'ancien et le nouveau, puis vous redémarrez maintenant en prévenant ou gardez le changement pour le prochain démarrage."
+  ],
+  [
+   "Puis-je mettre ma sauvegarde Palworld sur le serveur ?",
+   "Oui, en archive, depuis un autre hébergeur ou une partie entre amis. Elle est vérifiée avant d'être utilisée."
+  ],
+  [
+   "Pourquoi mon serveur Palworld prend-il de plus en plus de mémoire ?",
+   "Le jeu en prend plus à mesure qu'il tourne. Palworld le montre dans un graphique et peut redémarrer à heures fixes ou à une limite, en prévenant les joueurs."
+  ],
+  [
+   "Les mods marchent-ils ?",
+   "Seulement avec le programme Windows. Le programme Linux n'en charge aucun."
+  ]
+ ],
+ "limits": [
+  "Le jeu n'a pas de liste des personnes admises, et on ne peut pas revenir à une version plus ancienne.",
+  "Palworld a été essayé avec le vrai jeu sous Linux, sans personne en ligne. Les joueurs, l'exclusion, les avertissements, les mods et la surveillance de la mémoire n'ont été essayés qu'avec un jeu simulé.",
+  "Saves a été testé sur un vrai panel et un vrai nœud, avec des fichiers inventés aux emplacements documentés, pas avec un vrai serveur de ce jeu. Vérifiez votre liste de sauvegardes avant le premier wipe.",
+  "Players a été construit d'après des documentations et testé avec des serveurs simulés de ce jeu, pas avec un vrai. Quand une réponse ne ressemble pas à ce qui est documenté, la page affiche les lignes telles qu'elles sont arrivées."
+ ]
+}

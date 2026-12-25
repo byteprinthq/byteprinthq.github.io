@@ -1,0 +1,78 @@
+{
+ "title": "Outils pour serveur Palworld sur Pterodactyl : réglages",
+ "description": "Gérez un serveur Palworld dans Pterodactyl v2 : tous les réglages en formulaire, joueurs et bannissements, mondes récupérables, événements et redémarrages prévus.",
+ "line": "Réglages, joueurs et mondes Palworld sur une page",
+ "short": "Tout ce qu'il faut à un serveur Palworld au même endroit : chaque réglage en formulaire, joueurs et bannissements, mondes récupérables, surveillance de la mémoire, redémarrages prévus, événements du week-end et mises à jour.",
+ "problem": [
+  "Un serveur Palworld garde tous ses réglages sur une seule longue ligne et réécrit lui-même ce fichier à l'arrêt : une modification faite au mauvais moment est perdue. Et plus il tourne longtemps, plus il prend de mémoire.",
+  "Palworld réunit le serveur sur une page. Les réglages sont un formulaire, et vous voyez chaque changement avant qu'il soit écrit. Les mondes sont copiés avant d'être remplacés, les taux du week-end reviennent d'eux-mêmes, et la surveillance de la mémoire redémarre le serveur à la limite choisie, en prévenant les joueurs."
+ ],
+ "qa": [
+  [
+   "Puis-je apporter mon monde d'un autre hébergeur ou d'une partie entre amis ?",
+   "Oui. Envoyez-le en archive. Il est vérifié avant d'être utilisé, et le monde précédent reste en copie. La personne qui hébergeait la partie entre amis recommence avec un nouveau personnage."
+  ],
+  [
+   "Est-ce que ça ouvre un port pour l'interface du jeu ?",
+   "Non. Après un clic sur Relier, un petit script tourne dans le serveur et y interroge le jeu. Sans lui, les réglages, les mondes, les versions, les événements et les redémarrages marchent quand même."
+  ],
+  [
+   "Puis-je installer des mods Palworld ?",
+   "Seulement sur les serveurs qui utilisent le programme Windows. Le programme Linux n'en charge aucun, et la page le dit."
+  ],
+  [
+   "L'expérience doublée s'arrête-t-elle toute seule ?",
+   "Oui. Vous choisissez les taux et la durée. À la fin, ils reviennent, et ce que quelqu'un a changé entre-temps reste."
+  ],
+  [
+   "Le panel contacte-t-il quelqu'un à l'extérieur ?",
+   "Seulement Steam, une fois par heure au plus, pour connaître la dernière version du jeu. Rien n'est envoyé sur vos serveurs, et vous pouvez le couper."
+  ]
+ ],
+ "limits": [
+  "Le jeu n'a pas de liste des personnes admises. Vous ne pouvez que bannir.",
+  "Un réglage modifié compte après un redémarrage. Si un monde apporte ses propres règles dans `WorldOption.sav`, ce sont elles qui comptent, et la page vous le dit.",
+  "Après une mise à jour, on ne peut pas revenir à une version plus ancienne du jeu.",
+  "Essayé avec le vrai jeu 1.1.1 sous Linux, sans personne en ligne. Les joueurs, l'exclusion, les avertissements, les mods et la surveillance de la mémoire n'ont été essayés qu'avec un jeu simulé.",
+  "Pas essayé : de vrais joueurs, le programme Windows avec des mods, un monde venu d'un autre hébergeur ou d'une vraie partie entre amis, et une mémoire qui grossit pendant des semaines.",
+  "Ce n'est pas un outil officiel, et il n'a rien à voir avec Pocketpair, les créateurs du jeu."
+ ],
+ "features": {
+  "See how the server is doing": [
+   "Voir comment va le serveur",
+   "En haut, les joueurs, la fréquence d'images, la mémoire et la version. En dessous, ce qui demande votre attention, avec un bouton qui y mène."
+  ],
+  "Change the settings": [
+   "Changer les réglages",
+   "Cherchez par nom ou par effet. Quand le nom ne suffit pas, il y a une explication, et vous voyez les limites et la valeur d'origine du jeu."
+  ],
+  "See every change before it is written": [
+   "Voir chaque changement avant qu'il soit écrit",
+   "Un ensemble prêt ne fait que remplir le formulaire. Rien n'est écrit avant que vous ayez vu l'ancien et le nouveau. Ensuite vous choisissez : redémarrer maintenant avec avertissement, ou attendre le prochain démarrage."
+  ],
+  "Look after the players": [
+   "S'occuper des joueurs",
+   "Qui est en ligne, qui est déjà venu et qui est banni."
+  ],
+  "Copy a world and go back": [
+   "Copier un monde et revenir en arrière",
+   "Des copies faites à la main, avant les redémarrages et avant les mises à jour, et les sauvegardes que le jeu fait lui-même. Ce qui est remplacé devient aussi une copie."
+  ],
+  "Keep up with new versions": [
+   "Suivre les nouvelles versions",
+   "Ce qui tourne, ce qui est sorti et ce que les créateurs en disent."
+  ],
+  "Double experience for a weekend": [
+   "Doubler l'expérience pour un week-end",
+   "Choisissez les taux et la durée. À la fin, ils reviennent d'eux-mêmes. Ce que quelqu'un a changé entre-temps reste."
+  ],
+  "Restart by itself, before memory runs out": [
+   "Redémarrer tout seul, avant de manquer de mémoire",
+   "Des heures fixes avec avertissements, et une limite de mémoire. Le graphique montre comment elle a grossi."
+  ],
+  "Restart with warnings": [
+   "Redémarrer en prévenant",
+   "Les joueurs lisent dans le jeu combien de minutes il reste. Personne n'attend quand personne ne joue."
+  ]
+ }
+}

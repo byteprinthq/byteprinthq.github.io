@@ -1,0 +1,85 @@
+{
+ "title": "Wartungsplaner und Kalender für Zeitpläne in Pterodactyl",
+ "description": "Sieh alles, was in Pterodactyl v2 von selbst läuft, in einem Kalender: Zeitpläne, Backups, Wipes. Finde, was zusammenstößt, und plane Wartung mit Warnungen.",
+ "line": "Ein Kalender für Zeitpläne, und Wartung mit Plan",
+ "short": "Ein Kalender für alles, was auf deinen Servern von selbst läuft, Zeitpläne in klaren Worten und geplante Wartung von der Warnung bis zur Prüfung.",
+ "problem": [
+  "Ein Backup um vier, ein Neustart um vier, ein Update ein paar Minuten später: Jedes wurde auf seiner eigenen Seite geplant, und niemand sieht, dass sie sich treffen. Und Wartung von Hand heißt warnen, stoppen, warten und das Starten nicht vergessen.",
+  "Planner bringt alles in einen Kalender, in deiner Zeitzone, und sagt dir in einem Satz, wenn zwei Dinge zusammenstoßen. Geplante Arbeit geht Schritt für Schritt: warnen, stoppen, sichern, starten, prüfen. Scheitert ein Schritt, hält sie dort an und fragt dich."
+ ],
+ "qa": [
+  [
+   "Ersetzt das die Zeitpläne des Panels?",
+   "Nein. Es zeigt dieselben Zeitpläne als klare Sätze. Was du in Planner änderst, ist im Panel geändert, und umgekehrt."
+  ],
+  [
+   "Muss ich cron kennen?",
+   "Nein. Du wählst Tage und Zeiten, und die nächsten fünf Termine stehen darunter, während du wählst."
+  ],
+  [
+   "Was passiert, wenn ein Schritt der Wartung scheitert?",
+   "Die Arbeit hält bei diesem Server an. Du versuchst den Schritt noch einmal, lässt ihn aus oder sagst die Arbeit ab. Hatte der Plan den Server gestoppt, startet ihn das Absagen wieder."
+  ],
+  [
+   "Kann ich den Plan in meinem eigenen Kalender sehen?",
+   "Ja, über eine geheime Adresse für Kalenderprogramme. Du kannst sie erneuern, und ein Administrator kann diese Adressen abschalten."
+  ],
+  [
+   "Kann ich viele Backups aus derselben Stunde wegschieben?",
+   "Administratoren können das. Planner zeigt die vollen Stunden einer Maschine und schlägt ruhigere Zeiten vor. Du siehst zuerst eine Vorschau, und ein Klick nimmt es zurück."
+  ]
+ ],
+ "limits": [
+  "Der Scheduler und der Queue Worker des Panels müssen laufen. Arbeit beginnt innerhalb einer Minute, nicht auf die Sekunde.",
+  "Konnte eine Arbeit nicht innerhalb einer halben Stunde beginnen, beginnt sie nicht mehr von selbst und fragt dich.",
+  "Verteilt werden nur Zeitpläne mit einer Uhrzeit am Tag.",
+  "Was vor der Installation von Planner lief, steht nicht im Verlauf.",
+  "Nicht erprobt: Kalenderprogramme auf Handys, Warnungen bei echten Spielern, E-Mail über einen echten Anbieter, eine echte Nachricht von Zrzur Bot und mehr als eine echte Maschine."
+ ],
+ "features": {
+  "See when two things collide": [
+   "Sieh, wann zwei Dinge zusammenstoßen",
+   "Planner vergleicht Backups, Neustarts, Stopps, Updates, Wipes und geplante Arbeit eines Servers für die nächsten zwei Wochen. Nimm die bessere Zeit mit einem Klick oder lass es."
+  ],
+  "Look at the whole month": [
+   "Sieh den ganzen Monat",
+   "Grün und Rot ist, was gelaufen ist und ob es geklappt hat. Was noch kommt, hat eigene Farben."
+  ],
+  "Open one entry": [
+   "Öffne einen Eintrag",
+   "Was er tut, wann er wiederkommt und nach dem Lauf jeder Schritt mit seiner Dauer. Von hier lässt du das nächste Mal aus oder gehst zur Seite, auf der er geändert wird."
+  ],
+  "Read schedules like sentences": [
+   "Lies Zeitpläne wie Sätze",
+   "Das sind die Zeitpläne des Panels. Was du hier änderst, ist auch dort geändert, und umgekehrt."
+  ],
+  "Make a schedule without cron": [
+   "Lege einen Zeitplan ohne cron an",
+   "Wähle Tage und Zeiten. Die nächsten fünf Termine stehen darunter, während du wählst."
+  ],
+  "Plan maintenance": [
+   "Plane eine Wartung",
+   "Ein fertiger Plan oder eigene Schritte. Planner weiß für viele Spiele, wie man allen etwas sagt. Für andere schreibst du den Befehl selbst."
+  ],
+  "See where it is": [
+   "Sieh, wie weit es ist",
+   "Was erledigt ist, was als Nächstes kommt und was du tun kannst. Absagen startet den Server wieder, wenn der Plan ihn gestoppt hatte."
+  ],
+  "Look back": [
+   "Schau zurück",
+   "Alles, was gelaufen ist, mit dem Grund, wenn es gescheitert ist."
+  ],
+  "All servers at a glance": [
+   "Alle Server auf einen Blick",
+   "Für Administratoren: wie viel wovon an welchem Tag, für eine Maschine oder alle."
+  ],
+  "Find the full hours and spread them": [
+   "Finde die vollen Stunden und verteile sie",
+   "Ein Backup jedes Servers um 04:00 ist eine harte Nacht für eine Maschine. Planner zeigt solche Stunden und verschiebt Zeitpläne mit einer Uhrzeit am Tag in ruhigere Zeiten, zuerst als Vorschau. Ein Klick nimmt es zurück."
+  ],
+  "Work on a whole machine": [
+   "Arbeite an einer ganzen Maschine",
+   "Wähle Server oder Maschinen, alle zugleich oder nacheinander, und wie viele gleichzeitig."
+  ]
+ }
+}

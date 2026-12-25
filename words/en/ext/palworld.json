@@ -1,0 +1,39 @@
+{
+ "title": "Palworld server tools for Pterodactyl: settings and saves",
+ "description": "Run a Palworld server in Pterodactyl v2: every setting as a form, players and bans, worlds with a way back, weekend events, and restarts before memory runs out.",
+ "line": "Palworld settings, players, worlds and restarts on one page",
+ "problem": [
+  "A Palworld server keeps all its settings in one long line and writes that file itself when it stops, so an edit at the wrong moment is lost. And the longer it runs, the more memory it takes.",
+  "Palworld puts the server on one page. Settings are a form, and you see every change before it is written. Worlds are copied before they are replaced, rates for a weekend go back by themselves, and a watch on memory restarts the server at the limit you choose, with a warning to the players."
+ ],
+ "qa": [
+  [
+   "Can I bring my world from another host or from a game with friends?",
+   "Yes. Upload it as an archive. It is checked before it is used, and the world that ran before stays as a copy. Whoever hosted the game with friends starts with a new character."
+  ],
+  [
+   "Does it open a port for the game's interface?",
+   "No. After one press on Connect a small script runs inside the server and asks the game there. Without it, settings, worlds, versions, events and restarts still work."
+  ],
+  [
+   "Can I install Palworld mods?",
+   "Only on servers that run the Windows program. The Linux program loads none, and the page says so."
+  ],
+  [
+   "Does double experience end by itself?",
+   "Yes. You choose the rates and how long. At the end they go back, and what somebody changed meanwhile stays."
+  ],
+  [
+   "Does the panel ask anybody outside?",
+   "Only Steam, at most once an hour, for the newest version of the game. Nothing about your servers is sent, and you can switch it off."
+  ]
+ ],
+ "limits": [
+  "The game has no list of who may join. You can only ban.",
+  "Changed settings count after a restart. If a world brings its own rules in `WorldOption.sav`, those win, and the page tells you.",
+  "After an update there is no way back to an older version of the game.",
+  "Tried with the real game 1.1.1 on Linux while nobody was playing. Players, kicking, warnings, mods and the watch on memory were only tried with a pretended game.",
+  "Not tried: real people playing, the Windows program with mods, a world from another host or from a real game with friends, and memory that grows over weeks.",
+  "This is not an official tool and has nothing to do with Pocketpair, the makers of the game."
+ ]
+}

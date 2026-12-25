@@ -1,0 +1,39 @@
+{
+ "title": "Palworld-Server auf Pterodactyl v2: Einstellungen, Welten",
+ "description": "Werkzeuge für einen Palworld-Server auf Pterodactyl v2: PalWorldSettings.ini als Formular, Kopien der Welt, Rauswurf und Sperren, doppelte Erfahrung, geplante Neustarts.",
+ "line": "Einstellungen, Welten, Spieler und Speicher im Panel",
+ "problem": [
+  "Palworld hält alle Einstellungen in einer sehr langen Zeile von `PalWorldSettings.ini`. Fehlt eine Klammer, startet der Server mit den Standardwerten. Die Macher empfehlen 16 GB Arbeitsspeicher, und je länger der Server läuft, desto mehr nimmt er.",
+  "Palworld macht aus der Zeile ein Formular, kopiert Welten, bevor sie ersetzt werden, und startet den Server mit Warnung neu, bevor der Speicher voll ist. Config, Saves und Players machen einen Teil davon für viele Spiele."
+ ],
+ "helps": {
+  "palworld": "Der ganze Server auf einer Seite: Einstellungen mit fertigen Sätzen, Spieler und Sperren, Welten, Wochenend-Events, geplante Neustarts, Speicherwache und Updates, die zuerst kopieren.",
+  "config": "`PalWorldSettings.ini` als Formular: Gruppen, verständliche Namen, der übliche Wert und die Datei, wie sie vor jedem Speichern war.",
+  "saves": "Spielstände ansehen, kopieren, wechseln, herunterladen und hochladen. Den ganzen Spielstand oder nur die Spieler wipen, von Hand oder nach Plan.",
+  "players": "Wer online ist, mit Name und ID. Nachricht senden, kicken, bannen und entbannen über die Konsole."
+ },
+ "qa": [
+  [
+   "Wie ändere ich Palworld-Einstellungen in Pterodactyl?",
+   "Öffne Palworld beim Server und suche die Einstellung. Du siehst, was war und was wird, und startest dann mit Warnung neu oder hebst die Änderung für den nächsten Start auf."
+  ],
+  [
+   "Kann ich meinen Palworld-Spielstand auf den Server bringen?",
+   "Ja, als Archiv von einem anderen Hoster oder aus einem Spiel mit Freunden. Er wird geprüft, bevor er benutzt wird."
+  ],
+  [
+   "Warum braucht mein Palworld-Server immer mehr Speicher?",
+   "Das Spiel nimmt mehr, je länger es läuft. Palworld zeigt das als Diagramm und kann zu festen Zeiten oder an einer Grenze neu starten, mit Warnung an die Spieler."
+  ],
+  [
+   "Gehen Mods?",
+   "Nur mit dem Windows-Programm. Das Linux-Programm lädt keine."
+  ]
+ ],
+ "limits": [
+  "Das Spiel kennt keine Liste, wer beitreten darf, und es gibt keinen Weg zurück zu einer älteren Version.",
+  "Palworld wurde mit dem echten Spiel unter Linux erprobt, während niemand spielte. Spieler, Rauswurf, Warnungen, Mods und Speicherwache nur mit einem nachgestellten Spiel.",
+  "Saves wurde auf einem echten Panel und einer echten Node mit erfundenen Dateien an den dokumentierten Stellen ausprobiert, nicht mit einem echten Server dieses Spiels. Sieh dir vor dem ersten Wipe die Liste deiner Spielstände an.",
+  "Players ist nach Dokumenten gebaut und mit nachgestellten Servern dieses Spiels ausprobiert, nicht mit einem echten. Sieht eine Antwort anders aus als dokumentiert, zeigt die Seite die Zeilen so, wie sie kamen."
+ ]
+}

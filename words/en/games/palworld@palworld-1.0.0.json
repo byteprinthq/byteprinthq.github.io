@@ -1,0 +1,39 @@
+{
+ "title": "Palworld server on Pterodactyl v2: settings, saves, mods",
+ "description": "Tools for a Palworld server on Pterodactyl v2: PalWorldSettings.ini as a form, world copies, kick and ban, double experience for a weekend, planned restarts.",
+ "line": "Settings, worlds, players and memory in the panel",
+ "problem": [
+  "Palworld keeps all its settings in one very long line of `PalWorldSettings.ini`. One missing bracket and the server starts with its default values. The makers recommend 16 GB of memory, and the longer the server runs, the more it takes.",
+  "Palworld turns that line into a form, copies worlds before they are replaced, and restarts the server with warnings before memory runs out. Config, Saves and Players do part of it for many games."
+ ],
+ "helps": {
+  "palworld": "The whole server on one page: settings with ready sets, players and bans, worlds, weekend events, planned restarts, a watch on memory, and updates that make a copy first.",
+  "config": "`PalWorldSettings.ini` as a form: groups, plain names, the usual value, and the file as it was before each save.",
+  "saves": "See, copy, switch, download and upload saves. Wipe the whole save or only the players, by hand or by plan.",
+  "players": "Who is online with name and id. Message, kick, ban and unban through the console."
+ },
+ "qa": [
+  [
+   "How do I change Palworld settings on Pterodactyl?",
+   "Open Palworld on the server and search for the setting. You see what was and what will be, then restart now with warnings or keep the change for the next start."
+  ],
+  [
+   "Can I move my Palworld save to the server?",
+   "Yes, as an archive from another host or from a game with friends. It is checked before it is used."
+  ],
+  [
+   "Why does my Palworld server need more and more memory?",
+   "The game takes more the longer it runs. Palworld shows this as a chart and can restart at fixed times or at a limit, with a warning to the players."
+  ],
+  [
+   "Do mods work?",
+   "Only with the Windows program. The Linux program loads none."
+  ]
+ ],
+ "limits": [
+  "The game has no list of who may join, and there is no way back to an older version of it.",
+  "Palworld was tried with the real game on Linux while nobody was playing. Players, kicking, warnings, mods and the watch on memory were only tried with a pretended game.",
+  "Saves was tried on a real panel and node with made-up files in the documented places, not with a real server of this game. Look at your list of saves before the first wipe.",
+  "Players was built from documents and tried against pretended servers of this game, not against a real one. When an answer looks different from what is documented, the page shows the lines as they came."
+ ]
+}

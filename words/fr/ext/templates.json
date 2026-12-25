@@ -1,0 +1,90 @@
+{
+ "title": "Modèles de serveurs pour Pterodactyl : copier une config",
+ "description": "Enregistrez un serveur de jeu fini dans Pterodactyl v2 comme modèle, avec plugins, réglages et démarrage, et créez-en de nouveaux. Mots de passe et clés retirés.",
+ "line": "Un serveur fini, gardé comme modèle pour les suivants",
+ "short": "Enregistrez un serveur de jeu fini comme modèle, avec ses réglages, ses plugins et son démarrage, et créez-en de nouveaux serveurs. Les mots de passe et les clés restent dehors.",
+ "problem": [
+  "Le premier serveur a pris une soirée : plugins, réglages, ligne de démarrage. Pour le deuxième, il faut tout refaire, ou copier le dossier avec ses mots de passe.",
+  "Templates enregistre le serveur fini dans une carte. Vous choisissez les fichiers, et les valeurs qui ressemblent à un mot de passe, une clé ou un jeton sont retirées. Posez le modèle sur un autre serveur, avec un aperçu et un retour possible, ou créez-en beaucoup de serveurs en un clic."
+ ],
+ "qa": [
+  [
+   "Les mots de passe sont-ils copiés aussi ?",
+   "Les valeurs qui ressemblent à un mot de passe, une clé ou un jeton sont repérées à leur nom et à leur forme, puis retirées. Pour un nouveau serveur, elles sont demandées, tirées au hasard ou laissées vides. Un mot de passe à un endroit inhabituel sous un nom anodin n'est pas trouvé : regardez les fichiers avant de partager."
+  ],
+  [
+   "Que deviennent les fichiers de l'autre serveur ?",
+   "Vous voyez d'abord lesquels sont nouveaux et lesquels sont remplacés. Ce qui est remplacé est gardé, et un clic le ramène."
+  ],
+  [
+   "Combien de serveurs puis-je créer à la fois ?",
+   "Un administrateur en crée jusqu'à 50 en un clic, chacun avec son propriétaire, son node, son port et ses mots de passe."
+  ],
+  [
+   "Puis-je emporter un modèle dans un autre panel ?",
+   "Oui, en un seul fichier. Il y est vérifié avant que vous puissiez le garder, et vous lisez d'abord ce qu'il contient."
+  ],
+  [
+   "Les mondes et les données des joueurs sont-ils dedans ?",
+   "Seulement si vous les prenez. Sinon les mondes, les données des joueurs, les journaux et les bases de données restent dehors."
+  ]
+ ],
+ "limits": [
+  "Le contenu des bases de données n'est jamais dans un modèle, pas plus que les sauvegardes, les clés, les liens ou `eula.txt`. Chacun accepte lui-même les conditions d'un jeu.",
+  "Les fichiers texte de plus de 2 Mo ne sont pas fouillés à la recherche de secrets qui n'ont pas été trouvés ailleurs.",
+  "Un modèle d'une version plus récente du jeu peut ne pas démarrer sur une plus ancienne.",
+  "Seule l'extension Node cherche des programmes nuisibles dans les fichiers. Sans elle, personne ne regarde, et la page le dit.",
+  "Essayé sur de vrais serveurs : Paper avec un plugin, un bot Node.js, un bot avec une base de données et Mumble, et neuf nouveaux serveurs en un clic. Les autres jeux n'ont pas été essayés.",
+  "Pas essayé : des serveurs de 5 Go, le stockage chez un vrai fournisseur S3, les panels à plusieurs nodes et le programme de l'extension Node. Un modèle contient 1 Go au plus, sauf si un administrateur augmente la limite."
+ ],
+ "features": {
+  "Choose the files": [
+   "Choisir les fichiers",
+   "Les mondes, les données des joueurs, les journaux et les bases de données restent dehors si vous ne les prenez pas. Les clés, les liens et les dossiers d'autres extensions n'entrent jamais."
+  ],
+  "Decide about the secrets": [
+   "Décider pour les secrets",
+   "Vous voyez le fichier et la ligne, pas la valeur."
+  ],
+  "See everything before it is made": [
+   "Tout voir avant la création",
+   "Le résumé dit ce qui entre et ce qui reste dehors."
+  ],
+  "Put a template on a server": [
+   "Poser un modèle sur un serveur",
+   "Le serveur ne s'arrête que quand tout est prêt, puis redémarre."
+  ],
+  "Take it back": [
+   "Revenir en arrière",
+   "La page du serveur montre quel modèle a été posé. Un clic ramène ce qu'il y avait avant."
+  ],
+  "Your templates": [
+   "Vos modèles",
+   "Les modèles que vous avez créés sont réunis dans votre compte."
+  ],
+  "What is in a template": [
+   "Ce que contient un modèle",
+   "De quoi il a été fait, quels ports il lui faut et ce qui peut s'y exécuter."
+  ],
+  "Bring a template from another panel": [
+   "Apporter un modèle d'un autre panel",
+   "Le fichier est vérifié, et vous lisez ce qu'il contient avant de le garder."
+  ],
+  "The collection for administrators": [
+   "La collection des administrateurs",
+   "Tous les modèles du panel, avec leur propriétaire et leur taille."
+  ],
+  "Make many servers": [
+   "Créer beaucoup de serveurs",
+   "Donnez à chaque nouveau serveur son propriétaire, son node, son port et ses valeurs."
+  ],
+  "Watch them being made": [
+   "Les regarder se créer",
+   "Vous voyez où en est chacun des nouveaux serveurs."
+  ],
+  "Settings": [
+   "Réglages",
+   "Coupez la création, le partage, l'export ou l'import, et fixez des limites de place, de nombre et de taille."
+  ]
+ }
+}

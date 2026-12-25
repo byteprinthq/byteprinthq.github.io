@@ -1,0 +1,38 @@
+{
+ "title": "Maintenance planner and schedule calendar for Pterodactyl",
+ "description": "See everything that runs by itself in Pterodactyl v2 on one calendar: schedules, backups, wipes. Find what collides and plan maintenance with warnings.",
+ "line": "A calendar for schedules, and maintenance with a plan",
+ "problem": [
+  "A backup at four, a restart at four, an update a few minutes later: each was planned on its own page, and nobody sees that they meet. And maintenance by hand means warning, stopping, waiting, and not forgetting to start again.",
+  "Planner puts all of it on one calendar, in your own time zone, and tells you in a sentence when two things collide. Planned work goes step by step: warn, stop, back up, start, check. If a step fails, it stops there and asks you."
+ ],
+ "qa": [
+  [
+   "Does it replace the schedules of the panel?",
+   "No. It shows the same schedules as plain sentences. What you change in Planner is changed in the panel, and the other way around."
+  ],
+  [
+   "Do I need to know cron?",
+   "No. You choose days and times, and the next five times stand below while you choose."
+  ],
+  [
+   "What happens when a step of the maintenance fails?",
+   "The work is held at that server. You try the step again, leave it out, or call the work off. If the plan had stopped the server, calling it off starts it again."
+  ],
+  [
+   "Can I see the plan in my own calendar?",
+   "Yes, through a secret address for calendar programs. You can renew it, and an administrator can switch these addresses off."
+  ],
+  [
+   "Can I move many backups away from the same hour?",
+   "Administrators can. Planner shows the full hours of a machine and suggests quieter times. You see a preview first, and one press takes it back."
+  ]
+ ],
+ "limits": [
+  "The scheduler and the queue worker of the panel have to run. Work begins within a minute of its time, not to the second.",
+  "If work could not begin within half an hour of its time, it does not begin by itself any more and asks you.",
+  "Spreading moves only schedules that have one time a day.",
+  "What ran before Planner was installed is not in its history.",
+  "Not tried: calendar programs on phones, warnings seen by real players, e-mail through a real provider, a real message by Zrzur Bot, and more than one real machine."
+ ]
+}

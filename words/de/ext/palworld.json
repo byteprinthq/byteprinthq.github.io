@@ -1,0 +1,78 @@
+{
+ "title": "Palworld-Server in Pterodactyl: Einstellungen und Welten",
+ "description": "Betreibe einen Palworld-Server in Pterodactyl v2: jede Einstellung im Formular, Spieler und Sperren, Welten mit Rückweg, Events und Neustarts, bevor der Speicher voll ist.",
+ "line": "Einstellungen, Spieler und Welten von Palworld auf einer Seite",
+ "short": "Alles, was ein Palworld-Server braucht, an einem Ort: jede Einstellung als Formular, Spieler und Sperren, Welten mit Rückweg, Blick auf den Speicher, geplante Neustarts, Wochenend-Events und Updates.",
+ "problem": [
+  "Ein Palworld-Server hält alle Einstellungen in einer langen Zeile und schreibt diese Datei beim Stoppen selbst. Eine Änderung im falschen Moment ist verloren. Und je länger er läuft, desto mehr Arbeitsspeicher nimmt er.",
+  "Palworld bringt den Server auf eine Seite. Einstellungen sind ein Formular, und du siehst jede Änderung, bevor sie geschrieben wird. Welten werden kopiert, bevor etwas sie ersetzt, Raten fürs Wochenende gehen von selbst zurück, und die Speicherwache startet den Server an deiner Grenze neu, mit Warnung an die Spieler."
+ ],
+ "qa": [
+  [
+   "Kann ich meine Welt von einem anderen Hoster oder aus einem Spiel mit Freunden mitbringen?",
+   "Ja. Lade sie als Archiv hoch. Sie wird geprüft, bevor sie benutzt wird, und die bisherige Welt bleibt als Kopie. Wer das Spiel mit Freunden gehostet hat, beginnt mit einer neuen Figur."
+  ],
+  [
+   "Wird ein Port für die Schnittstelle des Spiels geöffnet?",
+   "Nein. Nach einem Klick auf Verbinden läuft ein kleines Skript im Server und fragt das Spiel dort. Ohne das Skript gehen Einstellungen, Welten, Versionen, Events und Neustarts trotzdem."
+  ],
+  [
+   "Kann ich Palworld-Mods installieren?",
+   "Nur auf Servern mit dem Windows-Programm. Das Linux-Programm lädt keine, und die Seite sagt das."
+  ],
+  [
+   "Endet doppelte Erfahrung von selbst?",
+   "Ja. Du wählst Raten und Dauer. Am Ende gehen sie zurück, und was jemand inzwischen geändert hat, bleibt."
+  ],
+  [
+   "Fragt das Panel jemanden außerhalb?",
+   "Nur Steam, höchstens einmal pro Stunde, nach der neuesten Version des Spiels. Über deine Server wird nichts gesendet, und du kannst es abschalten."
+  ]
+ ],
+ "limits": [
+  "Das Spiel kennt keine Liste, wer beitreten darf. Du kannst nur sperren.",
+  "Geänderte Einstellungen gelten nach einem Neustart. Bringt eine Welt eigene Regeln in `WorldOption.sav` mit, gelten diese, und die Seite sagt es dir.",
+  "Nach einem Update gibt es keinen Weg zurück zu einer älteren Version des Spiels.",
+  "Erprobt mit dem echten Spiel 1.1.1 unter Linux, während niemand spielte. Spieler, Rauswurf, Warnungen, Mods und Speicherwache wurden nur mit einem nachgestellten Spiel erprobt.",
+  "Nicht erprobt: echte Spieler, das Windows-Programm mit Mods, eine Welt von einem anderen Hoster oder aus einem echten Spiel mit Freunden, und Speicher, der über Wochen wächst.",
+  "Das ist kein offizielles Werkzeug und hat nichts mit Pocketpair zu tun, den Machern des Spiels."
+ ],
+ "features": {
+  "See how the server is doing": [
+   "Sieh, wie es dem Server geht",
+   "Oben stehen Spieler, Bildrate, Speicher und Version. Darunter, was Aufmerksamkeit braucht, jeweils mit einem Knopf, der dorthin führt."
+  ],
+  "Change the settings": [
+   "Ändere die Einstellungen",
+   "Suche nach dem Namen oder nach dem, was eine Einstellung tut. Wo der Name nicht reicht, steht eine Erklärung, dazu die Grenzen und der Wert, den das Spiel mitbringt."
+  ],
+  "See every change before it is written": [
+   "Sieh jede Änderung, bevor sie geschrieben wird",
+   "Ein fertiger Satz füllt nur das Formular. Nichts wird geschrieben, bevor du gesehen hast, was war und was wird. Dann wählst du: jetzt mit Warnung neu starten oder erst beim nächsten Start."
+  ],
+  "Look after the players": [
+   "Kümmere dich um die Spieler",
+   "Wer da ist, wer schon hier war und wer gesperrt ist."
+  ],
+  "Copy a world and go back": [
+   "Kopiere eine Welt und geh zurück",
+   "Kopien von Hand, vor Neustarts und vor Updates, dazu die Backups, die das Spiel selbst macht. Was ersetzt wird, wird auch zur Kopie."
+  ],
+  "Keep up with new versions": [
+   "Bleib bei neuen Versionen auf dem Stand",
+   "Was läuft, was erschienen ist und was die Macher darüber schreiben."
+  ],
+  "Double experience for a weekend": [
+   "Doppelte Erfahrung fürs Wochenende",
+   "Wähle Raten und Dauer. Am Ende gehen sie von selbst zurück. Was jemand inzwischen geändert hat, bleibt."
+  ],
+  "Restart by itself, before memory runs out": [
+   "Von selbst neu starten, bevor der Speicher voll ist",
+   "Feste Zeiten mit Warnungen und eine Grenze für den Speicher. Das Diagramm zeigt, wie er gewachsen ist."
+  ],
+  "Restart with warnings": [
+   "Neu starten mit Warnung",
+   "Die Spieler lesen im Spiel, wie viele Minuten bleiben. Niemand wartet, wenn niemand spielt."
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "title": "Herramientas de Palworld para Pterodactyl: ajustes y mundos",
+ "description": "Lleva un servidor de Palworld en Pterodactyl v2: todos los ajustes en un formulario, jugadores y baneos, mundos con vuelta atrás, eventos y reinicios planificados.",
+ "line": "Ajustes, jugadores y mundos de Palworld en una página",
+ "short": "Todo lo que necesita un servidor de Palworld en un solo sitio: cada ajuste en un formulario, jugadores y baneos, mundos con vuelta atrás, vigilancia de la memoria, reinicios planificados, eventos de fin de semana y actualizaciones.",
+ "problem": [
+  "Un servidor de Palworld guarda todos sus ajustes en una sola línea larga y reescribe ese archivo al pararse, así que un cambio en mal momento se pierde. Y cuanto más tiempo corre, más memoria ocupa.",
+  "Palworld pone el servidor en una página. Los ajustes son un formulario, y ves cada cambio antes de que se escriba. Los mundos se copian antes de reemplazarlos, los valores del fin de semana vuelven solos y la vigilancia de la memoria reinicia el servidor en el límite que elijas, avisando a los jugadores."
+ ],
+ "qa": [
+  [
+   "¿Puedo traer mi mundo de otro hosting o de una partida con amigos?",
+   "Sí. Súbelo como archivo comprimido. Se revisa antes de usarlo, y el mundo anterior queda como copia. Quien alojaba la partida con amigos empieza con un personaje nuevo."
+  ],
+  [
+   "¿Abre un puerto para la interfaz del juego?",
+   "No. Tras un clic en Conectar, un pequeño script corre dentro del servidor y pregunta allí al juego. Sin él siguen funcionando los ajustes, los mundos, las versiones, los eventos y los reinicios."
+  ],
+  [
+   "¿Puedo instalar mods de Palworld?",
+   "Solo en servidores con el programa de Windows. El de Linux no carga ninguno, y la página lo dice."
+  ],
+  [
+   "¿La experiencia doble termina sola?",
+   "Sí. Eliges los valores y la duración. Al final vuelven a como estaban, y lo que alguien cambió entretanto se queda."
+  ],
+  [
+   "¿El panel pregunta a alguien de fuera?",
+   "Solo a Steam, como mucho una vez por hora, para saber la última versión del juego. No se envía nada sobre tus servidores, y puedes apagarlo."
+  ]
+ ],
+ "limits": [
+  "El juego no tiene una lista de quién puede entrar. Solo puedes banear.",
+  "Los ajustes cambiados valen tras un reinicio. Si un mundo trae sus propias reglas en `WorldOption.sav`, mandan esas, y la página te lo dice.",
+  "Después de actualizar no hay vuelta a una versión más antigua del juego.",
+  "Probado con el juego real 1.1.1 en Linux, sin nadie jugando. Los jugadores, las expulsiones, los avisos, los mods y la vigilancia de la memoria solo se probaron con un juego simulado.",
+  "Sin probar: jugadores reales, el programa de Windows con mods, un mundo de otro hosting o de una partida real con amigos, y una memoria que crece durante semanas.",
+  "No es una herramienta oficial y no tiene nada que ver con Pocketpair, los creadores del juego."
+ ],
+ "features": {
+  "See how the server is doing": [
+   "Mira cómo va el servidor",
+   "Arriba están los jugadores, los fotogramas, la memoria y la versión. Debajo, lo que pide atención, cada cosa con un botón que lleva allí."
+  ],
+  "Change the settings": [
+   "Cambia los ajustes",
+   "Busca por nombre o por lo que hace un ajuste. Donde el nombre no basta hay una explicación, y ves los límites y el valor que trae el juego."
+  ],
+  "See every change before it is written": [
+   "Mira cada cambio antes de que se escriba",
+   "Un conjunto listo solo rellena el formulario. No se escribe nada hasta que has visto lo que había y lo que habrá. Luego eliges: reiniciar ahora con aviso o esperar al próximo inicio."
+  ],
+  "Look after the players": [
+   "Atiende a los jugadores",
+   "Quién está, quién estuvo antes y quién está baneado."
+  ],
+  "Copy a world and go back": [
+   "Copia un mundo y vuelve atrás",
+   "Copias hechas a mano, antes de los reinicios y antes de las actualizaciones, y las que hace el propio juego. Lo que se reemplaza también queda como copia."
+  ],
+  "Keep up with new versions": [
+   "Sigue las versiones nuevas",
+   "Qué corre, qué ha salido y qué escriben los creadores sobre ello."
+  ],
+  "Double experience for a weekend": [
+   "Experiencia doble para un fin de semana",
+   "Elige los valores y la duración. Al final vuelven solos. Lo que alguien cambió entretanto se queda."
+  ],
+  "Restart by itself, before memory runs out": [
+   "Reiniciar solo, antes de quedarse sin memoria",
+   "Horas fijas con avisos y un límite de memoria. El gráfico muestra cómo creció."
+  ],
+  "Restart with warnings": [
+   "Reiniciar con aviso",
+   "Los jugadores leen en el juego cuántos minutos quedan. Nadie espera cuando nadie juega."
+  ]
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "title": "Calendario de tareas y mantenimiento para Pterodactyl",
+ "description": "Mira en un calendario todo lo que corre solo en Pterodactyl v2: tareas programadas, copias, wipes. Descubre qué choca y planifica el mantenimiento con avisos.",
+ "line": "Un calendario de tareas, y mantenimiento con plan",
+ "short": "Un calendario de todo lo que corre solo en tus servidores, tareas programadas en palabras claras y mantenimiento planificado, del aviso a la comprobación.",
+ "problem": [
+  "Una copia a las cuatro, un reinicio a las cuatro, una actualización unos minutos después: cada cosa se planificó en su propia página, y nadie ve que se cruzan. Y el mantenimiento a mano es avisar, parar, esperar y no olvidarse de arrancar otra vez.",
+  "Planner lo pone todo en un calendario, en tu zona horaria, y te dice en una frase cuándo chocan dos cosas. El trabajo planificado va paso a paso: avisar, parar, copiar, arrancar, comprobar. Si un paso falla, se detiene ahí y te pregunta."
+ ],
+ "qa": [
+  [
+   "¿Sustituye a las tareas programadas del panel?",
+   "No. Muestra las mismas tareas en frases claras. Lo que cambias en Planner cambia en el panel, y al revés."
+  ],
+  [
+   "¿Tengo que saber cron?",
+   "No. Eliges días y horas, y las próximas cinco fechas aparecen debajo mientras eliges."
+  ],
+  [
+   "¿Qué pasa si falla un paso del mantenimiento?",
+   "El trabajo se detiene en ese servidor. Repites el paso, lo saltas o cancelas el trabajo. Si el plan había parado el servidor, al cancelar vuelve a arrancar."
+  ],
+  [
+   "¿Puedo ver el plan en mi propio calendario?",
+   "Sí, con una dirección secreta para programas de calendario. Puedes renovarla, y un administrador puede apagar estas direcciones."
+  ],
+  [
+   "¿Puedo separar muchas copias que caen a la misma hora?",
+   "Los administradores pueden. Planner muestra las horas llenas de una máquina y propone momentos más tranquilos. Primero ves una vista previa, y un clic lo deshace."
+  ]
+ ],
+ "limits": [
+  "El programador y el worker de colas del panel tienen que estar en marcha. Un trabajo empieza dentro del minuto, no en el segundo exacto.",
+  "Si un trabajo no pudo empezar en la media hora siguiente, ya no empieza solo y te pregunta.",
+  "El reparto solo mueve tareas con una única hora al día.",
+  "Lo que corrió antes de instalar Planner no está en el historial.",
+  "Sin probar: calendarios en móviles, avisos vistos por jugadores reales, correo por un proveedor real, un mensaje real de Zrzur Bot y más de una máquina real."
+ ],
+ "features": {
+  "See when two things collide": [
+   "Mira cuándo chocan dos cosas",
+   "Planner compara copias, reinicios, paradas, actualizaciones, wipes y trabajo planificado de un servidor en las próximas dos semanas. Toma la hora mejor con un clic, o déjalo."
+  ],
+  "Look at the whole month": [
+   "Mira el mes entero",
+   "En verde y rojo, lo que corrió y si funcionó. Lo que viene tiene sus propios colores."
+  ],
+  "Open one entry": [
+   "Abre una entrada",
+   "Qué hace, cuándo vuelve y, cuando ya corrió, cada paso con su duración. Desde aquí saltas la próxima vez o vas a la página donde se cambia."
+  ],
+  "Read schedules like sentences": [
+   "Lee las tareas como frases",
+   "Son las tareas programadas del panel. Lo que cambias aquí cambia allí también, y al revés."
+  ],
+  "Make a schedule without cron": [
+   "Crea una tarea sin cron",
+   "Elige días y horas. Las próximas cinco fechas aparecen debajo mientras eliges."
+  ],
+  "Plan maintenance": [
+   "Planifica el mantenimiento",
+   "Un plan listo o tus propios pasos. Planner sabe cómo hablar a todos en muchos juegos. Para los demás escribes tú el comando."
+  ],
+  "See where it is": [
+   "Mira por dónde va",
+   "Lo hecho, lo que sigue y lo que puedes hacer. Cancelar vuelve a arrancar el servidor si el plan lo había parado."
+  ],
+  "Look back": [
+   "Mira atrás",
+   "Todo lo que corrió, con el motivo cuando falló."
+  ],
+  "All servers at a glance": [
+   "Todos los servidores de un vistazo",
+   "Para administradores: cuánto de qué en qué día, para una máquina o para todas."
+  ],
+  "Find the full hours and spread them": [
+   "Encuentra las horas llenas y repártelas",
+   "Una copia de cada servidor a las 04:00 es una noche dura para una máquina. Planner muestra esas horas y mueve las tareas con una sola hora al día a momentos más tranquilos, primero en vista previa. Un clic lo deshace."
+  ],
+  "Work on a whole machine": [
+   "Trabaja en una máquina entera",
+   "Elige servidores o máquinas, todos a la vez o uno tras otro, y cuántos al mismo tiempo."
+  ]
+ }
+}
